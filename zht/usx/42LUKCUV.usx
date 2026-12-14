@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="LUK" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">路加福音 
 </para>
@@ -15,7 +15,7 @@
 <verse eid="LUK 1:1-2"/><verse number="3" style="v" sid="LUK 1:3"/>這些事我既從起頭都詳細考察了，就定意要按着次序寫給你，  
 <verse eid="LUK 1:3"/><verse number="4" style="v" sid="LUK 1:4"/>使你知道所學之道都是確實的。   
 <verse eid="LUK 1:4"/></para>
-  <para style="s1">預言施洗約翰的誕生  
+  <para style="s1" vid="LUK 1:4">預言施洗約翰的誕生  
 </para>
   <para style="p"><verse number="5" style="v" sid="LUK 1:5"/>當<char style="pn" closed="true">猶太</char>王<char style="pn" closed="true">希律</char>的時候，<char style="pn" closed="true">亞比雅</char>班裏有一個祭司，名叫<char style="pn" closed="true">撒迦利亞</char>；他妻子是<char style="pn" closed="true">亞倫</char>的後人，名叫<char style="pn" closed="true">伊利莎白</char>。  
 <verse eid="LUK 1:5"/><verse number="6" style="v" sid="LUK 1:6"/>他們二人在上帝面前都是義人，遵行主的一切誡命禮儀，沒有可指摘的，  
@@ -39,7 +39,7 @@
 <verse eid="LUK 1:23"/><verse number="24" style="v" sid="LUK 1:24"/>這些日子以後，他的妻子<char style="pn" closed="true">伊利莎白</char>懷了孕，就隱藏了五個月，  
 <verse eid="LUK 1:24"/><verse number="25" style="v" sid="LUK 1:25"/>說：「主在眷顧我的日子，這樣看待我，要把我在人間的羞恥除掉。」   
 <verse eid="LUK 1:25"/></para>
-  <para style="s1">預言耶穌的降生  
+  <para style="s1" vid="LUK 1:25">預言耶穌的降生  
 </para>
   <para style="p"><verse number="26" style="v" sid="LUK 1:26"/>到了第六個月，天使<char style="pn" closed="true">加百列</char>奉上帝的差遣往<char style="pn" closed="true">加利利</char>的一座城去（這城名叫<char style="pn" closed="true">拿撒勒</char>），  
 <verse eid="LUK 1:26"/><verse number="27" style="v" sid="LUK 1:27"/>到一個童女那裏，是已經許配<char style="pn" closed="true">大衛</char>家的一個人，名叫<char style="pn" closed="true">約瑟</char>。童女的名字叫<char style="pn" closed="true">馬利亞</char>；  
@@ -55,7 +55,7 @@
 <verse eid="LUK 1:36"/><verse number="37" style="v" sid="LUK 1:37"/>因為，出於上帝的話，沒有一句不帶能力的。」  
 <verse eid="LUK 1:37"/><verse number="38" style="v" sid="LUK 1:38"/><char style="pn" closed="true">馬利亞</char>說：「我是主的使女，情願照你的話成就在我身上。」天使就離開她去了。   
 <verse eid="LUK 1:38"/></para>
-  <para style="s1">馬利亞訪問伊利莎白  
+  <para style="s1" vid="LUK 1:38">馬利亞訪問伊利莎白  
 </para>
   <para style="p"><verse number="39" style="v" sid="LUK 1:39"/>那時候，<char style="pn" closed="true">馬利亞</char>起身，急忙往山地裏去，來到<char style="pn" closed="true">猶大</char>的一座城；  
 <verse eid="LUK 1:39"/><verse number="40" style="v" sid="LUK 1:40"/>進了<char style="pn" closed="true">撒迦利亞</char>的家，問<char style="pn" closed="true">伊利莎白</char>安。  
@@ -65,51 +65,51 @@
 <verse eid="LUK 1:43"/><verse number="44" style="v" sid="LUK 1:44"/>因為你問安的聲音一入我耳，我腹裏的胎就歡喜跳動。  
 <verse eid="LUK 1:44"/><verse number="45" style="v" sid="LUK 1:45"/>這相信的女子是有福的！因為主對她所說的話都要應驗。」   
 <verse eid="LUK 1:45"/></para>
-  <para style="s1">馬利亞的尊主頌  
+  <para style="s1" vid="LUK 1:45">馬利亞的尊主頌  
 </para>
   <para style="p"><verse number="46" style="v" sid="LUK 1:46"/><char style="pn" closed="true">馬利亞</char>說：  
 </para>
-  <para style="q1">我心尊主為大；   
+  <para style="q1" vid="LUK 1:46">我心尊主為大；   
 <verse eid="LUK 1:46"/></para>
   <para style="q1"><verse number="47" style="v" sid="LUK 1:47"/>我靈以上帝我的救主為樂；   
 <verse eid="LUK 1:47"/></para>
   <para style="q1"><verse number="48" style="v" sid="LUK 1:48"/>因為他顧念他使女的卑微；  
 </para>
-  <para style="q1">從今以後，  
+  <para style="q1" vid="LUK 1:48">從今以後，  
 </para>
-  <para style="q1">萬代要稱我有福。   
+  <para style="q1" vid="LUK 1:48">萬代要稱我有福。   
 <verse eid="LUK 1:48"/></para>
   <para style="q1"><verse number="49" style="v" sid="LUK 1:49"/>那有權能的，為我成就了大事；  
 </para>
-  <para style="q1">他的名為聖。   
+  <para style="q1" vid="LUK 1:49">他的名為聖。   
 <verse eid="LUK 1:49"/></para>
   <para style="q1"><verse number="50" style="v" sid="LUK 1:50"/>他憐憫敬畏他的人，  
 </para>
-  <para style="q1">直到世世代代。   
+  <para style="q1" vid="LUK 1:50">直到世世代代。   
 <verse eid="LUK 1:50"/></para>
   <para style="q1"><verse number="51" style="v" sid="LUK 1:51"/>他用膀臂施展大能；  
 </para>
-  <para style="q1">那狂傲的人正心裏妄想就被他趕散了。   
+  <para style="q1" vid="LUK 1:51">那狂傲的人正心裏妄想就被他趕散了。   
 <verse eid="LUK 1:51"/></para>
   <para style="q1"><verse number="52" style="v" sid="LUK 1:52"/>他叫有權柄的失位，  
 </para>
-  <para style="q1">叫卑賤的升高；   
+  <para style="q1" vid="LUK 1:52">叫卑賤的升高；   
 <verse eid="LUK 1:52"/></para>
   <para style="q1"><verse number="53" style="v" sid="LUK 1:53"/>叫飢餓的得飽美食，  
 </para>
-  <para style="q1">叫富足的空手回去。   
+  <para style="q1" vid="LUK 1:53">叫富足的空手回去。   
 <verse eid="LUK 1:53"/></para>
   <para style="q1"><verse number="54" style="v" sid="LUK 1:54"/>他扶助了他的僕人<char style="pn" closed="true">以色列</char>，   
 <verse eid="LUK 1:54"/></para>
   <para style="q1"><verse number="55" style="v" sid="LUK 1:55"/>為要記念<char style="pn" closed="true">亞伯拉罕</char>和他的後裔，  
 </para>
-  <para style="q1">施憐憫直到永遠，  
+  <para style="q1" vid="LUK 1:55">施憐憫直到永遠，  
 </para>
-  <para style="q1">正如從前對我們列祖所說的話。   
+  <para style="q1" vid="LUK 1:55">正如從前對我們列祖所說的話。   
 <verse eid="LUK 1:55"/></para>
   <para style="p"><verse number="56" style="v" sid="LUK 1:56"/><char style="pn" closed="true">馬利亞</char>和<char style="pn" closed="true">伊利莎白</char>同住，約有三個月，就回家去了。   
 <verse eid="LUK 1:56"/></para>
-  <para style="s1">施洗約翰的出生  
+  <para style="s1" vid="LUK 1:56">施洗約翰的出生  
 </para>
   <para style="p"><verse number="57" style="v" sid="LUK 1:57"/><char style="pn" closed="true">伊利莎白</char>的產期到了，就生了一個兒子。  
 <verse eid="LUK 1:57"/><verse number="58" style="v" sid="LUK 1:58"/>鄰里親族聽見主向她大施憐憫，就和她一同歡樂。  
@@ -122,27 +122,27 @@
 <verse eid="LUK 1:64"/><verse number="65" style="v" sid="LUK 1:65"/>周圍居住的人都懼怕；這一切的事就傳遍了<char style="pn" closed="true">猶太</char>的山地。  
 <verse eid="LUK 1:65"/><verse number="66" style="v" sid="LUK 1:66"/>凡聽見的人都將這事放在心裏，說：「這個孩子將來怎麼樣呢？因為有主與他同在。」   
 <verse eid="LUK 1:66"/></para>
-  <para style="s1">撒迦利亞的預言  
+  <para style="s1" vid="LUK 1:66">撒迦利亞的預言  
 </para>
   <para style="p"><verse number="67" style="v" sid="LUK 1:67"/>他父親<char style="pn" closed="true">撒迦利亞</char>被聖靈充滿了，就預言說：   
 <verse eid="LUK 1:67"/></para>
   <para style="q1"><verse number="68" style="v" sid="LUK 1:68"/>主－<char style="pn" closed="true">以色列</char>的上帝是應當稱頌的！  
 </para>
-  <para style="q1">因他眷顧他的百姓，為他們施行救贖，   
+  <para style="q1" vid="LUK 1:68">因他眷顧他的百姓，為他們施行救贖，   
 <verse eid="LUK 1:68"/></para>
   <para style="q1"><verse number="69" style="v" sid="LUK 1:69"/>在他僕人<char style="pn" closed="true">大衛</char>家中，  
 </para>
-  <para style="q1">為我們興起了拯救的角，   
+  <para style="q1" vid="LUK 1:69">為我們興起了拯救的角，   
 <verse eid="LUK 1:69"/></para>
   <para style="q1"><verse number="70" style="v" sid="LUK 1:70"/>正如主藉着從創世以來聖先知的口所說的話，   
 <verse eid="LUK 1:70"/></para>
   <para style="q1"><verse number="71" style="v" sid="LUK 1:71"/>拯救我們脫離仇敵  
 </para>
-  <para style="q1">和一切恨我們之人的手，   
+  <para style="q1" vid="LUK 1:71">和一切恨我們之人的手，   
 <verse eid="LUK 1:71"/></para>
   <para style="q1"><verse number="72" style="v" sid="LUK 1:72"/>向我們列祖施憐憫，  
 </para>
-  <para style="q1">記念他的聖約－   
+  <para style="q1" vid="LUK 1:72">記念他的聖約－   
 <verse eid="LUK 1:72"/></para>
   <para style="q1"><verse number="73" style="v" sid="LUK 1:73"/>就是他對我們祖宗<char style="pn" closed="true">亞伯拉罕</char>所起的誓－   
 <verse eid="LUK 1:73"/></para>
@@ -150,28 +150,28 @@
 <verse eid="LUK 1:74"/></para>
   <para style="q1"><verse number="75" style="v" sid="LUK 1:75"/>就可以終身在他面前，  
 </para>
-  <para style="q1">坦然無懼地用聖潔、公義事奉他。   
+  <para style="q1" vid="LUK 1:75">坦然無懼地用聖潔、公義事奉他。   
 <verse eid="LUK 1:75"/></para>
   <para style="q1"><verse number="76" style="v" sid="LUK 1:76"/>孩子啊！你要稱為至高者的先知；  
 </para>
-  <para style="q1">因為你要行在主的前面，  
+  <para style="q1" vid="LUK 1:76">因為你要行在主的前面，  
 </para>
-  <para style="q1">預備他的道路，   
+  <para style="q1" vid="LUK 1:76">預備他的道路，   
 <verse eid="LUK 1:76"/></para>
   <para style="q1"><verse number="77" style="v" sid="LUK 1:77"/>叫他的百姓因罪得赦，  
 </para>
-  <para style="q1">就知道救恩。   
+  <para style="q1" vid="LUK 1:77">就知道救恩。   
 <verse eid="LUK 1:77"/></para>
   <para style="q1"><verse number="78" style="v" sid="LUK 1:78"/>因我們上帝憐憫的心腸，  
 </para>
-  <para style="q1">叫清晨的日光從高天臨到我們，   
+  <para style="q1" vid="LUK 1:78">叫清晨的日光從高天臨到我們，   
 <verse eid="LUK 1:78"/></para>
   <para style="q1"><verse number="79" style="v" sid="LUK 1:79"/>要照亮坐在黑暗中死蔭裏的人，  
 </para>
-  <para style="q1">把我們的腳引到平安的路上。   
+  <para style="q1" vid="LUK 1:79">把我們的腳引到平安的路上。   
 <verse eid="LUK 1:79"/></para>
   <para style="p"><verse number="80" style="v" sid="LUK 1:80"/>那孩子漸漸長大，心靈強健，住在曠野，直到他顯明在<char style="pn" closed="true">以色列</char>人面前的日子。   
-<verse eid="LUK 1:80"/><verse eid="LUK 1:80"/></para>
+<verse eid="LUK 1:80"/></para>
   <chapter eid="LUK 1"/>
   <chapter number="2" style="c" sid="LUK 2"/>
   <para style="s1">耶穌降生  
@@ -186,7 +186,7 @@
 <verse eid="LUK 2:5"/><verse number="6" style="v" sid="LUK 2:6"/>他們在那裏的時候，<char style="pn" closed="true">馬利亞</char>的產期到了，  
 <verse eid="LUK 2:6"/><verse number="7" style="v" sid="LUK 2:7"/>就生了頭胎的兒子，用布包起來，放在馬槽裏，因為客店裏沒有地方。   
 <verse eid="LUK 2:7"/></para>
-  <para style="s1">天使報喜訊給牧羊的人  
+  <para style="s1" vid="LUK 2:7">天使報喜訊給牧羊的人  
 </para>
   <para style="p"><verse number="8" style="v" sid="LUK 2:8"/>在<char style="pn" closed="true">伯利恆</char>之野地裏有牧羊的人，夜間按着更次看守羊群。  
 <verse eid="LUK 2:8"/><verse number="9" style="v" sid="LUK 2:9"/>有主的使者站在他們旁邊，主的榮光四面照着他們；牧羊的人就甚懼怕。  
@@ -197,7 +197,7 @@
 <verse eid="LUK 2:13"/></para>
   <para style="q1"><verse number="14" style="v" sid="LUK 2:14"/>在至高之處榮耀歸與上帝！  
 </para>
-  <para style="q1">在地上平安歸與他所喜悅的人 <note style="f" caller="-"> <char style="fr" closed="false">2:14 </char><char style="ft" closed="false">有古卷：喜悅歸與人</char></note>！   
+  <para style="q1" vid="LUK 2:14">在地上平安歸與他所喜悅的人 <note style="f" caller="-"> <char style="fr" closed="false">2:14 </char><char style="ft" closed="false">有古卷：喜悅歸與人</char></note>！   
 <verse eid="LUK 2:14"/></para>
   <para style="p"><verse number="15" style="v" sid="LUK 2:15"/>眾天使離開他們，升天去了。牧羊的人彼此說：「我們往<char style="pn" closed="true">伯利恆</char>去，看看所成的事，就是主所指示我們的。」  
 <verse eid="LUK 2:15"/><verse number="16" style="v" sid="LUK 2:16"/>他們急忙去了，就尋見<char style="pn" closed="true">馬利亞</char>和<char style="pn" closed="true">約瑟</char>，又有那嬰孩臥在<char style="add" closed="true">馬</char>槽裏；  
@@ -208,7 +208,7 @@
 <verse eid="LUK 2:20"/></para>
   <para style="p"><verse number="21" style="v" sid="LUK 2:21"/>滿了八天，就給孩子行割禮，與他起名叫耶穌；這就是沒有成胎以前，天使所起的名。   
 <verse eid="LUK 2:21"/></para>
-  <para style="s1">在聖殿裏獻與主  
+  <para style="s1" vid="LUK 2:21">在聖殿裏獻與主  
 </para>
   <para style="p"><verse number="22" style="v" sid="LUK 2:22"/>按<char style="pn" closed="true">摩西</char>律法滿了潔淨的日子，他們帶着孩子上<char style="pn" closed="true">耶路撒冷</char>去，要把他獻與主，（  
 <verse eid="LUK 2:22"/><verse number="23" style="v" sid="LUK 2:23"/>正如主的律法上所記：「凡頭生的男子必稱聖歸主。」）  
@@ -221,7 +221,7 @@
 <verse eid="LUK 2:28"/></para>
   <para style="q1"><verse number="29" style="v" sid="LUK 2:29"/>主啊！如今可以照你的話，  
 </para>
-  <para style="q1">釋放僕人安然去世；   
+  <para style="q1" vid="LUK 2:29">釋放僕人安然去世；   
 <verse eid="LUK 2:29"/></para>
   <para style="q1"><verse number="30" style="v" sid="LUK 2:30"/>因為我的眼睛已經看見你的救恩－   
 <verse eid="LUK 2:30"/></para>
@@ -229,7 +229,7 @@
 <verse eid="LUK 2:31"/></para>
   <para style="q1"><verse number="32" style="v" sid="LUK 2:32"/>是照亮外邦人的光，  
 </para>
-  <para style="q1">又是你民<char style="pn" closed="true">以色列</char>的榮耀。   
+  <para style="q1" vid="LUK 2:32">又是你民<char style="pn" closed="true">以色列</char>的榮耀。   
 <verse eid="LUK 2:32"/></para>
   <para style="p"><verse number="33" style="v" sid="LUK 2:33"/>孩子的父母因這論耶穌的話就希奇。  
 <verse eid="LUK 2:33"/><verse number="34-35" style="v" sid="LUK 2:34-35"/><char style="pn" closed="true">西面</char>給他們祝福，又對孩子的母親<char style="pn" closed="true">馬利亞</char>說：「這<char style="add" closed="true">孩子</char>被立，是要叫<char style="pn" closed="true">以色列</char>中許多人跌倒，許多人興起；又要作毀謗的話柄，叫許多人心裏的意念顯露出來；你自己的心也要被刀刺透。」   
@@ -238,12 +238,12 @@
 <verse eid="LUK 2:36"/><verse number="37" style="v" sid="LUK 2:37"/>現在已經八十四歲<note style="f" caller="-"> <char style="fr" closed="false">2:37 </char><char style="ft" closed="false">或譯：就寡居了八十四年</char></note>，並不離開聖殿，禁食祈求，晝夜事奉上帝。  
 <verse eid="LUK 2:37"/><verse number="38" style="v" sid="LUK 2:38"/>正當那時，她進前來稱謝上帝，將孩子的事對一切盼望<char style="pn" closed="true">耶路撒冷</char>得救贖的人講說。   
 <verse eid="LUK 2:38"/></para>
-  <para style="s1">回拿撒勒  
+  <para style="s1" vid="LUK 2:38">回拿撒勒  
 </para>
   <para style="p"><verse number="39" style="v" sid="LUK 2:39"/><char style="pn" closed="true">約瑟</char>和<char style="pn" closed="true">馬利亞</char>照主的律法辦完了一切的事，就回<char style="pn" closed="true">加利利</char>，到自己的城<char style="pn" closed="true">拿撒勒</char>去了。  
 <verse eid="LUK 2:39"/><verse number="40" style="v" sid="LUK 2:40"/>孩子漸漸長大，強健起來，充滿智慧，又有上帝的恩在他身上。   
 <verse eid="LUK 2:40"/></para>
-  <para style="s1">孩童耶穌在聖殿裏  
+  <para style="s1" vid="LUK 2:40">孩童耶穌在聖殿裏  
 </para>
   <para style="p"><verse number="41" style="v" sid="LUK 2:41"/>每年到逾越節，他父母就上<char style="pn" closed="true">耶路撒冷</char>去。  
 <verse eid="LUK 2:41"/><verse number="42" style="v" sid="LUK 2:42"/>當他十二歲的時候，他們按着節期的規矩上去。  
@@ -257,7 +257,7 @@
 <verse eid="LUK 2:49"/><verse number="50" style="v" sid="LUK 2:50"/>他所說的這話，他們不明白。  
 <verse eid="LUK 2:50"/><verse number="51" style="v" sid="LUK 2:51"/>他就同他們下去，回到<char style="pn" closed="true">拿撒勒</char>，並且順從他們。他母親把這一切的事都存在心裏。  
 <verse eid="LUK 2:51"/><verse number="52" style="v" sid="LUK 2:52"/>耶穌的智慧和身量<note style="f" caller="-"> <char style="fr" closed="false">2:52 </char><char style="ft" closed="false">或譯：年紀</char></note>，並上帝和人喜愛他的心，都一齊增長。   
-<verse eid="LUK 2:52"/><verse eid="LUK 2:52"/></para>
+<verse eid="LUK 2:52"/></para>
   <chapter eid="LUK 2"/>
   <chapter number="3" style="c" sid="LUK 3"/>
   <para style="s1">施洗約翰傳道  
@@ -269,19 +269,19 @@
 <verse eid="LUK 3:2"/><verse number="3" style="v" sid="LUK 3:3"/>他就來到<char style="pn" closed="true">約旦河</char>一帶地方，宣講悔改的洗禮，使罪得赦。  
 <verse eid="LUK 3:3"/><verse number="4" style="v" sid="LUK 3:4"/>正如先知<char style="pn" closed="true">以賽亞</char>書上所記的話，說：  
 </para>
-  <para style="q1">在曠野有人聲喊着說：  
+  <para style="q1" vid="LUK 3:4">在曠野有人聲喊着說：  
 </para>
-  <para style="q1">預備主的道，  
+  <para style="q1" vid="LUK 3:4">預備主的道，  
 </para>
-  <para style="q1">修直他的路！   
+  <para style="q1" vid="LUK 3:4">修直他的路！   
 <verse eid="LUK 3:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="LUK 3:5"/>一切山窪都要填滿；  
 </para>
-  <para style="q1">大小山岡都要削平！  
+  <para style="q1" vid="LUK 3:5">大小山岡都要削平！  
 </para>
-  <para style="q1">彎彎曲曲的地方要改為正直；  
+  <para style="q1" vid="LUK 3:5">彎彎曲曲的地方要改為正直；  
 </para>
-  <para style="q1">高高低低的道路要改為平坦！   
+  <para style="q1" vid="LUK 3:5">高高低低的道路要改為平坦！   
 <verse eid="LUK 3:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="LUK 3:6"/>凡有血氣的，都要見上帝的救恩！   
 <verse eid="LUK 3:6"/></para>
@@ -301,16 +301,16 @@
 <verse eid="LUK 3:18"/><verse number="19" style="v" sid="LUK 3:19"/>只是分封的王<char style="pn" closed="true">希律</char>，因他兄弟之妻<char style="pn" closed="true">希羅底</char>的緣故，並因他所行的一切惡事，受了<char style="pn" closed="true">約翰</char>的責備；  
 <verse eid="LUK 3:19"/><verse number="20" style="v" sid="LUK 3:20"/>又另外添了一件，就是把<char style="pn" closed="true">約翰</char>收在監裏。   
 <verse eid="LUK 3:20"/></para>
-  <para style="s1">耶穌受洗  
+  <para style="s1" vid="LUK 3:20">耶穌受洗  
 </para>
-  <para style="r">（太3‧13－17；可1‧9－11）  
+  <para style="r" vid="LUK 3:20">（太3‧13－17；可1‧9－11）  
 </para>
   <para style="p"><verse number="21" style="v" sid="LUK 3:21"/>眾百姓都受了洗，耶穌也受了洗。正禱告的時候，天就開了，  
 <verse eid="LUK 3:21"/><verse number="22" style="v" sid="LUK 3:22"/>聖靈降臨在他身上，形狀彷彿鴿子；又有聲音從天上來，說：「你是我的愛子，我喜悅你。」   
 <verse eid="LUK 3:22"/></para>
-  <para style="s1">耶穌的家譜  
+  <para style="s1" vid="LUK 3:22">耶穌的家譜  
 </para>
-  <para style="r">（太1‧1－17）  
+  <para style="r" vid="LUK 3:22">（太1‧1－17）  
 </para>
   <para style="p"><verse number="23" style="v" sid="LUK 3:23"/>耶穌開頭<char style="add" closed="true">傳道</char>，年紀約有三十歲。依人看來，他是<char style="pn" closed="true">約瑟</char>的兒子；<char style="pn" closed="true">約瑟</char>是<char style="pn" closed="true">希里</char>的兒子；  
 <verse eid="LUK 3:23"/><verse number="24" style="v" sid="LUK 3:24"/><char style="pn" closed="true">希里</char>是<char style="pn" closed="true">瑪塔</char>的兒子；<char style="pn" closed="true">瑪塔</char>是<char style="pn" closed="true">利未</char>的兒子；<char style="pn" closed="true">利未</char>是<char style="pn" closed="true">麥基</char>的兒子；<char style="pn" closed="true">麥基</char>是<char style="pn" closed="true">雅拿</char>的兒子；<char style="pn" closed="true">雅拿</char>是<char style="pn" closed="true">約瑟</char>的兒子；  
@@ -328,7 +328,7 @@
 <verse eid="LUK 3:35"/><verse number="36" style="v" sid="LUK 3:36"/><char style="pn" closed="true">沙拉</char>是<char style="pn" closed="true">該南</char>的兒子；<char style="pn" closed="true">該南</char>是<char style="pn" closed="true">亞法撒</char>的兒子；<char style="pn" closed="true">亞法撒</char>是<char style="pn" closed="true">閃</char>的兒子；<char style="pn" closed="true">閃</char>是<char style="pn" closed="true">挪亞</char>的兒子；<char style="pn" closed="true">挪亞</char>是<char style="pn" closed="true">拉麥</char>的兒子；  
 <verse eid="LUK 3:36"/><verse number="37" style="v" sid="LUK 3:37"/><char style="pn" closed="true">拉麥</char>是<char style="pn" closed="true">瑪土撒拉</char>的兒子；<char style="pn" closed="true">瑪土撒拉</char>是<char style="pn" closed="true">以諾</char>的兒子；<char style="pn" closed="true">以諾</char>是<char style="pn" closed="true">雅列</char>的兒子；<char style="pn" closed="true">雅列</char>是<char style="pn" closed="true">瑪勒列</char>的兒子；<char style="pn" closed="true">瑪勒列</char>是該南的兒子；<char style="pn" closed="true">該南</char>是<char style="pn" closed="true">以挪士</char>的兒子；  
 <verse eid="LUK 3:37"/><verse number="38" style="v" sid="LUK 3:38"/><char style="pn" closed="true">以挪士</char>是<char style="pn" closed="true">塞特</char>的兒子；<char style="pn" closed="true">塞特</char>是<char style="pn" closed="true">亞當</char>的兒子；<char style="pn" closed="true">亞當</char>是上帝的兒子。   
-<verse eid="LUK 3:38"/><verse eid="LUK 3:38"/></para>
+<verse eid="LUK 3:38"/></para>
   <chapter eid="LUK 3"/>
   <chapter number="4" style="c" sid="LUK 4"/>
   <para style="s1">耶穌受試探  
@@ -344,49 +344,49 @@
 <verse eid="LUK 4:6"/><verse number="7" style="v" sid="LUK 4:7"/>你若在我面前下拜，這都要歸你。」  
 <verse eid="LUK 4:7"/><verse number="8" style="v" sid="LUK 4:8"/>耶穌說：「<char style="add" closed="true">經上</char>記着說：  
 </para>
-  <para style="q1">當拜主－你的上帝，  
+  <para style="q1" vid="LUK 4:8">當拜主－你的上帝，  
 </para>
-  <para style="q1">單要事奉他。」   
+  <para style="q1" vid="LUK 4:8">單要事奉他。」   
 <verse eid="LUK 4:8"/></para>
   <para style="p"><verse number="9" style="v" sid="LUK 4:9"/>魔鬼又領他到<char style="pn" closed="true">耶路撒冷</char>去，叫他站在殿頂<note style="f" caller="-"> <char style="fr" closed="false">4:9 </char><char style="ft" closed="false">頂：原文是翅</char></note>上，對他說：「你若是上帝的兒子，可以從這裏跳下去；  
 <verse eid="LUK 4:9"/><verse number="10" style="v" sid="LUK 4:10"/>因為<char style="add" closed="true">經上</char>記着說：  
 </para>
-  <para style="q1">主要為你吩咐他的使者保護你；   
+  <para style="q1" vid="LUK 4:10">主要為你吩咐他的使者保護你；   
 <verse eid="LUK 4:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="LUK 4:11"/>他們要用手托着你，  
 </para>
-  <para style="q1">免得你的腳碰在石頭上。」   
+  <para style="q1" vid="LUK 4:11">免得你的腳碰在石頭上。」   
 <verse eid="LUK 4:11"/></para>
   <para style="p"><verse number="12" style="v" sid="LUK 4:12"/>耶穌對他說：「<char style="add" closed="true">經上</char>說：『不可試探主－你的上帝。』」  
 <verse eid="LUK 4:12"/><verse number="13" style="v" sid="LUK 4:13"/>魔鬼用完了各樣的試探，就暫時離開耶穌。   
 <verse eid="LUK 4:13"/></para>
-  <para style="s1">開始在加利利傳道  
+  <para style="s1" vid="LUK 4:13">開始在加利利傳道  
 </para>
-  <para style="r">（太4‧12－17；可1‧14－15）  
+  <para style="r" vid="LUK 4:13">（太4‧12－17；可1‧14－15）  
 </para>
   <para style="p"><verse number="14" style="v" sid="LUK 4:14"/>耶穌滿有聖靈的能力，回到<char style="pn" closed="true">加利利</char>；他的名聲就傳遍了四方。  
 <verse eid="LUK 4:14"/><verse number="15" style="v" sid="LUK 4:15"/>他在各會堂裏教訓人，眾人都稱讚他。   
 <verse eid="LUK 4:15"/></para>
-  <para style="s1">拿撒勒人厭棄耶穌  
+  <para style="s1" vid="LUK 4:15">拿撒勒人厭棄耶穌  
 </para>
-  <para style="r">（太13‧53－58；可6‧1－6）  
+  <para style="r" vid="LUK 4:15">（太13‧53－58；可6‧1－6）  
 </para>
   <para style="p"><verse number="16" style="v" sid="LUK 4:16"/>耶穌來到<char style="pn" closed="true">拿撒勒</char>，就是他長大的地方。在安息日，照他平常的規矩進了會堂，站起來要念<char style="add" closed="true">聖經</char>。  
 <verse eid="LUK 4:16"/><verse number="17" style="v" sid="LUK 4:17"/>有人把先知<char style="pn" closed="true">以賽亞</char>的書交給他，他就打開，找到一處寫着說：   
 <verse eid="LUK 4:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="LUK 4:18"/>主的靈在我身上，  
 </para>
-  <para style="q1">因為他用膏膏我，  
+  <para style="q1" vid="LUK 4:18">因為他用膏膏我，  
 </para>
-  <para style="q1">叫我傳福音給貧窮的人；  
+  <para style="q1" vid="LUK 4:18">叫我傳福音給貧窮的人；  
 </para>
-  <para style="q1">差遣我報告：  
+  <para style="q1" vid="LUK 4:18">差遣我報告：  
 </para>
-  <para style="q1">被擄的得釋放，  
+  <para style="q1" vid="LUK 4:18">被擄的得釋放，  
 </para>
-  <para style="q1">瞎眼的得看見，  
+  <para style="q1" vid="LUK 4:18">瞎眼的得看見，  
 </para>
-  <para style="q1">叫那受壓制的得自由，   
+  <para style="q1" vid="LUK 4:18">叫那受壓制的得自由，   
 <verse eid="LUK 4:18"/></para>
   <para style="q1"><verse number="19" style="v" sid="LUK 4:19"/>報告上帝悅納人的禧年。   
 <verse eid="LUK 4:19"/></para>
@@ -402,9 +402,9 @@
 <verse eid="LUK 4:28"/><verse number="29" style="v" sid="LUK 4:29"/>就起來攆他出城（他們的城造在山上）；他們帶他到山崖，要把他推下去。  
 <verse eid="LUK 4:29"/><verse number="30" style="v" sid="LUK 4:30"/>他卻從他們中間直行，過去了。   
 <verse eid="LUK 4:30"/></para>
-  <para style="s1">一個污鬼附身的人  
+  <para style="s1" vid="LUK 4:30">一個污鬼附身的人  
 </para>
-  <para style="r">（可1‧21－28）  
+  <para style="r" vid="LUK 4:30">（可1‧21－28）  
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 4:31"/>耶穌下到<char style="pn" closed="true">迦百農</char>，就是<char style="pn" closed="true">加利利</char>的一座城，在安息日教訓眾人。  
 <verse eid="LUK 4:31"/><verse number="32" style="v" sid="LUK 4:32"/>他們很希奇他的教訓，因為他的話裏有權柄。  
@@ -414,23 +414,23 @@
 <verse eid="LUK 4:35"/><verse number="36" style="v" sid="LUK 4:36"/>眾人都驚訝，彼此對問說：「這是甚麼道理呢？因為他用權柄能力吩咐污鬼，污鬼就出來。」  
 <verse eid="LUK 4:36"/><verse number="37" style="v" sid="LUK 4:37"/>於是耶穌的名聲傳遍了周圍地方。   
 <verse eid="LUK 4:37"/></para>
-  <para style="s1">治好許多病人  
+  <para style="s1" vid="LUK 4:37">治好許多病人  
 </para>
-  <para style="r">（太8‧14－17；可1‧29－34）  
+  <para style="r" vid="LUK 4:37">（太8‧14－17；可1‧29－34）  
 </para>
   <para style="p"><verse number="38" style="v" sid="LUK 4:38"/>耶穌出了會堂，進了<char style="pn" closed="true">西門</char>的家。<char style="pn" closed="true">西門</char>的岳母害熱病甚重，有人為她求耶穌。  
 <verse eid="LUK 4:38"/><verse number="39" style="v" sid="LUK 4:39"/>耶穌站在她旁邊，斥責那熱病，熱就退了。她立刻起來服事他們。  
 <verse eid="LUK 4:39"/><verse number="40" style="v" sid="LUK 4:40"/>日落的時候，凡有病人的，不論害甚麼病，都帶到耶穌那裏。耶穌按手在他們各人身上，醫好他們。  
 <verse eid="LUK 4:40"/><verse number="41" style="v" sid="LUK 4:41"/>又有鬼從好些人身上出來，喊着說：「你是上帝的兒子。」耶穌斥責他們，不許他們說話，因為他們知道他是基督。   
 <verse eid="LUK 4:41"/></para>
-  <para style="s1">在加利利各會堂傳道  
+  <para style="s1" vid="LUK 4:41">在加利利各會堂傳道  
 </para>
-  <para style="r">（可1‧35－39）  
+  <para style="r" vid="LUK 4:41">（可1‧35－39）  
 </para>
   <para style="p"><verse number="42" style="v" sid="LUK 4:42"/>天亮的時候，耶穌出來，走到曠野地方。眾人去找他，到了他那裏，要留住他，不要他離開他們。  
 <verse eid="LUK 4:42"/><verse number="43" style="v" sid="LUK 4:43"/>但耶穌對他們說：「我也必須在別城傳上帝國的福音，因我奉差原是為此。」  
 <verse eid="LUK 4:43"/><verse number="44" style="v" sid="LUK 4:44"/>於是耶穌在<char style="pn" closed="true">加利利</char>的各會堂傳道。   
-<verse eid="LUK 4:44"/><verse eid="LUK 4:44"/></para>
+<verse eid="LUK 4:44"/></para>
   <chapter eid="LUK 4"/>
   <chapter number="5" style="c" sid="LUK 5"/>
   <para style="s1">耶穌呼召頭幾個門徒  
@@ -449,9 +449,9 @@
 <verse eid="LUK 5:9"/><verse number="10" style="v" sid="LUK 5:10"/>他的夥伴<char style="pn" closed="true">西庇太</char>的兒子<char style="pn" closed="true">雅各</char>、<char style="pn" closed="true">約翰</char>，也是這樣。耶穌對<char style="pn" closed="true">西門</char>說：「不要怕！從今以後，你要得人了。」  
 <verse eid="LUK 5:10"/><verse number="11" style="v" sid="LUK 5:11"/>他們把兩隻船攏了岸，就撇下所有的，跟從了耶穌。   
 <verse eid="LUK 5:11"/></para>
-  <para style="s1">潔淨長大痲瘋的人  
+  <para style="s1" vid="LUK 5:11">潔淨長大痲瘋的人  
 </para>
-  <para style="r">（太8‧1－4；可1‧40－45）  
+  <para style="r" vid="LUK 5:11">（太8‧1－4；可1‧40－45）  
 </para>
   <para style="p"><verse number="12" style="v" sid="LUK 5:12"/>有一回，耶穌在一個城裏，有人滿身長了大痲瘋，看見他，就俯伏在地，求他說：「主若肯，必能叫我潔淨了。」  
 <verse eid="LUK 5:12"/><verse number="13" style="v" sid="LUK 5:13"/>耶穌伸手摸他，說：「我肯，你潔淨了吧！」大痲瘋立刻就離了他的身。  
@@ -459,9 +459,9 @@
 <verse eid="LUK 5:14"/><verse number="15" style="v" sid="LUK 5:15"/>但耶穌的名聲越發傳揚出去。有極多的人聚集來聽道，也指望醫治他們的病。  
 <verse eid="LUK 5:15"/><verse number="16" style="v" sid="LUK 5:16"/>耶穌卻退到曠野去禱告。   
 <verse eid="LUK 5:16"/></para>
-  <para style="s1">治好癱瘓病人  
+  <para style="s1" vid="LUK 5:16">治好癱瘓病人  
 </para>
-  <para style="r">（太9‧1－8；可2‧1－12）  
+  <para style="r" vid="LUK 5:16">（太9‧1－8；可2‧1－12）  
 </para>
   <para style="p"><verse number="17" style="v" sid="LUK 5:17"/>有一天，耶穌教訓人，有法利賽人和教法師在旁邊坐着；他們是從<char style="pn" closed="true">加利利</char>各鄉村和<char style="pn" closed="true">猶太</char>並<char style="pn" closed="true">耶路撒冷</char>來的。主的能力與耶穌同在，使他能醫治病人。  
 <verse eid="LUK 5:17"/><verse number="18" style="v" sid="LUK 5:18"/>有人用褥子抬着一個癱子，要抬進去放在耶穌面前，  
@@ -474,9 +474,9 @@
 <verse eid="LUK 5:24"/><verse number="25" style="v" sid="LUK 5:25"/>那人當眾人面前立刻起來，拿着他所躺臥的<char style="add" closed="true">褥子</char>回家去，歸榮耀與上帝。  
 <verse eid="LUK 5:25"/><verse number="26" style="v" sid="LUK 5:26"/>眾人都驚奇，也歸榮耀與上帝，並且滿心懼怕，說：「我們今日看見非常的事了。」   
 <verse eid="LUK 5:26"/></para>
-  <para style="s1">呼召利未  
+  <para style="s1" vid="LUK 5:26">呼召利未  
 </para>
-  <para style="r">（太9‧9－13；可2‧13－17）  
+  <para style="r" vid="LUK 5:26">（太9‧9－13；可2‧13－17）  
 </para>
   <para style="p"><verse number="27" style="v" sid="LUK 5:27"/>這事以後，耶穌出去，看見一個稅吏，名叫<char style="pn" closed="true">利未</char>，坐在稅關上，就對他說：「你跟從我來。」  
 <verse eid="LUK 5:27"/><verse number="28" style="v" sid="LUK 5:28"/>他就撇下所有的，起來，跟從了耶穌。  
@@ -485,9 +485,9 @@
 <verse eid="LUK 5:30"/><verse number="31" style="v" sid="LUK 5:31"/>耶穌對他們說：「無病的人用不着醫生；有病的人才用得着。  
 <verse eid="LUK 5:31"/><verse number="32" style="v" sid="LUK 5:32"/>我來本不是召義人悔改，乃是召罪人悔改。」   
 <verse eid="LUK 5:32"/></para>
-  <para style="s1">禁食的問題  
+  <para style="s1" vid="LUK 5:32">禁食的問題  
 </para>
-  <para style="r">（太9‧14－17；可2‧18－22）  
+  <para style="r" vid="LUK 5:32">（太9‧14－17；可2‧18－22）  
 </para>
   <para style="p"><verse number="33" style="v" sid="LUK 5:33"/>他們說：「<char style="pn" closed="true">約翰</char>的門徒屢次禁食祈禱，法利賽人的<char style="add" closed="true">門徒</char>也是這樣；惟獨你的門徒又吃又喝。」  
 <verse eid="LUK 5:33"/><verse number="34" style="v" sid="LUK 5:34"/>耶穌對他們說：「新郎和陪伴之人同在的時候，豈能叫陪伴之人禁食呢？  
@@ -496,7 +496,7 @@
 <verse eid="LUK 5:36"/><verse number="37" style="v" sid="LUK 5:37"/>也沒有人把新酒裝在舊皮袋裏；若是這樣，新酒必將皮袋裂開，酒便漏出來，皮袋也就壞了。  
 <verse eid="LUK 5:37"/><verse number="38" style="v" sid="LUK 5:38"/>但新酒必須裝在新皮袋裏。  
 <verse eid="LUK 5:38"/><verse number="39" style="v" sid="LUK 5:39"/>沒有人喝了陳酒又想喝新的；他總說陳的好。」   
-<verse eid="LUK 5:39"/><verse eid="LUK 5:39"/></para>
+<verse eid="LUK 5:39"/></para>
   <chapter eid="LUK 5"/>
   <chapter number="6" style="c" sid="LUK 6"/>
   <para style="s1">安息日的問題  
@@ -509,9 +509,9 @@
 <verse eid="LUK 6:3"/><verse number="4" style="v" sid="LUK 6:4"/>他怎麼進了上帝的殿，拿陳設餅吃，又給跟從的人吃？這餅除了祭司以外，別人都不可吃。」  
 <verse eid="LUK 6:4"/><verse number="5" style="v" sid="LUK 6:5"/>又對他們說：「人子是安息日的主。」   
 <verse eid="LUK 6:5"/></para>
-  <para style="s1">治好枯乾了一隻手的人  
+  <para style="s1" vid="LUK 6:5">治好枯乾了一隻手的人  
 </para>
-  <para style="r">（太12‧9－14；可3‧1－6）  
+  <para style="r" vid="LUK 6:5">（太12‧9－14；可3‧1－6）  
 </para>
   <para style="p"><verse number="6" style="v" sid="LUK 6:6"/>又有一個安息日，耶穌進了會堂教訓人，在那裏有一個人右手枯乾了。  
 <verse eid="LUK 6:6"/><verse number="7" style="v" sid="LUK 6:7"/>文士和法利賽人窺探耶穌，在安息日治病不治病，要得把柄去告他。  
@@ -520,9 +520,9 @@
 <verse eid="LUK 6:9"/><verse number="10" style="v" sid="LUK 6:10"/>他就周圍看着他們眾人，對那人說：「伸出手來！」他把手一伸，手就復了原。  
 <verse eid="LUK 6:10"/><verse number="11" style="v" sid="LUK 6:11"/>他們就滿心大怒，彼此商議怎樣處治耶穌。   
 <verse eid="LUK 6:11"/></para>
-  <para style="s1">挑選十二門徒  
+  <para style="s1" vid="LUK 6:11">挑選十二門徒  
 </para>
-  <para style="r">（太10‧1－4；可3‧13－19）  
+  <para style="r" vid="LUK 6:11">（太10‧1－4；可3‧13－19）  
 </para>
   <para style="p"><verse number="12" style="v" sid="LUK 6:12"/>那時，耶穌出去，上山禱告，整夜禱告上帝；  
 <verse eid="LUK 6:12"/><verse number="13" style="v" sid="LUK 6:13"/>到了天亮，叫他的門徒來，就從他們中間挑選十二個人，稱他們為使徒。  
@@ -530,52 +530,52 @@
 <verse eid="LUK 6:14"/><verse number="15" style="v" sid="LUK 6:15"/><char style="pn" closed="true">馬太</char>和<char style="pn" closed="true">多馬</char>，<char style="pn" closed="true">亞勒腓</char>的兒子<char style="pn" closed="true">雅各</char>和奮銳黨的<char style="pn" closed="true">西門</char>，  
 <verse eid="LUK 6:15"/><verse number="16" style="v" sid="LUK 6:16"/><char style="pn" closed="true">雅各</char>的兒子<note style="f" caller="-"> <char style="fr" closed="false">6:16 </char><char style="ft" closed="false">或譯：兄弟</char></note><char style="pn" closed="true">猶大</char>，和賣主的<char style="pn" closed="true">加略</char>人<char style="pn" closed="true">猶大</char>。   
 <verse eid="LUK 6:16"/></para>
-  <para style="s1">向群眾傳道  
+  <para style="s1" vid="LUK 6:16">向群眾傳道  
 </para>
-  <para style="r">（太4‧23－25）  
+  <para style="r" vid="LUK 6:16">（太4‧23－25）  
 </para>
   <para style="p"><verse number="17" style="v" sid="LUK 6:17"/>耶穌和他們下了山，站在一塊平地上；同站的有許多門徒，又有許多百姓，從<char style="pn" closed="true">猶太</char>全地和<char style="pn" closed="true">耶路撒冷</char>，並<char style="pn" closed="true">泰爾</char>、<char style="pn" closed="true">西頓</char>的海邊來，都要聽他<char style="add" closed="true">講道</char>，又指望醫治他們的病；  
 <verse eid="LUK 6:17"/><verse number="18" style="v" sid="LUK 6:18"/>還有被污鬼纏磨的，也得了醫治。  
 <verse eid="LUK 6:18"/><verse number="19" style="v" sid="LUK 6:19"/>眾人都想要摸他；因為有能力從他身上發出來，醫好了他們。   
 <verse eid="LUK 6:19"/></para>
-  <para style="s1">論福和禍  
+  <para style="s1" vid="LUK 6:19">論福和禍  
 </para>
-  <para style="r">（太5‧1－12）  
+  <para style="r" vid="LUK 6:19">（太5‧1－12）  
 </para>
   <para style="p"><verse number="20" style="v" sid="LUK 6:20"/>耶穌舉目看着門徒，說：  
 </para>
-  <para style="q1">你們貧窮的人有福了！  
+  <para style="q1" vid="LUK 6:20">你們貧窮的人有福了！  
 </para>
-  <para style="q1">因為上帝的國是你們的。   
+  <para style="q1" vid="LUK 6:20">因為上帝的國是你們的。   
 <verse eid="LUK 6:20"/></para>
   <para style="q1"><verse number="21" style="v" sid="LUK 6:21"/>你們飢餓的人有福了！  
 </para>
-  <para style="q1">因為你們將要飽足。  
+  <para style="q1" vid="LUK 6:21">因為你們將要飽足。  
 </para>
-  <para style="q1">你們哀哭的人有福了！  
+  <para style="q1" vid="LUK 6:21">你們哀哭的人有福了！  
 </para>
-  <para style="q1">因為你們將要喜笑。   
+  <para style="q1" vid="LUK 6:21">因為你們將要喜笑。   
 <verse eid="LUK 6:21"/></para>
   <para style="p"><verse number="22" style="v" sid="LUK 6:22"/>「人為人子恨惡你們，拒絕你們，辱罵你們，棄掉你們的名，以為是惡，你們就有福了！  
 <verse eid="LUK 6:22"/><verse number="23" style="v" sid="LUK 6:23"/>當那日，你們要<char style="add" closed="true">歡喜</char>跳躍，因為你們在天上的賞賜是大的。他們的祖宗待先知也是這樣。   
 <verse eid="LUK 6:23"/></para>
   <para style="q1"><verse number="24" style="v" sid="LUK 6:24"/>但你們富足的人有禍了！  
 </para>
-  <para style="q1">因為你們受過你們的安慰。   
+  <para style="q1" vid="LUK 6:24">因為你們受過你們的安慰。   
 <verse eid="LUK 6:24"/></para>
   <para style="q1"><verse number="25" style="v" sid="LUK 6:25"/>你們飽足的人有禍了！  
 </para>
-  <para style="q1">因為你們將要飢餓。  
+  <para style="q1" vid="LUK 6:25">因為你們將要飢餓。  
 </para>
-  <para style="q1">你們喜笑的人有禍了！  
+  <para style="q1" vid="LUK 6:25">你們喜笑的人有禍了！  
 </para>
-  <para style="q1">因為你們將要哀慟哭泣。   
+  <para style="q1" vid="LUK 6:25">因為你們將要哀慟哭泣。   
 <verse eid="LUK 6:25"/></para>
   <para style="p"><verse number="26" style="v" sid="LUK 6:26"/>「人都說你們好的時候，你們就有禍了！因為他們的祖宗待假先知也是這樣。」   
 <verse eid="LUK 6:26"/></para>
-  <para style="s1">論愛仇敵  
+  <para style="s1" vid="LUK 6:26">論愛仇敵  
 </para>
-  <para style="r">（太5‧38－48；7‧12）  
+  <para style="r" vid="LUK 6:26">（太5‧38－48；7‧12）  
 </para>
   <para style="p"><verse number="27" style="v" sid="LUK 6:27"/>「只是我告訴你們這聽道的人，你們的仇敵，要愛他！恨你們的，要待他好！  
 <verse eid="LUK 6:27"/><verse number="28" style="v" sid="LUK 6:28"/>咒詛你們的，要為他祝福！凌辱你們的，要為他禱告！  
@@ -588,9 +588,9 @@
 <verse eid="LUK 6:34"/><verse number="35" style="v" sid="LUK 6:35"/>你們倒要愛仇敵，也要善待他們，並要借給人不指望償還，你們的賞賜就必大了，你們也必作至高者的兒子，因為他恩待那忘恩的和作惡的。  
 <verse eid="LUK 6:35"/><verse number="36" style="v" sid="LUK 6:36"/>你們要慈悲，像你們的父慈悲一樣。」   
 <verse eid="LUK 6:36"/></para>
-  <para style="s1">不要論斷人  
+  <para style="s1" vid="LUK 6:36">不要論斷人  
 </para>
-  <para style="r">（太7‧1－5）  
+  <para style="r" vid="LUK 6:36">（太7‧1－5）  
 </para>
   <para style="p"><verse number="37" style="v" sid="LUK 6:37"/>「你們不要論斷人，就不被論斷；你們不要定人的罪，就不被定罪；你們要饒恕人，就必蒙饒恕 <note style="f" caller="-"> <char style="fr" closed="false">6:37 </char><char style="ft" closed="false">饒恕：原文是釋放</char></note>；  
 <verse eid="LUK 6:37"/><verse number="38" style="v" sid="LUK 6:38"/>你們要給人，就必有給你們的，並且用十足的升斗，連搖帶按，上尖下流地倒在你們懷裏；因為你們用甚麼量器量給人，也必用甚麼量器量給你們。」  
@@ -599,23 +599,23 @@
 <verse eid="LUK 6:40"/><verse number="41" style="v" sid="LUK 6:41"/>為甚麼看見你弟兄眼中有刺，卻不想自己眼中有樑木呢？  
 <verse eid="LUK 6:41"/><verse number="42" style="v" sid="LUK 6:42"/>你不見自己眼中有樑木，怎能對你弟兄說：『容我去掉你眼中的刺』呢？你這假冒為善的人！先去掉自己眼中的樑木，然後才能看得清楚，去掉你弟兄眼中的刺。」   
 <verse eid="LUK 6:42"/></para>
-  <para style="s1">樹和果子  
+  <para style="s1" vid="LUK 6:42">樹和果子  
 </para>
-  <para style="r">（太7‧16－20；12‧33－35）  
+  <para style="r" vid="LUK 6:42">（太7‧16－20；12‧33－35）  
 </para>
   <para style="p"><verse number="43" style="v" sid="LUK 6:43"/>「因為，沒有好樹結壞果子，也沒有壞樹結好果子。  
 <verse eid="LUK 6:43"/><verse number="44" style="v" sid="LUK 6:44"/>凡樹木看果子，就可以認出它來。人不是從荊棘上摘無花果，也不是從蒺藜裏摘葡萄。  
 <verse eid="LUK 6:44"/><verse number="45" style="v" sid="LUK 6:45"/>善人從他心裏所存的善就發出善來；惡人從他<char style="add" closed="true">心裏</char>所存的惡就發出惡來；因為心裏所充滿的，口裏就說出來。」   
 <verse eid="LUK 6:45"/></para>
-  <para style="s1">兩種蓋房子的人  
+  <para style="s1" vid="LUK 6:45">兩種蓋房子的人  
 </para>
-  <para style="r">（太7‧24－27）  
+  <para style="r" vid="LUK 6:45">（太7‧24－27）  
 </para>
   <para style="p"><verse number="46" style="v" sid="LUK 6:46"/>「你們為甚麼稱呼我『主啊，主啊』卻不遵我的話行呢？  
 <verse eid="LUK 6:46"/><verse number="47" style="v" sid="LUK 6:47"/>凡到我這裏來，聽見我的話就去行的，我要告訴你們他像甚麼人：  
 <verse eid="LUK 6:47"/><verse number="48" style="v" sid="LUK 6:48"/>他像一個人蓋房子，深深地挖地，把根基安在磐石上；到發大水的時候，水沖那房子，房子總不能搖動，因為根基立在磐石上 <note style="f" caller="-"> <char style="fr" closed="false">6:48 </char><char style="ft" closed="false">有古卷：因為蓋造得好</char></note>。  
 <verse eid="LUK 6:48"/><verse number="49" style="v" sid="LUK 6:49"/>惟有聽見不去行的，就像一個人在土地上蓋房子，沒有根基；水一沖，隨即倒塌了，並且那房子壞的很大。」   
-<verse eid="LUK 6:49"/><verse eid="LUK 6:49"/></para>
+<verse eid="LUK 6:49"/></para>
   <chapter eid="LUK 6"/>
   <chapter number="7" style="c" sid="LUK 7"/>
   <para style="s1">治好百夫長的僕人  
@@ -633,7 +633,7 @@
 <verse eid="LUK 7:8"/><verse number="9" style="v" sid="LUK 7:9"/>耶穌聽見這話，就希奇他，轉身對跟隨的眾人說：「我告訴你們，這麼大的信心，就是在<char style="pn" closed="true">以色列</char>中，我也沒有遇見過。」  
 <verse eid="LUK 7:9"/><verse number="10" style="v" sid="LUK 7:10"/>那託來的人回到百夫長家裏，看見僕人已經好了。   
 <verse eid="LUK 7:10"/></para>
-  <para style="s1">使拿因城寡婦之子復活  
+  <para style="s1" vid="LUK 7:10">使拿因城寡婦之子復活  
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 7:11"/>過了不多時<note style="f" caller="-"> <char style="fr" closed="false">7:11 </char><char style="ft" closed="false">有古卷：次日</char></note>，耶穌往一座城去，這城名叫<char style="pn" closed="true">拿因</char>，他的門徒和極多的人與他同行。  
 <verse eid="LUK 7:11"/><verse number="12" style="v" sid="LUK 7:12"/>將近城門，有一個死人被抬出來。這人是他母親獨生的兒子；他母親又是寡婦。有城裏的許多人同着寡婦送殯。  
@@ -643,9 +643,9 @@
 <verse eid="LUK 7:15"/><verse number="16" style="v" sid="LUK 7:16"/>眾人都驚奇，歸榮耀與上帝，說：「有大先知在我們中間興起來了！」又說：「上帝眷顧了他的百姓！」  
 <verse eid="LUK 7:16"/><verse number="17" style="v" sid="LUK 7:17"/>他這事的風聲就傳遍了<char style="pn" closed="true">猶太</char>和周圍地方。   
 <verse eid="LUK 7:17"/></para>
-  <para style="s1">施洗約翰的門徒來見耶穌  
+  <para style="s1" vid="LUK 7:17">施洗約翰的門徒來見耶穌  
 </para>
-  <para style="r">（太11‧2－19）  
+  <para style="r" vid="LUK 7:17">（太11‧2－19）  
 </para>
   <para style="p"><verse number="18" style="v" sid="LUK 7:18"/><char style="pn" closed="true">約翰</char>的門徒把這些事都告訴<char style="pn" closed="true">約翰</char>。  
 <verse eid="LUK 7:18"/><verse number="19" style="v" sid="LUK 7:19"/>他便叫了兩個門徒來，打發他們到主那裏去，說：「那將要來的是你嗎？還是我們等候別人呢？」  
@@ -664,19 +664,19 @@
   <para style="p"><verse number="31" style="v" sid="LUK 7:31"/><char style="add" closed="true">主又說</char>：「這樣，我可用甚麼比這世代的人呢？他們好像甚麼呢？  
 <verse eid="LUK 7:31"/><verse number="32" style="v" sid="LUK 7:32"/>好像孩童坐在街市上，彼此呼叫說：  
 </para>
-  <para style="q1">我們向你們吹笛，  
+  <para style="q1" vid="LUK 7:32">我們向你們吹笛，  
 </para>
-  <para style="q1">你們不跳舞；  
+  <para style="q1" vid="LUK 7:32">你們不跳舞；  
 </para>
-  <para style="q1">我們向你們舉哀，  
+  <para style="q1" vid="LUK 7:32">我們向你們舉哀，  
 </para>
-  <para style="q1">你們不啼哭。   
+  <para style="q1" vid="LUK 7:32">你們不啼哭。   
 <verse eid="LUK 7:32"/></para>
   <para style="m"><verse number="33" style="v" sid="LUK 7:33"/>施洗的<char style="pn" closed="true">約翰</char>來，不吃餅，不喝酒，你們說他是被鬼附着的。  
 <verse eid="LUK 7:33"/><verse number="34" style="v" sid="LUK 7:34"/>人子來，也吃也喝，你們說他是貪食好酒的人，是稅吏和罪人的朋友。  
 <verse eid="LUK 7:34"/><verse number="35" style="v" sid="LUK 7:35"/>但智慧之子都以智慧為是。」   
 <verse eid="LUK 7:35"/></para>
-  <para style="s1">有罪的女人得蒙赦免  
+  <para style="s1" vid="LUK 7:35">有罪的女人得蒙赦免  
 </para>
   <para style="p"><verse number="36" style="v" sid="LUK 7:36"/>有一個法利賽人請耶穌和他吃飯；耶穌就到法利賽人家裏去坐席。  
 <verse eid="LUK 7:36"/><verse number="37" style="v" sid="LUK 7:37"/>那城裏有一個女人，是個罪人，知道耶穌在法利賽人家裏坐席，就拿着盛香膏的玉瓶，  
@@ -693,7 +693,7 @@
 <verse eid="LUK 7:47"/><verse number="48" style="v" sid="LUK 7:48"/>於是對那女人說：「你的罪赦免了。」  
 <verse eid="LUK 7:48"/><verse number="49" style="v" sid="LUK 7:49"/>同席的人心裏說：「這是甚麼人，竟赦免人的罪呢？」  
 <verse eid="LUK 7:49"/><verse number="50" style="v" sid="LUK 7:50"/>耶穌對那女人說：「你的信救了你；平平安安回去吧！」   
-<verse eid="LUK 7:50"/><verse eid="LUK 7:50"/></para>
+<verse eid="LUK 7:50"/></para>
   <chapter eid="LUK 7"/>
   <chapter number="8" style="c" sid="LUK 8"/>
   <para style="s1">跟從耶穌的婦女們  
@@ -702,9 +702,9 @@
 <verse eid="LUK 8:1"/><verse number="2" style="v" sid="LUK 8:2"/>還有被惡鬼所附、被疾病所累、已經治好的幾個婦女，內中有稱為<char style="pn" closed="true">抹大拉</char>的<char style="pn" closed="true">馬利亞</char>（曾有七個鬼從她身上趕出來），  
 <verse eid="LUK 8:2"/><verse number="3" style="v" sid="LUK 8:3"/>又有<char style="pn" closed="true">希律</char>的家宰<char style="pn" closed="true">苦撒</char>的妻子<char style="pn" closed="true">約亞拿</char>，並<char style="pn" closed="true">蘇撒拿</char>，和好些別的婦女，都是用自己的財物供給耶穌和門徒。   
 <verse eid="LUK 8:3"/></para>
-  <para style="s1">撒種的比喻  
+  <para style="s1" vid="LUK 8:3">撒種的比喻  
 </para>
-  <para style="r">（太13‧1－9；可4‧1－9）  
+  <para style="r" vid="LUK 8:3">（太13‧1－9；可4‧1－9）  
 </para>
   <para style="p"><verse number="4" style="v" sid="LUK 8:4"/>當許多人聚集、又有人從各城裏出來見耶穌的時候，耶穌就用比喻說：  
 <verse eid="LUK 8:4"/><verse number="5" style="v" sid="LUK 8:5"/>「有一個撒種的出去撒種。撒的時候，有落在路旁的，被人踐踏，天上的飛鳥又來吃盡了。  
@@ -712,16 +712,16 @@
 <verse eid="LUK 8:6"/><verse number="7" style="v" sid="LUK 8:7"/>有落在荊棘裏的，荊棘一同生長，把它擠住了。  
 <verse eid="LUK 8:7"/><verse number="8" style="v" sid="LUK 8:8"/>又有落在好土裏的，生長起來，結實百倍。」耶穌說了這些話，就大聲說：「有耳可聽的，就應當聽！」   
 <verse eid="LUK 8:8"/></para>
-  <para style="s1">用比喻的目的  
+  <para style="s1" vid="LUK 8:8">用比喻的目的  
 </para>
-  <para style="r">（太13‧10－17；可4‧10－12）  
+  <para style="r" vid="LUK 8:8">（太13‧10－17；可4‧10－12）  
 </para>
   <para style="p"><verse number="9" style="v" sid="LUK 8:9"/>門徒問耶穌說：「這比喻是甚麼意思呢？」  
 <verse eid="LUK 8:9"/><verse number="10" style="v" sid="LUK 8:10"/>他說：「上帝國的奧祕只叫你們知道；至於別人，就用比喻，叫他們看也看不見，聽也聽不明。」   
 <verse eid="LUK 8:10"/></para>
-  <para style="s1">解明撒種的比喻  
+  <para style="s1" vid="LUK 8:10">解明撒種的比喻  
 </para>
-  <para style="r">（太13‧18－23；可4‧13－20）  
+  <para style="r" vid="LUK 8:10">（太13‧18－23；可4‧13－20）  
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 8:11"/>「這比喻乃是這樣：種子就是上帝的道。  
 <verse eid="LUK 8:11"/><verse number="12" style="v" sid="LUK 8:12"/>那些在路旁的，就是人聽了道，隨後魔鬼來，從他們心裏把道奪去，恐怕他們信了得救。  
@@ -729,34 +729,34 @@
 <verse eid="LUK 8:13"/><verse number="14" style="v" sid="LUK 8:14"/>那落在荊棘裏的，就是人聽了道，走開以後，被今生的思慮、錢財、宴樂擠住了，便結不出成熟的子粒來。  
 <verse eid="LUK 8:14"/><verse number="15" style="v" sid="LUK 8:15"/><char style="add" closed="true">那落</char>在好土裏的，就是人聽了道，持守在誠實善良的心裏，並且忍耐着結實。」   
 <verse eid="LUK 8:15"/></para>
-  <para style="s1">器皿下的燈  
+  <para style="s1" vid="LUK 8:15">器皿下的燈  
 </para>
-  <para style="r">（可4‧21－25）  
+  <para style="r" vid="LUK 8:15">（可4‧21－25）  
 </para>
   <para style="p"><verse number="16" style="v" sid="LUK 8:16"/>「沒有人點燈用器皿蓋上，或放在床底下，乃是放在燈臺上，叫進來的人看見亮光。  
 <verse eid="LUK 8:16"/><verse number="17" style="v" sid="LUK 8:17"/>因為掩藏的事沒有不顯出來的；隱瞞的事沒有不露出來被人知道的。  
 <verse eid="LUK 8:17"/><verse number="18" style="v" sid="LUK 8:18"/>所以，你們應當小心怎樣聽；因為凡有的，還要加給他；凡沒有的，連他自以為有的，也要奪去。」   
 <verse eid="LUK 8:18"/></para>
-  <para style="s1">耶穌的母親和兄弟們  
+  <para style="s1" vid="LUK 8:18">耶穌的母親和兄弟們  
 </para>
-  <para style="r">（太12‧46－50；可3‧31－35）  
+  <para style="r" vid="LUK 8:18">（太12‧46－50；可3‧31－35）  
 </para>
   <para style="p"><verse number="19" style="v" sid="LUK 8:19"/>耶穌的母親和他弟兄來了，因為人多，不得到他跟前。  
 <verse eid="LUK 8:19"/><verse number="20" style="v" sid="LUK 8:20"/>有人告訴他說：「你母親和你弟兄站在外邊，要見你。」  
 <verse eid="LUK 8:20"/><verse number="21" style="v" sid="LUK 8:21"/>耶穌回答說：「聽了上帝之道而遵行的人就是我的母親，我的弟兄了。」   
 <verse eid="LUK 8:21"/></para>
-  <para style="s1">平靜風浪  
+  <para style="s1" vid="LUK 8:21">平靜風浪  
 </para>
-  <para style="r">（太8‧23－27；可4‧35－41）  
+  <para style="r" vid="LUK 8:21">（太8‧23－27；可4‧35－41）  
 </para>
   <para style="p"><verse number="22" style="v" sid="LUK 8:22"/>有一天，耶穌和門徒上了船，對門徒說：「我們可以渡到湖那邊去。」他們就開了船。  
 <verse eid="LUK 8:22"/><verse number="23" style="v" sid="LUK 8:23"/>正行的時候，耶穌睡着了。湖上忽然起了暴風，船將滿了<char style="add" closed="true">水</char>，甚是危險。  
 <verse eid="LUK 8:23"/><verse number="24" style="v" sid="LUK 8:24"/>門徒來叫醒了他，說：「夫子！夫子！我們喪命啦！」耶穌醒了，斥責那狂風大浪；風浪就止住，平靜了。  
 <verse eid="LUK 8:24"/><verse number="25" style="v" sid="LUK 8:25"/>耶穌對他們說：「你們的信心在哪裏呢？」他們又懼怕又希奇，彼此說：「這到底是誰？他吩咐風和水，連風和水也聽從他了。」   
 <verse eid="LUK 8:25"/></para>
-  <para style="s1">治好格拉森被鬼附的人  
+  <para style="s1" vid="LUK 8:25">治好格拉森被鬼附的人  
 </para>
-  <para style="r">（太8‧28－34；可5‧1－20）  
+  <para style="r" vid="LUK 8:25">（太8‧28－34；可5‧1－20）  
 </para>
   <para style="p"><verse number="26" style="v" sid="LUK 8:26"/>他們到了<char style="pn" closed="true">格拉森</char><note style="f" caller="-"> <char style="fr" closed="false">8:26 </char><char style="ft" closed="false">有古卷：加大拉</char></note>人的地方，就是<char style="pn" closed="true">加利利</char>的對面。  
 <verse eid="LUK 8:26"/><verse number="27" style="v" sid="LUK 8:27"/>耶穌上了岸，就有城裏一個被鬼附着的人迎面而來。這個人許久不穿衣服，不住房子，只住在墳塋裏。  
@@ -774,15 +774,15 @@
 <verse eid="LUK 8:37"/><verse number="38" style="v" sid="LUK 8:38"/>鬼所離開的那人懇求和耶穌同在；耶穌卻打發他回去，說：  
 <verse eid="LUK 8:38"/><verse number="39" style="v" sid="LUK 8:39"/>「你回家去，傳說上帝為你做了何等大的事。」他就去，滿城裏傳揚耶穌為他做了何等大的事。   
 <verse eid="LUK 8:39"/></para>
-  <para style="s1">睚魯的女兒和血漏的女人  
+  <para style="s1" vid="LUK 8:39">睚魯的女兒和血漏的女人  
 </para>
-  <para style="r">（太9‧18－26；可5‧21－43）  
+  <para style="r" vid="LUK 8:39">（太9‧18－26；可5‧21－43）  
 </para>
   <para style="p"><verse number="40" style="v" sid="LUK 8:40"/>耶穌回來的時候，眾人迎接他，因為他們都等候他。  
 <verse eid="LUK 8:40"/><verse number="41" style="v" sid="LUK 8:41"/>有一個管會堂的，名叫<char style="pn" closed="true">睚魯</char>，來俯伏在耶穌腳前，求耶穌到他家裏去；  
 <verse eid="LUK 8:41"/><verse number="42" style="v" sid="LUK 8:42"/>因他有一個獨生女兒，約有十二歲，快要死了。  
 </para>
-  <para style="p">耶穌去的時候，眾人擁擠他。  
+  <para style="p" vid="LUK 8:42">耶穌去的時候，眾人擁擠他。  
 <verse eid="LUK 8:42"/><verse number="43" style="v" sid="LUK 8:43"/>有一個女人，患了十二年的血漏，在醫生手裏花盡了她一切養生的，並沒有一人能醫好她。  
 <verse eid="LUK 8:43"/><verse number="44" style="v" sid="LUK 8:44"/>她來到耶穌背後，摸他的衣裳繸子，血漏立刻就止住了。  
 <verse eid="LUK 8:44"/><verse number="45" style="v" sid="LUK 8:45"/>耶穌說：「摸我的是誰？」眾人都不承認。<char style="pn" closed="true">彼得</char>和同行的人都說：「夫子，眾人擁擁擠擠緊靠着你。 <note style="f" caller="-"> <char style="fr" closed="false">8:45 </char><char style="ft" closed="false">有古卷加：你還問摸我的是誰嗎？</char></note>」  
@@ -798,7 +798,7 @@
 <verse eid="LUK 8:53"/><verse number="54" style="v" sid="LUK 8:54"/>耶穌拉着她的手，呼叫說：「女兒，起來吧！」  
 <verse eid="LUK 8:54"/><verse number="55" style="v" sid="LUK 8:55"/>她的靈魂便回來，她就立刻起來了。耶穌吩咐給她東西吃。  
 <verse eid="LUK 8:55"/><verse number="56" style="v" sid="LUK 8:56"/>她的父母驚奇得很；耶穌囑咐他們，不要把所做的事告訴人。   
-<verse eid="LUK 8:56"/><verse eid="LUK 8:56"/></para>
+<verse eid="LUK 8:56"/></para>
   <chapter eid="LUK 8"/>
   <chapter number="9" style="c" sid="LUK 9"/>
   <para style="s1">耶穌差遣十二個門徒  
@@ -812,17 +812,17 @@
 <verse eid="LUK 9:4"/><verse number="5" style="v" sid="LUK 9:5"/>凡不接待你們的，你們離開那城的時候，要把腳上的塵土跺下去，見證他們的不是。」  
 <verse eid="LUK 9:5"/><verse number="6" style="v" sid="LUK 9:6"/>門徒就出去，走遍各鄉宣傳福音，到處治病。   
 <verse eid="LUK 9:6"/></para>
-  <para style="s1">希律的困惑  
+  <para style="s1" vid="LUK 9:6">希律的困惑  
 </para>
-  <para style="r">（太14‧1－12；可6‧14－29）  
+  <para style="r" vid="LUK 9:6">（太14‧1－12；可6‧14－29）  
 </para>
   <para style="p"><verse number="7" style="v" sid="LUK 9:7"/>分封的王<char style="pn" closed="true">希律</char>聽見耶穌所做的一切事，就游移不定；因為有人說：「是<char style="pn" closed="true">約翰</char>從死裏復活」；  
 <verse eid="LUK 9:7"/><verse number="8" style="v" sid="LUK 9:8"/>又有人說：「是<char style="pn" closed="true">以利亞</char>顯現」；還有人說：「是古時的一個先知又活了。」  
 <verse eid="LUK 9:8"/><verse number="9" style="v" sid="LUK 9:9"/><char style="pn" closed="true">希律</char>說：「<char style="pn" closed="true">約翰</char>我已經斬了，這卻是甚麼人？我竟聽見他這樣的事呢？」就想要見他。   
 <verse eid="LUK 9:9"/></para>
-  <para style="s1">耶穌給五千人吃飽  
+  <para style="s1" vid="LUK 9:9">耶穌給五千人吃飽  
 </para>
-  <para style="r">（太14‧13－21；可6‧30－44；約6‧1－14）  
+  <para style="r" vid="LUK 9:9">（太14‧13－21；可6‧30－44；約6‧1－14）  
 </para>
   <para style="p"><verse number="10" style="v" sid="LUK 9:10"/>使徒回來，將所做的事告訴耶穌，耶穌就帶他們暗暗地離開那裏，往一座城去；那城名叫<char style="pn" closed="true">伯賽大</char>。  
 <verse eid="LUK 9:10"/><verse number="11" style="v" sid="LUK 9:11"/>但眾人知道了，就跟着他去；耶穌便接待他們，對他們講論上帝國<char style="add" closed="true">的道</char>，醫治那些需醫的人。  
@@ -833,17 +833,17 @@
 <verse eid="LUK 9:15"/><verse number="16" style="v" sid="LUK 9:16"/>耶穌拿着這五個餅，兩條魚，望着天祝福，擘開，遞給門徒，擺在眾人面前。  
 <verse eid="LUK 9:16"/><verse number="17" style="v" sid="LUK 9:17"/>他們就吃，並且都吃飽了；把剩下的零碎收拾起來，裝滿了十二籃子。   
 <verse eid="LUK 9:17"/></para>
-  <para style="s1">彼得認耶穌為基督  
+  <para style="s1" vid="LUK 9:17">彼得認耶穌為基督  
 </para>
-  <para style="r">（太16‧13－19；可8‧27－29）  
+  <para style="r" vid="LUK 9:17">（太16‧13－19；可8‧27－29）  
 </para>
   <para style="p"><verse number="18" style="v" sid="LUK 9:18"/>耶穌自己禱告的時候，門徒也同他在那裏。耶穌問他們說：「眾人說我是誰？」  
 <verse eid="LUK 9:18"/><verse number="19" style="v" sid="LUK 9:19"/>他們說：「有人說是施洗的<char style="pn" closed="true">約翰</char>；有人說是<char style="pn" closed="true">以利亞</char>；還有人說是古時的一個先知又活了。」  
 <verse eid="LUK 9:19"/><verse number="20" style="v" sid="LUK 9:20"/>耶穌說：「你們說我是誰？」<char style="pn" closed="true">彼得</char>回答說：「是上帝所立的基督。」   
 <verse eid="LUK 9:20"/></para>
-  <para style="s1">耶穌預言受難和復活  
+  <para style="s1" vid="LUK 9:20">耶穌預言受難和復活  
 </para>
-  <para style="r">（太16‧20－28；可8‧30－9‧1）  
+  <para style="r" vid="LUK 9:20">（太16‧20－28；可8‧30－9‧1）  
 </para>
   <para style="p"><verse number="21" style="v" sid="LUK 9:21"/>耶穌切切地囑咐他們，不可將這事告訴人，  
 <verse eid="LUK 9:21"/><verse number="22" style="v" sid="LUK 9:22"/>又說：「人子必須受許多的苦，被長老、祭司長，和文士棄絕，並且被殺，第三日復活。」  
@@ -853,9 +853,9 @@
 <verse eid="LUK 9:25"/><verse number="26" style="v" sid="LUK 9:26"/>凡把我和我的道當作可恥的，人子在自己的榮耀裏，並天父與聖天使的榮耀裏降臨的時候，也要把那人當作可恥的。  
 <verse eid="LUK 9:26"/><verse number="27" style="v" sid="LUK 9:27"/>我實在告訴你們，站在這裏的，有人在沒嘗死味以前，必看見上帝的國。」   
 <verse eid="LUK 9:27"/></para>
-  <para style="s1">耶穌改變形像  
+  <para style="s1" vid="LUK 9:27">耶穌改變形像  
 </para>
-  <para style="r">（太17‧1－8；可9‧2－8）  
+  <para style="r" vid="LUK 9:27">（太17‧1－8；可9‧2－8）  
 </para>
   <para style="p"><verse number="28" style="v" sid="LUK 9:28"/>說了這話以後約有八天，耶穌帶着<char style="pn" closed="true">彼得</char>、<char style="pn" closed="true">約翰</char>、<char style="pn" closed="true">雅各</char>上山去禱告。  
 <verse eid="LUK 9:28"/><verse number="29" style="v" sid="LUK 9:29"/>正禱告的時候，他的面貌就改變了，衣服潔白放光。  
@@ -867,9 +867,9 @@
 <verse eid="LUK 9:34"/><verse number="35" style="v" sid="LUK 9:35"/>有聲音從雲彩裏出來，說：「這是我的兒子，我所揀選的<note style="f" caller="-"> <char style="fr" closed="false">9:35 </char><char style="ft" closed="false">有古卷：這是我的愛子</char></note>，你們要聽他。」  
 <verse eid="LUK 9:35"/><verse number="36" style="v" sid="LUK 9:36"/>聲音住了，只見耶穌一人在那裏。當那些日子，門徒不提所看見的事，一樣也不告訴人。   
 <verse eid="LUK 9:36"/></para>
-  <para style="s1">治好被污鬼附身的孩子  
+  <para style="s1" vid="LUK 9:36">治好被污鬼附身的孩子  
 </para>
-  <para style="r">（太17‧14－18；可9‧14－27）  
+  <para style="r" vid="LUK 9:36">（太17‧14－18；可9‧14－27）  
 </para>
   <para style="p"><verse number="37" style="v" sid="LUK 9:37"/>第二天，他們下了山，就有許多人迎見耶穌。  
 <verse eid="LUK 9:37"/><verse number="38" style="v" sid="LUK 9:38"/>其中有一人喊叫說：「夫子！求你看顧我的兒子，因為他是我的獨生子。  
@@ -879,30 +879,30 @@
 <verse eid="LUK 9:41"/><verse number="42" style="v" sid="LUK 9:42"/>正來的時候，鬼把他摔倒，叫他重重地抽瘋。耶穌就斥責那污鬼，把孩子治好了，交給他父親。  
 <verse eid="LUK 9:42"/><verse number="43" style="v" sid="LUK 9:43"/>眾人都詫異上帝的大能 <note style="f" caller="-"> <char style="fr" closed="false">9:43 </char><char style="ft" closed="false">大能：或譯威榮</char></note>。  
 </para>
-  <para style="s1">耶穌第二次預言他的死  
+  <para style="s1" vid="LUK 9:43">耶穌第二次預言他的死  
 </para>
-  <para style="r">（太17‧22－23；可9‧30－32）  
+  <para style="r" vid="LUK 9:43">（太17‧22－23；可9‧30－32）  
 </para>
-  <para style="p">耶穌所做的一切事，眾人正希奇的時候，耶穌對門徒說：  
+  <para style="p" vid="LUK 9:43">耶穌所做的一切事，眾人正希奇的時候，耶穌對門徒說：  
 <verse eid="LUK 9:43"/><verse number="44" style="v" sid="LUK 9:44"/>「你們要把這些話存在耳中，因為人子將要被交在人手裏。」  
 <verse eid="LUK 9:44"/><verse number="45" style="v" sid="LUK 9:45"/>他們不明白這話，意思乃是隱藏的，叫他們不能明白，他們也不敢問這話的意思。   
 <verse eid="LUK 9:45"/></para>
-  <para style="s1">誰最偉大  
+  <para style="s1" vid="LUK 9:45">誰最偉大  
 </para>
-  <para style="r">（太18‧1－5；可9‧33－37）  
+  <para style="r" vid="LUK 9:45">（太18‧1－5；可9‧33－37）  
 </para>
   <para style="p"><verse number="46" style="v" sid="LUK 9:46"/>門徒中間起了議論，誰將為大。  
 <verse eid="LUK 9:46"/><verse number="47" style="v" sid="LUK 9:47"/>耶穌看出他們心中的議論，就領一個小孩子來，叫他站在自己旁邊，  
 <verse eid="LUK 9:47"/><verse number="48" style="v" sid="LUK 9:48"/>對他們說：「凡為我名接待這小孩子的，就是接待我；凡接待我的，就是接待那差我來的。你們中間最小的，他便為大。」   
 <verse eid="LUK 9:48"/></para>
-  <para style="s1">不敵擋你們就是幫助你們  
+  <para style="s1" vid="LUK 9:48">不敵擋你們就是幫助你們  
 </para>
-  <para style="r">（可9‧38－40）  
+  <para style="r" vid="LUK 9:48">（可9‧38－40）  
 </para>
   <para style="p"><verse number="49" style="v" sid="LUK 9:49"/><char style="pn" closed="true">約翰</char>說：「夫子，我們看見一個人奉你的名趕鬼，我們就禁止他，因為他不與我們一同跟從<char style="add" closed="true">你</char>。」  
 <verse eid="LUK 9:49"/><verse number="50" style="v" sid="LUK 9:50"/>耶穌說：「不要禁止他；因為不敵擋你們的，就是幫助你們的。」   
 <verse eid="LUK 9:50"/></para>
-  <para style="s1">不接待主的村莊  
+  <para style="s1" vid="LUK 9:50">不接待主的村莊  
 </para>
   <para style="p"><verse number="51" style="v" sid="LUK 9:51"/>耶穌被接上升的日子將到，他就定意向<char style="pn" closed="true">耶路撒冷</char>去，  
 <verse eid="LUK 9:51"/><verse number="52" style="v" sid="LUK 9:52"/>便打發使者在他前頭走。他們到了<char style="pn" closed="true">撒馬利亞</char>的一個村莊，要為他預備。  
@@ -911,9 +911,9 @@
 <verse eid="LUK 9:54"/><verse number="55" style="v" sid="LUK 9:55"/>耶穌轉身責備兩個門徒，說：「你們的心如何，你們並不知道。  
 <verse eid="LUK 9:55"/><verse number="56" style="v" sid="LUK 9:56"/>人子來不是要滅人的性命<note style="f" caller="-"> <char style="fr" closed="false">9:56 </char><char style="ft" closed="false">性 命：或譯靈魂；下同</char></note>，是要救人的性命。」說着就往別的村莊去了<note style="f" caller="-"> <char style="fr" closed="false">9:56 </char><char style="ft" closed="false">有古卷只有五十五節首句，五十六節末句</char></note>。   
 <verse eid="LUK 9:56"/></para>
-  <para style="s1">要跟從耶穌的人  
+  <para style="s1" vid="LUK 9:56">要跟從耶穌的人  
 </para>
-  <para style="r">（太8‧19－22）  
+  <para style="r" vid="LUK 9:56">（太8‧19－22）  
 </para>
   <para style="p"><verse number="57" style="v" sid="LUK 9:57"/>他們走路的時候，有一人對耶穌說：「你無論往哪裏去，我要跟從你。」  
 <verse eid="LUK 9:57"/><verse number="58" style="v" sid="LUK 9:58"/>耶穌說：「狐狸有洞，天空的飛鳥有窩，只是人子沒有枕頭的地方。」  
@@ -921,7 +921,7 @@
 <verse eid="LUK 9:59"/><verse number="60" style="v" sid="LUK 9:60"/>耶穌說：「任憑死人埋葬他們的死人，你只管去傳揚上帝國<char style="add" closed="true">的道</char>。」  
 <verse eid="LUK 9:60"/><verse number="61" style="v" sid="LUK 9:61"/>又有一人說：「主，我要跟從你，但容我先去辭別我家裏的人。」  
 <verse eid="LUK 9:61"/><verse number="62" style="v" sid="LUK 9:62"/>耶穌說：「手扶着犂向後看的，不配進上帝的國。」   
-<verse eid="LUK 9:62"/><verse eid="LUK 9:62"/></para>
+<verse eid="LUK 9:62"/></para>
   <chapter eid="LUK 9"/>
   <chapter number="10" style="c" sid="LUK 10"/>
   <para style="s1">主差遣七十人  
@@ -939,32 +939,32 @@
 <verse eid="LUK 10:10"/><verse number="11" style="v" sid="LUK 10:11"/>說：『就是你們城裏的塵土黏在我們的腳上，我們也當着你們擦去。雖然如此，你們該知道上帝的國臨近了。』  
 <verse eid="LUK 10:11"/><verse number="12" style="v" sid="LUK 10:12"/>我告訴你們，當審判的日子，<char style="pn" closed="true">所多瑪</char>所受的，比那城還容易受呢！」   
 <verse eid="LUK 10:12"/></para>
-  <para style="s1">不悔改的城有禍了  
+  <para style="s1" vid="LUK 10:12">不悔改的城有禍了  
 </para>
-  <para style="r">（太11‧20－24）  
+  <para style="r" vid="LUK 10:12">（太11‧20－24）  
 </para>
   <para style="p"><verse number="13" style="v" sid="LUK 10:13"/>「<char style="pn" closed="true">哥拉汛</char>哪，你有禍了！<char style="pn" closed="true">伯賽大</char>啊，你有禍了！因為在你們中間所行的異能若行在<char style="pn" closed="true">泰爾</char>、<char style="pn" closed="true">西頓</char>，他們早已披麻蒙灰，坐在地上悔改了。  
 <verse eid="LUK 10:13"/><verse number="14" style="v" sid="LUK 10:14"/>當審判的日子，<char style="pn" closed="true">泰爾</char>、<char style="pn" closed="true">西頓</char>所受的，比你們還容易受呢！  
 <verse eid="LUK 10:14"/><verse number="15" style="v" sid="LUK 10:15"/><char style="pn" closed="true">迦百農</char>啊，你已經升到天上<note style="f" caller="-"> <char style="fr" closed="false">10:15 </char><char style="ft" closed="false">或譯：你將要升到天上嗎</char></note>，將來必推下陰間。」  
 <verse eid="LUK 10:15"/><verse number="16" style="v" sid="LUK 10:16"/><char style="add" closed="true">又對門徒說</char>：「聽從你們的就是聽從我；棄絕你們的就是棄絕我；棄絕我的就是棄絕那差我來的。」   
 <verse eid="LUK 10:16"/></para>
-  <para style="s1">七十個人回來  
+  <para style="s1" vid="LUK 10:16">七十個人回來  
 </para>
   <para style="p"><verse number="17" style="v" sid="LUK 10:17"/>那七十個人歡歡喜喜地回來，說：「主啊！因你的名，就是鬼也服了我們。」  
 <verse eid="LUK 10:17"/><verse number="18" style="v" sid="LUK 10:18"/>耶穌對他們說：「我曾看見撒但從天上墜落，像閃電一樣。  
 <verse eid="LUK 10:18"/><verse number="19" style="v" sid="LUK 10:19"/>我已經給你們權柄可以踐踏蛇和蠍子，又勝過仇敵一切的能力，斷沒有甚麼能害你們。  
 <verse eid="LUK 10:19"/><verse number="20" style="v" sid="LUK 10:20"/>然而，不要因鬼服了你們就歡喜，要因你們的名記錄在天上歡喜。」   
 <verse eid="LUK 10:20"/></para>
-  <para style="s1">耶穌的歡樂  
+  <para style="s1" vid="LUK 10:20">耶穌的歡樂  
 </para>
-  <para style="r">（太11‧25－27；13‧16－17）  
+  <para style="r" vid="LUK 10:20">（太11‧25－27；13‧16－17）  
 </para>
   <para style="p"><verse number="21" style="v" sid="LUK 10:21"/>正當那時，耶穌被聖靈感動就歡樂，說：「父啊，天地的主，我感謝你！因為你將這些事向聰明通達人就藏起來，向嬰孩就顯出來。父啊！是的，因為你的美意本是如此。  
 <verse eid="LUK 10:21"/><verse number="22" style="v" sid="LUK 10:22"/>一切所有的都是我父交付我的；除了父，沒有人知道子是誰；除了子和子所願意指示的，沒有人知道父是誰。」  
 <verse eid="LUK 10:22"/><verse number="23" style="v" sid="LUK 10:23"/>耶穌轉身暗暗地對門徒說：「看見你們所看見的，那眼睛就有福了。  
 <verse eid="LUK 10:23"/><verse number="24" style="v" sid="LUK 10:24"/>我告訴你們，從前有許多先知和君王要看你們所看的，卻沒有看見，要聽你們所聽的，卻沒有聽見。」   
 <verse eid="LUK 10:24"/></para>
-  <para style="s1">好撒馬利亞人  
+  <para style="s1" vid="LUK 10:24">好撒馬利亞人  
 </para>
   <para style="p"><verse number="25" style="v" sid="LUK 10:25"/>有一個律法師起來試探耶穌，說：「夫子！我該做甚麼才可以承受永生？」  
 <verse eid="LUK 10:25"/><verse number="26" style="v" sid="LUK 10:26"/>耶穌對他說：「律法上寫的是甚麼？你念的是怎樣呢？」  
@@ -980,14 +980,14 @@
 <verse eid="LUK 10:35"/><verse number="36" style="v" sid="LUK 10:36"/>你想，這三個人哪一個是落在強盜手中的鄰舍呢？」  
 <verse eid="LUK 10:36"/><verse number="37" style="v" sid="LUK 10:37"/>他說：「是憐憫他的。」耶穌說：「你去照樣行吧。」   
 <verse eid="LUK 10:37"/></para>
-  <para style="s1">耶穌探望馬大和馬利亞  
+  <para style="s1" vid="LUK 10:37">耶穌探望馬大和馬利亞  
 </para>
   <para style="p"><verse number="38" style="v" sid="LUK 10:38"/>他們走路的時候，耶穌進了一個村莊。有一個女人，名叫<char style="pn" closed="true">馬大</char>，接他到自己家裏。  
 <verse eid="LUK 10:38"/><verse number="39" style="v" sid="LUK 10:39"/>她有一個妹子，名叫<char style="pn" closed="true">馬利亞</char>，在耶穌腳前坐着聽他的道。  
 <verse eid="LUK 10:39"/><verse number="40" style="v" sid="LUK 10:40"/><char style="pn" closed="true">馬大</char>伺候的事多，心裏忙亂，就進前來，說：「主啊，我的妹子留下我一個人伺候，你不在意嗎？請吩咐她來幫助我。」  
 <verse eid="LUK 10:40"/><verse number="41" style="v" sid="LUK 10:41"/>耶穌回答說：「<char style="pn" closed="true">馬大</char>！<char style="pn" closed="true">馬大</char>！你為許多的事思慮煩擾，  
 <verse eid="LUK 10:41"/><verse number="42" style="v" sid="LUK 10:42"/>但是不可少的只有一件；<char style="pn" closed="true">馬利亞</char>已經選擇那上好的福分，是不能奪去的。」   
-<verse eid="LUK 10:42"/><verse eid="LUK 10:42"/></para>
+<verse eid="LUK 10:42"/></para>
   <chapter eid="LUK 10"/>
   <chapter number="11" style="c" sid="LUK 11"/>
   <para style="s1">禱告的教訓  
@@ -997,27 +997,27 @@
   <para style="p"><verse number="1" style="v" sid="LUK 11:1"/>耶穌在一個地方禱告；禱告完了，有個門徒對他說：「求主教導我們禱告，像<char style="pn" closed="true">約翰</char>教導他的門徒。」  
 <verse eid="LUK 11:1"/><verse number="2" style="v" sid="LUK 11:2"/>耶穌說：「你們禱告的時候，要說：  
 </para>
-  <para style="q1">我們在天上的父<note style="f" caller="-"> <char style="fr" closed="false">11:2 </char><char style="ft" closed="false">有古卷：父啊</char></note>：  
+  <para style="q1" vid="LUK 11:2">我們在天上的父<note style="f" caller="-"> <char style="fr" closed="false">11:2 </char><char style="ft" closed="false">有古卷：父啊</char></note>：  
 </para>
-  <para style="q1">願人都尊你的名為聖。  
+  <para style="q1" vid="LUK 11:2">願人都尊你的名為聖。  
 </para>
-  <para style="q1">願你的國降臨；  
+  <para style="q1" vid="LUK 11:2">願你的國降臨；  
 </para>
-  <para style="q1">願你的旨意行在地上，  
+  <para style="q1" vid="LUK 11:2">願你的旨意行在地上，  
 </para>
-  <para style="q1">如同行在天上<note style="f" caller="-"> <char style="fr" closed="false">11:2 </char><char style="ft" closed="false">有古卷沒有願你的旨意…</char></note>。   
+  <para style="q1" vid="LUK 11:2">如同行在天上<note style="f" caller="-"> <char style="fr" closed="false">11:2 </char><char style="ft" closed="false">有古卷沒有願你的旨意…</char></note>。   
 <verse eid="LUK 11:2"/></para>
   <para style="q1"><verse number="3" style="v" sid="LUK 11:3"/>我們日用的飲食，  
 </para>
-  <para style="q1">天天賜給我們。   
+  <para style="q1" vid="LUK 11:3">天天賜給我們。   
 <verse eid="LUK 11:3"/></para>
   <para style="q1"><verse number="4" style="v" sid="LUK 11:4"/>赦免我們的罪，  
 </para>
-  <para style="q1">因為我們也赦免凡虧欠我們的人。  
+  <para style="q1" vid="LUK 11:4">因為我們也赦免凡虧欠我們的人。  
 </para>
-  <para style="q1">不叫我們遇見試探；  
+  <para style="q1" vid="LUK 11:4">不叫我們遇見試探；  
 </para>
-  <para style="q1">救我們脫離凶惡<note style="f" caller="-"> <char style="fr" closed="false">11:4 </char><char style="ft" closed="false">有古卷沒有末句</char></note>。」   
+  <para style="q1" vid="LUK 11:4">救我們脫離凶惡<note style="f" caller="-"> <char style="fr" closed="false">11:4 </char><char style="ft" closed="false">有古卷沒有末句</char></note>。」   
 <verse eid="LUK 11:4"/></para>
   <para style="p"><verse number="5" style="v" sid="LUK 11:5"/>耶穌又說：「你們中間誰有一個朋友半夜到他那裏去，說：『朋友！請借給我三個餅；  
 <verse eid="LUK 11:5"/><verse number="6" style="v" sid="LUK 11:6"/>因為我有一個朋友行路，來到我這裏，我沒有甚麼給他擺上。』  
@@ -1029,9 +1029,9 @@
 <verse eid="LUK 11:11"/><verse number="12" style="v" sid="LUK 11:12"/>求<char style="add" closed="true">雞</char>蛋，反給他蠍子呢？  
 <verse eid="LUK 11:12"/><verse number="13" style="v" sid="LUK 11:13"/>你們雖然不好，尚且知道拿好東西給兒女；何況天父，豈不更將聖靈給求他的人嗎？」   
 <verse eid="LUK 11:13"/></para>
-  <para style="s1">耶穌和別西卜  
+  <para style="s1" vid="LUK 11:13">耶穌和別西卜  
 </para>
-  <para style="r">（太12‧22－30；可3‧20－27）  
+  <para style="r" vid="LUK 11:13">（太12‧22－30；可3‧20－27）  
 </para>
   <para style="p"><verse number="14" style="v" sid="LUK 11:14"/>耶穌趕出一個叫人啞巴的鬼；鬼出去了，啞巴就說出話來；眾人都希奇。  
 <verse eid="LUK 11:14"/><verse number="15" style="v" sid="LUK 11:15"/>內中卻有人說：「他是靠着鬼王別西卜趕鬼。」  
@@ -1044,40 +1044,40 @@
 <verse eid="LUK 11:21"/><verse number="22" style="v" sid="LUK 11:22"/>但有一個比他更壯的來，勝過他，就奪去他所倚靠的盔甲兵器，又分了他的贓。  
 <verse eid="LUK 11:22"/><verse number="23" style="v" sid="LUK 11:23"/>不與我相合的，就是敵我的；不同我收聚的，就是分散的。」   
 <verse eid="LUK 11:23"/></para>
-  <para style="s1">污鬼回來  
+  <para style="s1" vid="LUK 11:23">污鬼回來  
 </para>
-  <para style="r">（太12‧43－45）  
+  <para style="r" vid="LUK 11:23">（太12‧43－45）  
 </para>
   <para style="p"><verse number="24" style="v" sid="LUK 11:24"/>「污鬼離了人身，就在無水之地過來過去，尋求安歇<char style="add" closed="true">之處</char>；既尋不着，便說：『我要回到我所出來的屋裏去。』  
 <verse eid="LUK 11:24"/><verse number="25" style="v" sid="LUK 11:25"/>到了，就看見<char style="add" closed="true">裏面</char>打掃乾淨，修飾好了，  
 <verse eid="LUK 11:25"/><verse number="26" style="v" sid="LUK 11:26"/>便去另帶了七個比自己更惡的鬼來，都進去住在那裏。那人末後的景況比先前更不好了。」   
 <verse eid="LUK 11:26"/></para>
-  <para style="s1">真正的福  
+  <para style="s1" vid="LUK 11:26">真正的福  
 </para>
   <para style="p"><verse number="27" style="v" sid="LUK 11:27"/>耶穌正說這話的時候，眾人中間有一個女人大聲說：「懷你胎的和乳養你的有福了！」  
 <verse eid="LUK 11:27"/><verse number="28" style="v" sid="LUK 11:28"/>耶穌說：「是，卻還不如聽上帝之道而遵守的人有福。」   
 <verse eid="LUK 11:28"/></para>
-  <para style="s1">求神蹟的受責備  
+  <para style="s1" vid="LUK 11:28">求神蹟的受責備  
 </para>
-  <para style="r">（太12‧38－42）  
+  <para style="r" vid="LUK 11:28">（太12‧38－42）  
 </para>
   <para style="p"><verse number="29" style="v" sid="LUK 11:29"/>當眾人聚集的時候，耶穌開講說：「這世代是一個邪惡的世代。他們求看神蹟，除了<char style="pn" closed="true">約拿</char>的神蹟以外，再沒有神蹟給他們看。  
 <verse eid="LUK 11:29"/><verse number="30" style="v" sid="LUK 11:30"/><char style="pn" closed="true">約拿</char>怎樣為<char style="pn" closed="true">尼尼微</char>人成了神蹟，人子也要照樣為這世代的人成了神蹟。  
 <verse eid="LUK 11:30"/><verse number="31" style="v" sid="LUK 11:31"/>當審判的時候，南方的女王要起來定這世代的罪；因為她從地極而來，要聽<char style="pn" closed="true">所羅門</char>的智慧話。看哪，在這裏有一人比<char style="pn" closed="true">所羅門</char>更大。  
 <verse eid="LUK 11:31"/><verse number="32" style="v" sid="LUK 11:32"/>當審判的時候，<char style="pn" closed="true">尼尼微</char>人要起來定這世代的罪，因為<char style="pn" closed="true">尼尼微</char>人聽了<char style="pn" closed="true">約拿</char>所傳的就悔改了。看哪，在這裏有一人比<char style="pn" closed="true">約拿</char>更大。」   
 <verse eid="LUK 11:32"/></para>
-  <para style="s1">論心裏的光  
+  <para style="s1" vid="LUK 11:32">論心裏的光  
 </para>
-  <para style="r">（太5‧15；6‧22－23）  
+  <para style="r" vid="LUK 11:32">（太5‧15；6‧22－23）  
 </para>
   <para style="p"><verse number="33" style="v" sid="LUK 11:33"/>「沒有人點燈放在地窨子裏，或是斗底下，總是放在燈臺上，使進來的人得見亮光。  
 <verse eid="LUK 11:33"/><verse number="34" style="v" sid="LUK 11:34"/>你眼睛就是身上的燈。你的眼睛若瞭亮，全身就光明；眼睛若昏花，全身就黑暗。  
 <verse eid="LUK 11:34"/><verse number="35" style="v" sid="LUK 11:35"/>所以，你要省察，恐怕你裏頭的光或者黑暗了。  
 <verse eid="LUK 11:35"/><verse number="36" style="v" sid="LUK 11:36"/>若是你全身光明，毫無黑暗，就必全然光明，如同燈的明光照亮你。」   
 <verse eid="LUK 11:36"/></para>
-  <para style="s1">譴責法利賽人和文士  
+  <para style="s1" vid="LUK 11:36">譴責法利賽人和文士  
 </para>
-  <para style="r">（太23‧1－36；可12‧38－40）  
+  <para style="r" vid="LUK 11:36">（太23‧1－36；可12‧38－40）  
 </para>
   <para style="p"><verse number="37" style="v" sid="LUK 11:37"/>說話的時候，有一個法利賽人請耶穌同他吃飯，耶穌就進去坐席。  
 <verse eid="LUK 11:37"/><verse number="38" style="v" sid="LUK 11:38"/>這法利賽人看見耶穌飯前不洗<char style="add" closed="true">手</char>便詫異。  
@@ -1099,7 +1099,7 @@
 <verse eid="LUK 11:51"/><verse number="52" style="v" sid="LUK 11:52"/>你們律法師有禍了！因為你們把知識的鑰匙奪了去，自己不進去，正要進去的人你們也阻擋他們。」  
 <verse eid="LUK 11:52"/><verse number="53" style="v" sid="LUK 11:53"/>耶穌從那裏出來，文士和法利賽人就極力地催逼他，引動他多說話，  
 <verse eid="LUK 11:53"/><verse number="54" style="v" sid="LUK 11:54"/>私下窺聽，要拿他的話柄。   
-<verse eid="LUK 11:54"/><verse eid="LUK 11:54"/></para>
+<verse eid="LUK 11:54"/></para>
   <chapter eid="LUK 11"/>
   <chapter number="12" style="c" sid="LUK 12"/>
   <para style="s1">防備假冒為善  
@@ -1110,18 +1110,18 @@
 <verse eid="LUK 12:1"/><verse number="2" style="v" sid="LUK 12:2"/>掩蓋的事沒有不露出來的；隱藏的事沒有不被人知道的。  
 <verse eid="LUK 12:2"/><verse number="3" style="v" sid="LUK 12:3"/>因此，你們在暗中所說的，將要在明處被人聽見；在內室附耳所說的，將要在房上被人宣揚。」   
 <verse eid="LUK 12:3"/></para>
-  <para style="s1">該怕的是誰  
+  <para style="s1" vid="LUK 12:3">該怕的是誰  
 </para>
-  <para style="r">（太10‧28－31）  
+  <para style="r" vid="LUK 12:3">（太10‧28－31）  
 </para>
   <para style="p"><verse number="4" style="v" sid="LUK 12:4"/>「我的朋友，我對你們說，那殺身體以後不能再做甚麼的，不要怕他們。  
 <verse eid="LUK 12:4"/><verse number="5" style="v" sid="LUK 12:5"/>我要指示你們當怕的是誰：當怕那殺了以後又有權柄丟在地獄裏的。我實在告訴你們，正要怕他。  
 <verse eid="LUK 12:5"/><verse number="6" style="v" sid="LUK 12:6"/>五個麻雀不是賣二分銀子嗎？但在上帝面前，一個也不忘記；  
 <verse eid="LUK 12:6"/><verse number="7" style="v" sid="LUK 12:7"/>就是你們的頭髮，也都被數過了。不要懼怕，你們比許多麻雀還貴重！」   
 <verse eid="LUK 12:7"/></para>
-  <para style="s1">在人的面前承認基督  
+  <para style="s1" vid="LUK 12:7">在人的面前承認基督  
 </para>
-  <para style="r">（太10‧32－33；12‧32；10‧19－20）  
+  <para style="r" vid="LUK 12:7">（太10‧32－33；12‧32；10‧19－20）  
 </para>
   <para style="p"><verse number="8" style="v" sid="LUK 12:8"/>「我又告訴你們，凡在人面前認我的，人子在上帝的使者面前也必認他；  
 <verse eid="LUK 12:8"/><verse number="9" style="v" sid="LUK 12:9"/>在人面前不認我的，人子在上帝的使者面前也必不認他。  
@@ -1129,7 +1129,7 @@
 <verse eid="LUK 12:10"/><verse number="11" style="v" sid="LUK 12:11"/>人帶你們到會堂，並官府和有權柄的人面前，不要思慮怎麼分訴，說甚麼話；  
 <verse eid="LUK 12:11"/><verse number="12" style="v" sid="LUK 12:12"/>因為正在那時候，聖靈要指教你們當說的話。」   
 <verse eid="LUK 12:12"/></para>
-  <para style="s1">無知財主的比喻  
+  <para style="s1" vid="LUK 12:12">無知財主的比喻  
 </para>
   <para style="p"><verse number="13" style="v" sid="LUK 12:13"/>眾人中有一個人對耶穌說：「夫子！請你吩咐我的兄長和我分開家業。」  
 <verse eid="LUK 12:13"/><verse number="14" style="v" sid="LUK 12:14"/>耶穌說：「你這個人！誰立我作你們斷事的官，給你們分家業呢？」  
@@ -1141,9 +1141,9 @@
 <verse eid="LUK 12:19"/><verse number="20" style="v" sid="LUK 12:20"/>上帝卻對他說：『無知的人哪，今夜必要你的靈魂；你所預備的要歸誰呢？』  
 <verse eid="LUK 12:20"/><verse number="21" style="v" sid="LUK 12:21"/>凡為自己積財，在上帝面前卻不富足的，也是這樣。」   
 <verse eid="LUK 12:21"/></para>
-  <para style="s1">不要憂慮  
+  <para style="s1" vid="LUK 12:21">不要憂慮  
 </para>
-  <para style="r">（太6‧25－34，19－21）  
+  <para style="r" vid="LUK 12:21">（太6‧25－34，19－21）  
 </para>
   <para style="p"><verse number="22" style="v" sid="LUK 12:22"/>耶穌又對門徒說：「所以我告訴你們，不要為生命憂慮吃甚麼，為身體憂慮穿甚麼；  
 <verse eid="LUK 12:22"/><verse number="23" style="v" sid="LUK 12:23"/>因為生命勝於飲食，身體勝於衣裳。  
@@ -1159,9 +1159,9 @@
 <verse eid="LUK 12:32"/><verse number="33" style="v" sid="LUK 12:33"/>你們要變賣所有的賙濟人，為自己預備永不壞的錢囊，用不盡的財寶在天上，就是賊不能近、蟲不能蛀的地方。  
 <verse eid="LUK 12:33"/><verse number="34" style="v" sid="LUK 12:34"/>因為，你們的財寶在哪裏，你們的心也在那裏。」   
 <verse eid="LUK 12:34"/></para>
-  <para style="s1">警醒的僕人  
+  <para style="s1" vid="LUK 12:34">警醒的僕人  
 </para>
-  <para style="r">（太24‧45－51）  
+  <para style="r" vid="LUK 12:34">（太24‧45－51）  
 </para>
   <para style="p"><verse number="35" style="v" sid="LUK 12:35"/>「你們腰裏要束上帶，燈也要點着，  
 <verse eid="LUK 12:35"/><verse number="36" style="v" sid="LUK 12:36"/>自己好像<char style="add" closed="true">僕</char>人等候主人從婚姻的筵席上回來。他來到，叩門，就立刻給他開門。  
@@ -1179,9 +1179,9 @@
 <verse eid="LUK 12:46"/><verse number="47" style="v" sid="LUK 12:47"/>僕人知道主人的意思，卻不預備，又不順他的意思行，那僕人必多受責打；  
 <verse eid="LUK 12:47"/><verse number="48" style="v" sid="LUK 12:48"/>惟有那不知道的，做了當受責打的事，必少受責打；因為多給誰，就向誰多取；多託誰，就向誰多要。」   
 <verse eid="LUK 12:48"/></para>
-  <para style="s1">分裂的原因  
+  <para style="s1" vid="LUK 12:48">分裂的原因  
 </para>
-  <para style="r">（太10‧34－36）  
+  <para style="r" vid="LUK 12:48">（太10‧34－36）  
 </para>
   <para style="p"><verse number="49" style="v" sid="LUK 12:49"/>「我來要把火丟在地上，倘若已經着起來，不也是我所願意的嗎？  
 <verse eid="LUK 12:49"/><verse number="50" style="v" sid="LUK 12:50"/>我有當受的洗還沒有成就，我是何等地迫切呢？  
@@ -1190,32 +1190,32 @@
 <verse eid="LUK 12:52"/></para>
   <para style="q1"><verse number="53" style="v" sid="LUK 12:53"/>父親和兒子相爭，  
 </para>
-  <para style="q1">兒子和父親相爭；  
+  <para style="q1" vid="LUK 12:53">兒子和父親相爭；  
 </para>
-  <para style="q1">母親和女兒相爭，  
+  <para style="q1" vid="LUK 12:53">母親和女兒相爭，  
 </para>
-  <para style="q1">女兒和母親相爭；  
+  <para style="q1" vid="LUK 12:53">女兒和母親相爭；  
 </para>
-  <para style="q1">婆婆和媳婦相爭，  
+  <para style="q1" vid="LUK 12:53">婆婆和媳婦相爭，  
 </para>
-  <para style="q1">媳婦和婆婆相爭。」   
+  <para style="q1" vid="LUK 12:53">媳婦和婆婆相爭。」   
 <verse eid="LUK 12:53"/></para>
-  <para style="s1">分辨 時候  
+  <para style="s1" vid="LUK 12:53">分辨 時候  
 </para>
-  <para style="r">（太16‧2－3）  
+  <para style="r" vid="LUK 12:53">（太16‧2－3）  
 </para>
   <para style="p"><verse number="54" style="v" sid="LUK 12:54"/>耶穌又對眾人說：「你們看見西邊起了雲彩，就說：『要下一陣雨』；果然就有。  
 <verse eid="LUK 12:54"/><verse number="55" style="v" sid="LUK 12:55"/>起了南風，就說：『將要燥熱』；也就有了。  
 <verse eid="LUK 12:55"/><verse number="56" style="v" sid="LUK 12:56"/>假冒為善的人哪，你們知道分辨天地的氣色，怎麼不知道分辨這時候呢？」   
 <verse eid="LUK 12:56"/></para>
-  <para style="s1">同對頭和解  
+  <para style="s1" vid="LUK 12:56">同對頭和解  
 </para>
-  <para style="r">（太5‧25－26）  
+  <para style="r" vid="LUK 12:56">（太5‧25－26）  
 </para>
   <para style="p"><verse number="57" style="v" sid="LUK 12:57"/>「你們又為何不自己審量甚麼是合理的呢？  
 <verse eid="LUK 12:57"/><verse number="58" style="v" sid="LUK 12:58"/>你同<char style="add" closed="true">告</char>你的對頭去見官，還在路上，務要盡力地和他了結；恐怕他拉你到官面前，官交付差役，差役把你下在監裏。  
 <verse eid="LUK 12:58"/><verse number="59" style="v" sid="LUK 12:59"/>我告訴你，若有半文錢沒有還清，你斷不能從那裏出來。」   
-<verse eid="LUK 12:59"/><verse eid="LUK 12:59"/></para>
+<verse eid="LUK 12:59"/></para>
   <chapter eid="LUK 12"/>
   <chapter number="13" style="c" sid="LUK 13"/>
   <para style="s1">悔改或滅亡  
@@ -1226,14 +1226,14 @@
 <verse eid="LUK 13:3"/><verse number="4" style="v" sid="LUK 13:4"/>從前<char style="pn" closed="true">西羅亞</char>樓倒塌了，壓死十八個人；你們以為那些人比一切住在<char style="pn" closed="true">耶路撒冷</char>的人更有罪嗎？  
 <verse eid="LUK 13:4"/><verse number="5" style="v" sid="LUK 13:5"/>我告訴你們，不是的！你們若不悔改，都要如此滅亡！」   
 <verse eid="LUK 13:5"/></para>
-  <para style="s1">不結實的無花果樹  
+  <para style="s1" vid="LUK 13:5">不結實的無花果樹  
 </para>
   <para style="p"><verse number="6" style="v" sid="LUK 13:6"/>於是用比喻說：「一個人有一棵無花果樹栽在葡萄園裏。他來到樹前找果子，卻找不着。  
 <verse eid="LUK 13:6"/><verse number="7" style="v" sid="LUK 13:7"/>就對管園的說：『看哪，我這三年來到這無花果樹前找果子，竟找不着。把它砍了吧，何必白佔地土呢！』  
 <verse eid="LUK 13:7"/><verse number="8" style="v" sid="LUK 13:8"/>管園的說：『 主啊，今年且留着，等我周圍掘開土，加上糞；  
 <verse eid="LUK 13:8"/><verse number="9" style="v" sid="LUK 13:9"/>以後若結果子便罷，不然再把它砍了。』」   
 <verse eid="LUK 13:9"/></para>
-  <para style="s1">安息日治好駝背的女人  
+  <para style="s1" vid="LUK 13:9">安息日治好駝背的女人  
 </para>
   <para style="p"><verse number="10" style="v" sid="LUK 13:10"/>安息日，耶穌在會堂裏教訓人。  
 <verse eid="LUK 13:10"/><verse number="11" style="v" sid="LUK 13:11"/>有一個女人被鬼附着，病了十八年，腰彎得一點直不起來。  
@@ -1244,18 +1244,18 @@
 <verse eid="LUK 13:15"/><verse number="16" style="v" sid="LUK 13:16"/>況且這女人本是<char style="pn" closed="true">亞伯拉罕</char>的後裔，被撒但捆綁了這十八年，不當在安息日解開她的綁嗎？」  
 <verse eid="LUK 13:16"/><verse number="17" style="v" sid="LUK 13:17"/>耶穌說這話，他的敵人都慚愧了；眾人因他所行一切榮耀的事，就都歡喜了。   
 <verse eid="LUK 13:17"/></para>
-  <para style="s1">芥菜種和麵酵的比喻  
+  <para style="s1" vid="LUK 13:17">芥菜種和麵酵的比喻  
 </para>
-  <para style="r">（太13‧31－33；可4‧30－32）  
+  <para style="r" vid="LUK 13:17">（太13‧31－33；可4‧30－32）  
 </para>
   <para style="p"><verse number="18" style="v" sid="LUK 13:18"/>耶穌說：「上帝的國好像甚麼？我拿甚麼來比較呢？  
 <verse eid="LUK 13:18"/><verse number="19" style="v" sid="LUK 13:19"/>好像一粒芥菜種，有人拿去種在園子裏，長大成樹，天上的飛鳥宿在它的枝上。」  
 <verse eid="LUK 13:19"/><verse number="20" style="v" sid="LUK 13:20"/>又說：「我拿甚麼來比上帝的國呢？  
 <verse eid="LUK 13:20"/><verse number="21" style="v" sid="LUK 13:21"/>好比麵酵，有婦人拿來藏在三斗麵裏，直等全團都發起來。」   
 <verse eid="LUK 13:21"/></para>
-  <para style="s1">當進窄門  
+  <para style="s1" vid="LUK 13:21">當進窄門  
 </para>
-  <para style="r">（太7‧13－14，21－23）  
+  <para style="r" vid="LUK 13:21">（太7‧13－14，21－23）  
 </para>
   <para style="p"><verse number="22" style="v" sid="LUK 13:22"/>耶穌往<char style="pn" closed="true">耶路撒冷</char>去，在所經過的各城各鄉教訓人。  
 <verse eid="LUK 13:22"/><verse number="23" style="v" sid="LUK 13:23"/>有一個人問他說：「主啊，得救的人少嗎？」  
@@ -1267,16 +1267,16 @@
 <verse eid="LUK 13:28"/><verse number="29" style="v" sid="LUK 13:29"/>從東、從西、從南、從北將有人來，在上帝的國裏坐席。  
 <verse eid="LUK 13:29"/><verse number="30" style="v" sid="LUK 13:30"/>只是有在後的，將要在前；有在前的，將要在後。」   
 <verse eid="LUK 13:30"/></para>
-  <para style="s1">為耶路撒冷哀哭  
+  <para style="s1" vid="LUK 13:30">為耶路撒冷哀哭  
 </para>
-  <para style="r">（太23‧37－39）  
+  <para style="r" vid="LUK 13:30">（太23‧37－39）  
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 13:31"/>正當那時，有幾個法利賽人來對耶穌說：「離開這裏去吧，因為<char style="pn" closed="true">希律</char>想要殺你。」  
 <verse eid="LUK 13:31"/><verse number="32" style="v" sid="LUK 13:32"/>耶穌說：「你們去告訴那個狐狸說：『今天、明天我趕鬼治病，第三天我的事就成全了。』  
 <verse eid="LUK 13:32"/><verse number="33" style="v" sid="LUK 13:33"/>雖然這樣，今天、明天、後天，我必須前行，因為先知在<char style="pn" closed="true">耶路撒冷</char>之外喪命是不能的。  
 <verse eid="LUK 13:33"/><verse number="34" style="v" sid="LUK 13:34"/><char style="pn" closed="true">耶路撒冷</char>啊！<char style="pn" closed="true">耶路撒冷</char>啊！你常殺害先知，又用石頭打死那奉差遣到你這裏來的人。我多次願意聚集你的兒女，好像母雞把小雞聚集在翅膀底下；只是你們不願意。  
 <verse eid="LUK 13:34"/><verse number="35" style="v" sid="LUK 13:35"/>看哪，你們的家成為荒場留給你們。我告訴你們，<char style="add" closed="true">從今以後</char>你們不得再見我，直等到你們說：『奉主名來的是應當稱頌的。』」   
-<verse eid="LUK 13:35"/><verse eid="LUK 13:35"/></para>
+<verse eid="LUK 13:35"/></para>
   <chapter eid="LUK 13"/>
   <chapter number="14" style="c" sid="LUK 14"/>
   <para style="s1">在安息日治好臌脹的人  
@@ -1288,7 +1288,7 @@
 <verse eid="LUK 14:4"/><verse number="5" style="v" sid="LUK 14:5"/>便對他們說：「你們中間誰有驢或有牛，在安息日掉在井裏，不立時拉牠上來呢？」  
 <verse eid="LUK 14:5"/><verse number="6" style="v" sid="LUK 14:6"/>他們不能對答這話。   
 <verse eid="LUK 14:6"/></para>
-  <para style="s1">給客人和主人的教訓  
+  <para style="s1" vid="LUK 14:6">給客人和主人的教訓  
 </para>
   <para style="p"><verse number="7" style="v" sid="LUK 14:7"/>耶穌見所請的客揀擇首位，就用比喻對他們說：  
 <verse eid="LUK 14:7"/><verse number="8" style="v" sid="LUK 14:8"/>「你被人請去赴婚姻的筵席，不要坐在首位上，恐怕有比你尊貴的客被他請來；  
@@ -1299,9 +1299,9 @@
 <verse eid="LUK 14:12"/><verse number="13" style="v" sid="LUK 14:13"/>你擺設筵席，倒要請那貧窮的、殘廢的、瘸腿的、瞎眼的，你就有福了！  
 <verse eid="LUK 14:13"/><verse number="14" style="v" sid="LUK 14:14"/>因為他們沒有甚麼可報答你。到義人復活的時候，你要得着報答。」   
 <verse eid="LUK 14:14"/></para>
-  <para style="s1">大筵席的比喻  
+  <para style="s1" vid="LUK 14:14">大筵席的比喻  
 </para>
-  <para style="r">（太22‧1－10）  
+  <para style="r" vid="LUK 14:14">（太22‧1－10）  
 </para>
   <para style="p"><verse number="15" style="v" sid="LUK 14:15"/>同席的有一人聽見這話，就對耶穌說：「在上帝國裏吃飯的有福了！」  
 <verse eid="LUK 14:15"/><verse number="16" style="v" sid="LUK 14:16"/>耶穌對他說：「有一人擺設大筵席，請了許多客。  
@@ -1314,9 +1314,9 @@
 <verse eid="LUK 14:22"/><verse number="23" style="v" sid="LUK 14:23"/>主人對僕人說：『你出去到路上和籬笆那裏，勉強人進來，坐滿我的屋子。  
 <verse eid="LUK 14:23"/><verse number="24" style="v" sid="LUK 14:24"/>我告訴你們，先前所請的人沒有一個得嘗我的筵席。』」   
 <verse eid="LUK 14:24"/></para>
-  <para style="s1">作門徒的代價  
+  <para style="s1" vid="LUK 14:24">作門徒的代價  
 </para>
-  <para style="r">（太10‧37－38）  
+  <para style="r" vid="LUK 14:24">（太10‧37－38）  
 </para>
   <para style="p"><verse number="25" style="v" sid="LUK 14:25"/>有極多的人和耶穌同行。他轉過來對他們說：  
 <verse eid="LUK 14:25"/><verse number="26" style="v" sid="LUK 14:26"/>「人到我這裏來，若不愛我勝過愛<note style="f" caller="-"> <char style="fr" closed="false">14:26 </char><char style="ft" closed="false">愛我勝過愛：原文是恨</char></note>自己的父母、妻子、兒女、弟兄、姊妹，和自己的性命，就不能作我的門徒。  
@@ -1328,13 +1328,13 @@
 <verse eid="LUK 14:31"/><verse number="32" style="v" sid="LUK 14:32"/>若是不能，就趁敵人還遠的時候，派使者去求和息的條款。  
 <verse eid="LUK 14:32"/><verse number="33" style="v" sid="LUK 14:33"/>這樣，你們無論甚麼人，若不撇下一切所有的，就不能作我的門徒。」   
 <verse eid="LUK 14:33"/></para>
-  <para style="s1">失味的鹽  
+  <para style="s1" vid="LUK 14:33">失味的鹽  
 </para>
-  <para style="r">（太5‧13；可9‧50）  
+  <para style="r" vid="LUK 14:33">（太5‧13；可9‧50）  
 </para>
   <para style="p"><verse number="34" style="v" sid="LUK 14:34"/>「鹽本是好的；鹽若失了味，可用甚麼叫它再鹹呢？  
 <verse eid="LUK 14:34"/><verse number="35" style="v" sid="LUK 14:35"/>或用在田裏，或堆在糞裏，都不合式，只好丟在外面。有耳可聽的，就應當聽！」   
-<verse eid="LUK 14:35"/><verse eid="LUK 14:35"/></para>
+<verse eid="LUK 14:35"/></para>
   <chapter eid="LUK 14"/>
   <chapter number="15" style="c" sid="LUK 15"/>
   <para style="s1">迷羊的比喻  
@@ -1349,13 +1349,13 @@
 <verse eid="LUK 15:5"/><verse number="6" style="v" sid="LUK 15:6"/>就請朋友鄰舍來，對他們說：『我失去的羊已經找着了，你們和我一同歡喜吧！』  
 <verse eid="LUK 15:6"/><verse number="7" style="v" sid="LUK 15:7"/>我告訴你們，一個罪人悔改，在天上也要這樣為他歡喜，較比為九十九個不用悔改的義人歡喜更大。」   
 <verse eid="LUK 15:7"/></para>
-  <para style="s1">失錢的比喻  
+  <para style="s1" vid="LUK 15:7">失錢的比喻  
 </para>
   <para style="p"><verse number="8" style="v" sid="LUK 15:8"/>「或是一個婦人有十塊錢，若失落一塊，豈不點上燈，打掃屋子，細細地找，直到找着嗎？  
 <verse eid="LUK 15:8"/><verse number="9" style="v" sid="LUK 15:9"/>找着了，就請朋友鄰舍來，對他們說：『我失落的那塊錢已經找着了，你們和我一同歡喜吧！』  
 <verse eid="LUK 15:9"/><verse number="10" style="v" sid="LUK 15:10"/>我告訴你們，一個罪人悔改，在上帝的使者面前也是這樣為他歡喜。」   
 <verse eid="LUK 15:10"/></para>
-  <para style="s1">浪子的比喻  
+  <para style="s1" vid="LUK 15:10">浪子的比喻  
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 15:11"/>耶穌又說：「一個人有兩個兒子。  
 <verse eid="LUK 15:11"/><verse number="12" style="v" sid="LUK 15:12"/>小兒子對父親說：『父親，請你把我應得的家業分給我。』他父親就把產業分給他們。  
@@ -1379,7 +1379,7 @@
 <verse eid="LUK 15:29"/><verse number="30" style="v" sid="LUK 15:30"/>但你這個兒子和娼妓吞盡了你的產業，他一來了，你倒為他宰了肥牛犢。』  
 <verse eid="LUK 15:30"/><verse number="31" style="v" sid="LUK 15:31"/>父親對他說：『兒啊！你常和我同在，我一切所有的都是你的；  
 <verse eid="LUK 15:31"/><verse number="32" style="v" sid="LUK 15:32"/>只是你這個兄弟是死而復活、失而又得的，所以我們理當歡喜快樂。』」   
-<verse eid="LUK 15:32"/><verse eid="LUK 15:32"/></para>
+<verse eid="LUK 15:32"/></para>
   <chapter eid="LUK 15"/>
   <chapter number="16" style="c" sid="LUK 16"/>
   <para style="s1">不義的管家  
@@ -1398,9 +1398,9 @@
 <verse eid="LUK 16:11"/><verse number="12" style="v" sid="LUK 16:12"/>倘若你們在別人的東西上不忠心，誰還把你們自己的東西給你們呢？  
 <verse eid="LUK 16:12"/><verse number="13" style="v" sid="LUK 16:13"/>一個僕人不能事奉兩個主；不是惡這個愛那個，就是重這個輕那個。你們不能又事奉上帝，又事奉瑪門。」   
 <verse eid="LUK 16:13"/></para>
-  <para style="s1">律法和上帝的國  
+  <para style="s1" vid="LUK 16:13">律法和上帝的國  
 </para>
-  <para style="r">（太5‧31－32；11‧12－13；可10‧11－12）  
+  <para style="r" vid="LUK 16:13">（太5‧31－32；11‧12－13；可10‧11－12）  
 </para>
   <para style="p"><verse number="14" style="v" sid="LUK 16:14"/>法利賽人是貪愛錢財的；他們聽見這一切話，就嗤笑耶穌。  
 <verse eid="LUK 16:14"/><verse number="15" style="v" sid="LUK 16:15"/>耶穌對他們說：「你們是在人面前自稱為義的，你們的心，上帝卻知道；因為人所尊貴的，是上帝看為可憎惡的。  
@@ -1408,7 +1408,7 @@
 <verse eid="LUK 16:16"/><verse number="17" style="v" sid="LUK 16:17"/>天地廢去較比律法的一點一畫落空還容易。  
 <verse eid="LUK 16:17"/><verse number="18" style="v" sid="LUK 16:18"/>凡休妻另娶的就是犯姦淫；娶被休之妻的也是犯姦淫。」   
 <verse eid="LUK 16:18"/></para>
-  <para style="s1">財主和拉撒路  
+  <para style="s1" vid="LUK 16:18">財主和拉撒路  
 </para>
   <para style="p"><verse number="19" style="v" sid="LUK 16:19"/>「有一個財主穿着紫色<char style="add" closed="true">袍</char>和細麻布衣服，天天奢華宴樂。  
 <verse eid="LUK 16:19"/><verse number="20" style="v" sid="LUK 16:20"/>又有一個討飯的，名叫<char style="pn" closed="true">拉撒路</char>，渾身生瘡，被人放在財主門口，  
@@ -1423,7 +1423,7 @@
 <verse eid="LUK 16:28"/><verse number="29" style="v" sid="LUK 16:29"/><char style="pn" closed="true">亞伯拉罕</char>說：『他們有<char style="pn" closed="true">摩西</char>和先知<char style="add" closed="true">的話</char>可以聽從。』  
 <verse eid="LUK 16:29"/><verse number="30" style="v" sid="LUK 16:30"/>他說：『我祖<char style="pn" closed="true">亞伯拉罕</char>哪，不是的，若有一個從死裏<char style="add" closed="true">復活的</char>，到他們那裏去的，他們必要悔改。』  
 <verse eid="LUK 16:30"/><verse number="31" style="v" sid="LUK 16:31"/><char style="pn" closed="true">亞伯拉罕</char>說：『若不聽從<char style="pn" closed="true">摩西</char>和先知<char style="add" closed="true">的話</char>，就是有一個從死裏復活的，他們也是不聽勸。』」   
-<verse eid="LUK 16:31"/><verse eid="LUK 16:31"/></para>
+<verse eid="LUK 16:31"/></para>
   <chapter eid="LUK 16"/>
   <chapter number="17" style="c" sid="LUK 17"/>
   <para style="s1">罪，信心，僕人的本分  
@@ -1442,7 +1442,7 @@
 <verse eid="LUK 17:8"/><verse number="9" style="v" sid="LUK 17:9"/>僕人照所吩咐的去做，主人還謝謝他嗎？  
 <verse eid="LUK 17:9"/><verse number="10" style="v" sid="LUK 17:10"/>這樣，你們做完了一切所吩咐的，只當說：『我們是無用的僕人，所做的本是我們應分做的。』」   
 <verse eid="LUK 17:10"/></para>
-  <para style="s1">治好十個長大痲瘋的  
+  <para style="s1" vid="LUK 17:10">治好十個長大痲瘋的  
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 17:11"/>耶穌往<char style="pn" closed="true">耶路撒冷</char>去，經過<char style="pn" closed="true">撒馬利亞</char>和<char style="pn" closed="true">加利利</char>。  
 <verse eid="LUK 17:11"/><verse number="12" style="v" sid="LUK 17:12"/>進入一個村子，有十個長大痲瘋的，迎面而來，遠遠地站着，  
@@ -1454,9 +1454,9 @@
 <verse eid="LUK 17:17"/><verse number="18" style="v" sid="LUK 17:18"/>除了這外族人，再沒有別人回來歸榮耀與上帝嗎？」  
 <verse eid="LUK 17:18"/><verse number="19" style="v" sid="LUK 17:19"/>就對那人說：「起來，走吧！你的信救了你了。 」   
 <verse eid="LUK 17:19"/></para>
-  <para style="s1">上帝國的來到  
+  <para style="s1" vid="LUK 17:19">上帝國的來到  
 </para>
-  <para style="r">（太24‧23－28，37－41）  
+  <para style="r" vid="LUK 17:19">（太24‧23－28，37－41）  
 </para>
   <para style="p"><verse number="20" style="v" sid="LUK 17:20"/>法利賽人問：「上帝的國幾時來到？」耶穌回答說：「上帝的國來到不是眼所能見的。  
 <verse eid="LUK 17:20"/><verse number="21" style="v" sid="LUK 17:21"/>人也不得說：『看哪，在這裏！看哪，在那裏！』因為上帝的國就在你們心裏<note style="f" caller="-"> <char style="fr" closed="false">17:21 </char><char style="ft" closed="false">心裏：或譯中間</char></note>。」  
@@ -1475,7 +1475,7 @@
 <verse eid="LUK 17:33"/><verse number="34" style="v" sid="LUK 17:34"/>我對你們說，當那一夜，兩個人在一個床上，要取去一個，撇下一個。  
 <verse eid="LUK 17:34"/><verse number="35" style="v" sid="LUK 17:35"/>兩個女人一同推磨，要取去一個，撇下一個。<note style="f" caller="-"> <char style="fr" closed="false">17:35 </char><char style="ft" closed="false">有古卷加：<char style="fv" closed="true">36</char></char><char style="ft" closed="false">兩個人在田裏，要取去一個，撇下一個。</char></note>」  
 <verse eid="LUK 17:35"/><verse number="37" style="v" sid="LUK 17:37"/>門徒說：「主啊，在哪裏<char style="add" closed="true">有這事</char>呢？」耶穌說：「屍首在哪裏，鷹也必聚在那裏。」   
-<verse eid="LUK 17:37"/><verse eid="LUK 17:37"/></para>
+<verse eid="LUK 17:37"/></para>
   <chapter eid="LUK 17"/>
   <chapter number="18" style="c" sid="LUK 18"/>
   <para style="s1">寡婦和法官的比喻  
@@ -1489,7 +1489,7 @@
 <verse eid="LUK 18:6"/><verse number="7" style="v" sid="LUK 18:7"/>上帝的選民晝夜呼籲他，他縱然為他們忍了多時，豈不終久給他們伸冤嗎？  
 <verse eid="LUK 18:7"/><verse number="8" style="v" sid="LUK 18:8"/>我告訴你們，要快快地給他們伸冤了。然而，人子來的時候，遇得見世上有信德嗎？」   
 <verse eid="LUK 18:8"/></para>
-  <para style="s1">法利賽人和稅吏的禱告  
+  <para style="s1" vid="LUK 18:8">法利賽人和稅吏的禱告  
 </para>
   <para style="p"><verse number="9" style="v" sid="LUK 18:9"/>耶穌向那些仗着自己是義人，藐視別人的，設一個比喻，  
 <verse eid="LUK 18:9"/><verse number="10" style="v" sid="LUK 18:10"/>說：「有兩個人上殿裏去禱告：一個是法利賽人，一個是稅吏。  
@@ -1498,17 +1498,17 @@
 <verse eid="LUK 18:12"/><verse number="13" style="v" sid="LUK 18:13"/>那稅吏遠遠地站着，連舉目望天也不敢，只捶着胸說：『上帝啊，開恩可憐我這個罪人！』  
 <verse eid="LUK 18:13"/><verse number="14" style="v" sid="LUK 18:14"/>我告訴你們，這人回家去比那人倒算為義了；因為，凡自高的，必降為卑；自卑的，必升為高。」   
 <verse eid="LUK 18:14"/></para>
-  <para style="s1">耶穌為小孩祝福  
+  <para style="s1" vid="LUK 18:14">耶穌為小孩祝福  
 </para>
-  <para style="r">（太19‧13－15；可10‧13－16）  
+  <para style="r" vid="LUK 18:14">（太19‧13－15；可10‧13－16）  
 </para>
   <para style="p"><verse number="15" style="v" sid="LUK 18:15"/>有人抱着自己的嬰孩來見耶穌，要他摸他們；門徒看見就責備那些人。  
 <verse eid="LUK 18:15"/><verse number="16" style="v" sid="LUK 18:16"/>耶穌卻叫他們來，說：「讓小孩子到我這裏來，不要禁止他們，因為在上帝國的正是這樣的人。  
 <verse eid="LUK 18:16"/><verse number="17" style="v" sid="LUK 18:17"/>我實在告訴你們，凡要承受上帝國的，若不像小孩子，斷不能進去。」   
 <verse eid="LUK 18:17"/></para>
-  <para style="s1">富足的官尋求永生之道  
+  <para style="s1" vid="LUK 18:17">富足的官尋求永生之道  
 </para>
-  <para style="r">（太19‧16－30；可10‧17－31）  
+  <para style="r" vid="LUK 18:17">（太19‧16－30；可10‧17－31）  
 </para>
   <para style="p"><verse number="18" style="v" sid="LUK 18:18"/>有一個官問耶穌說：「良善的夫子，我該做甚麼事才可以承受永生？」  
 <verse eid="LUK 18:18"/><verse number="19" style="v" sid="LUK 18:19"/>耶穌對他說：「你為甚麼稱我是良善的？除了上帝一位之外，再沒有良善的。  
@@ -1524,18 +1524,18 @@
 <verse eid="LUK 18:28"/><verse number="29" style="v" sid="LUK 18:29"/>耶穌說：「我實在告訴你們，人為上帝的國撇下房屋，或是妻子、弟兄、父母、兒女，  
 <verse eid="LUK 18:29"/><verse number="30" style="v" sid="LUK 18:30"/>沒有在今世不得百倍，在來世不得永生的。」   
 <verse eid="LUK 18:30"/></para>
-  <para style="s1">耶穌第三次預言受難和復活  
+  <para style="s1" vid="LUK 18:30">耶穌第三次預言受難和復活  
 </para>
-  <para style="r">（太20‧17－19；可10‧32－34）  
+  <para style="r" vid="LUK 18:30">（太20‧17－19；可10‧32－34）  
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 18:31"/>耶穌帶着十二個門徒，對他們說：「看哪，我們上<char style="pn" closed="true">耶路撒冷</char>去，先知所寫的一切事都要成就在人子身上。  
 <verse eid="LUK 18:31"/><verse number="32" style="v" sid="LUK 18:32"/>他將要被交給外邦人；他們要戲弄他，凌辱他，吐唾沫在他臉上，  
 <verse eid="LUK 18:32"/><verse number="33" style="v" sid="LUK 18:33"/>並要鞭打他，殺害他；第三日他要復活。」  
 <verse eid="LUK 18:33"/><verse number="34" style="v" sid="LUK 18:34"/>這些事門徒一樣也不懂得，意思乃是隱藏的；他們不曉得所說的是甚麼。   
 <verse eid="LUK 18:34"/></para>
-  <para style="s1">治好耶利哥的瞎子  
+  <para style="s1" vid="LUK 18:34">治好耶利哥的瞎子  
 </para>
-  <para style="r">（太20‧29－34；可10‧46－52）  
+  <para style="r" vid="LUK 18:34">（太20‧29－34；可10‧46－52）  
 </para>
   <para style="p"><verse number="35" style="v" sid="LUK 18:35"/>耶穌將近<char style="pn" closed="true">耶利哥</char>的時候，有一個瞎子坐在路旁討飯。  
 <verse eid="LUK 18:35"/><verse number="36" style="v" sid="LUK 18:36"/>聽見許多人經過，就問是甚麼事。  
@@ -1546,7 +1546,7 @@
 <verse eid="LUK 18:40"/><verse number="41" style="v" sid="LUK 18:41"/>「你要我為你做甚麼？」他說：「主啊，我要能看見。」  
 <verse eid="LUK 18:41"/><verse number="42" style="v" sid="LUK 18:42"/>耶穌說：「你可以看見！你的信救了你了。」  
 <verse eid="LUK 18:42"/><verse number="43" style="v" sid="LUK 18:43"/>瞎子立刻看見了，就跟隨耶穌，<char style="add" closed="true">一路</char>歸榮耀與上帝。眾人看見這事，也讚美上帝。   
-<verse eid="LUK 18:43"/><verse eid="LUK 18:43"/></para>
+<verse eid="LUK 18:43"/></para>
   <chapter eid="LUK 18"/>
   <chapter number="19" style="c" sid="LUK 19"/>
   <para style="s1">耶穌和撒該  
@@ -1562,9 +1562,9 @@
 <verse eid="LUK 19:8"/><verse number="9" style="v" sid="LUK 19:9"/>耶穌說：「今天救恩到了這家，因為他也是<char style="pn" closed="true">亞伯拉罕</char>的子孫。  
 <verse eid="LUK 19:9"/><verse number="10" style="v" sid="LUK 19:10"/>人子來，為要尋找、拯救失喪的人。」   
 <verse eid="LUK 19:10"/></para>
-  <para style="s1">十錠銀子的比喻  
+  <para style="s1" vid="LUK 19:10">十錠銀子的比喻  
 </para>
-  <para style="r">（太25‧14－30）  
+  <para style="r" vid="LUK 19:10">（太25‧14－30）  
 </para>
   <para style="p"><verse number="11" style="v" sid="LUK 19:11"/>眾人正在聽見這些話的時候，耶穌因為將近<char style="pn" closed="true">耶路撒冷</char>，又因他們以為上帝的國快要顯出來，就另設一個比喻，說：  
 <verse eid="LUK 19:11"/><verse number="12" style="v" sid="LUK 19:12"/>「有一個貴冑往遠方去，要得國回來，  
@@ -1584,9 +1584,9 @@
 <verse eid="LUK 19:25"/><verse number="26" style="v" sid="LUK 19:26"/><char style="add" closed="true">主人說</char>：『我告訴你們，凡有的，還要加給他；沒有的，連他所有的也要奪過來。  
 <verse eid="LUK 19:26"/><verse number="27" style="v" sid="LUK 19:27"/>至於我那些仇敵，不要我作他們王的，把他們拉來，在我面前殺了吧！』」   
 <verse eid="LUK 19:27"/></para>
-  <para style="s1">光榮地進耶路撒冷  
+  <para style="s1" vid="LUK 19:27">光榮地進耶路撒冷  
 </para>
-  <para style="r">（太21‧1－11；可11‧1－11；約12‧12－19）  
+  <para style="r" vid="LUK 19:27">（太21‧1－11；可11‧1－11；約12‧12－19）  
 </para>
   <para style="p"><verse number="28" style="v" sid="LUK 19:28"/>耶穌說完了這話，就在前面走，上<char style="pn" closed="true">耶路撒冷</char>去。  
 <verse eid="LUK 19:28"/><verse number="29" style="v" sid="LUK 19:29"/>將近<char style="pn" closed="true">伯法其</char>和<char style="pn" closed="true">伯大尼</char>，在一座山名叫<char style="pn" closed="true">橄欖山</char>那裏，就打發兩個門徒，說：  
@@ -1600,11 +1600,11 @@
 <verse eid="LUK 19:36"/><verse number="37" style="v" sid="LUK 19:37"/>將近<char style="pn" closed="true">耶路撒冷</char>，正下<char style="pn" closed="true">橄欖山</char>的時候，眾門徒因所見過的一切異能，都歡樂起來，大聲讚美上帝，  
 <verse eid="LUK 19:37"/><verse number="38" style="v" sid="LUK 19:38"/>說：  
 </para>
-  <para style="q1">奉主名來的王是應當稱頌的！  
+  <para style="q1" vid="LUK 19:38">奉主名來的王是應當稱頌的！  
 </para>
-  <para style="q1">在天上有和平；  
+  <para style="q1" vid="LUK 19:38">在天上有和平；  
 </para>
-  <para style="q1">在至高之處有榮光。   
+  <para style="q1" vid="LUK 19:38">在至高之處有榮光。   
 <verse eid="LUK 19:38"/></para>
   <para style="p"><verse number="39" style="v" sid="LUK 19:39"/>眾人中有幾個法利賽人對耶穌說：「夫子，責備你的門徒吧！」  
 <verse eid="LUK 19:39"/><verse number="40" style="v" sid="LUK 19:40"/>耶穌說：「我告訴你們，若是他們閉口不說，這些石頭必要呼叫起來。」   
@@ -1614,20 +1614,20 @@
 <verse eid="LUK 19:42"/><verse number="43" style="v" sid="LUK 19:43"/>因為日子將到，你的仇敵必築起土壘，周圍環繞你，四面困住你，  
 <verse eid="LUK 19:43"/><verse number="44" style="v" sid="LUK 19:44"/>並要掃滅你和你裏頭的兒女，連一塊石頭也不留在石頭上，因你不知道眷顧你的時候。」   
 <verse eid="LUK 19:44"/></para>
-  <para style="s1">潔淨聖殿  
+  <para style="s1" vid="LUK 19:44">潔淨聖殿  
 </para>
-  <para style="r">（太21‧12－17；可11‧15－19；約2‧13－22）  
+  <para style="r" vid="LUK 19:44">（太21‧12－17；可11‧15－19；約2‧13－22）  
 </para>
   <para style="p"><verse number="45" style="v" sid="LUK 19:45"/>耶穌進了殿，趕出裏頭做買賣的人，  
 <verse eid="LUK 19:45"/><verse number="46" style="v" sid="LUK 19:46"/>對他們說：「<char style="add" closed="true">經上</char>說：  
 </para>
-  <para style="q1">我的殿必作禱告的殿，  
+  <para style="q1" vid="LUK 19:46">我的殿必作禱告的殿，  
 </para>
-  <para style="q1">你們倒使它成為賊窩了。」   
+  <para style="q1" vid="LUK 19:46">你們倒使它成為賊窩了。」   
 <verse eid="LUK 19:46"/></para>
   <para style="p"><verse number="47" style="v" sid="LUK 19:47"/>耶穌天天在殿裏教訓人。祭司長和文士與百姓的尊長都想要殺他，  
 <verse eid="LUK 19:47"/><verse number="48" style="v" sid="LUK 19:48"/>但尋不出法子來，因為百姓都側耳聽他。   
-<verse eid="LUK 19:48"/><verse eid="LUK 19:48"/></para>
+<verse eid="LUK 19:48"/></para>
   <chapter eid="LUK 19"/>
   <chapter number="20" style="c" sid="LUK 20"/>
   <para style="s1">質問耶穌的權柄  
@@ -1643,9 +1643,9 @@
 <verse eid="LUK 20:6"/><verse number="7" style="v" sid="LUK 20:7"/>於是回答說：「不知道是從哪裏來的。」  
 <verse eid="LUK 20:7"/><verse number="8" style="v" sid="LUK 20:8"/>耶穌說：「我也不告訴你們，我仗着甚麼權柄做這些事。」   
 <verse eid="LUK 20:8"/></para>
-  <para style="s1">凶惡園戶的比喻  
+  <para style="s1" vid="LUK 20:8">凶惡園戶的比喻  
 </para>
-  <para style="r">（太21‧33－46；可12‧1－12）  
+  <para style="r" vid="LUK 20:8">（太21‧33－46；可12‧1－12）  
 </para>
   <para style="p"><verse number="9" style="v" sid="LUK 20:9"/>耶穌就設比喻對百姓說：「有人栽了一個葡萄園，租給園戶，就往外國去住了許久。  
 <verse eid="LUK 20:9"/><verse number="10" style="v" sid="LUK 20:10"/>到了時候，打發一個僕人到園戶那裏去，叫他們把園中當納的果子交給他；園戶竟打了他，叫他空手回去。  
@@ -1657,16 +1657,16 @@
 <verse eid="LUK 20:15"/><verse number="16" style="v" sid="LUK 20:16"/>他要來除滅這些園戶，將葡萄園轉給別人。」聽見的人說：「這是萬不可的！」  
 <verse eid="LUK 20:16"/><verse number="17" style="v" sid="LUK 20:17"/>耶穌看着他們說：「<char style="add" closed="true">經上</char>記着：  
 </para>
-  <para style="q1">匠人所棄的石頭  
+  <para style="q1" vid="LUK 20:17">匠人所棄的石頭  
 </para>
-  <para style="q1">已作了房角的頭塊石頭。  
+  <para style="q1" vid="LUK 20:17">已作了房角的頭塊石頭。  
 </para>
-  <para style="m">這是甚麼意思呢？  
+  <para style="m" vid="LUK 20:17">這是甚麼意思呢？  
 <verse eid="LUK 20:17"/><verse number="18" style="v" sid="LUK 20:18"/>凡掉在那石頭上的，必要跌碎；那石頭掉在誰的身上，就要把誰砸得稀爛。」   
 <verse eid="LUK 20:18"/></para>
-  <para style="s1">納稅給凱撒的問題  
+  <para style="s1" vid="LUK 20:18">納稅給凱撒的問題  
 </para>
-  <para style="r">（太22‧15－22；可12‧13－17）  
+  <para style="r" vid="LUK 20:18">（太22‧15－22；可12‧13－17）  
 </para>
   <para style="p"><verse number="19" style="v" sid="LUK 20:19"/>文士和祭司長看出這比喻是指着他們說的，當時就想要下手拿他，只是懼怕百姓。  
 <verse eid="LUK 20:19"/><verse number="20" style="v" sid="LUK 20:20"/>於是窺探耶穌，打發奸細裝作好人，要在他的話上得把柄，好將他交在巡撫的政權之下。  
@@ -1677,9 +1677,9 @@
 <verse eid="LUK 20:24"/><verse number="25" style="v" sid="LUK 20:25"/>耶穌說：「這樣，凱撒的物當歸給凱撒，上帝的物當歸給上帝。」  
 <verse eid="LUK 20:25"/><verse number="26" style="v" sid="LUK 20:26"/>他們當着百姓，在這話上得不着把柄，又希奇他的應對，就閉口無言了。   
 <verse eid="LUK 20:26"/></para>
-  <para style="s1">復活的問題  
+  <para style="s1" vid="LUK 20:26">復活的問題  
 </para>
-  <para style="r">（太22‧23－33；可12‧18－27）  
+  <para style="r" vid="LUK 20:26">（太22‧23－33；可12‧18－27）  
 </para>
   <para style="p"><verse number="27" style="v" sid="LUK 20:27"/>撒都該人常說沒有復活的事。有幾個來問耶穌說：  
 <verse eid="LUK 20:27"/><verse number="28" style="v" sid="LUK 20:28"/>「夫子！<char style="pn" closed="true">摩西</char>為我們寫着說：『人若有妻無子就死了，他兄弟當娶他的妻，為哥哥生子立後。』  
@@ -1696,29 +1696,29 @@
 <verse eid="LUK 20:38"/><verse number="39" style="v" sid="LUK 20:39"/>有幾個文士說：「夫子！你說得好。」  
 <verse eid="LUK 20:39"/><verse number="40" style="v" sid="LUK 20:40"/>以後他們不敢再問他甚麼。   
 <verse eid="LUK 20:40"/></para>
-  <para style="s1">大衛子孫的問題  
+  <para style="s1" vid="LUK 20:40">大衛子孫的問題  
 </para>
-  <para style="r">（太22‧41－46；可12‧35－37）  
+  <para style="r" vid="LUK 20:40">（太22‧41－46；可12‧35－37）  
 </para>
   <para style="p"><verse number="41" style="v" sid="LUK 20:41"/>耶穌對他們說：「人怎麼說基督是<char style="pn" closed="true">大衛</char>的子孫呢？  
 <verse eid="LUK 20:41"/><verse number="42" style="v" sid="LUK 20:42"/>詩篇上<char style="pn" closed="true">大衛</char>自己說：  
 </para>
-  <para style="q1">主對我主說：  
+  <para style="q1" vid="LUK 20:42">主對我主說：  
 </para>
-  <para style="q1">你坐在我的右邊，   
+  <para style="q1" vid="LUK 20:42">你坐在我的右邊，   
 <verse eid="LUK 20:42"/></para>
   <para style="q1"><verse number="43" style="v" sid="LUK 20:43"/>等我使你仇敵作你的腳凳。   
 <verse eid="LUK 20:43"/></para>
   <para style="p"><verse number="44" style="v" sid="LUK 20:44"/><char style="pn" closed="true">大衛</char>既稱他為主，他怎麼又是<char style="pn" closed="true">大衛</char>的子孫呢？」   
 <verse eid="LUK 20:44"/></para>
-  <para style="s1">譴責文士  
+  <para style="s1" vid="LUK 20:44">譴責文士  
 </para>
-  <para style="r">（太23‧1－36；可12‧38－40）  
+  <para style="r" vid="LUK 20:44">（太23‧1－36；可12‧38－40）  
 </para>
   <para style="p"><verse number="45" style="v" sid="LUK 20:45"/>眾百姓聽的時候，耶穌對門徒說：  
 <verse eid="LUK 20:45"/><verse number="46" style="v" sid="LUK 20:46"/>「你們要防備文士。他們好穿長衣遊行，喜愛人在街市上問他們安，又喜愛會堂裏的高位，筵席上的首座；  
 <verse eid="LUK 20:46"/><verse number="47" style="v" sid="LUK 20:47"/>他們侵吞寡婦的家產，假意作很長的禱告。這些人要受更重的刑罰！」   
-<verse eid="LUK 20:47"/><verse eid="LUK 20:47"/></para>
+<verse eid="LUK 20:47"/></para>
   <chapter eid="LUK 20"/>
   <chapter number="21" style="c" sid="LUK 21"/>
   <para style="s1">寡婦的奉獻  
@@ -1730,16 +1730,16 @@
 <verse eid="LUK 21:2"/><verse number="3" style="v" sid="LUK 21:3"/>就說：「我實在告訴你們，這窮寡婦所投的比眾人還多；  
 <verse eid="LUK 21:3"/><verse number="4" style="v" sid="LUK 21:4"/>因為眾人都是自己有餘，拿出來投在捐項裏，但這寡婦是自己不足，把她一切養生的都投上了。」   
 <verse eid="LUK 21:4"/></para>
-  <para style="s1">預言聖殿被毀  
+  <para style="s1" vid="LUK 21:4">預言聖殿被毀  
 </para>
-  <para style="r">（太24‧1－2；可13‧1－2）  
+  <para style="r" vid="LUK 21:4">（太24‧1－2；可13‧1－2）  
 </para>
   <para style="p"><verse number="5" style="v" sid="LUK 21:5"/>有人談論聖殿是用美石和供物妝飾的；  
 <verse eid="LUK 21:5"/><verse number="6" style="v" sid="LUK 21:6"/>耶穌就說：「論到你們所看見的這一切，將來日子到了，在這裏沒有一塊石頭留在石頭上，不被拆毀了。」   
 <verse eid="LUK 21:6"/></para>
-  <para style="s1">預兆和逼迫  
+  <para style="s1" vid="LUK 21:6">預兆和逼迫  
 </para>
-  <para style="r">（太24‧3－14；可13‧3－13）  
+  <para style="r" vid="LUK 21:6">（太24‧3－14；可13‧3－13）  
 </para>
   <para style="p"><verse number="7" style="v" sid="LUK 21:7"/>他們問他說：「夫子！甚麼時候有這事呢？這事將到的時候有甚麼預兆呢？」  
 <verse eid="LUK 21:7"/><verse number="8" style="v" sid="LUK 21:8"/>耶穌說：「你們要謹慎，不要受迷惑；因為將來有好些人冒我的名來，說：『我是<char style="add" closed="true">基督</char>』，又說：『時候近了』，你們不要跟從他們！  
@@ -1755,9 +1755,9 @@
 <verse eid="LUK 21:17"/><verse number="18" style="v" sid="LUK 21:18"/>然而，你們連一根頭髮也必不損壞。  
 <verse eid="LUK 21:18"/><verse number="19" style="v" sid="LUK 21:19"/>你們常存忍耐，就必保全靈魂<note style="f" caller="-"> <char style="fr" closed="false">21:19 </char><char style="ft" closed="false">或譯：必得生命</char></note>。」   
 <verse eid="LUK 21:19"/></para>
-  <para style="s1">預言耶路撒冷被毀  
+  <para style="s1" vid="LUK 21:19">預言耶路撒冷被毀  
 </para>
-  <para style="r">（太24‧15－21；可13‧14－19）  
+  <para style="r" vid="LUK 21:19">（太24‧15－21；可13‧14－19）  
 </para>
   <para style="p"><verse number="20" style="v" sid="LUK 21:20"/>「你們看見<char style="pn" closed="true">耶路撒冷</char>被兵圍困，就可知道它成荒場的日子近了。  
 <verse eid="LUK 21:20"/><verse number="21" style="v" sid="LUK 21:21"/>那時，在<char style="pn" closed="true">猶太</char>的應當逃到山上；在城裏的應當出來；在鄉下的不要進城；  
@@ -1765,32 +1765,32 @@
 <verse eid="LUK 21:22"/><verse number="23" style="v" sid="LUK 21:23"/>當那些日子，懷孕的和奶孩子的有禍了！因為將有大災難降在這地方，也有震怒臨到這百姓。  
 <verse eid="LUK 21:23"/><verse number="24" style="v" sid="LUK 21:24"/>他們要倒在刀下，又被擄到各國去。<char style="pn" closed="true">耶路撒冷</char>要被外邦人踐踏，直到外邦人的日期滿了。」   
 <verse eid="LUK 21:24"/></para>
-  <para style="s1">人子的降臨  
+  <para style="s1" vid="LUK 21:24">人子的降臨  
 </para>
-  <para style="r">（太24‧29－31；可13‧24－27）  
+  <para style="r" vid="LUK 21:24">（太24‧29－31；可13‧24－27）  
 </para>
   <para style="p"><verse number="25" style="v" sid="LUK 21:25"/>「日、月、星辰要顯出異兆，地上的邦國也有困苦；因海中波浪的響聲，就慌慌不定。  
 <verse eid="LUK 21:25"/><verse number="26" style="v" sid="LUK 21:26"/>天勢都要震動，人想起那將要臨到世界的事，就都嚇得魂不附體。  
 <verse eid="LUK 21:26"/><verse number="27" style="v" sid="LUK 21:27"/>那時，他們要看見人子有能力，有大榮耀駕雲降臨。  
 <verse eid="LUK 21:27"/><verse number="28" style="v" sid="LUK 21:28"/>一有這些事，你們就當挺身昂首，因為你們得贖的日子近了。」   
 <verse eid="LUK 21:28"/></para>
-  <para style="s1">從無花果樹學功課  
+  <para style="s1" vid="LUK 21:28">從無花果樹學功課  
 </para>
-  <para style="r">（太24‧32－35；可13‧28－31）  
+  <para style="r" vid="LUK 21:28">（太24‧32－35；可13‧28－31）  
 </para>
   <para style="p"><verse number="29-30" style="v" sid="LUK 21:29-30"/>耶穌又設比喻對他們說：「你們看無花果樹和各樣的樹；它發芽的時候，你們一看見，自然曉得夏天近了。  
 <verse eid="LUK 21:29-30"/><verse number="31" style="v" sid="LUK 21:31"/>這樣，你們看見這些事漸漸地成就，也該曉得上帝的國近了。  
 <verse eid="LUK 21:31"/><verse number="32" style="v" sid="LUK 21:32"/>我實在告訴你們，這世代還沒有過去，這些事都要成就。  
 <verse eid="LUK 21:32"/><verse number="33" style="v" sid="LUK 21:33"/>天地要廢去，我的話卻不能廢去。」   
 <verse eid="LUK 21:33"/></para>
-  <para style="s1">勸告門徒警醒  
+  <para style="s1" vid="LUK 21:33">勸告門徒警醒  
 </para>
   <para style="p"><verse number="34" style="v" sid="LUK 21:34"/>「你們要謹慎，恐怕因貪食、醉酒，並今生的思慮累住你們的心，那日子就如同網羅忽然臨到你們；  
 <verse eid="LUK 21:34"/><verse number="35" style="v" sid="LUK 21:35"/>因為那日子要<char style="add" closed="true">這樣</char>臨到全地上一切居住的人。  
 <verse eid="LUK 21:35"/><verse number="36" style="v" sid="LUK 21:36"/>你們要時時警醒，常常祈求，使你們能逃避這一切要來的事，得以站立在人子面前。」  
 <verse eid="LUK 21:36"/><verse number="37" style="v" sid="LUK 21:37"/>耶穌每日在殿裏教訓人，每夜出城在一座山，名叫<char style="pn" closed="true">橄欖山</char>住宿。  
 <verse eid="LUK 21:37"/><verse number="38" style="v" sid="LUK 21:38"/>眾百姓清早上<char style="add" closed="true">聖</char>殿，到耶穌那裏，要聽他講道。   
-<verse eid="LUK 21:38"/><verse eid="LUK 21:38"/></para>
+<verse eid="LUK 21:38"/></para>
   <chapter eid="LUK 21"/>
   <chapter number="22" style="c" sid="LUK 22"/>
   <para style="s1">殺害耶穌的陰謀  
@@ -1804,9 +1804,9 @@
 <verse eid="LUK 22:4"/><verse number="5" style="v" sid="LUK 22:5"/>他們歡喜，就約定給他銀子。  
 <verse eid="LUK 22:5"/><verse number="6" style="v" sid="LUK 22:6"/>他應允了，就找機會，要趁眾人不在跟前的時候把耶穌交給他們。   
 <verse eid="LUK 22:6"/></para>
-  <para style="s1">預備逾越節的筵席  
+  <para style="s1" vid="LUK 22:6">預備逾越節的筵席  
 </para>
-  <para style="r">（太26‧17－25；可14‧12－21；約13‧21－30）  
+  <para style="r" vid="LUK 22:6">（太26‧17－25；可14‧12－21；約13‧21－30）  
 </para>
   <para style="p"><verse number="7" style="v" sid="LUK 22:7"/>除酵<char style="add" closed="true">節</char>，須宰逾越<char style="add" closed="true">羊羔</char>的那一天到了。  
 <verse eid="LUK 22:7"/><verse number="8" style="v" sid="LUK 22:8"/>耶穌打發<char style="pn" closed="true">彼得</char>、<char style="pn" closed="true">約翰</char>，說：「你們去為我們預備逾越<char style="add" closed="true">節的筵席</char>，好叫我們吃。」  
@@ -1816,9 +1816,9 @@
 <verse eid="LUK 22:11"/><verse number="12" style="v" sid="LUK 22:12"/>他必指給你們擺設整齊的一間大樓，你們就在那裏預備。」  
 <verse eid="LUK 22:12"/><verse number="13" style="v" sid="LUK 22:13"/>他們去了，所遇見的正如耶穌所說的；他們就預備了逾越<char style="add" closed="true">節的筵席</char>。   
 <verse eid="LUK 22:13"/></para>
-  <para style="s1">設立主的晚餐  
+  <para style="s1" vid="LUK 22:13">設立主的晚餐  
 </para>
-  <para style="r">（太26‧26－30；可14‧22－26；林前11‧23－25）  
+  <para style="r" vid="LUK 22:13">（太26‧26－30；可14‧22－26；林前11‧23－25）  
 </para>
   <para style="p"><verse number="14" style="v" sid="LUK 22:14"/>時候到了，耶穌坐席，使徒也和他同坐。  
 <verse eid="LUK 22:14"/><verse number="15" style="v" sid="LUK 22:15"/>耶穌對他們說：「我很願意在受害以先和你們吃這逾越<char style="add" closed="true">節的筵席</char>。  
@@ -1831,7 +1831,7 @@
 <verse eid="LUK 22:21"/><verse number="22" style="v" sid="LUK 22:22"/>人子固然要照所預定的去世，但賣人子的人有禍了！」  
 <verse eid="LUK 22:22"/><verse number="23" style="v" sid="LUK 22:23"/>他們就彼此對問，是哪一個要做這事。   
 <verse eid="LUK 22:23"/></para>
-  <para style="s1">爭論誰為大  
+  <para style="s1" vid="LUK 22:23">爭論誰為大  
 </para>
   <para style="p"><verse number="24" style="v" sid="LUK 22:24"/>門徒起了爭論，他們中間哪一個可算為大。  
 <verse eid="LUK 22:24"/><verse number="25" style="v" sid="LUK 22:25"/>耶穌說：「外邦人有君王為主治理他們，那掌權管他們的稱為恩主。  
@@ -1841,25 +1841,25 @@
 <verse eid="LUK 22:28"/><verse number="29" style="v" sid="LUK 22:29"/>我將國賜給你們，正如我父賜給我一樣，  
 <verse eid="LUK 22:29"/><verse number="30" style="v" sid="LUK 22:30"/>叫你們在我國裏，坐在我的席上吃喝，並且坐在寶座上，審判<char style="pn" closed="true">以色列</char>十二個支派。」   
 <verse eid="LUK 22:30"/></para>
-  <para style="s1">預言彼得不認主  
+  <para style="s1" vid="LUK 22:30">預言彼得不認主  
 </para>
-  <para style="r">（太26‧31－35；可14‧27－31；約13‧36－38）  
+  <para style="r" vid="LUK 22:30">（太26‧31－35；可14‧27－31；約13‧36－38）  
 </para>
   <para style="p"><verse number="31" style="v" sid="LUK 22:31"/><char style="add" closed="true">主又說</char>：「<char style="pn" closed="true">西門</char>！<char style="pn" closed="true">西門</char>！撒但想要得着你們，好篩你們像篩麥子一樣；  
 <verse eid="LUK 22:31"/><verse number="32" style="v" sid="LUK 22:32"/>但我已經為你祈求，叫你不至於失了信心。你回頭以後，要堅固你的弟兄。」  
 <verse eid="LUK 22:32"/><verse number="33" style="v" sid="LUK 22:33"/><char style="pn" closed="true">彼得</char>說：「主啊，我就是同你下監，同你受死，也是甘心！」  
 <verse eid="LUK 22:33"/><verse number="34" style="v" sid="LUK 22:34"/>耶穌說：「<char style="pn" closed="true">彼得</char>，我告訴你，今日雞還沒有叫，你要三次說不認得我。」   
 <verse eid="LUK 22:34"/></para>
-  <para style="s1">錢囊、口袋、刀  
+  <para style="s1" vid="LUK 22:34">錢囊、口袋、刀  
 </para>
   <para style="p"><verse number="35" style="v" sid="LUK 22:35"/>耶穌又對他們說：「我差你們出去的時候，沒有錢囊，沒有口袋，沒有鞋，你們缺少甚麼沒有？」他們說：「沒有。」  
 <verse eid="LUK 22:35"/><verse number="36" style="v" sid="LUK 22:36"/>耶穌說：「但如今有錢囊的可以帶着，有口袋的也可以帶着，沒有刀的要賣衣服買刀。  
 <verse eid="LUK 22:36"/><verse number="37" style="v" sid="LUK 22:37"/>我告訴你們，<char style="add" closed="true">經上</char>寫着說：『他被列在罪犯之中。』這話必應驗在我身上，因為那關係我的事必然成就。」  
 <verse eid="LUK 22:37"/><verse number="38" style="v" sid="LUK 22:38"/>他們說：「主啊，請看！這裏有兩把刀。」耶穌說：「夠了。」   
 <verse eid="LUK 22:38"/></para>
-  <para style="s1">在橄欖山上禱告  
+  <para style="s1" vid="LUK 22:38">在橄欖山上禱告  
 </para>
-  <para style="r">（太26‧36－46；可14‧32－42）  
+  <para style="r" vid="LUK 22:38">（太26‧36－46；可14‧32－42）  
 </para>
   <para style="p"><verse number="39" style="v" sid="LUK 22:39"/>耶穌出來，照常往<char style="pn" closed="true">橄欖山</char>去，門徒也跟隨他。  
 <verse eid="LUK 22:39"/><verse number="40" style="v" sid="LUK 22:40"/>到了那地方，就對他們說：「你們要禱告，免得入了迷惑。」  
@@ -1870,9 +1870,9 @@
 <verse eid="LUK 22:44"/><verse number="45" style="v" sid="LUK 22:45"/>禱告完了，就起來，到門徒那裏，見他們因為憂愁都睡着了，  
 <verse eid="LUK 22:45"/><verse number="46" style="v" sid="LUK 22:46"/>就對他們說：「你們為甚麼睡覺呢？起來禱告，免得入了迷惑！」   
 <verse eid="LUK 22:46"/></para>
-  <para style="s1">耶穌被捕  
+  <para style="s1" vid="LUK 22:46">耶穌被捕  
 </para>
-  <para style="r">（太26‧47－56；可14‧43－50；約18‧3－11）  
+  <para style="r" vid="LUK 22:46">（太26‧47－56；可14‧43－50；約18‧3－11）  
 </para>
   <para style="p"><verse number="47" style="v" sid="LUK 22:47"/>說話之間，來了許多人。那十二個門徒裏名叫<char style="pn" closed="true">猶大</char>的，走在前頭，就近耶穌，要與他親嘴。  
 <verse eid="LUK 22:47"/><verse number="48" style="v" sid="LUK 22:48"/>耶穌對他說：「<char style="pn" closed="true">猶大</char>！你用親嘴<char style="add" closed="true">的暗號</char>賣人子嗎？」  
@@ -1882,9 +1882,9 @@
 <verse eid="LUK 22:51"/><verse number="52" style="v" sid="LUK 22:52"/>耶穌對那些來拿他的祭司長和守殿官並長老說：「你們帶着刀棒出來拿我，如同拿強盜嗎？  
 <verse eid="LUK 22:52"/><verse number="53" style="v" sid="LUK 22:53"/>我天天同你們在殿裏，你們不下手拿我。現在卻是你們的時候，黑暗掌權了。」   
 <verse eid="LUK 22:53"/></para>
-  <para style="s1">彼得三次不認主  
+  <para style="s1" vid="LUK 22:53">彼得三次不認主  
 </para>
-  <para style="r">（太26‧57－58，69－75；可14‧53－54，66－72；約18‧12－18，25－27）  
+  <para style="r" vid="LUK 22:53">（太26‧57－58，69－75；可14‧53－54，66－72；約18‧12－18，25－27）  
 </para>
   <para style="p"><verse number="54" style="v" sid="LUK 22:54"/>他們拿住耶穌，把他帶到大祭司的宅裏。<char style="pn" closed="true">彼得</char>遠遠地跟着。  
 <verse eid="LUK 22:54"/><verse number="55" style="v" sid="LUK 22:55"/>他們在院子裏生了火，一同坐着；<char style="pn" closed="true">彼得</char>也坐在他們中間。  
@@ -1896,17 +1896,17 @@
 <verse eid="LUK 22:60"/><verse number="61" style="v" sid="LUK 22:61"/>主轉過身來看<char style="pn" closed="true">彼得</char>，<char style="pn" closed="true">彼得</char>便想起主對他所說的話：「今日雞叫以先，你要三次不認我。」  
 <verse eid="LUK 22:61"/><verse number="62" style="v" sid="LUK 22:62"/>他就出去痛哭。   
 <verse eid="LUK 22:62"/></para>
-  <para style="s1">戲弄鞭打耶穌  
+  <para style="s1" vid="LUK 22:62">戲弄鞭打耶穌  
 </para>
-  <para style="r">（太26‧67－68；可14‧65）  
+  <para style="r" vid="LUK 22:62">（太26‧67－68；可14‧65）  
 </para>
   <para style="p"><verse number="63" style="v" sid="LUK 22:63"/>看守耶穌的人戲弄他，打他，  
 <verse eid="LUK 22:63"/><verse number="64" style="v" sid="LUK 22:64"/>又蒙着他的眼，問他說：「你是先知，告訴我們打你的是誰？」  
 <verse eid="LUK 22:64"/><verse number="65" style="v" sid="LUK 22:65"/>他們還用許多別的話辱罵他。   
 <verse eid="LUK 22:65"/></para>
-  <para style="s1">耶穌在公會裏受審  
+  <para style="s1" vid="LUK 22:65">耶穌在公會裏受審  
 </para>
-  <para style="r">（太26‧59－66；可14‧55－64；約18‧19－24）  
+  <para style="r" vid="LUK 22:65">（太26‧59－66；可14‧55－64；約18‧19－24）  
 </para>
   <para style="p"><verse number="66" style="v" sid="LUK 22:66"/>天一亮，民間的眾長老連祭司長帶文士都聚會， 把耶穌帶到他們的公會裏，  
 <verse eid="LUK 22:66"/><verse number="67" style="v" sid="LUK 22:67"/>說：「你若是基督，就告訴我們。」耶穌說：「我若告訴你們，你們也不信；  
@@ -1914,7 +1914,7 @@
 <verse eid="LUK 22:68"/><verse number="69" style="v" sid="LUK 22:69"/>從今以後，人子要坐在上帝權能的右邊。」  
 <verse eid="LUK 22:69"/><verse number="70" style="v" sid="LUK 22:70"/>他們都說：「這樣，你是上帝的兒子嗎？」耶穌說：「你們所說的是。」  
 <verse eid="LUK 22:70"/><verse number="71" style="v" sid="LUK 22:71"/>他們說：「何必再用見證呢？他親口所說的，我們都親自聽見了。」   
-<verse eid="LUK 22:71"/><verse eid="LUK 22:71"/></para>
+<verse eid="LUK 22:71"/></para>
   <chapter eid="LUK 22"/>
   <chapter number="23" style="c" sid="LUK 23"/>
   <para style="s1">耶穌在彼拉多面前受審  
@@ -1927,7 +1927,7 @@
 <verse eid="LUK 23:3"/><verse number="4" style="v" sid="LUK 23:4"/><char style="pn" closed="true">彼拉多</char>對祭司長和眾人說：「我查不出這人有甚麼罪來。」  
 <verse eid="LUK 23:4"/><verse number="5" style="v" sid="LUK 23:5"/>但他們越發極力地說：「他煽惑百姓，在<char style="pn" closed="true">猶太</char>遍地傳道，從<char style="pn" closed="true">加利利</char>起，直到這裏了。」   
 <verse eid="LUK 23:5"/></para>
-  <para style="s1">希律藐視耶穌  
+  <para style="s1" vid="LUK 23:5">希律藐視耶穌  
 </para>
   <para style="p"><verse number="6" style="v" sid="LUK 23:6"/><char style="pn" closed="true">彼拉多</char>一聽見，就問：「這人是<char style="pn" closed="true">加利利</char>人嗎？」  
 <verse eid="LUK 23:6"/><verse number="7" style="v" sid="LUK 23:7"/>既曉得耶穌屬<char style="pn" closed="true">希律</char>所管，就把他送到<char style="pn" closed="true">希律</char>那裏去。那時<char style="pn" closed="true">希律</char>正在<char style="pn" closed="true">耶路撒冷</char>。  
@@ -1937,9 +1937,9 @@
 <verse eid="LUK 23:10"/><verse number="11" style="v" sid="LUK 23:11"/><char style="pn" closed="true">希律</char>和他的兵丁就藐視耶穌，戲弄他，給他穿上華麗衣服，把他送回<char style="pn" closed="true">彼拉多</char>那裏去。  
 <verse eid="LUK 23:11"/><verse number="12" style="v" sid="LUK 23:12"/>從前<char style="pn" closed="true">希律</char>和<char style="pn" closed="true">彼拉多</char>彼此有仇，在那一天就成了朋友。   
 <verse eid="LUK 23:12"/></para>
-  <para style="s1">耶穌被判死刑  
+  <para style="s1" vid="LUK 23:12">耶穌被判死刑  
 </para>
-  <para style="r">（太27‧15－26；可15‧6－15；約18‧39－19‧16）  
+  <para style="r" vid="LUK 23:12">（太27‧15－26；可15‧6－15；約18‧39－19‧16）  
 </para>
   <para style="p"><verse number="13" style="v" sid="LUK 23:13"/><char style="pn" closed="true">彼拉多</char>傳齊了祭司長和官府並百姓，  
 <verse eid="LUK 23:13"/><verse number="14" style="v" sid="LUK 23:14"/>就對他們說：「你們解這人到我這裏，說他是誘惑百姓的。看哪，我也曾將你們告他的事，在你們面前審問他，並沒有查出他甚麼罪來；  
@@ -1954,9 +1954,9 @@
 <verse eid="LUK 23:23"/><verse number="24" style="v" sid="LUK 23:24"/><char style="pn" closed="true">彼拉多</char>這才照他們所求的定案，  
 <verse eid="LUK 23:24"/><verse number="25" style="v" sid="LUK 23:25"/>把他們所求的那作亂殺人、下在監裏的釋放了，把耶穌交給他們，任憑他們的意思行。   
 <verse eid="LUK 23:25"/></para>
-  <para style="s1">耶穌被釘十字架  
+  <para style="s1" vid="LUK 23:25">耶穌被釘十字架  
 </para>
-  <para style="r">（太27‧32－44；可15‧21－32；約19‧17－27）  
+  <para style="r" vid="LUK 23:25">（太27‧32－44；可15‧21－32；約19‧17－27）  
 </para>
   <para style="p"><verse number="26" style="v" sid="LUK 23:26"/>帶耶穌去的時候，有一個<char style="pn" closed="true">古利奈</char>人<char style="pn" closed="true">西門</char>，從鄉下來；他們就抓住他，把十字架擱在他身上，叫他背着跟隨耶穌。  
 <verse eid="LUK 23:26"/><verse number="27" style="v" sid="LUK 23:27"/>有許多百姓跟隨耶穌，內中有好些婦女；婦女們為他號咷痛哭。  
@@ -1965,11 +1965,11 @@
 <verse eid="LUK 23:29"/></para>
   <para style="p"><verse number="30" style="v" sid="LUK 23:30"/>那時，人要向大山說：  
 </para>
-  <para style="q1">倒在我們身上！  
+  <para style="q1" vid="LUK 23:30">倒在我們身上！  
 </para>
-  <para style="q1">向小山說：  
+  <para style="q1" vid="LUK 23:30">向小山說：  
 </para>
-  <para style="q1">遮蓋我們！   
+  <para style="q1" vid="LUK 23:30">遮蓋我們！   
 <verse eid="LUK 23:30"/></para>
   <para style="p"><verse number="31" style="v" sid="LUK 23:31"/>「這些事既行在有汁水的樹上，那枯乾的樹將來怎麼樣呢？」  
 <verse eid="LUK 23:31"/><verse number="32" style="v" sid="LUK 23:32"/>又有兩個犯人，和耶穌一同帶來處死。  
@@ -1986,9 +1986,9 @@
 <verse eid="LUK 23:41"/><verse number="42" style="v" sid="LUK 23:42"/>就說：「耶穌啊，你得國降臨的時候，求你記念我！」  
 <verse eid="LUK 23:42"/><verse number="43" style="v" sid="LUK 23:43"/>耶穌對他說：「我實在告訴你，今日你要同我在樂園裏了。」   
 <verse eid="LUK 23:43"/></para>
-  <para style="s1">耶穌的死  
+  <para style="s1" vid="LUK 23:43">耶穌的死  
 </para>
-  <para style="r">（太27‧45－56；可15‧33－41；約19‧28－30）  
+  <para style="r" vid="LUK 23:43">（太27‧45－56；可15‧33－41；約19‧28－30）  
 </para>
   <para style="p"><verse number="44" style="v" sid="LUK 23:44"/>那時約有午正，遍地都黑暗了，直到申初，  
 <verse eid="LUK 23:44"/><verse number="45" style="v" sid="LUK 23:45"/>日頭變黑了；殿裏的幔子從當中裂為兩半。  
@@ -1997,9 +1997,9 @@
 <verse eid="LUK 23:47"/><verse number="48" style="v" sid="LUK 23:48"/>聚集觀看的眾人見了這所成的事都捶着胸回去了。  
 <verse eid="LUK 23:48"/><verse number="49" style="v" sid="LUK 23:49"/>還有一切與耶穌熟識的人，和從<char style="pn" closed="true">加利利</char>跟着他來的婦女們，都遠遠地站着看這些事。   
 <verse eid="LUK 23:49"/></para>
-  <para style="s1">耶穌的安葬  
+  <para style="s1" vid="LUK 23:49">耶穌的安葬  
 </para>
-  <para style="r">（太27‧57－61；可15‧42－47；約19‧38－42）  
+  <para style="r" vid="LUK 23:49">（太27‧57－61；可15‧42－47；約19‧38－42）  
 </para>
   <para style="p"><verse number="50" style="v" sid="LUK 23:50"/>有一個人名叫<char style="pn" closed="true">約瑟</char>，是個議士，為人善良公義；  
 <verse eid="LUK 23:50"/><verse number="51" style="v" sid="LUK 23:51"/>眾人所謀所為，他並沒有附從。他本是<char style="pn" closed="true">猶太</char>、<char style="pn" closed="true">亞利馬太</char>城裏素常盼望上帝國的人。  
@@ -2008,7 +2008,7 @@
 <verse eid="LUK 23:53"/><verse number="54" style="v" sid="LUK 23:54"/>那日是預備日，安息日也快到了。  
 <verse eid="LUK 23:54"/><verse number="55" style="v" sid="LUK 23:55"/>那些從<char style="pn" closed="true">加利利</char>和耶穌同來的婦女跟在後面，看見了墳墓和他的身體怎樣安放。  
 <verse eid="LUK 23:55"/><verse number="56" style="v" sid="LUK 23:56"/>她們就回去，預備了香料香膏。她們在安息日，便遵着誡命安息了。   
-<verse eid="LUK 23:56"/><verse eid="LUK 23:56"/></para>
+<verse eid="LUK 23:56"/></para>
   <chapter eid="LUK 23"/>
   <chapter number="24" style="c" sid="LUK 24"/>
   <para style="s1">耶穌復活  
@@ -2028,9 +2028,9 @@
 <verse eid="LUK 24:10"/><verse number="11" style="v" sid="LUK 24:11"/>她們這些話，使徒以為是胡言，就不相信。  
 <verse eid="LUK 24:11"/><verse number="12" style="v" sid="LUK 24:12"/><char style="pn" closed="true">彼得</char>起來，跑到墳墓前，低頭往裏看，見細麻布獨在一處，就回去了，心裏希奇所成的事。   
 <verse eid="LUK 24:12"/></para>
-  <para style="s1">在以馬忤斯的路上  
+  <para style="s1" vid="LUK 24:12">在以馬忤斯的路上  
 </para>
-  <para style="r">（可16‧12－13）  
+  <para style="r" vid="LUK 24:12">（可16‧12－13）  
 </para>
   <para style="p"><verse number="13" style="v" sid="LUK 24:13"/>正當那日，門徒中有兩個人往一個村子去；這村子名叫<char style="pn" closed="true">以馬忤斯</char>，離<char style="pn" closed="true">耶路撒冷</char>約有二十五里。  
 <verse eid="LUK 24:13"/><verse number="14" style="v" sid="LUK 24:14"/>他們彼此談論所遇見的這一切事。  
@@ -2057,9 +2057,9 @@
 <verse eid="LUK 24:33"/><verse number="34" style="v" sid="LUK 24:34"/>說：「主果然復活，已經現給<char style="pn" closed="true">西門</char>看了。」  
 <verse eid="LUK 24:34"/><verse number="35" style="v" sid="LUK 24:35"/>兩個人就把路上<char style="add" closed="true">所遇見</char>，和擘餅的時候怎麼被他們認出來的事，都述說了一遍。   
 <verse eid="LUK 24:35"/></para>
-  <para style="s1">向門徒顯現  
+  <para style="s1" vid="LUK 24:35">向門徒顯現  
 </para>
-  <para style="r">（太28‧16－20；可16‧14－18；約20‧19－23；徒1‧6－8）  
+  <para style="r" vid="LUK 24:35">（太28‧16－20；可16‧14－18；約20‧19－23；徒1‧6－8）  
 </para>
   <para style="p"><verse number="36" style="v" sid="LUK 24:36"/>正說這話的時候，耶穌親自站在他們當中，說：「願你們平安！」  
 <verse eid="LUK 24:36"/><verse number="37" style="v" sid="LUK 24:37"/>他們卻驚慌害怕，以為所看見的是魂。  
@@ -2077,9 +2077,9 @@
 <verse eid="LUK 24:47"/><verse number="48" style="v" sid="LUK 24:48"/>你們就是這些事的見證。  
 <verse eid="LUK 24:48"/><verse number="49" style="v" sid="LUK 24:49"/>我要將我父所應許的降在你們身上，你們要在城裏等候，直到你們領受從上頭來的能力。」   
 <verse eid="LUK 24:49"/></para>
-  <para style="s1">耶穌升天  
+  <para style="s1" vid="LUK 24:49">耶穌升天  
 </para>
-  <para style="r">（可16‧19－20；徒1‧9－11）  
+  <para style="r" vid="LUK 24:49">（可16‧19－20；徒1‧9－11）  
 </para>
   <para style="p"><verse number="50" style="v" sid="LUK 24:50"/>耶穌領他們到<char style="pn" closed="true">伯大尼</char>的對面，就舉手給他們祝福。  
 <verse eid="LUK 24:50"/><verse number="51" style="v" sid="LUK 24:51"/>正祝福的時候，他就離開他們，被帶到天上去了。  

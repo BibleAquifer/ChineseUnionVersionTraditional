@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="1SA" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">撒母耳記上 
 </para>
@@ -21,7 +21,7 @@
 <verse eid="1SA 1:6"/><verse number="7" style="v" sid="1SA 1:7"/>每年上到耶和華殿的時候，<char style="pn" closed="true">以利加拿</char>都以雙分給<char style="pn" closed="true">哈拿</char>；<char style="pn" closed="true">毗尼拿</char>仍是激動她，以致她哭泣不吃飯。  
 <verse eid="1SA 1:7"/><verse number="8" style="v" sid="1SA 1:8"/>她丈夫<char style="pn" closed="true">以利加拿</char>對她說：「<char style="pn" closed="true">哈拿</char>啊，你為何哭泣，不吃飯，心裏愁悶呢？有我不比十個兒子還好嗎？」   
 <verse eid="1SA 1:8"/></para>
-  <para style="s1">哈拿和以利  
+  <para style="s1" vid="1SA 1:8">哈拿和以利  
 </para>
   <para style="p"><verse number="9" style="v" sid="1SA 1:9"/>他們在<char style="pn" closed="true">示羅</char>吃喝完了，<char style="pn" closed="true">哈拿</char>就站起來。祭司<char style="pn" closed="true">以利</char>在耶和華殿的門框旁邊，坐在自己的位上。  
 <verse eid="1SA 1:9"/><verse number="10" style="v" sid="1SA 1:10"/><char style="pn" closed="true">哈拿</char>心裏愁苦，就痛痛哭泣，祈禱耶和華，  
@@ -35,7 +35,7 @@
 <verse eid="1SA 1:16"/><verse number="17" style="v" sid="1SA 1:17"/><char style="pn" closed="true">以利</char>說：「你可以平平安安地回去。願<char style="pn" closed="true">以色列</char>的上帝允准你向他所求的！」  
 <verse eid="1SA 1:17"/><verse number="18" style="v" sid="1SA 1:18"/><char style="pn" closed="true">哈拿</char>說：「願婢女在你眼前蒙恩。」於是婦人走去吃飯，面上再不帶愁容了。   
 <verse eid="1SA 1:18"/></para>
-  <para style="s1">撒母耳出生和奉獻  
+  <para style="s1" vid="1SA 1:18">撒母耳出生和奉獻  
 </para>
   <para style="p"><verse number="19" style="v" sid="1SA 1:19"/>次日清早，他們起來，在耶和華面前敬拜，就回<char style="pn" closed="true">拉瑪</char>。到了家裏，<char style="pn" closed="true">以利加拿</char>和妻<char style="pn" closed="true">哈拿</char>同房，耶和華顧念<char style="pn" closed="true">哈拿</char>，  
 <verse eid="1SA 1:19"/><verse number="20" style="v" sid="1SA 1:20"/><char style="pn" closed="true">哈拿</char>就懷孕。日期滿足，生了一個兒子，給他起名叫<char style="pn" closed="true">撒母耳</char>，<char style="add" closed="true">說</char>：「這是我從耶和華那裏求來的。」   
@@ -49,89 +49,89 @@
 <verse eid="1SA 1:26"/><verse number="27" style="v" sid="1SA 1:27"/>我祈求為要得這孩子；耶和華已將我所求的賜給我了。  
 <verse eid="1SA 1:27"/><verse number="28" style="v" sid="1SA 1:28"/>所以，我將這孩子歸與耶和華，使他終身歸與耶和華。」  
 </para>
-  <para style="q1">於是在那裏敬拜耶和華。   
-<verse eid="1SA 1:28"/><verse eid="1SA 1:28"/></para>
+  <para style="q1" vid="1SA 1:28">於是在那裏敬拜耶和華。   
+<verse eid="1SA 1:28"/></para>
   <chapter eid="1SA 1"/>
   <chapter number="2" style="c" sid="1SA 2"/>
   <para style="s1">哈拿的禱告  
 </para>
   <para style="p"><verse number="1" style="v" sid="1SA 2:1"/><char style="pn" closed="true">哈拿</char>禱告說：  
 </para>
-  <para style="q1">我的心因耶和華快樂；  
+  <para style="q1" vid="1SA 2:1">我的心因耶和華快樂；  
 </para>
-  <para style="q1">我的角因耶和華高舉。  
+  <para style="q1" vid="1SA 2:1">我的角因耶和華高舉。  
 </para>
-  <para style="q1">我的口向仇敵張開；  
+  <para style="q1" vid="1SA 2:1">我的口向仇敵張開；  
 </para>
-  <para style="q1">我因耶和華的救恩歡欣。   
+  <para style="q1" vid="1SA 2:1">我因耶和華的救恩歡欣。   
 <verse eid="1SA 2:1"/></para>
   <para style="b"/>
   <para style="q1"><verse number="2" style="v" sid="1SA 2:2"/>只有耶和華為聖；  
 </para>
-  <para style="q1">除他以外沒有可比的，  
+  <para style="q1" vid="1SA 2:2">除他以外沒有可比的，  
 </para>
-  <para style="q1">也沒有磐石像我們的上帝。   
+  <para style="q1" vid="1SA 2:2">也沒有磐石像我們的上帝。   
 <verse eid="1SA 2:2"/></para>
   <para style="q1"><verse number="3" style="v" sid="1SA 2:3"/>人不要誇口說驕傲的話，  
 </para>
-  <para style="q1">也不要出狂妄的言語；  
+  <para style="q1" vid="1SA 2:3">也不要出狂妄的言語；  
 </para>
-  <para style="q1">因耶和華是大有智識的上帝，  
+  <para style="q1" vid="1SA 2:3">因耶和華是大有智識的上帝，  
 </para>
-  <para style="q1">人的行為被他衡量。   
+  <para style="q1" vid="1SA 2:3">人的行為被他衡量。   
 <verse eid="1SA 2:3"/></para>
   <para style="q1"><verse number="4" style="v" sid="1SA 2:4"/>勇士的弓都已折斷；  
 </para>
-  <para style="q1">跌倒的人以力量束腰。   
+  <para style="q1" vid="1SA 2:4">跌倒的人以力量束腰。   
 <verse eid="1SA 2:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="1SA 2:5"/>素來飽足的，反作用人求食；  
 </para>
-  <para style="q1">飢餓的，再不飢餓。  
+  <para style="q1" vid="1SA 2:5">飢餓的，再不飢餓。  
 </para>
-  <para style="q1">不生育的，生了七個兒子；  
+  <para style="q1" vid="1SA 2:5">不生育的，生了七個兒子；  
 </para>
-  <para style="q1">多有兒女的，反倒衰微。   
+  <para style="q1" vid="1SA 2:5">多有兒女的，反倒衰微。   
 <verse eid="1SA 2:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="1SA 2:6"/>耶和華使人死，也使人活，  
 </para>
-  <para style="q1">使人下陰間，也使人往上升。   
+  <para style="q1" vid="1SA 2:6">使人下陰間，也使人往上升。   
 <verse eid="1SA 2:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="1SA 2:7"/>他使人貧窮，也使人富足，  
 </para>
-  <para style="q1">使人卑微，也使人高貴。   
+  <para style="q1" vid="1SA 2:7">使人卑微，也使人高貴。   
 <verse eid="1SA 2:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="1SA 2:8"/>他從灰塵裏抬舉貧寒人，  
 </para>
-  <para style="q1">從糞堆中提拔窮乏人，  
+  <para style="q1" vid="1SA 2:8">從糞堆中提拔窮乏人，  
 </para>
-  <para style="q1">使他們與王子同坐，  
+  <para style="q1" vid="1SA 2:8">使他們與王子同坐，  
 </para>
-  <para style="q1">得着榮耀的座位。  
+  <para style="q1" vid="1SA 2:8">得着榮耀的座位。  
 </para>
-  <para style="q1">地的柱子屬於耶和華；  
+  <para style="q1" vid="1SA 2:8">地的柱子屬於耶和華；  
 </para>
-  <para style="q1">他將世界立在其上。   
+  <para style="q1" vid="1SA 2:8">他將世界立在其上。   
 <verse eid="1SA 2:8"/></para>
   <para style="b"/>
   <para style="q1"><verse number="9" style="v" sid="1SA 2:9"/>他必保護聖民的腳步，  
 </para>
-  <para style="q1">使惡人在黑暗中寂然不動；  
+  <para style="q1" vid="1SA 2:9">使惡人在黑暗中寂然不動；  
 </para>
-  <para style="q1">人都不能靠力量得勝。   
+  <para style="q1" vid="1SA 2:9">人都不能靠力量得勝。   
 <verse eid="1SA 2:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="1SA 2:10"/>與耶和華爭競的，必被打碎；  
 </para>
-  <para style="q1">耶和華必從天上以雷攻擊他，  
+  <para style="q1" vid="1SA 2:10">耶和華必從天上以雷攻擊他，  
 </para>
-  <para style="q1">必審判地極的人，  
+  <para style="q1" vid="1SA 2:10">必審判地極的人，  
 </para>
-  <para style="q1">將力量賜與所立的王，  
+  <para style="q1" vid="1SA 2:10">將力量賜與所立的王，  
 </para>
-  <para style="q1">高舉受膏者的角。   
+  <para style="q1" vid="1SA 2:10">高舉受膏者的角。   
 <verse eid="1SA 2:10"/></para>
   <para style="p"><verse number="11" style="v" sid="1SA 2:11"/><char style="pn" closed="true">以利加拿</char>往<char style="pn" closed="true">拉瑪</char>回家去了。那孩子在祭司<char style="pn" closed="true">以利</char>面前事奉耶和華。   
 <verse eid="1SA 2:11"/></para>
-  <para style="s1">以利的兩個兒子  
+  <para style="s1" vid="1SA 2:11">以利的兩個兒子  
 </para>
   <para style="p"><verse number="12" style="v" sid="1SA 2:12"/><char style="pn" closed="true">以利</char>的兩個兒子是惡人，不認識耶和華。  
 <verse eid="1SA 2:12"/><verse number="13" style="v" sid="1SA 2:13"/>這二祭司待百姓是這樣的規矩：凡有人獻祭，正煮肉的時候，祭司的僕人就來，手拿三齒的叉子，  
@@ -140,7 +140,7 @@
 <verse eid="1SA 2:15"/><verse number="16" style="v" sid="1SA 2:16"/>獻祭的人若說：「必須先燒脂油，然後你可以隨意取肉。」僕人就說：「你立時給我，不然我便搶去。」  
 <verse eid="1SA 2:16"/><verse number="17" style="v" sid="1SA 2:17"/>如此，這二少年人的罪在耶和華面前甚重了，因為他們藐視耶和華的祭物<note style="f" caller="-"> <char style="fr" closed="false">2:17 </char><char style="ft" closed="false">或譯：他們使人厭棄給耶和華獻祭</char></note>。   
 <verse eid="1SA 2:17"/></para>
-  <para style="s1">撒母耳在示羅  
+  <para style="s1" vid="1SA 2:17">撒母耳在示羅  
 </para>
   <para style="p"><verse number="18" style="v" sid="1SA 2:18"/>那時，<char style="pn" closed="true">撒母耳</char>還是孩子，穿着細麻布的以弗得，侍立在耶和華面前。  
 <verse eid="1SA 2:18"/><verse number="19" style="v" sid="1SA 2:19"/>他母親每年為他做一件小外袍，同着丈夫上來獻年祭的時候帶來給他。  
@@ -148,7 +148,7 @@
 <verse eid="1SA 2:20"/></para>
   <para style="p"><verse number="21" style="v" sid="1SA 2:21"/>耶和華眷顧<char style="pn" closed="true">哈拿</char>，她就懷孕生了三個兒子，兩個女兒。那孩子<char style="pn" closed="true">撒母耳</char>在耶和華面前漸漸長大。   
 <verse eid="1SA 2:21"/></para>
-  <para style="s1">以利和他的兒子  
+  <para style="s1" vid="1SA 2:21">以利和他的兒子  
 </para>
   <para style="p"><verse number="22" style="v" sid="1SA 2:22"/><char style="pn" closed="true">以利</char>年甚老邁，聽見他兩個兒子待<char style="pn" closed="true">以色列</char>眾人的事，又聽見他們與會幕門前伺候的婦人苟合，  
 <verse eid="1SA 2:22"/><verse number="23" style="v" sid="1SA 2:23"/>他就對他們說：「你們為何行這樣的事呢？我從這眾百姓聽見你們的惡行。  
@@ -157,7 +157,7 @@
 <verse eid="1SA 2:25"/></para>
   <para style="p"><verse number="26" style="v" sid="1SA 2:26"/>孩子<char style="pn" closed="true">撒母耳</char>漸漸長大，耶和華與人越發喜愛他。   
 <verse eid="1SA 2:26"/></para>
-  <para style="s1">預言以利家遭禍  
+  <para style="s1" vid="1SA 2:26">預言以利家遭禍  
 </para>
   <para style="p"><verse number="27" style="v" sid="1SA 2:27"/>有神人來見<char style="pn" closed="true">以利</char>，對他說：「耶和華如此說：『你祖父在<char style="pn" closed="true">埃及</char>法老家<char style="add" closed="true">作奴僕</char>的時候，我不是向他們顯現嗎？  
 <verse eid="1SA 2:27"/><verse number="28" style="v" sid="1SA 2:28"/>在<char style="pn" closed="true">以色列</char>眾支派中，我不是揀選人作我的祭司，使他燒香，在我壇上獻祭，在我面前穿以弗得，又將<char style="pn" closed="true">以色列</char>人所獻的火祭都賜給你父家嗎？  
@@ -169,7 +169,7 @@
 <verse eid="1SA 2:33"/><verse number="34" style="v" sid="1SA 2:34"/>你的兩個兒子<char style="pn" closed="true">何弗尼</char>、<char style="pn" closed="true">非尼哈</char>所遭遇的事可作你的證據：他們二人必一日同死。  
 <verse eid="1SA 2:34"/><verse number="35" style="v" sid="1SA 2:35"/>我要為自己立一個忠心的祭司；他必照我的心意而行。我要為他建立堅固的家；他必永遠行在我的受膏者面前。  
 <verse eid="1SA 2:35"/><verse number="36" style="v" sid="1SA 2:36"/>你家所剩下的人都必來叩拜他，求塊銀子，求個餅，說：求你賜我祭司的職分，好叫我得點餅吃。』」   
-<verse eid="1SA 2:36"/><verse eid="1SA 2:36"/></para>
+<verse eid="1SA 2:36"/></para>
   <chapter eid="1SA 2"/>
   <chapter number="3" style="c" sid="1SA 3"/>
   <para style="s1">耶和華向撒母耳顯現  
@@ -198,7 +198,7 @@
   <para style="p"><verse number="19" style="v" sid="1SA 3:19"/><char style="pn" closed="true">撒母耳</char>長大了，耶和華與他同在，使他所說的話一句都不落空。  
 <verse eid="1SA 3:19"/><verse number="20" style="v" sid="1SA 3:20"/>從<char style="pn" closed="true">但</char>到<char style="pn" closed="true">別是巴</char>所有的<char style="pn" closed="true">以色列</char>人都知道耶和華立<char style="pn" closed="true">撒母耳</char>為先知。  
 <verse eid="1SA 3:20"/><verse number="21" style="v" sid="1SA 3:21"/>耶和華又在<char style="pn" closed="true">示羅</char>顯現；因為耶和華將自己的話默示<char style="pn" closed="true">撒母耳</char>，<char style="pn" closed="true">撒母耳</char>就把這話傳遍<char style="pn" closed="true">以色列</char>地。   
-<verse eid="1SA 3:21"/><verse eid="1SA 3:21"/></para>
+<verse eid="1SA 3:21"/></para>
   <chapter eid="1SA 3"/>
   <chapter number="4" style="c" sid="1SA 4"/>
   <para style="s1">約櫃被擄  
@@ -216,7 +216,7 @@
 <verse eid="1SA 4:9"/><verse number="10" style="v" sid="1SA 4:10"/><char style="pn" closed="true">非利士</char>人和<char style="pn" closed="true">以色列</char>人打仗，<char style="pn" closed="true">以色列</char>人敗了，各向各家奔逃，被殺的人甚多，<char style="pn" closed="true">以色列</char>的步兵仆倒了三萬。  
 <verse eid="1SA 4:10"/><verse number="11" style="v" sid="1SA 4:11"/>上帝的<char style="add" closed="true">約</char>櫃被擄去，<char style="pn" closed="true">以利</char>的兩個兒子<char style="pn" closed="true">何弗尼</char>、<char style="pn" closed="true">非尼哈</char>也都被殺了。   
 <verse eid="1SA 4:11"/></para>
-  <para style="s1">以利的死  
+  <para style="s1" vid="1SA 4:11">以利的死  
 </para>
   <para style="p"><verse number="12" style="v" sid="1SA 4:12"/>當日，有一個<char style="pn" closed="true">便雅憫</char>人從陣上逃跑，衣服撕裂，頭蒙灰塵，來到<char style="pn" closed="true">示羅</char>。  
 <verse eid="1SA 4:12"/><verse number="13" style="v" sid="1SA 4:13"/>到了的時候，<char style="pn" closed="true">以利</char>正在道旁坐在自己的位上觀望，為上帝的<char style="add" closed="true">約</char>櫃心裏擔憂。那人進城報信，合城的人就都呼喊起來。  
@@ -226,13 +226,13 @@
 <verse eid="1SA 4:16"/><verse number="17" style="v" sid="1SA 4:17"/>報信的回答說：「<char style="pn" closed="true">以色列</char>人在<char style="pn" closed="true">非利士</char>人面前逃跑，民中被殺的甚多！你的兩個兒子<char style="pn" closed="true">何弗尼</char>、<char style="pn" closed="true">非尼哈</char>也都死了，並且上帝的<char style="add" closed="true">約</char>櫃被擄去。」  
 <verse eid="1SA 4:17"/><verse number="18" style="v" sid="1SA 4:18"/>他一提上帝的<char style="add" closed="true">約</char>櫃，<char style="pn" closed="true">以利</char>就從他的位上往後跌倒，在門旁折斷頸項而死；因為他年紀老邁，身體沉重。<char style="pn" closed="true">以利</char>作<char style="pn" closed="true">以色列</char>的士師四十年。   
 <verse eid="1SA 4:18"/></para>
-  <para style="s1">非尼哈遺孀的死  
+  <para style="s1" vid="1SA 4:18">非尼哈遺孀的死  
 </para>
   <para style="p"><verse number="19" style="v" sid="1SA 4:19"/><char style="pn" closed="true">以利</char>的兒婦、<char style="pn" closed="true">非尼哈</char>的妻懷孕將到產期，她聽見上帝的<char style="add" closed="true">約</char>櫃被擄去，公公和丈夫都死了，就猛然疼痛，曲身生產；  
 <verse eid="1SA 4:19"/><verse number="20" style="v" sid="1SA 4:20"/>將要死的時候，旁邊站着的婦人們對她說：「不要怕！你生了男孩子了。」她卻不回答，也不放在心上。  
 <verse eid="1SA 4:20"/><verse number="21" style="v" sid="1SA 4:21"/>她給孩子起名叫<char style="pn" closed="true">以迦博</char>，說：「榮耀離開<char style="pn" closed="true">以色列</char>了！」這是因上帝的<char style="add" closed="true">約</char>櫃被擄去，又因她公公和丈夫都死了。  
 <verse eid="1SA 4:21"/><verse number="22" style="v" sid="1SA 4:22"/>她又說：「榮耀離開<char style="pn" closed="true">以色列</char>，因為上帝的約櫃被擄去了。」   
-<verse eid="1SA 4:22"/><verse eid="1SA 4:22"/></para>
+<verse eid="1SA 4:22"/></para>
   <chapter eid="1SA 4"/>
   <chapter number="5" style="c" sid="1SA 5"/>
   <para style="s1">約櫃在非利士人當中  
@@ -250,7 +250,7 @@
 <verse eid="1SA 5:9"/><verse number="10" style="v" sid="1SA 5:10"/>他們就把上帝的<char style="add" closed="true">約</char>櫃送到<char style="pn" closed="true">以革倫</char>。上帝的<char style="add" closed="true">約</char>櫃到了，<char style="pn" closed="true">以革倫</char>人就喊嚷起來說：「他們將<char style="pn" closed="true">以色列</char>上帝的<char style="add" closed="true">約</char>櫃運到我們這裏，要害我們和我們的眾民！」  
 <verse eid="1SA 5:10"/><verse number="11" style="v" sid="1SA 5:11"/>於是打發人去請<char style="pn" closed="true">非利士</char>的眾首領來，說：「願你們將<char style="pn" closed="true">以色列</char>上帝的<char style="add" closed="true">約</char>櫃送回原處，免得害了我們和我們的眾民！」原來上帝的手重重攻擊那城，城中的人有因驚慌而死的；  
 <verse eid="1SA 5:11"/><verse number="12" style="v" sid="1SA 5:12"/>未曾死的人都生了痔瘡。合城呼號，聲音上達於天。   
-<verse eid="1SA 5:12"/><verse eid="1SA 5:12"/></para>
+<verse eid="1SA 5:12"/></para>
   <chapter eid="1SA 5"/>
   <chapter number="6" style="c" sid="1SA 6"/>
   <para style="s1">送回約櫃  
@@ -276,18 +276,18 @@
   <para style="p"><verse number="17" style="v" sid="1SA 6:17"/><char style="pn" closed="true">非利士</char>人獻給耶和華作賠罪的金痔瘡像，就是這些：一個是為<char style="pn" closed="true">亞實突</char>，一個是為<char style="pn" closed="true">迦薩</char>，一個是為<char style="pn" closed="true">亞實基倫</char>，一個是為<char style="pn" closed="true">迦特</char>，一個是為<char style="pn" closed="true">以革倫</char>。  
 <verse eid="1SA 6:17"/><verse number="18" style="v" sid="1SA 6:18"/>金老鼠的數目是照<char style="pn" closed="true">非利士</char>五個首領的城邑，就是堅固的城邑和鄉村，以及大磐石。這磐石是放耶和華<char style="add" closed="true">約</char>櫃的，到今日還在<char style="pn" closed="true">伯‧示麥</char>人<char style="pn" closed="true">約書亞</char>的田間。   
 <verse eid="1SA 6:18"/></para>
-  <para style="s1">約櫃在基列‧耶琳  
+  <para style="s1" vid="1SA 6:18">約櫃在基列‧耶琳  
 </para>
   <para style="p"><verse number="19" style="v" sid="1SA 6:19"/>耶和華因<char style="pn" closed="true">伯‧示麥</char>人擅觀他的<char style="add" closed="true">約</char>櫃，就擊殺了他們七十人；那時有五萬人在那裏<note style="f" caller="-"> <char style="fr" closed="false">6:19 </char><char style="ft" closed="false">原文是七十人加五萬人</char></note>。百姓因耶和華大大擊殺他們，就哀哭了。  
 <verse eid="1SA 6:19"/><verse number="20" style="v" sid="1SA 6:20"/><char style="pn" closed="true">伯‧示麥</char>人說：「誰能在耶和華這聖潔的上帝面前侍立呢？這<char style="add" closed="true">約</char>櫃可以從我們這裏送到誰那裏去呢？」  
 <verse eid="1SA 6:20"/><verse number="21" style="v" sid="1SA 6:21"/>於是打發人去見<char style="pn" closed="true">基列‧耶琳</char>的居民，說：「<char style="pn" closed="true">非利士</char>人將耶和華的<char style="add" closed="true">約</char>櫃送回來了，你們下來將<char style="add" closed="true">約</char>櫃接到你們那裏去吧！」   
-<verse eid="1SA 6:21"/><verse eid="1SA 6:21"/></para>
+<verse eid="1SA 6:21"/></para>
   <chapter eid="1SA 6"/>
   <chapter number="7" style="c" sid="1SA 7"/>
   <para style="p"><verse number="1" style="v" sid="1SA 7:1"/><char style="pn" closed="true">基列‧耶琳</char>人就下來，將耶和華的<char style="add" closed="true">約</char>櫃接上去，放在山上<char style="pn" closed="true">亞比拿達</char>的家中，分派他兒子<char style="pn" closed="true">以利亞撒</char>看守耶和華的<char style="add" closed="true">約</char>櫃。  
 <verse eid="1SA 7:1"/><verse number="2" style="v" sid="1SA 7:2"/><char style="add" closed="true">約</char>櫃在<char style="pn" closed="true">基列‧耶琳</char>許久。過了二十年，<char style="pn" closed="true">以色列</char>全家都傾向耶和華。   
 <verse eid="1SA 7:2"/></para>
-  <para style="s1">撒母耳統治以色列  
+  <para style="s1" vid="1SA 7:2">撒母耳統治以色列  
 </para>
   <para style="p"><verse number="3" style="v" sid="1SA 7:3"/><char style="pn" closed="true">撒母耳</char>對<char style="pn" closed="true">以色列</char>全家說：「你們若一心歸順耶和華，就要把外邦的神和<char style="pn" closed="true">亞斯她錄</char>從你們中間除掉，專心歸向耶和華，單單地事奉他。他必救你們脫離<char style="pn" closed="true">非利士</char>人的手。」  
 <verse eid="1SA 7:3"/><verse number="4" style="v" sid="1SA 7:4"/><char style="pn" closed="true">以色列</char>人就除掉諸<char style="pn" closed="true">巴力</char>和<char style="pn" closed="true">亞斯她錄</char>，單單地事奉耶和華。   
@@ -307,7 +307,7 @@
   <para style="p"><verse number="15" style="v" sid="1SA 7:15"/><char style="pn" closed="true">撒母耳</char>平生作<char style="pn" closed="true">以色列</char>的士師。  
 <verse eid="1SA 7:15"/><verse number="16" style="v" sid="1SA 7:16"/>他每年巡行到<char style="pn" closed="true">伯特利</char>、<char style="pn" closed="true">吉甲</char>、<char style="pn" closed="true">米斯巴</char>，在這幾處審判<char style="pn" closed="true">以色列</char>人。  
 <verse eid="1SA 7:16"/><verse number="17" style="v" sid="1SA 7:17"/>隨後回到<char style="pn" closed="true">拉瑪</char>，因為他的家在那裏；也在那裏審判<char style="pn" closed="true">以色列</char>人，且為耶和華築了一座壇。   
-<verse eid="1SA 7:17"/><verse eid="1SA 7:17"/></para>
+<verse eid="1SA 7:17"/></para>
   <chapter eid="1SA 7"/>
   <chapter number="8" style="c" sid="1SA 8"/>
   <para style="s1">以色列人要求立王  
@@ -337,7 +337,7 @@
 <verse eid="1SA 8:19"/><verse number="20" style="v" sid="1SA 8:20"/>使我們像列國一樣，有王治理我們，統領我們，為我們爭戰。」  
 <verse eid="1SA 8:20"/><verse number="21" style="v" sid="1SA 8:21"/><char style="pn" closed="true">撒母耳</char>聽見百姓這一切話，就將這話陳明在耶和華面前。  
 <verse eid="1SA 8:21"/><verse number="22" style="v" sid="1SA 8:22"/>耶和華對<char style="pn" closed="true">撒母耳</char>說：「你只管依從他們的話，為他們立王。」<char style="pn" closed="true">撒母耳</char>對<char style="pn" closed="true">以色列</char>人說：「你們各歸各城去吧！」   
-<verse eid="1SA 8:22"/><verse eid="1SA 8:22"/></para>
+<verse eid="1SA 8:22"/></para>
   <chapter eid="1SA 8"/>
   <chapter number="9" style="c" sid="1SA 9"/>
   <para style="s1">掃羅見撒母耳  
@@ -372,14 +372,14 @@
 <verse eid="1SA 9:22"/><verse number="23" style="v" sid="1SA 9:23"/><char style="pn" closed="true">撒母耳</char>對廚役說：「我交給你收存的那一分<char style="add" closed="true">祭肉</char>現在可以拿來。」  
 <verse eid="1SA 9:23"/><verse number="24" style="v" sid="1SA 9:24"/>廚役就把收存的腿拿來，擺在<char style="pn" closed="true">掃羅</char>面前，<char style="pn" closed="true">撒母耳</char>說：「這是所留下的，放在你面前。吃吧！因我請百姓的時候，特意為你存留這肉到此時。」  
 </para>
-  <para style="p">當日，<char style="pn" closed="true">掃羅</char>就與<char style="pn" closed="true">撒母耳</char>同席。   
+  <para style="p" vid="1SA 9:24">當日，<char style="pn" closed="true">掃羅</char>就與<char style="pn" closed="true">撒母耳</char>同席。   
 <verse eid="1SA 9:24"/></para>
-  <para style="s1">撒母耳膏掃羅作王  
+  <para style="s1" vid="1SA 9:24">撒母耳膏掃羅作王  
 </para>
   <para style="p"><verse number="25" style="v" sid="1SA 9:25"/>眾人從邱壇下來進城，<char style="pn" closed="true">撒母耳</char>和<char style="pn" closed="true">掃羅</char>在房頂上說話。  
 <verse eid="1SA 9:25"/><verse number="26" style="v" sid="1SA 9:26"/>次日清早起來，黎明的時候，<char style="pn" closed="true">掃羅</char>在房頂上。<char style="pn" closed="true">撒母耳</char>呼叫他說：「起來吧，我好送你回去。」<char style="pn" closed="true">掃羅</char>就起來，和<char style="pn" closed="true">撒母耳</char>一同出去。  
 <verse eid="1SA 9:26"/><verse number="27" style="v" sid="1SA 9:27"/>二人下到城角，<char style="pn" closed="true">撒母耳</char>對<char style="pn" closed="true">掃羅</char>說：「要吩咐僕人先走（僕人就先走了）；你且站在這裏，等我將上帝的話傳與你聽。」   
-<verse eid="1SA 9:27"/><verse eid="1SA 9:27"/></para>
+<verse eid="1SA 9:27"/></para>
   <chapter eid="1SA 9"/>
   <chapter number="10" style="c" sid="1SA 10"/>
   <para style="p"><verse number="1" style="v" sid="1SA 10:1"/><char style="pn" closed="true">撒母耳</char>拿瓶膏油倒在<char style="pn" closed="true">掃羅</char>的頭上，與他親嘴，說：「這不是耶和華膏你作他產業的君嗎？  
@@ -401,7 +401,7 @@
 <verse eid="1SA 10:14"/><verse number="15" style="v" sid="1SA 10:15"/><char style="pn" closed="true">掃羅</char>的叔叔說：「請將<char style="pn" closed="true">撒母耳</char>向你們所說的話告訴我。」  
 <verse eid="1SA 10:15"/><verse number="16" style="v" sid="1SA 10:16"/><char style="pn" closed="true">掃羅</char>對他叔叔說：「他明明地告訴我們驢已經找着了。」至於<char style="pn" closed="true">撒母耳</char>所說的國事，<char style="pn" closed="true">掃羅</char>卻沒有告訴叔叔。   
 <verse eid="1SA 10:16"/></para>
-  <para style="s1">抽籤得掃羅為王  
+  <para style="s1" vid="1SA 10:16">抽籤得掃羅為王  
 </para>
   <para style="p"><verse number="17" style="v" sid="1SA 10:17"/><char style="pn" closed="true">撒母耳</char>將百姓招聚到<char style="pn" closed="true">米斯巴</char>耶和華那裏，  
 <verse eid="1SA 10:17"/><verse number="18" style="v" sid="1SA 10:18"/>對他們說：「耶和華－<char style="pn" closed="true">以色列</char>的上帝如此說：『我領你們<char style="pn" closed="true">以色列</char>人出<char style="pn" closed="true">埃及</char>，救你們脫離<char style="pn" closed="true">埃及</char>人的手，又救你們脫離欺壓你們各國之人的手。』  
@@ -416,7 +416,7 @@
   <para style="p"><verse number="25" style="v" sid="1SA 10:25"/><char style="pn" closed="true">撒母耳</char>將國法對百姓說明，又記在書上，放在耶和華面前，然後遣散眾民，各回各家去了。  
 <verse eid="1SA 10:25"/><verse number="26" style="v" sid="1SA 10:26"/><char style="pn" closed="true">掃羅</char>往<char style="pn" closed="true">基比亞</char>回家去，有上帝感動的一群人跟隨他。  
 <verse eid="1SA 10:26"/><verse number="27" style="v" sid="1SA 10:27"/>但有些匪徒說：「這人怎能救我們呢？」就藐視他，沒有送他禮物；<char style="pn" closed="true">掃羅</char>卻不理會。   
-<verse eid="1SA 10:27"/><verse eid="1SA 10:27"/></para>
+<verse eid="1SA 10:27"/></para>
   <chapter eid="1SA 10"/>
   <chapter number="11" style="c" sid="1SA 11"/>
   <para style="s1">掃羅擊敗亞捫人  
@@ -438,7 +438,7 @@
 <verse eid="1SA 11:12"/><verse number="13" style="v" sid="1SA 11:13"/><char style="pn" closed="true">掃羅</char>說：「今日耶和華在<char style="pn" closed="true">以色列</char>中施行拯救，所以不可殺人。」  
 <verse eid="1SA 11:13"/><verse number="14" style="v" sid="1SA 11:14"/><char style="pn" closed="true">撒母耳</char>對百姓說：「我們要往<char style="pn" closed="true">吉甲</char>去，在那裏立國。」  
 <verse eid="1SA 11:14"/><verse number="15" style="v" sid="1SA 11:15"/>眾百姓就到了<char style="pn" closed="true">吉甲</char>那裏，在耶和華面前立<char style="pn" closed="true">掃羅</char>為王，又在耶和華面前獻平安祭。<char style="pn" closed="true">掃羅</char>和<char style="pn" closed="true">以色列</char>眾人大大歡喜。   
-<verse eid="1SA 11:15"/><verse eid="1SA 11:15"/></para>
+<verse eid="1SA 11:15"/></para>
   <chapter eid="1SA 11"/>
   <chapter number="12" style="c" sid="1SA 12"/>
   <para style="s1">撒母耳臨別贈言  
@@ -470,7 +470,7 @@
 <verse eid="1SA 12:22"/><verse number="23" style="v" sid="1SA 12:23"/>至於我，斷不停止為你們禱告，以致得罪耶和華。我必以善道正路指教你們。  
 <verse eid="1SA 12:23"/><verse number="24" style="v" sid="1SA 12:24"/>只要你們敬畏耶和華，誠誠實實地盡心事奉他，想念他向你們所行的事何等大。  
 <verse eid="1SA 12:24"/><verse number="25" style="v" sid="1SA 12:25"/>你們若仍然作惡，你們和你們的王必一同滅亡。」   
-<verse eid="1SA 12:25"/><verse eid="1SA 12:25"/></para>
+<verse eid="1SA 12:25"/></para>
   <chapter eid="1SA 12"/>
   <chapter number="13" style="c" sid="1SA 13"/>
   <para style="s1">與非利士人爭戰  
@@ -493,7 +493,7 @@
 <verse eid="1SA 13:13"/><verse number="14" style="v" sid="1SA 13:14"/>現在你的王位必不長久。耶和華已經尋着一個合他心意的人，立他作百姓的君，因為你沒有遵守耶和華所吩咐你的。」  
 <verse eid="1SA 13:14"/><verse number="15" style="v" sid="1SA 13:15"/><char style="pn" closed="true">撒母耳</char>就起來，從<char style="pn" closed="true">吉甲</char>上到<char style="pn" closed="true">便雅憫</char>的<char style="pn" closed="true">基比亞</char>。  
 </para>
-  <para style="p"><char style="pn" closed="true">掃羅</char>數點跟隨他的，約有六百人。  
+  <para style="p" vid="1SA 13:15"><char style="pn" closed="true">掃羅</char>數點跟隨他的，約有六百人。  
 <verse eid="1SA 13:15"/><verse number="16" style="v" sid="1SA 13:16"/><char style="pn" closed="true">掃羅</char>和他兒子<char style="pn" closed="true">約拿單</char>，並跟隨他們的人，都住在<char style="pn" closed="true">便雅憫</char>的<char style="pn" closed="true">迦巴</char>；但<char style="pn" closed="true">非利士</char>人安營在<char style="pn" closed="true">密抹</char>。  
 <verse eid="1SA 13:16"/><verse number="17" style="v" sid="1SA 13:17"/>有掠兵從<char style="pn" closed="true">非利士</char>營中出來，分為三隊：一隊往<char style="pn" closed="true">俄弗拉</char>向<char style="pn" closed="true">書亞</char>地去，  
 <verse eid="1SA 13:17"/><verse number="18" style="v" sid="1SA 13:18"/>一隊往<char style="pn" closed="true">伯‧和崙</char>去，一隊往<char style="pn" closed="true">洗波音谷</char>對面的地境向曠野去。   
@@ -503,7 +503,7 @@
 <verse eid="1SA 13:20"/><verse number="21" style="v" sid="1SA 13:21"/>但有銼可以銼鏟、犂、三齒叉、斧子，並趕牛錐。  
 <verse eid="1SA 13:21"/><verse number="22" style="v" sid="1SA 13:22"/>所以到了爭戰的日子，跟隨<char style="pn" closed="true">掃羅</char>和<char style="pn" closed="true">約拿單</char>的人沒有一個手裏有刀有槍的，惟獨<char style="pn" closed="true">掃羅</char>和他兒子<char style="pn" closed="true">約拿單</char>有。  
 <verse eid="1SA 13:22"/><verse number="23" style="v" sid="1SA 13:23"/><char style="pn" closed="true">非利士</char>人的一隊防兵到了<char style="pn" closed="true">密抹</char>的隘口。   
-<verse eid="1SA 13:23"/><verse eid="1SA 13:23"/></para>
+<verse eid="1SA 13:23"/></para>
   <chapter eid="1SA 13"/>
   <chapter number="14" style="c" sid="1SA 14"/>
   <para style="s1">約拿單的勇敢戰績  
@@ -525,7 +525,7 @@
 <verse eid="1SA 14:13"/><verse number="14" style="v" sid="1SA 14:14"/><char style="pn" closed="true">約拿單</char>和拿兵器的人起頭所殺的約有二十人，都在一畝地的半犂溝之內。  
 <verse eid="1SA 14:14"/><verse number="15" style="v" sid="1SA 14:15"/>於是在營中、在田野、在眾民內都有戰兢，防兵和掠兵也都戰兢，地也震動，戰兢之勢甚大。   
 <verse eid="1SA 14:15"/></para>
-  <para style="s1">非利士人敗退  
+  <para style="s1" vid="1SA 14:15">非利士人敗退  
 </para>
   <para style="p"><verse number="16" style="v" sid="1SA 14:16"/>在<char style="pn" closed="true">便雅憫</char>的<char style="pn" closed="true">基比亞</char>，<char style="pn" closed="true">掃羅</char>的守望兵看見<char style="pn" closed="true">非利士</char>的軍眾潰散，四圍亂竄。  
 <verse eid="1SA 14:16"/><verse number="17" style="v" sid="1SA 14:17"/><char style="pn" closed="true">掃羅</char>就對跟隨他的民說：「你們查點查點，看從我們這裏出去的是誰？」他們一查點，就知道<char style="pn" closed="true">約拿單</char>和拿兵器的人沒有在這裏。  
@@ -537,7 +537,7 @@
 <verse eid="1SA 14:21"/><verse number="22" style="v" sid="1SA 14:22"/>那藏在<char style="pn" closed="true">以法蓮</char>山地的<char style="pn" closed="true">以色列</char>人聽說<char style="pn" closed="true">非利士</char>人逃跑，就出來緊緊地追殺他們。  
 <verse eid="1SA 14:22"/><verse number="23" style="v" sid="1SA 14:23"/>那日，耶和華使<char style="pn" closed="true">以色列</char>人得勝，一直戰到<char style="pn" closed="true">伯‧亞文</char>。   
 <verse eid="1SA 14:23"/></para>
-  <para style="s1">戰後發生的事件  
+  <para style="s1" vid="1SA 14:23">戰後發生的事件  
 </para>
   <para style="p"><verse number="24" style="v" sid="1SA 14:24"/><char style="pn" closed="true">掃羅</char>叫百姓起誓說，凡不等到晚上向敵人報完了仇吃甚麼的，必受咒詛。因此這日百姓沒有吃甚麼，就極其困憊。  
 <verse eid="1SA 14:24"/><verse number="25" style="v" sid="1SA 14:25"/>眾民進入樹林，見有蜜在地上。  
@@ -566,7 +566,7 @@
 <verse eid="1SA 14:44"/><verse number="45" style="v" sid="1SA 14:45"/>百姓對<char style="pn" closed="true">掃羅</char>說：「<char style="pn" closed="true">約拿單</char>在<char style="pn" closed="true">以色列</char>人中這樣大行拯救，豈可使他死呢？斷乎不可！我們指着永生的耶和華起誓，連他的一根頭髮也不可落地，因為他今日與上帝一同做事。」於是百姓救<char style="pn" closed="true">約拿單</char>免了死亡。  
 <verse eid="1SA 14:45"/><verse number="46" style="v" sid="1SA 14:46"/><char style="pn" closed="true">掃羅</char>回去，不追趕<char style="pn" closed="true">非利士</char>人；<char style="pn" closed="true">非利士</char>人也回本地去了。   
 <verse eid="1SA 14:46"/></para>
-  <para style="s1">掃羅的王權和家眷  
+  <para style="s1" vid="1SA 14:46">掃羅的王權和家眷  
 </para>
   <para style="p"><verse number="47" style="v" sid="1SA 14:47"/><char style="pn" closed="true">掃羅</char>執掌<char style="pn" closed="true">以色列</char>的國權，常常攻擊他四圍的一切仇敵，就是<char style="pn" closed="true">摩押</char>人、<char style="pn" closed="true">亞捫</char>人、<char style="pn" closed="true">以東</char>人，和<char style="pn" closed="true">瑣巴</char>諸王，並<char style="pn" closed="true">非利士</char>人。他無論往何處去，都打敗仇敵。  
 <verse eid="1SA 14:47"/><verse number="48" style="v" sid="1SA 14:48"/><char style="pn" closed="true">掃羅</char>奮勇攻擊<char style="pn" closed="true">亞瑪力</char>人，救了<char style="pn" closed="true">以色列</char>人脫離搶掠他們之人的手。   
@@ -576,7 +576,7 @@
 <verse eid="1SA 14:50"/><verse number="51" style="v" sid="1SA 14:51"/><char style="pn" closed="true">掃羅</char>的父親<char style="pn" closed="true">基士</char>，<char style="pn" closed="true">押尼珥</char>的父親<char style="pn" closed="true">尼珥</char>，都是<char style="pn" closed="true">亞別</char>的兒子。   
 <verse eid="1SA 14:51"/></para>
   <para style="p"><verse number="52" style="v" sid="1SA 14:52"/><char style="pn" closed="true">掃羅</char>平生常與<char style="pn" closed="true">非利士</char>人大大爭戰。<char style="pn" closed="true">掃羅</char>遇見有能力的人或勇士，都招募了來跟隨他。   
-<verse eid="1SA 14:52"/><verse eid="1SA 14:52"/></para>
+<verse eid="1SA 14:52"/></para>
   <chapter eid="1SA 14"/>
   <chapter number="15" style="c" sid="1SA 15"/>
   <para style="s1">與亞瑪力人爭戰  
@@ -592,7 +592,7 @@
 <verse eid="1SA 15:7"/><verse number="8" style="v" sid="1SA 15:8"/>生擒了<char style="pn" closed="true">亞瑪力</char>王<char style="pn" closed="true">亞甲</char>，用刀殺盡<char style="pn" closed="true">亞瑪力</char>的眾民。  
 <verse eid="1SA 15:8"/><verse number="9" style="v" sid="1SA 15:9"/><char style="pn" closed="true">掃羅</char>和百姓卻憐惜<char style="pn" closed="true">亞甲</char>，也愛惜上好的牛、羊、牛犢、羊羔，並一切美物，不肯滅絕。凡下賤瘦弱的，盡都殺了。   
 <verse eid="1SA 15:9"/></para>
-  <para style="s1">掃羅被廢  
+  <para style="s1" vid="1SA 15:9">掃羅被廢  
 </para>
   <para style="p"><verse number="10" style="v" sid="1SA 15:10"/>耶和華的話臨到<char style="pn" closed="true">撒母耳</char>說：  
 <verse eid="1SA 15:10"/><verse number="11" style="v" sid="1SA 15:11"/>「我立<char style="pn" closed="true">掃羅</char>為王，我後悔了；因為他轉去不跟從我，不遵守我的命令。」<char style="pn" closed="true">撒母耳</char>便甚憂愁，終夜哀求耶和華。  
@@ -609,23 +609,23 @@
 <verse eid="1SA 15:20"/><verse number="21" style="v" sid="1SA 15:21"/>百姓卻在所當滅的物中，取了最好的牛羊，要在<char style="pn" closed="true">吉甲</char>獻與耶和華－你的上帝。」  
 <verse eid="1SA 15:21"/><verse number="22" style="v" sid="1SA 15:22"/><char style="pn" closed="true">撒母耳</char>說：  
 </para>
-  <para style="q1">耶和華喜悅燔祭和<char style="add" closed="true">平安</char>祭，  
+  <para style="q1" vid="1SA 15:22">耶和華喜悅燔祭和<char style="add" closed="true">平安</char>祭，  
 </para>
-  <para style="q1">豈如喜悅人聽從他的話呢？  
+  <para style="q1" vid="1SA 15:22">豈如喜悅人聽從他的話呢？  
 </para>
-  <para style="q1">聽命勝於獻祭；  
+  <para style="q1" vid="1SA 15:22">聽命勝於獻祭；  
 </para>
-  <para style="q1">順從勝於公羊的脂油。   
+  <para style="q1" vid="1SA 15:22">順從勝於公羊的脂油。   
 <verse eid="1SA 15:22"/></para>
   <para style="q1"><verse number="23" style="v" sid="1SA 15:23"/>悖逆的罪與行邪術的罪相等；  
 </para>
-  <para style="q1">頑梗的罪與拜虛神和偶像的罪相同。  
+  <para style="q1" vid="1SA 15:23">頑梗的罪與拜虛神和偶像的罪相同。  
 </para>
-  <para style="q1">你既厭棄耶和華的命令，  
+  <para style="q1" vid="1SA 15:23">你既厭棄耶和華的命令，  
 </para>
-  <para style="q1">耶和華也厭棄你作王。   
+  <para style="q1" vid="1SA 15:23">耶和華也厭棄你作王。   
 <verse eid="1SA 15:23"/></para>
-  <para style="s1">掃羅認罪  
+  <para style="s1" vid="1SA 15:23">掃羅認罪  
 </para>
   <para style="p"><verse number="24" style="v" sid="1SA 15:24"/><char style="pn" closed="true">掃羅</char>對<char style="pn" closed="true">撒母耳</char>說：「我有罪了，我因懼怕百姓，聽從他們的話，就違背了耶和華的命令和你的言語。  
 <verse eid="1SA 15:24"/><verse number="25" style="v" sid="1SA 15:25"/>現在求你赦免我的罪，同我回去，我好敬拜耶和華。」  
@@ -641,7 +641,7 @@
 <verse eid="1SA 15:33"/></para>
   <para style="p"><verse number="34" style="v" sid="1SA 15:34"/><char style="pn" closed="true">撒母耳</char>回了<char style="pn" closed="true">拉瑪</char>。<char style="pn" closed="true">掃羅</char>上他所住的<char style="pn" closed="true">基比亞</char>，回自己的家去了。  
 <verse eid="1SA 15:34"/><verse number="35" style="v" sid="1SA 15:35"/><char style="pn" closed="true">撒母耳</char>直到死的日子，再沒有見<char style="pn" closed="true">掃羅</char>；但<char style="pn" closed="true">撒母耳</char>為<char style="pn" closed="true">掃羅</char>悲傷，是因耶和華後悔立他為<char style="pn" closed="true">以色列</char>的王。   
-<verse eid="1SA 15:35"/><verse eid="1SA 15:35"/></para>
+<verse eid="1SA 15:35"/></para>
   <chapter eid="1SA 15"/>
   <chapter number="16" style="c" sid="1SA 16"/>
   <para style="s1">大衛被膏立為王  
@@ -661,7 +661,7 @@
 <verse eid="1SA 16:11"/><verse number="12" style="v" sid="1SA 16:12"/><char style="pn" closed="true">耶西</char>就打發人去叫了他來。他面色光紅，雙目清秀，容貌俊美。耶和華說：「這就是他，你起來膏他。」  
 <verse eid="1SA 16:12"/><verse number="13" style="v" sid="1SA 16:13"/><char style="pn" closed="true">撒母耳</char>就用角裏的膏油，在他諸兄中膏了他。從這日起，耶和華的靈就大大感動<char style="pn" closed="true">大衛</char>。<char style="pn" closed="true">撒母耳</char>起身回<char style="pn" closed="true">拉瑪</char>去了。   
 <verse eid="1SA 16:13"/></para>
-  <para style="s1">大衛在掃羅的宮裏  
+  <para style="s1" vid="1SA 16:13">大衛在掃羅的宮裏  
 </para>
   <para style="p"><verse number="14" style="v" sid="1SA 16:14"/>耶和華的靈離開<char style="pn" closed="true">掃羅</char>，有惡魔從耶和華那裏來擾亂他。  
 <verse eid="1SA 16:14"/><verse number="15" style="v" sid="1SA 16:15"/><char style="pn" closed="true">掃羅</char>的臣僕對他說：「現在有惡魔從上帝那裏來擾亂你。  
@@ -673,7 +673,7 @@
 <verse eid="1SA 16:20"/><verse number="21" style="v" sid="1SA 16:21"/><char style="pn" closed="true">大衛</char>到了<char style="pn" closed="true">掃羅</char>那裏，就侍立在<char style="pn" closed="true">掃羅</char>面前。<char style="pn" closed="true">掃羅</char>甚喜愛他，他就作了<char style="pn" closed="true">掃羅</char>拿兵器的人。  
 <verse eid="1SA 16:21"/><verse number="22" style="v" sid="1SA 16:22"/><char style="pn" closed="true">掃羅</char>差遣人去見<char style="pn" closed="true">耶西</char>，說：「求你容<char style="pn" closed="true">大衛</char>侍立在我面前，因為他在我眼前蒙了恩。」  
 <verse eid="1SA 16:22"/><verse number="23" style="v" sid="1SA 16:23"/>從上帝那裏來的惡魔臨到<char style="pn" closed="true">掃羅</char>身上的時候，<char style="pn" closed="true">大衛</char>就拿琴，用手而彈，<char style="pn" closed="true">掃羅</char>便舒暢爽快，惡魔離了他。   
-<verse eid="1SA 16:23"/><verse eid="1SA 16:23"/></para>
+<verse eid="1SA 16:23"/></para>
   <chapter eid="1SA 16"/>
   <chapter number="17" style="c" sid="1SA 17"/>
   <para style="s1">歌利亞向以色列軍挑戰  
@@ -690,7 +690,7 @@
 <verse eid="1SA 17:9"/><verse number="10" style="v" sid="1SA 17:10"/>那<char style="pn" closed="true">非利士</char>人又說：「我今日向<char style="pn" closed="true">以色列</char>人的軍隊罵陣。你們叫一個人出來，與我戰鬥。」  
 <verse eid="1SA 17:10"/><verse number="11" style="v" sid="1SA 17:11"/><char style="pn" closed="true">掃羅</char>和<char style="pn" closed="true">以色列</char>眾人聽見<char style="pn" closed="true">非利士</char>人的這些話，就驚惶，極其害怕。   
 <verse eid="1SA 17:11"/></para>
-  <para style="s1">大衛在掃羅的營中  
+  <para style="s1" vid="1SA 17:11">大衛在掃羅的營中  
 </para>
   <para style="p"><verse number="12" style="v" sid="1SA 17:12"/><char style="pn" closed="true">大衛</char>是<char style="pn" closed="true">猶大</char><char style="pn" closed="true">伯利恆</char>的<char style="pn" closed="true">以法他</char>人<char style="pn" closed="true">耶西</char>的兒子。<char style="pn" closed="true">耶西</char>有八個兒子。當<char style="pn" closed="true">掃羅</char>的時候，<char style="pn" closed="true">耶西</char>已經老邁。  
 <verse eid="1SA 17:12"/><verse number="13" style="v" sid="1SA 17:13"/><char style="pn" closed="true">耶西</char>的三個大兒子跟隨<char style="pn" closed="true">掃羅</char>出征。這出征的三個兒子：長子名叫<char style="pn" closed="true">以利押</char>，次子名叫<char style="pn" closed="true">亞比拿達</char>，三子名叫<char style="pn" closed="true">沙瑪</char>。  
@@ -726,7 +726,7 @@
 <verse eid="1SA 17:38"/><verse number="39" style="v" sid="1SA 17:39"/><char style="pn" closed="true">大衛</char>把刀跨在戰衣外，試試能走不能走；因為素來沒有穿慣，就對<char style="pn" closed="true">掃羅</char>說：「我穿戴這些不能走，因為素來沒有穿慣。」於是摘脫了。  
 <verse eid="1SA 17:39"/><verse number="40" style="v" sid="1SA 17:40"/>他手中拿杖，又在溪中挑選了五塊光滑石子，放在袋裏，就是牧人帶的囊裏；手中拿着甩石的機弦，就去迎那<char style="pn" closed="true">非利士</char>人。   
 <verse eid="1SA 17:40"/></para>
-  <para style="s1">大衛擊殺歌利亞  
+  <para style="s1" vid="1SA 17:40">大衛擊殺歌利亞  
 </para>
   <para style="p"><verse number="41" style="v" sid="1SA 17:41"/><char style="pn" closed="true">非利士</char>人也漸漸地迎着<char style="pn" closed="true">大衛</char>來，拿盾牌的走在前頭。  
 <verse eid="1SA 17:41"/><verse number="42" style="v" sid="1SA 17:42"/><char style="pn" closed="true">非利士</char>人觀看，見了<char style="pn" closed="true">大衛</char>，就藐視他；因為他年輕，面色光紅，容貌俊美。  
@@ -745,13 +745,13 @@
 <verse eid="1SA 17:52"/><verse number="53" style="v" sid="1SA 17:53"/><char style="pn" closed="true">以色列</char>人追趕<char style="pn" closed="true">非利士</char>人回來，就奪了他們的營盤。  
 <verse eid="1SA 17:53"/><verse number="54" style="v" sid="1SA 17:54"/><char style="pn" closed="true">大衛</char>將那<char style="pn" closed="true">非利士</char>人的頭拿到<char style="pn" closed="true">耶路撒冷</char>，卻將他軍裝放在自己的帳棚裏。   
 <verse eid="1SA 17:54"/></para>
-  <para style="s1">大衛覲見掃羅  
+  <para style="s1" vid="1SA 17:54">大衛覲見掃羅  
 </para>
   <para style="p"><verse number="55" style="v" sid="1SA 17:55"/><char style="pn" closed="true">掃羅</char>看見<char style="pn" closed="true">大衛</char>去攻擊<char style="pn" closed="true">非利士</char>人，就問元帥<char style="pn" closed="true">押尼珥</char>說：「<char style="pn" closed="true">押尼珥</char>啊，那少年人是誰的兒子？」<char style="pn" closed="true">押尼珥</char>說：「我敢在王面前起誓，我不知道。」  
 <verse eid="1SA 17:55"/><verse number="56" style="v" sid="1SA 17:56"/>王說：「你可以問問那幼年人是誰的兒子。」  
 <verse eid="1SA 17:56"/><verse number="57" style="v" sid="1SA 17:57"/><char style="pn" closed="true">大衛</char>打死<char style="pn" closed="true">非利士</char>人回來，<char style="pn" closed="true">押尼珥</char>領他到<char style="pn" closed="true">掃羅</char>面前，他手中拿着<char style="pn" closed="true">非利士</char>人的頭。  
 <verse eid="1SA 17:57"/><verse number="58" style="v" sid="1SA 17:58"/><char style="pn" closed="true">掃羅</char>問他說：「少年人哪，你是誰的兒子？」<char style="pn" closed="true">大衛</char>說：「我是你僕人<char style="pn" closed="true">伯利恆</char>人<char style="pn" closed="true">耶西</char>的兒子。」   
-<verse eid="1SA 17:58"/><verse eid="1SA 17:58"/></para>
+<verse eid="1SA 17:58"/></para>
   <chapter eid="1SA 17"/>
   <chapter number="18" style="c" sid="1SA 18"/>
   <para style="p"><verse number="1" style="v" sid="1SA 18:1"/><char style="pn" closed="true">大衛</char>對<char style="pn" closed="true">掃羅</char>說完了話，<char style="pn" closed="true">約拿單</char>的心與<char style="pn" closed="true">大衛</char>的心深相契合。<char style="pn" closed="true">約拿單</char>愛<char style="pn" closed="true">大衛</char>，如同愛自己的性命。  
@@ -760,7 +760,7 @@
 <verse eid="1SA 18:3"/><verse number="4" style="v" sid="1SA 18:4"/><char style="pn" closed="true">約拿單</char>從身上脫下外袍，給了<char style="pn" closed="true">大衛</char>，又將戰衣、刀、弓、腰帶都給了他。  
 <verse eid="1SA 18:4"/><verse number="5" style="v" sid="1SA 18:5"/><char style="pn" closed="true">掃羅</char>無論差遣<char style="pn" closed="true">大衛</char>往何處去，他都做事精明。<char style="pn" closed="true">掃羅</char>就立他作戰士長，眾百姓和<char style="pn" closed="true">掃羅</char>的臣僕無不喜悅。   
 <verse eid="1SA 18:5"/></para>
-  <para style="s1">掃羅妒忌大衛  
+  <para style="s1" vid="1SA 18:5">掃羅妒忌大衛  
 </para>
   <para style="p"><verse number="6" style="v" sid="1SA 18:6"/><char style="pn" closed="true">大衛</char>打死了那<char style="pn" closed="true">非利士</char>人，同眾人回來的時候，婦女們從<char style="pn" closed="true">以色列</char>各城裏出來，歡歡喜喜，打鼓擊磬，歌唱跳舞，迎接<char style="pn" closed="true">掃羅</char>王。  
 <verse eid="1SA 18:6"/><verse number="7" style="v" sid="1SA 18:7"/>眾婦女舞蹈唱和，說：「<char style="pn" closed="true">掃羅</char>殺死千千，<char style="pn" closed="true">大衛</char>殺死萬萬。」  
@@ -776,7 +776,7 @@
 <verse eid="1SA 18:14"/><verse number="15" style="v" sid="1SA 18:15"/><char style="pn" closed="true">掃羅</char>見<char style="pn" closed="true">大衛</char>做事精明，就甚怕他。  
 <verse eid="1SA 18:15"/><verse number="16" style="v" sid="1SA 18:16"/>但<char style="pn" closed="true">以色列</char>和<char style="pn" closed="true">猶大</char>眾人都愛<char style="pn" closed="true">大衛</char>，因為他領他們出入。   
 <verse eid="1SA 18:16"/></para>
-  <para style="s1">大衛娶掃羅的女兒  
+  <para style="s1" vid="1SA 18:16">大衛娶掃羅的女兒  
 </para>
   <para style="p"><verse number="17" style="v" sid="1SA 18:17"/><char style="pn" closed="true">掃羅</char>對<char style="pn" closed="true">大衛</char>說：「我將大女兒<char style="pn" closed="true">米拉</char>給你為妻，只要你為我奮勇，為耶和華爭戰。」<char style="pn" closed="true">掃羅</char>心裏說：「我不好親手害他，要藉<char style="pn" closed="true">非利士</char>人的手害他。」  
 <verse eid="1SA 18:17"/><verse number="18" style="v" sid="1SA 18:18"/><char style="pn" closed="true">大衛</char>對<char style="pn" closed="true">掃羅</char>說：「我是誰，我是甚麼出身，我父家在<char style="pn" closed="true">以色列</char>中是何等的家，豈敢作王的女婿呢？」  
@@ -794,7 +794,7 @@
 <verse eid="1SA 18:28"/><verse number="29" style="v" sid="1SA 18:29"/>就更怕<char style="pn" closed="true">大衛</char>，常作<char style="pn" closed="true">大衛</char>的仇敵。   
 <verse eid="1SA 18:29"/></para>
   <para style="p"><verse number="30" style="v" sid="1SA 18:30"/>每逢<char style="pn" closed="true">非利士</char>軍長出來<char style="add" closed="true">打仗</char>，<char style="pn" closed="true">大衛</char>比<char style="pn" closed="true">掃羅</char>的臣僕做事精明，因此他的名被人尊重。   
-<verse eid="1SA 18:30"/><verse eid="1SA 18:30"/></para>
+<verse eid="1SA 18:30"/></para>
   <chapter eid="1SA 18"/>
   <chapter number="19" style="c" sid="1SA 19"/>
   <para style="s1">掃羅逼迫大衛  
@@ -826,7 +826,7 @@
 <verse eid="1SA 19:21"/><verse number="22" style="v" sid="1SA 19:22"/>然後<char style="pn" closed="true">掃羅</char>自己往<char style="pn" closed="true">拉瑪</char>去，到了<char style="pn" closed="true">西沽</char>的大井，問人說：「<char style="pn" closed="true">撒母耳</char>和<char style="pn" closed="true">大衛</char>在哪裏呢？」有人說：「在<char style="pn" closed="true">拉瑪</char>的<char style="pn" closed="true">拿約</char>。」  
 <verse eid="1SA 19:22"/><verse number="23" style="v" sid="1SA 19:23"/>他就往<char style="pn" closed="true">拉瑪</char>的<char style="pn" closed="true">拿約</char>去。上帝的靈也感動他，一面走一面說話，直到<char style="pn" closed="true">拉瑪</char>的<char style="pn" closed="true">拿約</char>。  
 <verse eid="1SA 19:23"/><verse number="24" style="v" sid="1SA 19:24"/>他就脫了衣服，在<char style="pn" closed="true">撒母耳</char>面前受感說話，一晝一夜露體躺臥。因此有句俗語說：「<char style="pn" closed="true">掃羅</char>也列在先知中嗎？」   
-<verse eid="1SA 19:24"/><verse eid="1SA 19:24"/></para>
+<verse eid="1SA 19:24"/></para>
   <chapter eid="1SA 19"/>
   <chapter number="20" style="c" sid="1SA 20"/>
   <para style="s1">約拿單幫助大衛  
@@ -879,7 +879,7 @@
 <verse eid="1SA 20:39"/><verse number="40" style="v" sid="1SA 20:40"/><char style="pn" closed="true">約拿單</char>將弓箭交給童子，吩咐說：「你拿到城裏去。」  
 <verse eid="1SA 20:40"/><verse number="41" style="v" sid="1SA 20:41"/>童子一去，<char style="pn" closed="true">大衛</char>就從<char style="add" closed="true">磐石</char>的南邊出來，俯伏在地，拜了三拜；二人親嘴，彼此哭泣，<char style="pn" closed="true">大衛</char>哭得更慟。  
 <verse eid="1SA 20:41"/><verse number="42" style="v" sid="1SA 20:42"/><char style="pn" closed="true">約拿單</char>對<char style="pn" closed="true">大衛</char>說：「我們二人曾指着耶和華的名起誓說：『願耶和華在你我中間，並你我後裔中間<char style="add" closed="true">為證</char>，直到永遠。』如今你平平安安地去吧！」<char style="pn" closed="true">大衛</char>就起身走了；<char style="pn" closed="true">約拿單</char>也回城裏去了。   
-<verse eid="1SA 20:42"/><verse eid="1SA 20:42"/></para>
+<verse eid="1SA 20:42"/></para>
   <chapter eid="1SA 20"/>
   <chapter number="21" style="c" sid="1SA 21"/>
   <para style="s1">大衛逃離掃羅  
@@ -891,7 +891,7 @@
 <verse eid="1SA 21:4"/><verse number="5" style="v" sid="1SA 21:5"/><char style="pn" closed="true">大衛</char>對祭司說：「實在約有三日我們沒有親近婦人；我出來的時候，雖是尋常行路，少年人的器皿還是潔淨的；何況今日不更是潔淨嗎？」  
 <verse eid="1SA 21:5"/><verse number="6" style="v" sid="1SA 21:6"/>祭司就拿聖<char style="add" closed="true">餅</char>給他；因為在那裏沒有別樣餅，只有更換新餅，從耶和華面前撤下來的陳設餅。  
 </para>
-  <para style="p">（  
+  <para style="p" vid="1SA 21:6">（  
 <verse eid="1SA 21:6"/><verse number="7" style="v" sid="1SA 21:7"/>當日有<char style="pn" closed="true">掃羅</char>的一個臣子留在耶和華面前。他名叫<char style="pn" closed="true">多益</char>，是<char style="pn" closed="true">以東</char>人，作<char style="pn" closed="true">掃羅</char>的司牧長。）   
 <verse eid="1SA 21:7"/></para>
   <para style="p"><verse number="8" style="v" sid="1SA 21:8"/><char style="pn" closed="true">大衛</char>問<char style="pn" closed="true">亞希米勒</char>說：「你手下有槍有刀沒有？因為王的事甚急，連刀劍器械我都沒有帶。」  
@@ -903,7 +903,7 @@
 <verse eid="1SA 21:12"/><verse number="13" style="v" sid="1SA 21:13"/>就在眾人面前改變了尋常的舉動，在他們手下假裝瘋癲，在城門的門扇上胡寫亂畫，使唾沫流在鬍子上。  
 <verse eid="1SA 21:13"/><verse number="14" style="v" sid="1SA 21:14"/><char style="pn" closed="true">亞吉</char>對臣僕說：「你們看，這人是瘋子。為甚麼帶他到我這裏來呢？  
 <verse eid="1SA 21:14"/><verse number="15" style="v" sid="1SA 21:15"/>我豈缺少瘋子，你們帶這人來在我面前瘋癲嗎？這人豈可進我的家呢？」   
-<verse eid="1SA 21:15"/><verse eid="1SA 21:15"/></para>
+<verse eid="1SA 21:15"/></para>
   <chapter eid="1SA 21"/>
   <chapter number="22" style="c" sid="1SA 22"/>
   <para style="s1">殘殺祭司  
@@ -935,7 +935,7 @@
 <verse eid="1SA 22:20"/><verse number="21" style="v" sid="1SA 22:21"/><char style="pn" closed="true">亞比亞他</char>將<char style="pn" closed="true">掃羅</char>殺耶和華祭司的事告訴<char style="pn" closed="true">大衛</char>。  
 <verse eid="1SA 22:21"/><verse number="22" style="v" sid="1SA 22:22"/><char style="pn" closed="true">大衛</char>對<char style="pn" closed="true">亞比亞他</char>說：「那日我見<char style="pn" closed="true">以東</char>人<char style="pn" closed="true">多益</char>在那裏，就知道他必告訴<char style="pn" closed="true">掃羅</char>。你父的全家<char style="add" closed="true">喪</char>命，都是因我的緣故。  
 <verse eid="1SA 22:22"/><verse number="23" style="v" sid="1SA 22:23"/>你可以住在我這裏，不要懼怕。因為尋索你命的就是尋索我的命；你在我這裏可得保全。」   
-<verse eid="1SA 22:23"/><verse eid="1SA 22:23"/></para>
+<verse eid="1SA 22:23"/></para>
   <chapter eid="1SA 22"/>
   <chapter number="23" style="c" sid="1SA 23"/>
   <para style="s1">大衛救基伊拉的居民  
@@ -955,7 +955,7 @@
 <verse eid="1SA 23:11"/><verse number="12" style="v" sid="1SA 23:12"/><char style="pn" closed="true">大衛</char>又說：「<char style="pn" closed="true">基伊拉</char>人將我和跟隨我的人交在<char style="pn" closed="true">掃羅</char>手裏不交？」耶和華說：「必交出來。」  
 <verse eid="1SA 23:12"/><verse number="13" style="v" sid="1SA 23:13"/><char style="pn" closed="true">大衛</char>和跟隨他的約有六百人，就起身出了<char style="pn" closed="true">基伊拉</char>，往他們所能往的地方去。有人告訴<char style="pn" closed="true">掃羅</char>，<char style="pn" closed="true">大衛</char>離開<char style="pn" closed="true">基伊拉</char>逃走；於是<char style="pn" closed="true">掃羅</char>不出來了。   
 <verse eid="1SA 23:13"/></para>
-  <para style="s1">大衛在山地  
+  <para style="s1" vid="1SA 23:13">大衛在山地  
 </para>
   <para style="p"><verse number="14" style="v" sid="1SA 23:14"/><char style="pn" closed="true">大衛</char>住在曠野的山寨裏，常在<char style="pn" closed="true">西弗</char>曠野的山地。<char style="pn" closed="true">掃羅</char>天天尋索<char style="pn" closed="true">大衛</char>，上帝卻不將<char style="pn" closed="true">大衛</char>交在他手裏。   
 <verse eid="1SA 23:14"/></para>
@@ -971,13 +971,13 @@
 <verse eid="1SA 23:22"/><verse number="23" style="v" sid="1SA 23:23"/>所以要看準他藏匿的地方，回來據實地告訴我，我就與你們同去。他若在<char style="pn" closed="true">猶大</char>的境內，我必從千門萬戶中搜出他來。」  
 <verse eid="1SA 23:23"/><verse number="24" style="v" sid="1SA 23:24"/><char style="pn" closed="true">西弗</char>人就起身，在<char style="pn" closed="true">掃羅</char>以先往<char style="pn" closed="true">西弗</char>去。  
 </para>
-  <para style="p"><char style="pn" closed="true">大衛</char>和跟隨他的人卻在<char style="pn" closed="true">瑪雲</char>曠野南邊的<char style="pn" closed="true">亞拉巴</char>。  
+  <para style="p" vid="1SA 23:24"><char style="pn" closed="true">大衛</char>和跟隨他的人卻在<char style="pn" closed="true">瑪雲</char>曠野南邊的<char style="pn" closed="true">亞拉巴</char>。  
 <verse eid="1SA 23:24"/><verse number="25" style="v" sid="1SA 23:25"/><char style="pn" closed="true">掃羅</char>和跟隨他的人去尋找<char style="pn" closed="true">大衛</char>；有人告訴<char style="pn" closed="true">大衛</char>，他就下到磐石，住在<char style="pn" closed="true">瑪雲</char>的曠野。<char style="pn" closed="true">掃羅</char>聽見，便在<char style="pn" closed="true">瑪雲</char>的曠野追趕<char style="pn" closed="true">大衛</char>。  
 <verse eid="1SA 23:25"/><verse number="26" style="v" sid="1SA 23:26"/><char style="pn" closed="true">掃羅</char>在山這邊走，<char style="pn" closed="true">大衛</char>和跟隨他的人在山那邊走。<char style="pn" closed="true">大衛</char>急忙躲避<char style="pn" closed="true">掃羅</char>；因為<char style="pn" closed="true">掃羅</char>和跟隨他的人，四面圍住<char style="pn" closed="true">大衛</char>和跟隨他的人，要拿獲他們。  
 <verse eid="1SA 23:26"/><verse number="27" style="v" sid="1SA 23:27"/>忽有使者來報告<char style="pn" closed="true">掃羅</char>說：「<char style="pn" closed="true">非利士</char>人犯境搶掠，請王快快回去！」  
 <verse eid="1SA 23:27"/><verse number="28" style="v" sid="1SA 23:28"/>於是<char style="pn" closed="true">掃羅</char>不追趕<char style="pn" closed="true">大衛</char>，回去攻打<char style="pn" closed="true">非利士</char>人。因此那地方名叫<char style="pn" closed="true">西拉‧哈瑪希羅結</char>。  
 <verse eid="1SA 23:28"/><verse number="29" style="v" sid="1SA 23:29"/><char style="pn" closed="true">大衛</char>從那裏上去，住在<char style="pn" closed="true">隱‧基底</char>的山寨裏。   
-<verse eid="1SA 23:29"/><verse eid="1SA 23:29"/></para>
+<verse eid="1SA 23:29"/></para>
   <chapter eid="1SA 23"/>
   <chapter number="24" style="c" sid="1SA 24"/>
   <para style="s1">大衛饒掃羅的命  
@@ -1006,16 +1006,16 @@
 <verse eid="1SA 24:19"/><verse number="20" style="v" sid="1SA 24:20"/>我也知道你必要作王，<char style="pn" closed="true">以色列</char>的國必堅立在你手裏。  
 <verse eid="1SA 24:20"/><verse number="21" style="v" sid="1SA 24:21"/>現在你要指着耶和華向我起誓，不剪除我的後裔，在我父家不滅沒我的名。」  
 <verse eid="1SA 24:21"/><verse number="22" style="v" sid="1SA 24:22"/>於是<char style="pn" closed="true">大衛</char>向<char style="pn" closed="true">掃羅</char>起誓，<char style="pn" closed="true">掃羅</char>就回家去；<char style="pn" closed="true">大衛</char>和跟隨他的人上山寨去了。   
-<verse eid="1SA 24:22"/><verse eid="1SA 24:22"/></para>
+<verse eid="1SA 24:22"/></para>
   <chapter eid="1SA 24"/>
   <chapter number="25" style="c" sid="1SA 25"/>
   <para style="s1">撒母耳去世  
 </para>
   <para style="p"><verse number="1" style="v" sid="1SA 25:1"/><char style="pn" closed="true">撒母耳</char>死了，<char style="pn" closed="true">以色列</char>眾人聚集，為他哀哭，將他葬在<char style="pn" closed="true">拉瑪</char>－他自己的墳墓<note style="f" caller="-"> <char style="fr" closed="false">25:1 </char><char style="ft" closed="false">原文是房屋</char></note>裏。  
 </para>
-  <para style="s1">大衛和亞比該  
+  <para style="s1" vid="1SA 25:1">大衛和亞比該  
 </para>
-  <para style="p"><char style="pn" closed="true">大衛</char>起身，下到<char style="pn" closed="true">巴蘭</char>的曠野。  
+  <para style="p" vid="1SA 25:1"><char style="pn" closed="true">大衛</char>起身，下到<char style="pn" closed="true">巴蘭</char>的曠野。  
 <verse eid="1SA 25:1"/><verse number="2" style="v" sid="1SA 25:2"/>在<char style="pn" closed="true">瑪雲</char>有一個人，他的產業在<char style="pn" closed="true">迦密</char>，是一個大富戶，有三千綿羊，一千山羊；他正在<char style="pn" closed="true">迦密</char>剪羊毛。  
 <verse eid="1SA 25:2"/><verse number="3" style="v" sid="1SA 25:3"/>那人名叫<char style="pn" closed="true">拿八</char>，是<char style="pn" closed="true">迦勒</char>族的人；他的妻名叫<char style="pn" closed="true">亞比該</char>，是聰明俊美的婦人。<char style="pn" closed="true">拿八</char>為人剛愎凶惡。  
 <verse eid="1SA 25:3"/><verse number="4" style="v" sid="1SA 25:4"/><char style="pn" closed="true">大衛</char>在曠野聽見說<char style="pn" closed="true">拿八</char>剪羊毛，  
@@ -1066,7 +1066,7 @@
 <verse eid="1SA 25:42"/></para>
   <para style="p"><verse number="43" style="v" sid="1SA 25:43"/><char style="pn" closed="true">大衛</char>先娶了<char style="pn" closed="true">耶斯列</char>人<char style="pn" closed="true">亞希暖</char>，她們二人都作了他的妻。  
 <verse eid="1SA 25:43"/><verse number="44" style="v" sid="1SA 25:44"/><char style="pn" closed="true">掃羅</char>已將他的女兒<char style="pn" closed="true">米甲</char>，就是<char style="pn" closed="true">大衛</char>的妻，給了<char style="pn" closed="true">迦琳</char>人<char style="pn" closed="true">拉億</char>的兒子<char style="pn" closed="true">帕提</char>為妻。   
-<verse eid="1SA 25:44"/><verse eid="1SA 25:44"/></para>
+<verse eid="1SA 25:44"/></para>
   <chapter eid="1SA 25"/>
   <chapter number="26" style="c" sid="1SA 26"/>
   <para style="s1">大衛又饒掃羅的命  
@@ -1100,7 +1100,7 @@
 <verse eid="1SA 26:22"/><verse number="23" style="v" sid="1SA 26:23"/>今日耶和華將王交在我手裏，我卻不肯伸手害耶和華的受膏者。耶和華必照各人的公義誠實報應他。  
 <verse eid="1SA 26:23"/><verse number="24" style="v" sid="1SA 26:24"/>我今日重看你的性命，願耶和華也重看我的性命，並且拯救我脫離一切患難。」  
 <verse eid="1SA 26:24"/><verse number="25" style="v" sid="1SA 26:25"/><char style="pn" closed="true">掃羅</char>對<char style="pn" closed="true">大衛</char>說：「我兒<char style="pn" closed="true">大衛</char>，願你得福！你必做大事，也必得勝。」於是<char style="pn" closed="true">大衛</char>起行，<char style="pn" closed="true">掃羅</char>回他的本處去了。   
-<verse eid="1SA 26:25"/><verse eid="1SA 26:25"/></para>
+<verse eid="1SA 26:25"/></para>
   <chapter eid="1SA 26"/>
   <chapter number="27" style="c" sid="1SA 27"/>
   <para style="s1">大衛在非利士人中間  
@@ -1119,13 +1119,13 @@
 <verse eid="1SA 27:9"/><verse number="10" style="v" sid="1SA 27:10"/><char style="pn" closed="true">亞吉</char>說：「你們今日侵奪了甚麼地方呢？」<char style="pn" closed="true">大衛</char>說：「侵奪了<char style="pn" closed="true">猶大</char>的南方、<char style="pn" closed="true">耶拉篾</char>的南方、<char style="pn" closed="true">基尼</char>的南方。」  
 <verse eid="1SA 27:10"/><verse number="11" style="v" sid="1SA 27:11"/>無論男女，<char style="pn" closed="true">大衛</char>沒有留下一個帶到<char style="pn" closed="true">迦特</char>來。他說：「恐怕他們將我們的事告訴人，說<char style="pn" closed="true">大衛</char>住在<char style="pn" closed="true">非利士</char>地的時候常常這樣行。」  
 <verse eid="1SA 27:11"/><verse number="12" style="v" sid="1SA 27:12"/><char style="pn" closed="true">亞吉</char>信了<char style="pn" closed="true">大衛</char>，心裏說：「<char style="pn" closed="true">大衛</char>使本族<char style="pn" closed="true">以色列</char>人憎惡他，所以他必永遠作我的僕人了。」   
-<verse eid="1SA 27:12"/><verse eid="1SA 27:12"/></para>
+<verse eid="1SA 27:12"/></para>
   <chapter eid="1SA 27"/>
   <chapter number="28" style="c" sid="1SA 28"/>
   <para style="p"><verse number="1" style="v" sid="1SA 28:1"/>那時，<char style="pn" closed="true">非利士</char>人聚集軍旅，要與<char style="pn" closed="true">以色列</char>人打仗。<char style="pn" closed="true">亞吉</char>對<char style="pn" closed="true">大衛</char>說：「你當知道，你和跟隨你的人都要隨我出戰。」  
 <verse eid="1SA 28:1"/><verse number="2" style="v" sid="1SA 28:2"/><char style="pn" closed="true">大衛</char>對<char style="pn" closed="true">亞吉</char>說：「僕人所能做的事，王必知道。」<char style="pn" closed="true">亞吉</char>對<char style="pn" closed="true">大衛</char>說：「這樣，我立你永遠作我的護衛長。」   
 <verse eid="1SA 28:2"/></para>
-  <para style="s1">掃羅求問女巫  
+  <para style="s1" vid="1SA 28:2">掃羅求問女巫  
 </para>
   <para style="p"><verse number="3" style="v" sid="1SA 28:3"/>那時<char style="pn" closed="true">撒母耳</char>已經死了，<char style="pn" closed="true">以色列</char>眾人為他哀哭，葬他在<char style="pn" closed="true">拉瑪</char>，就是在他本城裏。<char style="pn" closed="true">掃羅</char>曾在國內不容有交鬼的和行巫術的人。  
 <verse eid="1SA 28:3"/><verse number="4" style="v" sid="1SA 28:4"/><char style="pn" closed="true">非利士</char>人聚集，來到<char style="pn" closed="true">書念</char>安營；<char style="pn" closed="true">掃羅</char>聚集<char style="pn" closed="true">以色列</char>眾人在<char style="pn" closed="true">基利波</char>安營。  
@@ -1153,7 +1153,7 @@
 <verse eid="1SA 28:22"/><verse number="23" style="v" sid="1SA 28:23"/><char style="pn" closed="true">掃羅</char>不肯，說：「我不吃。」但他的僕人和婦人再三勸他，他才聽了他們的話，從地上起來，坐在床上。  
 <verse eid="1SA 28:23"/><verse number="24" style="v" sid="1SA 28:24"/>婦人急忙將家裏的一隻肥牛犢宰了，又拿麵摶成無酵餅烤了，  
 <verse eid="1SA 28:24"/><verse number="25" style="v" sid="1SA 28:25"/>擺在<char style="pn" closed="true">掃羅</char>和他僕人面前。他們吃完，當夜就起身走了。   
-<verse eid="1SA 28:25"/><verse eid="1SA 28:25"/></para>
+<verse eid="1SA 28:25"/></para>
   <chapter eid="1SA 28"/>
   <chapter number="29" style="c" sid="1SA 29"/>
   <para style="s1">非利士人不要大衛  
@@ -1171,7 +1171,7 @@
 <verse eid="1SA 29:8"/><verse number="9" style="v" sid="1SA 29:9"/><char style="pn" closed="true">亞吉</char>說：「我知道你在我眼前是好人，如同上帝的使者一般；只是<char style="pn" closed="true">非利士</char>人的首領說：『這人不可同我們出戰。』  
 <verse eid="1SA 29:9"/><verse number="10" style="v" sid="1SA 29:10"/>故此你和跟隨你的人，就是你本主的僕人，要明日早晨起來，等到天亮回去吧！」  
 <verse eid="1SA 29:10"/><verse number="11" style="v" sid="1SA 29:11"/>於是<char style="pn" closed="true">大衛</char>和跟隨他的人早晨起來，回往<char style="pn" closed="true">非利士</char>地去。<char style="pn" closed="true">非利士</char>人也上<char style="pn" closed="true">耶斯列</char>去了。   
-<verse eid="1SA 29:11"/><verse eid="1SA 29:11"/></para>
+<verse eid="1SA 29:11"/></para>
   <chapter eid="1SA 29"/>
   <chapter number="30" style="c" sid="1SA 30"/>
   <para style="s1">與亞瑪力人爭戰  
@@ -1212,7 +1212,7 @@
 <verse eid="1SA 30:28"/><verse number="29" style="v" sid="1SA 30:29"/>住<char style="pn" closed="true">拉哈勒</char>的，<char style="pn" closed="true">耶拉篾</char>各城的，<char style="pn" closed="true">基尼</char>各城的；  
 <verse eid="1SA 30:29"/><verse number="30" style="v" sid="1SA 30:30"/>住<char style="pn" closed="true">何珥瑪</char>的，<char style="pn" closed="true">歌拉珊</char>的，<char style="pn" closed="true">亞撻</char>的；  
 <verse eid="1SA 30:30"/><verse number="31" style="v" sid="1SA 30:31"/>住<char style="pn" closed="true">希伯崙</char>的，並<char style="pn" closed="true">大衛</char>和跟隨他的人素來所到之處的人。   
-<verse eid="1SA 30:31"/><verse eid="1SA 30:31"/></para>
+<verse eid="1SA 30:31"/></para>
   <chapter eid="1SA 30"/>
   <chapter number="31" style="c" sid="1SA 31"/>
   <para style="s1">掃羅和他兒子的死  

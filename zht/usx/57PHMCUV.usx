@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="PHM" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">腓利門書 
 </para>
@@ -15,14 +15,14 @@
 <verse eid="PHM 1:1"/><verse number="2" style="v" sid="PHM 1:2"/>和妹子<char style="pn" closed="true">亞腓亞</char>並與我們同當兵的<char style="pn" closed="true">亞基布</char>，以及在你家的教會。  
 <verse eid="PHM 1:2"/><verse number="3" style="v" sid="PHM 1:3"/>願恩惠、平安從上帝我們的父和主耶穌基督歸與你們！   
 <verse eid="PHM 1:3"/></para>
-  <para style="s1">腓利門的愛心和信心  
+  <para style="s1" vid="PHM 1:3">腓利門的愛心和信心  
 </para>
   <para style="p"><verse number="4" style="v" sid="PHM 1:4"/>我禱告的時候提到你，常為你感謝我的上帝；  
 <verse eid="PHM 1:4"/><verse number="5" style="v" sid="PHM 1:5"/>因聽說你的愛心並你向主耶穌和眾聖徒的信心<note style="f" caller="-"> <char style="fr" closed="false">1:5 </char><char style="ft" closed="false">或譯：因聽說你向主耶穌和眾聖徒有愛心有信心</char></note>。  
 <verse eid="PHM 1:5"/><verse number="6" style="v" sid="PHM 1:6"/>願你與人所同有的信心顯出功效，使人知道你們各樣善事都是為基督做的。  
 <verse eid="PHM 1:6"/><verse number="7" style="v" sid="PHM 1:7"/>兄弟啊，我為你的愛心，大有快樂，大得安慰，因眾聖徒的心從你得了暢快。   
 <verse eid="PHM 1:7"/></para>
-  <para style="s1">保羅為阿尼西謀請求  
+  <para style="s1" vid="PHM 1:7">保羅為阿尼西謀請求  
 </para>
   <para style="p"><verse number="8" style="v" sid="PHM 1:8"/>我雖然靠着基督能放膽吩咐你合宜的事，  
 <verse eid="PHM 1:8"/><verse number="9" style="v" sid="PHM 1:9"/>然而像我這有年紀的<char style="pn" closed="true">保羅</char>，現在又是為基督耶穌被囚的，寧可憑着愛心求你，  
@@ -42,7 +42,7 @@
   <para style="p"><verse number="21" style="v" sid="PHM 1:21"/>我寫信給你，深信你必順服，知道你所要行的必過於我所說的。  
 <verse eid="PHM 1:21"/><verse number="22" style="v" sid="PHM 1:22"/>此外你還要給我預備住處；因為我盼望藉着你們的禱告，必蒙恩到你們那裏去。   
 <verse eid="PHM 1:22"/></para>
-  <para style="s1">最後的問安  
+  <para style="s1" vid="PHM 1:22">最後的問安  
 </para>
   <para style="p"><verse number="23" style="v" sid="PHM 1:23"/>為基督耶穌與我同坐監的<char style="pn" closed="true">以巴弗</char>問你安。  
 <verse eid="PHM 1:23"/><verse number="24" style="v" sid="PHM 1:24"/>與我同工的<char style="pn" closed="true">馬可</char>、<char style="pn" closed="true">亞里達古</char>、<char style="pn" closed="true">底馬</char>、<char style="pn" closed="true">路加</char>也都問你安。  

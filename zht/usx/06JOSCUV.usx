@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="JOS" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">約書亞記 
 </para>
@@ -21,7 +21,7 @@
 <verse eid="JOS 1:7"/><verse number="8" style="v" sid="JOS 1:8"/>這律法書不可離開你的口，總要晝夜思想，好使你謹守遵行這書上所寫的一切話。如此，你的道路就可以亨通，凡事順利。  
 <verse eid="JOS 1:8"/><verse number="9" style="v" sid="JOS 1:9"/>我豈沒有吩咐你嗎？你當剛強壯膽！不要懼怕，也不要驚惶；因為你無論往哪裏去，耶和華－你的上帝必與你同在。」   
 <verse eid="JOS 1:9"/></para>
-  <para style="s1">約書亞吩咐百姓準備渡河  
+  <para style="s1" vid="JOS 1:9">約書亞吩咐百姓準備渡河  
 </para>
   <para style="p"><verse number="10" style="v" sid="JOS 1:10"/>於是，<char style="pn" closed="true">約書亞</char>吩咐百姓的官長說：  
 <verse eid="JOS 1:10"/><verse number="11" style="v" sid="JOS 1:11"/>「你們要走遍營中，吩咐百姓說：『當預備食物；因為三日之內你們要過這<char style="pn" closed="true">約旦河</char>，進去得耶和華－你們上帝賜你們為業之地。』」   
@@ -33,7 +33,7 @@
 <verse eid="JOS 1:15"/><verse number="16" style="v" sid="JOS 1:16"/>他們回答<char style="pn" closed="true">約書亞</char>說：「你所吩咐我們行的，我們都必行；你所差遣我們去的，我們都必去。  
 <verse eid="JOS 1:16"/><verse number="17" style="v" sid="JOS 1:17"/>我們從前在一切事上怎樣聽從<char style="pn" closed="true">摩西</char>，現在也必照樣聽從你；惟願耶和華－你的上帝與你同在，像與<char style="pn" closed="true">摩西</char>同在一樣。  
 <verse eid="JOS 1:17"/><verse number="18" style="v" sid="JOS 1:18"/>無論甚麼人違背你的命令，不聽從你所吩咐他的一切話，就必治死他。你只要剛強壯膽！」   
-<verse eid="JOS 1:18"/><verse eid="JOS 1:18"/></para>
+<verse eid="JOS 1:18"/></para>
   <chapter eid="JOS 1"/>
   <chapter number="2" style="c" sid="JOS 2"/>
   <para style="s1">約書亞派探子進耶利哥  
@@ -65,7 +65,7 @@
   <para style="p"><verse number="22" style="v" sid="JOS 2:22"/>二人到山上，在那裏住了三天，等着追趕的人回去了。追趕的人一路找他們，卻找不着。  
 <verse eid="JOS 2:22"/><verse number="23" style="v" sid="JOS 2:23"/>二人就下山回來，過了<char style="add" closed="true">河</char>，到<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>那裏，向他述說所遭遇的一切事；  
 <verse eid="JOS 2:23"/><verse number="24" style="v" sid="JOS 2:24"/>又對<char style="pn" closed="true">約書亞</char>說：「耶和華果然將那全地交在我們手中；那地的一切居民在我們面前<char style="add" closed="true">心</char>都消化了。」   
-<verse eid="JOS 2:24"/><verse eid="JOS 2:24"/></para>
+<verse eid="JOS 2:24"/></para>
   <chapter eid="JOS 2"/>
   <chapter number="3" style="c" sid="JOS 3"/>
   <para style="s1">以色列人過約旦河  
@@ -88,7 +88,7 @@
 <verse eid="JOS 3:14"/><verse number="15" style="v" sid="JOS 3:15"/>他們到了<char style="pn" closed="true">約旦河</char>，腳一入水（原來<char style="pn" closed="true">約旦河</char>水在收割的日子漲過兩岸），  
 <verse eid="JOS 3:15"/><verse number="16" style="v" sid="JOS 3:16"/>那從上往下流的水便在極遠之地、<char style="pn" closed="true">撒拉但</char>旁的<char style="pn" closed="true">亞當</char>城那裏停住，立起成壘；那往<char style="pn" closed="true">亞拉巴</char>的海，就是<char style="pn" closed="true">鹽海</char>，下流的水全然斷絕。於是百姓在<char style="pn" closed="true">耶利哥</char>的對面過去了。  
 <verse eid="JOS 3:16"/><verse number="17" style="v" sid="JOS 3:17"/>抬耶和華約櫃的祭司在<char style="pn" closed="true">約旦河</char>中的乾地上站定，<char style="pn" closed="true">以色列</char>眾人都從乾地上過去，直到國民盡都過了<char style="pn" closed="true">約旦河</char>。   
-<verse eid="JOS 3:17"/><verse eid="JOS 3:17"/></para>
+<verse eid="JOS 3:17"/></para>
   <chapter eid="JOS 3"/>
   <chapter number="4" style="c" sid="JOS 4"/>
   <para style="s1">立石為記  
@@ -105,7 +105,7 @@
 <verse eid="JOS 4:8"/><verse number="9" style="v" sid="JOS 4:9"/><char style="pn" closed="true">約書亞</char>另把十二塊石頭立在<char style="pn" closed="true">約旦河</char>中，在抬約櫃的祭司腳站立的地方；直到今日，那石頭還在那裏。  
 <verse eid="JOS 4:9"/><verse number="10" style="v" sid="JOS 4:10"/>抬<char style="add" closed="true">約</char>櫃的祭司站在<char style="pn" closed="true">約旦河</char>中，等到耶和華曉諭<char style="pn" closed="true">約書亞</char>吩咐百姓的事辦完了，是照<char style="pn" closed="true">摩西</char>所吩咐<char style="pn" closed="true">約書亞</char>的一切話。  
 </para>
-  <para style="p">於是百姓急速過去了。  
+  <para style="p" vid="JOS 4:10">於是百姓急速過去了。  
 <verse eid="JOS 4:10"/><verse number="11" style="v" sid="JOS 4:11"/>眾百姓盡都過了河，耶和華的<char style="add" closed="true">約</char>櫃和祭司就在百姓面前過去。  
 <verse eid="JOS 4:11"/><verse number="12" style="v" sid="JOS 4:12"/><char style="pn" closed="true">呂便</char>人、<char style="pn" closed="true">迦得</char>人、<char style="pn" closed="true">瑪拿西</char>半支派的人都照<char style="pn" closed="true">摩西</char>所吩咐他們的，帶着兵器在<char style="pn" closed="true">以色列</char>人前頭過去。  
 <verse eid="JOS 4:12"/><verse number="13" style="v" sid="JOS 4:13"/>約有四萬人都準備打仗，在耶和華面前過去，到<char style="pn" closed="true">耶利哥</char>的平原，等候上陣。  
@@ -122,12 +122,12 @@
 <verse eid="JOS 4:21"/><verse number="22" style="v" sid="JOS 4:22"/>你們就告訴他們說：『<char style="pn" closed="true">以色列</char>人曾走乾地過這<char style="pn" closed="true">約旦河</char>；  
 <verse eid="JOS 4:22"/><verse number="23" style="v" sid="JOS 4:23"/>因為耶和華－你們的上帝在你們前面使<char style="pn" closed="true">約旦河</char>的水乾了，等着你們過來，就如耶和華－你們的上帝從前在我們前面使<char style="pn" closed="true">紅海</char>乾了，等着我們過來一樣，  
 <verse eid="JOS 4:23"/><verse number="24" style="v" sid="JOS 4:24"/>要使地上萬民都知道，耶和華的手大有能力，也要使你們永遠敬畏耶和華－你們的上帝。』」   
-<verse eid="JOS 4:24"/><verse eid="JOS 4:24"/></para>
+<verse eid="JOS 4:24"/></para>
   <chapter eid="JOS 4"/>
   <chapter number="5" style="c" sid="JOS 5"/>
   <para style="p"><verse number="1" style="v" sid="JOS 5:1"/><char style="pn" closed="true">約旦河</char>西<char style="pn" closed="true">亞摩利</char>人的諸王和靠海<char style="pn" closed="true">迦南</char>人的諸王，聽見耶和華在<char style="pn" closed="true">以色列</char>人前面使<char style="pn" closed="true">約旦河</char>的水乾了，等到我們過去，他們的心因<char style="pn" closed="true">以色列</char>人的緣故就消化了，不再有膽氣。   
 <verse eid="JOS 5:1"/></para>
-  <para style="s1">在吉甲行割禮  
+  <para style="s1" vid="JOS 5:1">在吉甲行割禮  
 </para>
   <para style="p"><verse number="2" style="v" sid="JOS 5:2"/>那時，耶和華吩咐<char style="pn" closed="true">約書亞</char>說：「你製造火石刀，第二次給<char style="pn" closed="true">以色列</char>人行割禮。」  
 <verse eid="JOS 5:2"/><verse number="3" style="v" sid="JOS 5:3"/><char style="pn" closed="true">約書亞</char>就製造了火石刀，在「除皮山」那裏給<char style="pn" closed="true">以色列</char>人行割禮。  
@@ -143,12 +143,12 @@
 <verse eid="JOS 5:10"/><verse number="11" style="v" sid="JOS 5:11"/>逾越節的次日，他們就吃了那地的出產；正當那日吃無酵餅和烘的穀。  
 <verse eid="JOS 5:11"/><verse number="12" style="v" sid="JOS 5:12"/>他們吃了那地的出產，第二日嗎哪就止住了，<char style="pn" closed="true">以色列</char>人也不再有嗎哪了。那一年，他們卻吃<char style="pn" closed="true">迦南</char>地的出產。   
 <verse eid="JOS 5:12"/></para>
-  <para style="s1">約書亞和耶和華軍隊的元帥  
+  <para style="s1" vid="JOS 5:12">約書亞和耶和華軍隊的元帥  
 </para>
   <para style="p"><verse number="13" style="v" sid="JOS 5:13"/><char style="pn" closed="true">約書亞</char>靠近<char style="pn" closed="true">耶利哥</char>的時候，舉目觀看，不料，有一個人手裏有拔出來的刀，對面站立。<char style="pn" closed="true">約書亞</char>到他那裏，問他說：「你是幫助我們呢，是幫助我們敵人呢？」  
 <verse eid="JOS 5:13"/><verse number="14" style="v" sid="JOS 5:14"/>他回答說：「不是的，我來是要作耶和華軍隊的元帥。」<char style="pn" closed="true">約書亞</char>就俯伏在地下拜，說：「我主有甚麼話吩咐僕人。」  
 <verse eid="JOS 5:14"/><verse number="15" style="v" sid="JOS 5:15"/>耶和華軍隊的元帥對<char style="pn" closed="true">約書亞</char>說：「把你腳上的鞋脫下來，因為你所站的地方是聖的。」<char style="pn" closed="true">約書亞</char>就照着行了。   
-<verse eid="JOS 5:15"/><verse eid="JOS 5:15"/></para>
+<verse eid="JOS 5:15"/></para>
   <chapter eid="JOS 5"/>
   <chapter number="6" style="c" sid="JOS 6"/>
   <para style="s1">耶利哥城陷落  
@@ -185,12 +185,12 @@
 <verse eid="JOS 6:25"/></para>
   <para style="p"><verse number="26" style="v" sid="JOS 6:26"/>當時，<char style="pn" closed="true">約書亞</char>叫眾人起誓說：「有興起重修這<char style="pn" closed="true">耶利哥</char>城的人，當在耶和華面前受咒詛。  
 </para>
-  <para style="q1">他立根基的時候，必喪長子，  
+  <para style="q1" vid="JOS 6:26">他立根基的時候，必喪長子，  
 </para>
-  <para style="q1">安門的時候，必喪幼子。」   
+  <para style="q1" vid="JOS 6:26">安門的時候，必喪幼子。」   
 <verse eid="JOS 6:26"/></para>
   <para style="p"><verse number="27" style="v" sid="JOS 6:27"/>耶和華與<char style="pn" closed="true">約書亞</char>同在，<char style="pn" closed="true">約書亞</char>的聲名傳揚遍地。   
-<verse eid="JOS 6:27"/><verse eid="JOS 6:27"/></para>
+<verse eid="JOS 6:27"/></para>
   <chapter eid="JOS 6"/>
   <chapter number="7" style="c" sid="JOS 7"/>
   <para style="s1">亞干犯罪  
@@ -226,7 +226,7 @@
 <verse eid="JOS 7:23"/><verse number="24" style="v" sid="JOS 7:24"/><char style="pn" closed="true">約書亞</char>和<char style="pn" closed="true">以色列</char>眾人把<char style="pn" closed="true">謝拉</char>的曾孫<char style="pn" closed="true">亞干</char>和那銀子、那件衣服、那條金子，並<char style="pn" closed="true">亞干</char>的兒女、牛、驢、羊、帳棚，以及他所有的，都帶到<char style="pn" closed="true">亞割谷</char>去。  
 <verse eid="JOS 7:24"/><verse number="25" style="v" sid="JOS 7:25"/><char style="pn" closed="true">約書亞</char>說：「你為甚麼連累我們呢？今日耶和華必叫你受連累。」於是<char style="pn" closed="true">以色列</char>眾人用石頭打死他，將石頭扔在其上，又用火焚燒他所有的<note style="f" caller="-"> <char style="fr" closed="false">7:25 </char><char style="ft" closed="false">原文是他們</char></note>。  
 <verse eid="JOS 7:25"/><verse number="26" style="v" sid="JOS 7:26"/>眾人在<char style="pn" closed="true">亞干</char>身上堆成一大堆石頭，直存到今日。於是耶和華轉意，不發他的烈怒。因此那地方名叫<char style="pn" closed="true">亞割谷</char><note style="f" caller="-"> <char style="fr" closed="false">7:26 </char><char style="ft" closed="false">就是連累的意思</char></note>，直到今日。   
-<verse eid="JOS 7:26"/><verse eid="JOS 7:26"/></para>
+<verse eid="JOS 7:26"/></para>
   <chapter eid="JOS 7"/>
   <chapter number="8" style="c" sid="JOS 8"/>
   <para style="s1">攻取艾城  
@@ -265,7 +265,7 @@
 <verse eid="JOS 8:27"/><verse number="28" style="v" sid="JOS 8:28"/><char style="pn" closed="true">約書亞</char>將<char style="pn" closed="true">艾</char>城焚燒，使城永為高堆、荒場，直到今日；  
 <verse eid="JOS 8:28"/><verse number="29" style="v" sid="JOS 8:29"/>又將<char style="pn" closed="true">艾</char>城王掛在樹上，直到晚上。日落的時候，<char style="pn" closed="true">約書亞</char>吩咐人把屍首從樹上取下來，丟在城門口，在屍首上堆成一大堆石頭，直存到今日。   
 <verse eid="JOS 8:29"/></para>
-  <para style="s1">在以巴路山上宣讀律法  
+  <para style="s1" vid="JOS 8:29">在以巴路山上宣讀律法  
 </para>
   <para style="p"><verse number="30" style="v" sid="JOS 8:30"/>那時，<char style="pn" closed="true">約書亞</char>在<char style="pn" closed="true">以巴路山</char>上為耶和華－<char style="pn" closed="true">以色列</char>的上帝築一座壇，  
 <verse eid="JOS 8:30"/><verse number="31" style="v" sid="JOS 8:31"/>是用沒有動過鐵器的整石頭築的，照着耶和華僕人<char style="pn" closed="true">摩西</char>所吩咐<char style="pn" closed="true">以色列</char>人的話，正如<char style="pn" closed="true">摩西</char>律法書上所寫的。眾人在這壇上給耶和華奉獻燔祭和平安祭。  
@@ -273,7 +273,7 @@
 <verse eid="JOS 8:32"/><verse number="33" style="v" sid="JOS 8:33"/><char style="pn" closed="true">以色列</char>眾人，無論是本地人、是寄居的，和長老、官長，並審判官，都站在<char style="add" closed="true">約</char>櫃兩旁，在抬耶和華約櫃的祭司<char style="pn" closed="true">利未</char>人面前，一半對着<char style="pn" closed="true">基利心山</char>，一半對着<char style="pn" closed="true">以巴路山</char>，為<char style="pn" closed="true">以色列</char>民祝福，正如耶和華僕人<char style="pn" closed="true">摩西</char>先前所吩咐的。  
 <verse eid="JOS 8:33"/><verse number="34" style="v" sid="JOS 8:34"/>隨後，<char style="pn" closed="true">約書亞</char>將律法上祝福、咒詛的話，照着律法書上一切所寫的，都宣讀了一遍。  
 <verse eid="JOS 8:34"/><verse number="35" style="v" sid="JOS 8:35"/><char style="pn" closed="true">摩西</char>所吩咐的一切話，<char style="pn" closed="true">約書亞</char>在<char style="pn" closed="true">以色列</char>全會眾和婦女、孩子，並他們中間寄居的外人面前，沒有一句不宣讀的。   
-<verse eid="JOS 8:35"/><verse eid="JOS 8:35"/></para>
+<verse eid="JOS 8:35"/></para>
   <chapter eid="JOS 8"/>
   <chapter number="9" style="c" sid="JOS 9"/>
   <para style="s1">基遍人欺瞞約書亞  
@@ -308,7 +308,7 @@
 <verse eid="JOS 9:24"/><verse number="25" style="v" sid="JOS 9:25"/>現在我們在你手中，你以怎樣待我們為善為正，就怎樣做吧！」  
 <verse eid="JOS 9:25"/><verse number="26" style="v" sid="JOS 9:26"/>於是<char style="pn" closed="true">約書亞</char>這樣待他們，救他們脫離<char style="pn" closed="true">以色列</char>人的手，<char style="pn" closed="true">以色列</char>人就沒有殺他們。  
 <verse eid="JOS 9:26"/><verse number="27" style="v" sid="JOS 9:27"/>當日<char style="pn" closed="true">約書亞</char>使他們在耶和華所要選擇的地方，為會眾和耶和華的壇作劈柴挑水的人，直到今日。   
-<verse eid="JOS 9:27"/><verse eid="JOS 9:27"/></para>
+<verse eid="JOS 9:27"/></para>
   <chapter eid="JOS 9"/>
   <chapter number="10" style="c" sid="JOS 10"/>
   <para style="s1">擊敗亞摩利人  
@@ -328,20 +328,20 @@
 <verse eid="JOS 10:11"/></para>
   <para style="p"><verse number="12" style="v" sid="JOS 10:12"/>當耶和華將<char style="pn" closed="true">亞摩利</char>人交付<char style="pn" closed="true">以色列</char>人的日子，<char style="pn" closed="true">約書亞</char>就禱告耶和華，在<char style="pn" closed="true">以色列</char>人眼前說：  
 </para>
-  <para style="q1">日頭啊，你要停在<char style="pn" closed="true">基遍</char>；  
+  <para style="q1" vid="JOS 10:12">日頭啊，你要停在<char style="pn" closed="true">基遍</char>；  
 </para>
-  <para style="q1">月亮啊，你要止在<char style="pn" closed="true">亞雅崙谷</char>。   
+  <para style="q1" vid="JOS 10:12">月亮啊，你要止在<char style="pn" closed="true">亞雅崙谷</char>。   
 <verse eid="JOS 10:12"/></para>
   <para style="q1"><verse number="13" style="v" sid="JOS 10:13"/>於是日頭停留，月亮止住，  
 </para>
-  <para style="q1">直等國民向敵人報仇。  
+  <para style="q1" vid="JOS 10:13">直等國民向敵人報仇。  
 </para>
-  <para style="m">這事豈不是寫在<char style="pn" closed="true">雅煞珥</char>書上嗎？日頭在天當中停住，不急速下落，約有一日之久。  
+  <para style="m" vid="JOS 10:13">這事豈不是寫在<char style="pn" closed="true">雅煞珥</char>書上嗎？日頭在天當中停住，不急速下落，約有一日之久。  
 <verse eid="JOS 10:13"/><verse number="14" style="v" sid="JOS 10:14"/>在這日以前，這日以後，耶和華聽人的禱告，沒有像這日的，是因耶和華為<char style="pn" closed="true">以色列</char>爭戰。   
 <verse eid="JOS 10:14"/></para>
   <para style="p"><verse number="15" style="v" sid="JOS 10:15"/><char style="pn" closed="true">約書亞</char>和<char style="pn" closed="true">以色列</char>眾人回到<char style="pn" closed="true">吉甲</char>的營中。   
 <verse eid="JOS 10:15"/></para>
-  <para style="s1">生擒亞摩利的五王  
+  <para style="s1" vid="JOS 10:15">生擒亞摩利的五王  
 </para>
   <para style="p"><verse number="16" style="v" sid="JOS 10:16"/>那五王逃跑，藏在<char style="pn" closed="true">瑪基大</char>洞裏。  
 <verse eid="JOS 10:16"/><verse number="17" style="v" sid="JOS 10:17"/>有人告訴<char style="pn" closed="true">約書亞</char>說：「那五王已經找到了，都藏在<char style="pn" closed="true">瑪基大</char>洞裏。」  
@@ -357,7 +357,7 @@
 <verse eid="JOS 10:25"/><verse number="26" style="v" sid="JOS 10:26"/>隨後<char style="pn" closed="true">約書亞</char>將這五王殺死，掛在五棵樹上。他們就在樹上直掛到晚上。  
 <verse eid="JOS 10:26"/><verse number="27" style="v" sid="JOS 10:27"/>日頭要落的時候，<char style="pn" closed="true">約書亞</char>一吩咐，人就把屍首從樹上取下來，丟在他們藏過的洞裏，把幾塊大石頭放在洞口，直存到今日。   
 <verse eid="JOS 10:27"/></para>
-  <para style="s1">約書亞攻取更多的城邑  
+  <para style="s1" vid="JOS 10:27">約書亞攻取更多的城邑  
 </para>
   <para style="p"><verse number="28" style="v" sid="JOS 10:28"/>當日，<char style="pn" closed="true">約書亞</char>奪了<char style="pn" closed="true">瑪基大</char>，用刀擊殺城中的人和王；將其中一切人口盡行殺滅，沒有留下一個。他待<char style="pn" closed="true">瑪基大</char>王，像從前待<char style="pn" closed="true">耶利哥</char>王一樣。   
 <verse eid="JOS 10:28"/></para>
@@ -381,7 +381,7 @@
 <verse eid="JOS 10:40"/><verse number="41" style="v" sid="JOS 10:41"/><char style="pn" closed="true">約書亞</char>從<char style="pn" closed="true">加低斯‧巴尼亞</char>攻擊到<char style="pn" closed="true">迦薩</char>，又攻擊<char style="pn" closed="true">歌珊</char>全地，直到<char style="pn" closed="true">基遍</char>。  
 <verse eid="JOS 10:41"/><verse number="42" style="v" sid="JOS 10:42"/><char style="pn" closed="true">約書亞</char>一時殺敗了這些王，並奪了他們的地，因為耶和華－<char style="pn" closed="true">以色列</char>的上帝為<char style="pn" closed="true">以色列</char>爭戰。  
 <verse eid="JOS 10:42"/><verse number="43" style="v" sid="JOS 10:43"/>於是<char style="pn" closed="true">約書亞</char>和<char style="pn" closed="true">以色列</char>眾人回到<char style="pn" closed="true">吉甲</char>的營中。   
-<verse eid="JOS 10:43"/><verse eid="JOS 10:43"/></para>
+<verse eid="JOS 10:43"/></para>
   <chapter eid="JOS 10"/>
   <chapter number="11" style="c" sid="JOS 11"/>
   <para style="s1">約書亞擊敗耶賓和他的盟國  
@@ -404,7 +404,7 @@
 <verse eid="JOS 11:13"/><verse number="14" style="v" sid="JOS 11:14"/>那些城邑所有的財物和牲畜，<char style="pn" closed="true">以色列</char>人都取為自己的掠物；惟有一切人口都用刀擊殺，直到殺盡；凡有氣息的沒有留下一個。  
 <verse eid="JOS 11:14"/><verse number="15" style="v" sid="JOS 11:15"/>耶和華怎樣吩咐他僕人<char style="pn" closed="true">摩西</char>，<char style="pn" closed="true">摩西</char>就照樣吩咐<char style="pn" closed="true">約書亞</char>，<char style="pn" closed="true">約書亞</char>也照樣行。凡耶和華所吩咐<char style="pn" closed="true">摩西</char>的，<char style="pn" closed="true">約書亞</char>沒有一件懈怠不行的。   
 <verse eid="JOS 11:15"/></para>
-  <para style="s1">約書亞佔領的土地  
+  <para style="s1" vid="JOS 11:15">約書亞佔領的土地  
 </para>
   <para style="p"><verse number="16" style="v" sid="JOS 11:16"/><char style="pn" closed="true">約書亞</char>奪了那全地，就是山地、一帶南地、<char style="pn" closed="true">歌珊</char>全地、高原、<char style="pn" closed="true">亞拉巴</char>、<char style="pn" closed="true">以色列</char>的山地，和山下的高原。  
 <verse eid="JOS 11:16"/><verse number="17" style="v" sid="JOS 11:17"/>從上<char style="pn" closed="true">西珥</char>的<char style="pn" closed="true">哈拉山</char>，直到<char style="pn" closed="true">黑門山</char>下<char style="pn" closed="true">黎巴嫩</char>平原的<char style="pn" closed="true">巴力‧迦得</char>，並且擒獲那些地的諸王，將他們殺死。  
@@ -415,7 +415,7 @@
   <para style="p"><verse number="21" style="v" sid="JOS 11:21"/>當時<char style="pn" closed="true">約書亞</char>來到，將住山地、<char style="pn" closed="true">希伯崙</char>、<char style="pn" closed="true">底璧</char>、<char style="pn" closed="true">亞拿伯</char>、<char style="pn" closed="true">猶大</char>山地、<char style="pn" closed="true">以色列</char>山地所有的<char style="pn" closed="true">亞衲</char>族人剪除了。<char style="pn" closed="true">約書亞</char>將他們和他們的城邑盡都毀滅。  
 <verse eid="JOS 11:21"/><verse number="22" style="v" sid="JOS 11:22"/>在<char style="pn" closed="true">以色列</char>人的地沒有留下一個<char style="pn" closed="true">亞衲</char>族人，只在<char style="pn" closed="true">迦薩</char>、<char style="pn" closed="true">迦特</char>，和<char style="pn" closed="true">亞實突</char>有留下的。  
 <verse eid="JOS 11:22"/><verse number="23" style="v" sid="JOS 11:23"/>這樣，<char style="pn" closed="true">約書亞</char>照着耶和華所吩咐<char style="pn" closed="true">摩西</char>的一切話奪了那全地，就按着<char style="pn" closed="true">以色列</char>支派的宗族將地分給他們為業。於是國中太平，沒有爭戰了。   
-<verse eid="JOS 11:23"/><verse eid="JOS 11:23"/></para>
+<verse eid="JOS 11:23"/></para>
   <chapter eid="JOS 11"/>
   <chapter number="12" style="c" sid="JOS 12"/>
   <para style="s1">摩西擊敗的諸王  
@@ -427,7 +427,7 @@
 <verse eid="JOS 12:4"/><verse number="5" style="v" sid="JOS 12:5"/>他所管之地是<char style="pn" closed="true">黑門山</char>、<char style="pn" closed="true">撒迦</char>、<char style="pn" closed="true">巴珊</char>全地，直到<char style="pn" closed="true">基述</char>人和<char style="pn" closed="true">瑪迦</char>人的境界，並<char style="pn" closed="true">基列</char>一半，直到<char style="pn" closed="true">希實本</char>王<char style="pn" closed="true">西宏</char>的境界。  
 <verse eid="JOS 12:5"/><verse number="6" style="v" sid="JOS 12:6"/>這二王是耶和華僕人<char style="pn" closed="true">摩西</char>和<char style="pn" closed="true">以色列</char>人所擊殺的；耶和華僕人<char style="pn" closed="true">摩西</char>將他們的地賜給<char style="pn" closed="true">呂便</char>人、<char style="pn" closed="true">迦得</char>人，和<char style="pn" closed="true">瑪拿西</char>半支派的人為業。   
 <verse eid="JOS 12:6"/></para>
-  <para style="s1">約書亞擊敗的諸王  
+  <para style="s1" vid="JOS 12:6">約書亞擊敗的諸王  
 </para>
   <para style="p"><verse number="7" style="v" sid="JOS 12:7"/><char style="pn" closed="true">約書亞</char>和<char style="pn" closed="true">以色列</char>人在<char style="pn" closed="true">約旦河</char>西擊殺了諸王。他們的地是從<char style="pn" closed="true">黎巴嫩</char>平原的<char style="pn" closed="true">巴力‧迦得</char>，直到上<char style="pn" closed="true">西珥</char>的<char style="pn" closed="true">哈拉山</char>。<char style="pn" closed="true">約書亞</char>就將那地按着<char style="pn" closed="true">以色列</char>支派的宗族分給他們為業，  
 <verse eid="JOS 12:7"/><verse number="8" style="v" sid="JOS 12:8"/>就是<char style="pn" closed="true">赫</char>人、<char style="pn" closed="true">亞摩利</char>人、<char style="pn" closed="true">迦南</char>人、<char style="pn" closed="true">比利洗</char>人、<char style="pn" closed="true">希未</char>人、<char style="pn" closed="true">耶布斯</char>人的山地、高原<char style="pn" closed="true">亞拉巴</char>、山坡、曠野，和南地。  
@@ -447,7 +447,7 @@
 <verse eid="JOS 12:21"/><verse number="22" style="v" sid="JOS 12:22"/>一個是<char style="pn" closed="true">基低斯</char>王，一個是靠近<char style="pn" closed="true">迦密</char>的<char style="pn" closed="true">約念</char>王，  
 <verse eid="JOS 12:22"/><verse number="23" style="v" sid="JOS 12:23"/>一個是<char style="pn" closed="true">多珥</char>山岡的<char style="pn" closed="true">多珥</char>王，一個是<char style="pn" closed="true">吉甲</char>的<char style="pn" closed="true">戈印</char>王，  
 <verse eid="JOS 12:23"/><verse number="24" style="v" sid="JOS 12:24"/>一個是<char style="pn" closed="true">得撒</char>王；共計三十一個王。   
-<verse eid="JOS 12:24"/><verse eid="JOS 12:24"/></para>
+<verse eid="JOS 12:24"/></para>
   <chapter eid="JOS 12"/>
   <chapter number="13" style="c" sid="JOS 13"/>
   <para style="s1">尚未佔領之地  
@@ -460,7 +460,7 @@
 <verse eid="JOS 13:5"/><verse number="6" style="v" sid="JOS 13:6"/>山地的一切居民，從<char style="pn" closed="true">黎巴嫩</char>直到<char style="pn" closed="true">米斯利弗‧瑪音</char>，就是所有的<char style="pn" closed="true">西頓</char>人，我必在<char style="pn" closed="true">以色列</char>人面前趕出他們去。你只管照我所吩咐的，將這地拈鬮分給<char style="pn" closed="true">以色列</char>人為業。  
 <verse eid="JOS 13:6"/><verse number="7" style="v" sid="JOS 13:7"/>現在你要把這地分給九個支派和<char style="pn" closed="true">瑪拿西</char>半個支派為業。」   
 <verse eid="JOS 13:7"/></para>
-  <para style="s1">分配約旦河東之地  
+  <para style="s1" vid="JOS 13:7">分配約旦河東之地  
 </para>
   <para style="p"><verse number="8" style="v" sid="JOS 13:8"/><char style="pn" closed="true">瑪拿西</char>那半支派和<char style="pn" closed="true">呂便</char>、<char style="pn" closed="true">迦得</char>二支派已經受了產業，就是耶和華的僕人<char style="pn" closed="true">摩西</char>在<char style="pn" closed="true">約旦河</char>東所賜給他們的：  
 <verse eid="JOS 13:8"/><verse number="9" style="v" sid="JOS 13:9"/>是從<char style="pn" closed="true">亞嫩谷</char>邊的<char style="pn" closed="true">亞羅珥</char>和谷中的城，並<char style="pn" closed="true">米底巴</char>的全平原，直到<char style="pn" closed="true">底本</char>，  
@@ -471,7 +471,7 @@
 <verse eid="JOS 13:13"/></para>
   <para style="p"><verse number="14" style="v" sid="JOS 13:14"/>只是<char style="pn" closed="true">利未</char>支派，<char style="pn" closed="true">摩西</char> <note style="f" caller="-"> <char style="fr" closed="false">13:14 </char><char style="ft" closed="false">原文是他</char></note> 沒有把產業分給他們。他們的產業乃是獻與耶和華－<char style="pn" closed="true">以色列</char>上帝的火祭，正如耶和華所應許他們的。   
 <verse eid="JOS 13:14"/></para>
-  <para style="s1">分給呂便支派的土地  
+  <para style="s1" vid="JOS 13:14">分給呂便支派的土地  
 </para>
   <para style="p"><verse number="15" style="v" sid="JOS 13:15"/><char style="pn" closed="true">摩西</char>按着<char style="pn" closed="true">呂便</char>支派的宗族分給他們<char style="add" closed="true">產業</char>。  
 <verse eid="JOS 13:15"/><verse number="16" style="v" sid="JOS 13:16"/>他們的境界是<char style="pn" closed="true">亞嫩谷</char>邊的<char style="pn" closed="true">亞羅珥</char>和谷中的城，靠近<char style="pn" closed="true">米底巴</char>的全平原；  
@@ -483,7 +483,7 @@
 <verse eid="JOS 13:21"/><verse number="22" style="v" sid="JOS 13:22"/>那時<char style="pn" closed="true">以色列</char>人在所殺的人中，也用刀殺了<char style="pn" closed="true">比珥</char>的兒子術士<char style="pn" closed="true">巴蘭</char>。  
 <verse eid="JOS 13:22"/><verse number="23" style="v" sid="JOS 13:23"/><char style="pn" closed="true">呂便</char>人的境界就是<char style="pn" closed="true">約旦河</char>與靠近<char style="pn" closed="true">約旦河</char>的地。以上是<char style="pn" closed="true">呂便</char>人按着宗族所得為業的諸城，並屬城的村莊。   
 <verse eid="JOS 13:23"/></para>
-  <para style="s1">分給迦得支派的土地  
+  <para style="s1" vid="JOS 13:23">分給迦得支派的土地  
 </para>
   <para style="p"><verse number="24" style="v" sid="JOS 13:24"/><char style="pn" closed="true">摩西</char>按着<char style="pn" closed="true">迦得</char>支派的宗族分給他們<char style="add" closed="true">產業</char>。  
 <verse eid="JOS 13:24"/><verse number="25" style="v" sid="JOS 13:25"/>他們的境界是<char style="pn" closed="true">雅謝</char>和<char style="pn" closed="true">基列</char>的各城，並<char style="pn" closed="true">亞捫</char>人的一半地，直到<char style="pn" closed="true">拉巴</char>前的<char style="pn" closed="true">亞羅珥</char>；  
@@ -491,7 +491,7 @@
 <verse eid="JOS 13:26"/><verse number="27" style="v" sid="JOS 13:27"/>並谷中的<char style="pn" closed="true">伯‧亞蘭</char>、<char style="pn" closed="true">伯‧寧拉</char>、<char style="pn" closed="true">疏割</char>、<char style="pn" closed="true">撒分</char>，就是<char style="pn" closed="true">希實本</char>王<char style="pn" closed="true">西宏</char>國中的餘地，以及<char style="pn" closed="true">約旦河</char>與靠近<char style="pn" closed="true">約旦河</char>的地，直到<char style="pn" closed="true">基尼烈海</char>的極邊，都在<char style="pn" closed="true">約旦河</char>東。  
 <verse eid="JOS 13:27"/><verse number="28" style="v" sid="JOS 13:28"/>以上是<char style="pn" closed="true">迦得</char>人按着宗族所得為業的諸城，並屬城的村莊。   
 <verse eid="JOS 13:28"/></para>
-  <para style="s1">分給瑪拿西半支派的土地  
+  <para style="s1" vid="JOS 13:28">分給瑪拿西半支派的土地  
 </para>
   <para style="p"><verse number="29" style="v" sid="JOS 13:29"/><char style="pn" closed="true">摩西</char>把<char style="add" closed="true">產業</char>分給<char style="pn" closed="true">瑪拿西</char>半支派，是按着<char style="pn" closed="true">瑪拿西</char>半支派的宗族所分的。  
 <verse eid="JOS 13:29"/><verse number="30" style="v" sid="JOS 13:30"/>他們的境界是從<char style="pn" closed="true">瑪哈念</char>起，包括<char style="pn" closed="true">巴珊</char>全地，就是<char style="pn" closed="true">巴珊</char>王<char style="pn" closed="true">噩</char>的全國，並在<char style="pn" closed="true">巴珊</char>、<char style="pn" closed="true">睚珥</char>的一切城邑，共六十個。  
@@ -499,7 +499,7 @@
 <verse eid="JOS 13:31"/></para>
   <para style="p"><verse number="32" style="v" sid="JOS 13:32"/>以上是<char style="pn" closed="true">摩西</char>在<char style="pn" closed="true">約旦河</char>東對着<char style="pn" closed="true">耶利哥</char>的<char style="pn" closed="true">摩押</char>平原所分給他們的產業。  
 <verse eid="JOS 13:32"/><verse number="33" style="v" sid="JOS 13:33"/>只是<char style="pn" closed="true">利未</char>支派，<char style="pn" closed="true">摩西</char>沒有把產業分給他們。耶和華－<char style="pn" closed="true">以色列</char>的上帝是他們的產業，正如耶和華所應許他們的。   
-<verse eid="JOS 13:33"/><verse eid="JOS 13:33"/></para>
+<verse eid="JOS 13:33"/></para>
   <chapter eid="JOS 13"/>
   <chapter number="14" style="c" sid="JOS 14"/>
   <para style="s1">分配約旦河西的土地  
@@ -510,7 +510,7 @@
 <verse eid="JOS 14:3"/><verse number="4" style="v" sid="JOS 14:4"/>因為<char style="pn" closed="true">約瑟</char>的子孫是兩個支派，就是<char style="pn" closed="true">瑪拿西</char>和<char style="pn" closed="true">以法蓮</char>，所以沒有把地分給<char style="pn" closed="true">利未</char>人，但給他們城邑居住，並城邑的郊野，可以牧養他們的牲畜，安置他們的財物。  
 <verse eid="JOS 14:4"/><verse number="5" style="v" sid="JOS 14:5"/>耶和華怎樣吩咐<char style="pn" closed="true">摩西</char>，<char style="pn" closed="true">以色列</char>人就照樣行，把地分了。   
 <verse eid="JOS 14:5"/></para>
-  <para style="s1">迦勒得希伯崙為業  
+  <para style="s1" vid="JOS 14:5">迦勒得希伯崙為業  
 </para>
   <para style="p"><verse number="6" style="v" sid="JOS 14:6"/>那時，<char style="pn" closed="true">猶大</char>人來到<char style="pn" closed="true">吉甲</char>見<char style="pn" closed="true">約書亞</char>，有<char style="pn" closed="true">基尼洗</char>族<char style="pn" closed="true">耶孚尼</char>的兒子<char style="pn" closed="true">迦勒</char>對<char style="pn" closed="true">約書亞</char>說：「耶和華在<char style="pn" closed="true">加低斯‧巴尼亞</char>指着我與你對神人<char style="pn" closed="true">摩西</char>所說的話，你都知道了。  
 <verse eid="JOS 14:6"/><verse number="7" style="v" sid="JOS 14:7"/>耶和華的僕人<char style="pn" closed="true">摩西</char>從<char style="pn" closed="true">加低斯‧巴尼亞</char>打發我窺探這地，那時我正四十歲；我按着心意回報他。  
@@ -523,7 +523,7 @@
   <para style="p"><verse number="13" style="v" sid="JOS 14:13"/>於是<char style="pn" closed="true">約書亞</char>為<char style="pn" closed="true">耶孚尼</char>的兒子<char style="pn" closed="true">迦勒</char>祝福，將<char style="pn" closed="true">希伯崙</char>給他為業。  
 <verse eid="JOS 14:13"/><verse number="14" style="v" sid="JOS 14:14"/>所以<char style="pn" closed="true">希伯崙</char>作了<char style="pn" closed="true">基尼洗</char>族<char style="pn" closed="true">耶孚尼</char>的兒子<char style="pn" closed="true">迦勒</char>的產業，直到今日，因為他專心跟從耶和華－<char style="pn" closed="true">以色列</char>的上帝。  
 <verse eid="JOS 14:14"/><verse number="15" style="v" sid="JOS 14:15"/><char style="pn" closed="true">希伯崙</char>從前名叫<char style="pn" closed="true">基列‧亞巴</char>；<char style="pn" closed="true">亞巴</char>是<char style="pn" closed="true">亞衲</char>族中最尊大的人。於是國中太平，沒有爭戰了。   
-<verse eid="JOS 14:15"/><verse eid="JOS 14:15"/></para>
+<verse eid="JOS 14:15"/></para>
   <chapter eid="JOS 14"/>
   <chapter number="15" style="c" sid="JOS 15"/>
   <para style="s1">分給猶大支派的土地  
@@ -541,9 +541,9 @@
 <verse eid="JOS 15:10"/><verse number="11" style="v" sid="JOS 15:11"/>通到<char style="pn" closed="true">以革倫</char>北邊，延到<char style="pn" closed="true">施基崙</char>，接連到<char style="pn" closed="true">巴拉山</char>；又通到<char style="pn" closed="true">雅比聶</char>，直通到海為止。  
 <verse eid="JOS 15:11"/><verse number="12" style="v" sid="JOS 15:12"/>西界就是大海和靠近大海之地。這是<char style="pn" closed="true">猶大</char>人按着宗族<char style="add" closed="true">所得之地</char>四圍的交界。   
 <verse eid="JOS 15:12"/></para>
-  <para style="s1">迦勒攻取希伯崙和底璧  
+  <para style="s1" vid="JOS 15:12">迦勒攻取希伯崙和底璧  
 </para>
-  <para style="r">（士1‧11－15）  
+  <para style="r" vid="JOS 15:12">（士1‧11－15）  
 </para>
   <para style="p"><verse number="13" style="v" sid="JOS 15:13"/><char style="pn" closed="true">約書亞</char>照耶和華所吩咐的，將<char style="pn" closed="true">猶大</char>人中的一段地，就是<char style="pn" closed="true">基列‧亞巴</char>，分給<char style="pn" closed="true">耶孚尼</char>的兒子<char style="pn" closed="true">迦勒</char>。<char style="pn" closed="true">亞巴</char>是<char style="pn" closed="true">亞衲</char>族的始祖（<char style="pn" closed="true">基列‧亞巴</char>就是<char style="pn" closed="true">希伯崙</char>）。  
 <verse eid="JOS 15:13"/><verse number="14" style="v" sid="JOS 15:14"/><char style="pn" closed="true">迦勒</char>就從那裏趕出<char style="pn" closed="true">亞衲</char>族的三個族長，就是<char style="pn" closed="true">示篩</char>、<char style="pn" closed="true">亞希幔</char>、<char style="pn" closed="true">撻買</char>；  
@@ -553,7 +553,7 @@
 <verse eid="JOS 15:17"/><verse number="18" style="v" sid="JOS 15:18"/><char style="pn" closed="true">押撒</char>過門的時候，勸丈夫向她父親求一塊田，<char style="pn" closed="true">押撒</char>一下驢，<char style="pn" closed="true">迦勒</char>問她說：「你要甚麼？」  
 <verse eid="JOS 15:18"/><verse number="19" style="v" sid="JOS 15:19"/>她說：「求你賜福給我，你既將我安置在南地，求你也給我水泉。」她父親就把上泉下泉賜給她。   
 <verse eid="JOS 15:19"/></para>
-  <para style="s1">猶大所得的城邑  
+  <para style="s1" vid="JOS 15:19">猶大所得的城邑  
 </para>
   <para style="p"><verse number="20" style="v" sid="JOS 15:20"/>以下是<char style="pn" closed="true">猶大</char>支派按着宗族所得的產業。  
 <verse eid="JOS 15:20"/><verse number="21" style="v" sid="JOS 15:21"/><char style="pn" closed="true">猶大</char>支派儘南邊的城邑，與<char style="pn" closed="true">以東</char>交界相近的，就是<char style="pn" closed="true">甲薛</char>、<char style="pn" closed="true">以得</char>、<char style="pn" closed="true">雅姑珥</char>、  
@@ -611,7 +611,7 @@
 <verse eid="JOS 15:61"/><verse number="62" style="v" sid="JOS 15:62"/><char style="pn" closed="true">匿珊</char>、<char style="pn" closed="true">鹽城</char>、<char style="pn" closed="true">隱‧基底</char>，共六座城，還有屬城的村莊。   
 <verse eid="JOS 15:62"/></para>
   <para style="p"><verse number="63" style="v" sid="JOS 15:63"/>至於住<char style="pn" closed="true">耶路撒冷</char>的<char style="pn" closed="true">耶布斯</char>人，<char style="pn" closed="true">猶大</char>人不能把他們趕出去，<char style="pn" closed="true">耶布斯</char>人卻在<char style="pn" closed="true">耶路撒冷</char>與<char style="pn" closed="true">猶大</char>人同住，直到今日。   
-<verse eid="JOS 15:63"/><verse eid="JOS 15:63"/></para>
+<verse eid="JOS 15:63"/></para>
   <chapter eid="JOS 15"/>
   <chapter number="16" style="c" sid="JOS 16"/>
   <para style="s1">分給以法蓮支派和瑪拿西半支派的土地  
@@ -622,7 +622,7 @@
 <verse eid="JOS 16:3"/></para>
   <para style="p"><verse number="4" style="v" sid="JOS 16:4"/><char style="pn" closed="true">約瑟</char>的兒子<char style="pn" closed="true">瑪拿西</char>、<char style="pn" closed="true">以法蓮</char>就得了他們的地業。   
 <verse eid="JOS 16:4"/></para>
-  <para style="s1">以法蓮支派  
+  <para style="s1" vid="JOS 16:4">以法蓮支派  
 </para>
   <para style="p"><verse number="5" style="v" sid="JOS 16:5"/><char style="pn" closed="true">以法蓮</char>子孫的境界，按着宗族所得的，記在下面：他們地業的東界是<char style="pn" closed="true">亞他綠‧亞達</char>到上<char style="pn" closed="true">伯‧和崙</char>；  
 <verse eid="JOS 16:5"/><verse number="6" style="v" sid="JOS 16:6"/>往西通到北邊的<char style="pn" closed="true">密米他</char>，又向東繞到<char style="pn" closed="true">他納‧示羅</char>，又接連到<char style="pn" closed="true">雅挪哈</char>的東邊；  
@@ -630,7 +630,7 @@
 <verse eid="JOS 16:7"/><verse number="8" style="v" sid="JOS 16:8"/>從<char style="pn" closed="true">他普亞</char>往西，到<char style="pn" closed="true">加拿河</char>，直通到海為止。這就是<char style="pn" closed="true">以法蓮</char>支派按着宗族所得的地業。  
 <verse eid="JOS 16:8"/><verse number="9" style="v" sid="JOS 16:9"/>另外在<char style="pn" closed="true">瑪拿西</char>人地業中得了些城邑和屬城的村莊。這都是分給<char style="pn" closed="true">以法蓮</char>子孫的。  
 <verse eid="JOS 16:9"/><verse number="10" style="v" sid="JOS 16:10"/>他們沒有趕出住<char style="pn" closed="true">基色</char>的<char style="pn" closed="true">迦南</char>人；<char style="pn" closed="true">迦南</char>人卻住在<char style="pn" closed="true">以法蓮</char>人中間，成為做苦工的僕人，直到今日。   
-<verse eid="JOS 16:10"/><verse eid="JOS 16:10"/></para>
+<verse eid="JOS 16:10"/></para>
   <chapter eid="JOS 16"/>
   <chapter number="17" style="c" sid="JOS 17"/>
   <para style="s1">西瑪拿西半支派  
@@ -650,14 +650,14 @@
 <verse eid="JOS 17:11"/><verse number="12" style="v" sid="JOS 17:12"/>只是<char style="pn" closed="true">瑪拿西</char>子孫不能趕出這些城的<char style="add" closed="true">居民</char>，<char style="pn" closed="true">迦南</char>人偏要住在那地。  
 <verse eid="JOS 17:12"/><verse number="13" style="v" sid="JOS 17:13"/>及至<char style="pn" closed="true">以色列</char>人強盛了，就使<char style="pn" closed="true">迦南</char>人做苦工，沒有把他們全然趕出。   
 <verse eid="JOS 17:13"/></para>
-  <para style="s1">約瑟子孫要求多得土地  
+  <para style="s1" vid="JOS 17:13">約瑟子孫要求多得土地  
 </para>
   <para style="p"><verse number="14" style="v" sid="JOS 17:14"/><char style="pn" closed="true">約瑟</char>的子孫對<char style="pn" closed="true">約書亞</char>說：「耶和華到如今既然賜福與我們，我們也族大人多，你為甚麼僅將一鬮一段之地分給我們為業呢？」  
 <verse eid="JOS 17:14"/><verse number="15" style="v" sid="JOS 17:15"/><char style="pn" closed="true">約書亞</char>說：「你們如果族大人多，嫌<char style="pn" closed="true">以法蓮</char>山地窄小，就可以上<char style="pn" closed="true">比利洗</char>人、<char style="pn" closed="true">利乏音</char>人之地，在樹林中砍伐<char style="add" closed="true">樹木</char>。」  
 <verse eid="JOS 17:15"/><verse number="16" style="v" sid="JOS 17:16"/><char style="pn" closed="true">約瑟</char>的子孫說：「那山地容不下我們，並且住平原的<char style="pn" closed="true">迦南</char>人，就是住<char style="pn" closed="true">伯‧善</char>和屬<char style="pn" closed="true">伯‧善</char>的鎮市，並住<char style="pn" closed="true">耶斯列</char>平原的人，都有鐵車。」  
 <verse eid="JOS 17:16"/><verse number="17" style="v" sid="JOS 17:17"/><char style="pn" closed="true">約書亞</char>對<char style="pn" closed="true">約瑟</char>家，就是<char style="pn" closed="true">以法蓮</char>和<char style="pn" closed="true">瑪拿西</char>人，說：「你是族大人多，並且強盛，不可僅有一鬮之地，  
 <verse eid="JOS 17:17"/><verse number="18" style="v" sid="JOS 17:18"/>山地也要歸你，雖是樹林，你也可以砍伐；靠近之地必歸你。<char style="pn" closed="true">迦南</char>人雖有鐵車，雖是強盛，你也能把他們趕出去。」   
-<verse eid="JOS 17:18"/><verse eid="JOS 17:18"/></para>
+<verse eid="JOS 17:18"/></para>
   <chapter eid="JOS 17"/>
   <chapter number="18" style="c" sid="JOS 18"/>
   <para style="s1">餘地的分配  
@@ -674,7 +674,7 @@
 <verse eid="JOS 18:8"/><verse number="9" style="v" sid="JOS 18:9"/>他們就去了，走遍那地，按着城邑分做七分，寫在冊子上，回到<char style="pn" closed="true">示羅</char>營中見<char style="pn" closed="true">約書亞</char>。  
 <verse eid="JOS 18:9"/><verse number="10" style="v" sid="JOS 18:10"/><char style="pn" closed="true">約書亞</char>就在<char style="pn" closed="true">示羅</char>，耶和華面前，為他們拈鬮。<char style="pn" closed="true">約書亞</char>在那裏，按着<char style="pn" closed="true">以色列</char>人的支派，將地分給他們。   
 <verse eid="JOS 18:10"/></para>
-  <para style="s1">分給便雅憫支派的土地  
+  <para style="s1" vid="JOS 18:10">分給便雅憫支派的土地  
 </para>
   <para style="p"><verse number="11" style="v" sid="JOS 18:11"/><char style="pn" closed="true">便雅憫</char>支派，按着宗族拈鬮所得之地，是在<char style="pn" closed="true">猶大</char>、<char style="pn" closed="true">約瑟</char>子孫中間。  
 <verse eid="JOS 18:11"/><verse number="12" style="v" sid="JOS 18:12"/>他們的北界是從<char style="pn" closed="true">約旦河</char>起，往上貼近<char style="pn" closed="true">耶利哥</char>的北邊；又往西通過山地，直到<char style="pn" closed="true">伯‧亞文</char>的曠野；  
@@ -695,7 +695,7 @@
 <verse eid="JOS 18:25"/><verse number="26" style="v" sid="JOS 18:26"/><char style="pn" closed="true">米斯巴</char>、<char style="pn" closed="true">基非拉</char>、<char style="pn" closed="true">摩撒</char>、  
 <verse eid="JOS 18:26"/><verse number="27" style="v" sid="JOS 18:27"/><char style="pn" closed="true">利堅</char>、<char style="pn" closed="true">伊利毗勒</char>、<char style="pn" closed="true">他拉拉</char>、  
 <verse eid="JOS 18:27"/><verse number="28" style="v" sid="JOS 18:28"/><char style="pn" closed="true">洗拉</char>、<char style="pn" closed="true">以利弗</char>、<char style="pn" closed="true">耶布斯</char>（<char style="pn" closed="true">耶布斯</char>就是<char style="pn" closed="true">耶路撒冷</char>）、<char style="pn" closed="true">基比亞</char>、<char style="pn" closed="true">基列</char>，共十四座城，還有屬城的村莊。這是<char style="pn" closed="true">便雅憫</char>人按着宗族所得的地業。   
-<verse eid="JOS 18:28"/><verse eid="JOS 18:28"/></para>
+<verse eid="JOS 18:28"/></para>
   <chapter eid="JOS 18"/>
   <chapter number="19" style="c" sid="JOS 19"/>
   <para style="s1">分給西緬支派的土地  
@@ -710,7 +710,7 @@
 <verse eid="JOS 19:7"/><verse number="8" style="v" sid="JOS 19:8"/>並有這些城邑四圍一切的村莊，直到<char style="pn" closed="true">巴拉‧比珥</char>，就是南地的<char style="pn" closed="true">拉瑪</char>。這是<char style="pn" closed="true">西緬</char>支派按着宗族所得的地業。  
 <verse eid="JOS 19:8"/><verse number="9" style="v" sid="JOS 19:9"/><char style="pn" closed="true">西緬</char>人的地業是從<char style="pn" closed="true">猶大</char>人地業中得來的；因為<char style="pn" closed="true">猶大</char>人的分過多，所以<char style="pn" closed="true">西緬</char>人在他們的地業中得了地業。   
 <verse eid="JOS 19:9"/></para>
-  <para style="s1">分給西布倫支派的土地  
+  <para style="s1" vid="JOS 19:9">分給西布倫支派的土地  
 </para>
   <para style="p"><verse number="10" style="v" sid="JOS 19:10"/>為<char style="pn" closed="true">西布倫</char>人，按着宗族，拈出第三鬮。他們地業的境界是到<char style="pn" closed="true">撒立</char>；  
 <verse eid="JOS 19:10"/><verse number="11" style="v" sid="JOS 19:11"/>往西上到<char style="pn" closed="true">瑪拉拉</char>，達到<char style="pn" closed="true">大巴設</char>，又達到<char style="pn" closed="true">約念</char>前的河；  
@@ -720,7 +720,7 @@
 <verse eid="JOS 19:14"/><verse number="15" style="v" sid="JOS 19:15"/>還有<char style="pn" closed="true">加他</char>、<char style="pn" closed="true">拿哈拉</char>、<char style="pn" closed="true">伸崙</char>、<char style="pn" closed="true">以大拉</char>、<char style="pn" closed="true">伯利恆</char>，共十二座城，還有屬城的村莊。  
 <verse eid="JOS 19:15"/><verse number="16" style="v" sid="JOS 19:16"/>這些城並屬城的村莊就是<char style="pn" closed="true">西布倫</char>人按着宗族所得的地業。   
 <verse eid="JOS 19:16"/></para>
-  <para style="s1">分給以薩迦支派的土地  
+  <para style="s1" vid="JOS 19:16">分給以薩迦支派的土地  
 </para>
   <para style="p"><verse number="17" style="v" sid="JOS 19:17"/>為<char style="pn" closed="true">以薩迦</char>人，按着宗族，拈出第四鬮。  
 <verse eid="JOS 19:17"/><verse number="18" style="v" sid="JOS 19:18"/>他們的境界是到<char style="pn" closed="true">耶斯列</char>、<char style="pn" closed="true">基蘇律</char>、<char style="pn" closed="true">書念</char>、  
@@ -730,7 +730,7 @@
 <verse eid="JOS 19:21"/><verse number="22" style="v" sid="JOS 19:22"/>又達到<char style="pn" closed="true">他泊</char>、<char style="pn" closed="true">沙哈洗瑪</char>、<char style="pn" closed="true">伯‧示麥</char>，直通到<char style="pn" closed="true">約旦河</char>為止，共十六座城，還有屬城的村莊。  
 <verse eid="JOS 19:22"/><verse number="23" style="v" sid="JOS 19:23"/>這些城並屬城的村莊就是<char style="pn" closed="true">以薩迦</char>支派按着宗族所得的地業。   
 <verse eid="JOS 19:23"/></para>
-  <para style="s1">分給亞設支派的土地  
+  <para style="s1" vid="JOS 19:23">分給亞設支派的土地  
 </para>
   <para style="p"><verse number="24" style="v" sid="JOS 19:24"/>為<char style="pn" closed="true">亞設</char>支派，按着宗族，拈出第五鬮。  
 <verse eid="JOS 19:24"/><verse number="25" style="v" sid="JOS 19:25"/>他們的境界是<char style="pn" closed="true">黑甲</char>、<char style="pn" closed="true">哈利</char>、<char style="pn" closed="true">比田</char>、<char style="pn" closed="true">押煞</char>、  
@@ -741,7 +741,7 @@
 <verse eid="JOS 19:29"/><verse number="30" style="v" sid="JOS 19:30"/>又有<char style="pn" closed="true">烏瑪</char>、<char style="pn" closed="true">亞弗</char>、<char style="pn" closed="true">利合</char>，共二十二座城，還有屬城的村莊。  
 <verse eid="JOS 19:30"/><verse number="31" style="v" sid="JOS 19:31"/>這些城並屬城的村莊就是<char style="pn" closed="true">亞設</char>支派按着宗族所得的地業。   
 <verse eid="JOS 19:31"/></para>
-  <para style="s1">分給拿弗他利支派的土地  
+  <para style="s1" vid="JOS 19:31">分給拿弗他利支派的土地  
 </para>
   <para style="p"><verse number="32" style="v" sid="JOS 19:32"/>為<char style="pn" closed="true">拿弗他利</char>人，按着宗族，拈出第六鬮。  
 <verse eid="JOS 19:32"/><verse number="33" style="v" sid="JOS 19:33"/>他們的境界是從<char style="pn" closed="true">希利弗</char>從<char style="pn" closed="true">撒拿音</char>的橡樹，從<char style="pn" closed="true">亞大米‧尼吉</char>和<char style="pn" closed="true">雅比聶</char>，直到<char style="pn" closed="true">拉共</char>，通到<char style="pn" closed="true">約旦河</char>；  
@@ -752,7 +752,7 @@
 <verse eid="JOS 19:37"/><verse number="38" style="v" sid="JOS 19:38"/><char style="pn" closed="true">以利穩</char>、<char style="pn" closed="true">密大‧伊勒</char>、<char style="pn" closed="true">和璉</char>、<char style="pn" closed="true">伯‧亞納</char>、<char style="pn" closed="true">伯‧示麥</char>，共十九座城，還有屬城的村莊。  
 <verse eid="JOS 19:38"/><verse number="39" style="v" sid="JOS 19:39"/>這些城並屬城的村莊就是<char style="pn" closed="true">拿弗他利</char>支派按着宗族所得的地業。   
 <verse eid="JOS 19:39"/></para>
-  <para style="s1">分給但支派的土地  
+  <para style="s1" vid="JOS 19:39">分給但支派的土地  
 </para>
   <para style="p"><verse number="40" style="v" sid="JOS 19:40"/>為<char style="pn" closed="true">但</char>支派，按着宗族，拈出第七鬮。  
 <verse eid="JOS 19:40"/><verse number="41" style="v" sid="JOS 19:41"/>他們地業的境界是<char style="pn" closed="true">瑣拉</char>、<char style="pn" closed="true">以實陶</char>、<char style="pn" closed="true">伊珥‧示麥</char>、  
@@ -764,13 +764,13 @@
 <verse eid="JOS 19:46"/><verse number="47" style="v" sid="JOS 19:47"/><char style="pn" closed="true">但</char>人的地界越過原得的地界；因為<char style="pn" closed="true">但</char>人上去攻取<char style="pn" closed="true">利善</char>，用刀擊殺城中的人，得了那城，住在其中，以他們先祖<char style="pn" closed="true">但</char>的名將<char style="pn" closed="true">利善</char>改名為<char style="pn" closed="true">但</char>。  
 <verse eid="JOS 19:47"/><verse number="48" style="v" sid="JOS 19:48"/>這些城並屬城的村莊就是<char style="pn" closed="true">但</char>支派按着宗族所得的地業。   
 <verse eid="JOS 19:48"/></para>
-  <para style="s1">最後分配的土地  
+  <para style="s1" vid="JOS 19:48">最後分配的土地  
 </para>
   <para style="p"><verse number="49" style="v" sid="JOS 19:49"/><char style="pn" closed="true">以色列</char>人按着境界分完了地業，就在他們中間將地給<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>為業，  
 <verse eid="JOS 19:49"/><verse number="50" style="v" sid="JOS 19:50"/>是照耶和華的吩咐，將<char style="pn" closed="true">約書亞</char>所求的城，就是<char style="pn" closed="true">以法蓮</char>山地的<char style="pn" closed="true">亭拿‧西拉</char>城，給了他。他就修那城，住在其中。   
 <verse eid="JOS 19:50"/></para>
   <para style="p"><verse number="51" style="v" sid="JOS 19:51"/>這就是祭司<char style="pn" closed="true">以利亞撒</char>和<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>，並<char style="pn" closed="true">以色列</char>各支派的族長，在<char style="pn" closed="true">示羅</char>會幕門口，耶和華面前，拈鬮所分的地業。這樣，他們把地分完了。   
-<verse eid="JOS 19:51"/><verse eid="JOS 19:51"/></para>
+<verse eid="JOS 19:51"/></para>
   <chapter eid="JOS 19"/>
   <chapter number="20" style="c" sid="JOS 20"/>
   <para style="s1">設立庇護城  
@@ -787,7 +787,7 @@
   <para style="p"><verse number="7" style="v" sid="JOS 20:7"/>於是，<char style="pn" closed="true">以色列</char>人在<char style="pn" closed="true">拿弗他利</char>山地分定<char style="pn" closed="true">加利利</char>的<char style="pn" closed="true">基低斯</char>；在<char style="pn" closed="true">以法蓮</char>山地分定<char style="pn" closed="true">示劍</char>；在<char style="pn" closed="true">猶大</char>山地分定<char style="pn" closed="true">基列‧亞巴</char>（<char style="pn" closed="true">基列‧亞巴</char>就是<char style="pn" closed="true">希伯崙</char>）；  
 <verse eid="JOS 20:7"/><verse number="8" style="v" sid="JOS 20:8"/>又在<char style="pn" closed="true">約旦河</char>外<char style="pn" closed="true">耶利哥</char>東，從<char style="pn" closed="true">呂便</char>支派中，在曠野的平原，設立<char style="pn" closed="true">比悉</char>；從<char style="pn" closed="true">迦得</char>支派中設立<char style="pn" closed="true">基列</char>的<char style="pn" closed="true">拉末</char>；從<char style="pn" closed="true">瑪拿西</char>支派中設立<char style="pn" closed="true">巴珊</char>的<char style="pn" closed="true">哥蘭</char>。  
 <verse eid="JOS 20:8"/><verse number="9" style="v" sid="JOS 20:9"/>這都是為<char style="pn" closed="true">以色列</char>眾人和在他們中間寄居的外人所分定的城邑，使誤殺人的都可以逃到那裏，不死在報血仇人的手中，等他站在會眾面前<char style="add" closed="true">聽審判</char>。   
-<verse eid="JOS 20:9"/><verse eid="JOS 20:9"/></para>
+<verse eid="JOS 20:9"/></para>
   <chapter eid="JOS 20"/>
   <chapter number="21" style="c" sid="JOS 21"/>
   <para style="s1">利未人的城邑  
@@ -844,12 +844,12 @@
   <para style="p"><verse number="41" style="v" sid="JOS 21:41"/><char style="pn" closed="true">利未</char>人在<char style="pn" closed="true">以色列</char>人的地業中所得的城，共四十八座，並有屬城的郊野。  
 <verse eid="JOS 21:41"/><verse number="42" style="v" sid="JOS 21:42"/>這些城四圍都有屬城的郊野，城城都是如此。   
 <verse eid="JOS 21:42"/></para>
-  <para style="s1">以色列人得地為業  
+  <para style="s1" vid="JOS 21:42">以色列人得地為業  
 </para>
   <para style="p"><verse number="43" style="v" sid="JOS 21:43"/>這樣，耶和華將從前向他們列祖起誓所應許的全地賜給<char style="pn" closed="true">以色列</char>人，他們就得了為業，住在其中。  
 <verse eid="JOS 21:43"/><verse number="44" style="v" sid="JOS 21:44"/>耶和華照着向他們列祖起誓所應許的一切話，使他們四境平安；他們一切仇敵中，沒有一人在他們面前站立得住。耶和華把一切仇敵都交在他們手中。  
 <verse eid="JOS 21:44"/><verse number="45" style="v" sid="JOS 21:45"/>耶和華應許賜福給<char style="pn" closed="true">以色列</char>家的話一句也沒有落空，都應驗了。   
-<verse eid="JOS 21:45"/><verse eid="JOS 21:45"/></para>
+<verse eid="JOS 21:45"/></para>
   <chapter eid="JOS 21"/>
   <chapter number="22" style="c" sid="JOS 22"/>
   <para style="s1">約書亞打發二支派半的人回去  
@@ -867,7 +867,7 @@
 <verse eid="JOS 22:8"/></para>
   <para style="p"><verse number="9" style="v" sid="JOS 22:9"/>於是<char style="pn" closed="true">呂便</char>人、<char style="pn" closed="true">迦得</char>人、<char style="pn" closed="true">瑪拿西</char>半支派的人從<char style="pn" closed="true">迦南</char>地的<char style="pn" closed="true">示羅</char>起行，離開<char style="pn" closed="true">以色列</char>人，回往他們得為業的<char style="pn" closed="true">基列</char>地，就是照耶和華藉<char style="pn" closed="true">摩西</char>所吩咐的得了為業之地。   
 <verse eid="JOS 22:9"/></para>
-  <para style="s1">約旦河旁的祭壇  
+  <para style="s1" vid="JOS 22:9">約旦河旁的祭壇  
 </para>
   <para style="p"><verse number="10" style="v" sid="JOS 22:10"/><char style="pn" closed="true">呂便</char>人、<char style="pn" closed="true">迦得</char>人，和<char style="pn" closed="true">瑪拿西</char>半支派的人到了靠近<char style="pn" closed="true">約旦河</char>的一帶<char style="pn" closed="true">迦南</char>地，就在<char style="pn" closed="true">約旦河</char>那裏築了一座壇；那壇看着高大。  
 <verse eid="JOS 22:10"/><verse number="11" style="v" sid="JOS 22:11"/><char style="pn" closed="true">以色列</char>人聽說<char style="pn" closed="true">呂便</char>人、<char style="pn" closed="true">迦得</char>人、<char style="pn" closed="true">瑪拿西</char>半支派的人靠近<char style="pn" closed="true">約旦河</char>邊，在<char style="pn" closed="true">迦南</char>地屬<char style="pn" closed="true">以色列</char>人的那邊築了一座壇。  
@@ -899,7 +899,7 @@
 <verse eid="JOS 22:32"/><verse number="33" style="v" sid="JOS 22:33"/><char style="pn" closed="true">以色列</char>人以這事為美，就稱頌上帝，不再提上去攻打<char style="pn" closed="true">呂便</char>人、<char style="pn" closed="true">迦得</char>人、毀壞他們所住的地了。   
 <verse eid="JOS 22:33"/></para>
   <para style="p"><verse number="34" style="v" sid="JOS 22:34"/><char style="pn" closed="true">呂便</char>人、<char style="pn" closed="true">迦得</char>人給壇起名叫<char style="add" closed="true">證壇</char>，意思說：這壇在我們中間證明耶和華是上帝。   
-<verse eid="JOS 22:34"/><verse eid="JOS 22:34"/></para>
+<verse eid="JOS 22:34"/></para>
   <chapter eid="JOS 22"/>
   <chapter number="23" style="c" sid="JOS 23"/>
   <para style="s1">約書亞的遺言  
@@ -921,7 +921,7 @@
   <para style="p"><verse number="14" style="v" sid="JOS 23:14"/>「我現在要走世人必走的路。你們是一心一意地知道，耶和華－你們上帝所應許賜福與你們的話沒有一句落空，都應驗在你們身上了。  
 <verse eid="JOS 23:14"/><verse number="15" style="v" sid="JOS 23:15"/>耶和華－你們上帝所應許的一切福氣怎樣臨到你們身上，耶和華也必照樣使各樣禍患臨到你們身上，直到把你們從耶和華－你們上帝所賜的這美地上除滅。  
 <verse eid="JOS 23:15"/><verse number="16" style="v" sid="JOS 23:16"/>你們若違背耶和華－你們上帝吩咐你們所守的約，去事奉別神，叩拜他，耶和華的怒氣必向你們發作，使你們在他所賜的美地上速速滅亡。」   
-<verse eid="JOS 23:16"/><verse eid="JOS 23:16"/></para>
+<verse eid="JOS 23:16"/></para>
   <chapter eid="JOS 23"/>
   <chapter number="24" style="c" sid="JOS 24"/>
   <para style="s1">約書亞在示劍向百姓講話  
@@ -958,7 +958,7 @@
 <verse eid="JOS 24:26"/><verse number="27" style="v" sid="JOS 24:27"/><char style="pn" closed="true">約書亞</char>對百姓說：「看哪，這石頭可以向我們作見證；因為是聽見了耶和華所吩咐我們的一切話，倘或你們背棄你們的上帝，這石頭就可以向你們作見證<note style="f" caller="-"> <char style="fr" closed="false">24:27 </char><char style="ft" closed="false">倘或…見證：或譯所以要向你們作見證，免得你們背棄耶和華－你們的上帝</char></note>。」  
 <verse eid="JOS 24:27"/><verse number="28" style="v" sid="JOS 24:28"/>於是<char style="pn" closed="true">約書亞</char>打發百姓各歸自己的地業去了。   
 <verse eid="JOS 24:28"/></para>
-  <para style="s1">約書亞和以利亞撒去世  
+  <para style="s1" vid="JOS 24:28">約書亞和以利亞撒去世  
 </para>
   <para style="p"><verse number="29" style="v" sid="JOS 24:29"/>這些事以後，耶和華的僕人<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>，正一百一十歲，就死了。  
 <verse eid="JOS 24:29"/><verse number="30" style="v" sid="JOS 24:30"/><char style="pn" closed="true">以色列</char>人將他葬在他地業的境內，就是在<char style="pn" closed="true">以法蓮</char>山地的<char style="pn" closed="true">亭拿‧西拉</char>，在<char style="pn" closed="true">迦實山</char>的北邊。   

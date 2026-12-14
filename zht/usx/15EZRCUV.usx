@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="EZR" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">以斯拉記 
 </para>
@@ -24,7 +24,7 @@
 <verse eid="EZR 1:8"/><verse number="9" style="v" sid="EZR 1:9"/>器皿的數目記在下面：金盤三十個，銀盤一千個，刀二十九把，  
 <verse eid="EZR 1:9"/><verse number="10" style="v" sid="EZR 1:10"/>金碗三十個，銀碗之次的四百一十個，別樣的器皿一千件。  
 <verse eid="EZR 1:10"/><verse number="11" style="v" sid="EZR 1:11"/>金銀器皿共有五千四百件。被擄的人從<char style="pn" closed="true">巴比倫</char>上<char style="pn" closed="true">耶路撒冷</char>的時候，<char style="pn" closed="true">設巴薩</char>將這一切都帶上來。   
-<verse eid="EZR 1:11"/><verse eid="EZR 1:11"/></para>
+<verse eid="EZR 1:11"/></para>
   <chapter eid="EZR 1"/>
   <chapter number="2" style="c" sid="EZR 2"/>
   <para style="s1">被擄歸回者的名單  
@@ -109,7 +109,7 @@
 <verse eid="EZR 2:68"/><verse number="69" style="v" sid="EZR 2:69"/>他們量力捐入工程庫的金子六萬一千達利克，銀子五千彌拿，並祭司的禮服一百件。   
 <verse eid="EZR 2:69"/></para>
   <para style="p"><verse number="70" style="v" sid="EZR 2:70"/>於是祭司、<char style="pn" closed="true">利未</char>人、民中的一些人、歌唱的、守門的、尼提寧，並<char style="pn" closed="true">以色列</char>眾人，各住在自己的城裏。   
-<verse eid="EZR 2:70"/><verse eid="EZR 2:70"/></para>
+<verse eid="EZR 2:70"/></para>
   <chapter eid="EZR 2"/>
   <chapter number="3" style="c" sid="EZR 3"/>
   <para style="s1">恢復敬拜上帝的生活  
@@ -122,7 +122,7 @@
 <verse eid="EZR 3:5"/><verse number="6" style="v" sid="EZR 3:6"/>從七月初一日起，他們就向耶和華獻燔祭。但耶和華殿的根基尚未立定。  
 <verse eid="EZR 3:6"/><verse number="7" style="v" sid="EZR 3:7"/>他們又將銀子給石匠、木匠，把糧食、酒、油給<char style="pn" closed="true">西頓</char>人、<char style="pn" closed="true">泰爾</char>人，使他們將香柏樹從<char style="pn" closed="true">黎巴嫩</char>運到海裏，浮海運到<char style="pn" closed="true">約帕</char>，是照<char style="pn" closed="true">波斯</char>王<char style="pn" closed="true">塞魯士</char>所允准的。   
 <verse eid="EZR 3:7"/></para>
-  <para style="s1">開始重建聖殿  
+  <para style="s1" vid="EZR 3:7">開始重建聖殿  
 </para>
   <para style="p"><verse number="8" style="v" sid="EZR 3:8"/>百姓到了<char style="pn" closed="true">耶路撒冷</char>上帝殿的地方。第二年二月，<char style="pn" closed="true">撒拉鐵</char>的兒子<char style="pn" closed="true">所羅巴伯</char>，<char style="pn" closed="true">約薩達</char>的兒子<char style="pn" closed="true">耶書亞</char>和其餘的弟兄，就是祭司、<char style="pn" closed="true">利未</char>人，並一切被擄歸回<char style="pn" closed="true">耶路撒冷</char>的人，都興工建造；又派<char style="pn" closed="true">利未</char>人，從二十歲以外的，督理建造耶和華殿的工作。  
 <verse eid="EZR 3:8"/><verse number="9" style="v" sid="EZR 3:9"/>於是<char style="pn" closed="true">猶大</char><note style="f" caller="-"> <char style="fr" closed="false">3:9 </char><char style="ft" closed="false">在二章四十節作何達威雅</char></note>的後裔，就是<char style="pn" closed="true">耶書亞</char>和他的子孫與弟兄，<char style="pn" closed="true">甲篾</char>和他的子孫，<char style="pn" closed="true">利未</char>人<char style="pn" closed="true">希拿達</char>的子孫與弟兄，都一同起來，督理那在上帝殿做工的人。   
@@ -130,14 +130,14 @@
   <para style="p"><verse number="10" style="v" sid="EZR 3:10"/>匠人立耶和華殿根基的時候，祭司皆穿禮服吹號，<char style="pn" closed="true">亞薩</char>的子孫<char style="pn" closed="true">利未</char>人敲鈸，照<char style="pn" closed="true">以色列</char>王<char style="pn" closed="true">大衛</char>所定的例，都站着讚美耶和華。  
 <verse eid="EZR 3:10"/><verse number="11" style="v" sid="EZR 3:11"/>他們彼此唱和，讚美稱謝耶和華<char style="add" closed="true">說</char>：  
 </para>
-  <para style="q1">他本為善，  
+  <para style="q1" vid="EZR 3:11">他本為善，  
 </para>
-  <para style="q1">他向<char style="pn" closed="true">以色列</char>人永發慈愛。  
+  <para style="q1" vid="EZR 3:11">他向<char style="pn" closed="true">以色列</char>人永發慈愛。  
 </para>
-  <para style="p">他們讚美耶和華的時候，眾民大聲呼喊，因耶和華殿的根基已經立定。  
+  <para style="p" vid="EZR 3:11">他們讚美耶和華的時候，眾民大聲呼喊，因耶和華殿的根基已經立定。  
 <verse eid="EZR 3:11"/><verse number="12" style="v" sid="EZR 3:12"/>然而有許多祭司、<char style="pn" closed="true">利未</char>人、族長，就是見過舊殿的老年人，現在親眼看見立這殿的根基，便大聲哭號，也有許多人大聲歡呼，  
 <verse eid="EZR 3:12"/><verse number="13" style="v" sid="EZR 3:13"/>甚至百姓不能分辨歡呼的聲音和哭號的聲音；因為眾人大聲呼喊，聲音聽到遠處。   
-<verse eid="EZR 3:13"/><verse eid="EZR 3:13"/></para>
+<verse eid="EZR 3:13"/></para>
   <chapter eid="EZR 3"/>
   <chapter number="4" style="c" sid="EZR 4"/>
   <para style="s1">建殿之工受阻  
@@ -149,7 +149,7 @@
   <para style="p"><verse number="4" style="v" sid="EZR 4:4"/>那地的民，就在<char style="pn" closed="true">猶大</char>人建造的時候，使他們的手發軟，擾亂他們；  
 <verse eid="EZR 4:4"/><verse number="5" style="v" sid="EZR 4:5"/>從<char style="pn" closed="true">波斯</char>王<char style="pn" closed="true">塞魯士</char>年間，直到<char style="pn" closed="true">波斯</char>王<char style="pn" closed="true">大流士</char>登基的時候，賄買謀士，要敗壞他們的謀算。   
 <verse eid="EZR 4:5"/></para>
-  <para style="s1">阻撓重建耶路撒冷  
+  <para style="s1" vid="EZR 4:5">阻撓重建耶路撒冷  
 </para>
   <para style="p"><verse number="6" style="v" sid="EZR 4:6"/>在<char style="pn" closed="true">亞哈隨魯</char>才登基的時候，上本控告<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">耶路撒冷</char>的居民。   
 <verse eid="EZR 4:6"/></para>
@@ -173,10 +173,10 @@
 <verse eid="EZR 4:22"/></para>
   <para style="p"><verse number="23" style="v" sid="EZR 4:23"/><char style="pn" closed="true">亞達薛西</char>王的上諭讀在<char style="pn" closed="true">利宏</char>和書記<char style="pn" closed="true">伸帥</char>，並他們的同黨面前，他們就急忙往<char style="pn" closed="true">耶路撒冷</char>去見<char style="pn" closed="true">猶大</char>人，用勢力強迫他們停工。   
 <verse eid="EZR 4:23"/></para>
-  <para style="s1">恢復重建聖殿工作  
+  <para style="s1" vid="EZR 4:23">恢復重建聖殿工作  
 </para>
   <para style="p"><verse number="24" style="v" sid="EZR 4:24"/>於是，在<char style="pn" closed="true">耶路撒冷</char>上帝殿的工程就停止了，直停到<char style="pn" closed="true">波斯</char>王<char style="pn" closed="true">大流士</char>第二年。   
-<verse eid="EZR 4:24"/><verse eid="EZR 4:24"/></para>
+<verse eid="EZR 4:24"/></para>
   <chapter eid="EZR 4"/>
   <chapter number="5" style="c" sid="EZR 5"/>
   <para style="p"><verse number="1" style="v" sid="EZR 5:1"/>那時，先知<char style="pn" closed="true">哈該</char>和<char style="pn" closed="true">易多</char>的孫子<char style="pn" closed="true">撒迦利亞</char>奉<char style="pn" closed="true">以色列</char>上帝的名向<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">耶路撒冷</char>的<char style="pn" closed="true">猶大</char>人說勸勉的話。  
@@ -198,7 +198,7 @@
 <verse eid="EZR 5:14"/><verse number="15" style="v" sid="EZR 5:15"/>對他說可以將這些器皿帶去，放在<char style="pn" closed="true">耶路撒冷</char>的殿中，在原處建造上帝的殿。  
 <verse eid="EZR 5:15"/><verse number="16" style="v" sid="EZR 5:16"/>於是這<char style="pn" closed="true">設巴薩</char>來建立<char style="pn" closed="true">耶路撒冷</char>上帝殿的根基。這殿從那時直到如今尚未造成。』  
 <verse eid="EZR 5:16"/><verse number="17" style="v" sid="EZR 5:17"/>現在王若以為美，請察<char style="pn" closed="true">巴比倫</char>王的府庫，看<char style="pn" closed="true">塞魯士</char>王降旨允准在<char style="pn" closed="true">耶路撒冷</char>建造上帝的殿沒有，王的心意如何？請降旨曉諭我們。」   
-<verse eid="EZR 5:17"/><verse eid="EZR 5:17"/></para>
+<verse eid="EZR 5:17"/></para>
   <chapter eid="EZR 5"/>
   <chapter number="6" style="c" sid="EZR 6"/>
   <para style="s1">發現塞魯士王原有的詔令  
@@ -209,7 +209,7 @@
 <verse eid="EZR 6:3"/><verse number="4" style="v" sid="EZR 6:4"/>用三層大石頭，一層新木頭，經費要出於王庫；  
 <verse eid="EZR 6:4"/><verse number="5" style="v" sid="EZR 6:5"/>並且上帝殿的金銀器皿，就是<char style="pn" closed="true">尼布甲尼撒</char>從<char style="pn" closed="true">耶路撒冷</char>的殿中掠到<char style="pn" closed="true">巴比倫</char>的，要歸還帶到<char style="pn" closed="true">耶路撒冷</char>的殿中，各按原處放在上帝的殿裏。」   
 <verse eid="EZR 6:5"/></para>
-  <para style="s1">大流士王下令繼續建殿  
+  <para style="s1" vid="EZR 6:5">大流士王下令繼續建殿  
 </para>
   <para style="p"><verse number="6" style="v" sid="EZR 6:6"/>「現在<char style="pn" closed="true">河西</char>的總督<char style="pn" closed="true">達乃</char>和<char style="pn" closed="true">示他‧波斯乃</char>，並你們的同黨，就是住<char style="pn" closed="true">河西</char>的<char style="pn" closed="true">亞法薩迦</char>人，你們當遠離他們。  
 <verse eid="EZR 6:6"/><verse number="7" style="v" sid="EZR 6:7"/>不要攔阻上帝殿的工作，任憑<char style="pn" closed="true">猶大</char>人的省長和<char style="pn" closed="true">猶大</char>人的長老在原處建造上帝的這殿。  
@@ -219,7 +219,7 @@
 <verse eid="EZR 6:10"/><verse number="11" style="v" sid="EZR 6:11"/>我再降旨，無論誰更改這命令，必從他房屋中拆出一根樑來，把他舉起，懸在其上，又使他的房屋成為糞堆。  
 <verse eid="EZR 6:11"/><verse number="12" style="v" sid="EZR 6:12"/>若有王和民伸手更改這<char style="add" closed="true">命令</char>，拆毀這殿，願那使<char style="pn" closed="true">耶路撒冷</char>的殿作為他名居所的上帝將他們滅絕。我－<char style="pn" closed="true">大流士</char>降這旨意，當速速遵行。」   
 <verse eid="EZR 6:12"/></para>
-  <para style="s1">聖殿奉獻典禮  
+  <para style="s1" vid="EZR 6:12">聖殿奉獻典禮  
 </para>
   <para style="p"><verse number="13" style="v" sid="EZR 6:13"/>於是，<char style="pn" closed="true">河西</char>總督<char style="pn" closed="true">達乃</char>和<char style="pn" closed="true">示他‧波斯乃</char>，並他們的同黨，因<char style="pn" closed="true">大流士</char>王所發的命令，就急速遵行。  
 <verse eid="EZR 6:13"/><verse number="14" style="v" sid="EZR 6:14"/><char style="pn" closed="true">猶大</char>長老因先知<char style="pn" closed="true">哈該</char>和<char style="pn" closed="true">易多</char>的孫子<char style="pn" closed="true">撒迦利亞</char>所說勸勉的話就建造這殿，凡事亨通。他們遵着<char style="pn" closed="true">以色列</char>上帝的命令和<char style="pn" closed="true">波斯</char>王<char style="pn" closed="true">塞魯士</char>、<char style="pn" closed="true">大流士</char>、<char style="pn" closed="true">亞達薛西</char>的旨意，建造完畢。  
@@ -229,13 +229,13 @@
 <verse eid="EZR 6:16"/><verse number="17" style="v" sid="EZR 6:17"/>行奉獻上帝殿的禮就獻公牛一百隻，公綿羊二百隻，綿羊羔四百隻，又照<char style="pn" closed="true">以色列</char>支派的數目獻公山羊十二隻，為<char style="pn" closed="true">以色列</char>眾人作贖罪祭；  
 <verse eid="EZR 6:17"/><verse number="18" style="v" sid="EZR 6:18"/>且派祭司和<char style="pn" closed="true">利未</char>人按着班次在<char style="pn" closed="true">耶路撒冷</char>事奉上帝，是照<char style="pn" closed="true">摩西</char><char style="add" closed="true">律法</char>書上所寫的。   
 <verse eid="EZR 6:18"/></para>
-  <para style="s1">守逾越節  
+  <para style="s1" vid="EZR 6:18">守逾越節  
 </para>
   <para style="p"><verse number="19" style="v" sid="EZR 6:19"/>正月十四日，被擄歸回的人守逾越節。  
 <verse eid="EZR 6:19"/><verse number="20" style="v" sid="EZR 6:20"/>原來，祭司和<char style="pn" closed="true">利未</char>人一同自潔，無一人不潔淨。<char style="pn" closed="true">利未</char>人為被擄歸回的眾人和他們的弟兄眾祭司，並為自己宰逾越節<char style="add" closed="true">的羊羔</char>。  
 <verse eid="EZR 6:20"/><verse number="21" style="v" sid="EZR 6:21"/>從擄到之地歸回的<char style="pn" closed="true">以色列</char>人和一切除掉所染外邦人污穢、歸附他們、要尋求耶和華－<char style="pn" closed="true">以色列</char>上帝的人都吃<char style="add" closed="true">這羊羔</char>，  
 <verse eid="EZR 6:21"/><verse number="22" style="v" sid="EZR 6:22"/>歡歡喜喜地守除酵節七日；因為耶和華使他們歡喜，又使<char style="pn" closed="true">亞述</char>王的心轉向他們，堅固他們的手，作<char style="pn" closed="true">以色列</char>上帝殿的工程。   
-<verse eid="EZR 6:22"/><verse eid="EZR 6:22"/></para>
+<verse eid="EZR 6:22"/></para>
   <chapter eid="EZR 6"/>
   <chapter number="7" style="c" sid="EZR 7"/>
   <para style="s1">以斯拉到達耶路撒冷  
@@ -252,7 +252,7 @@
 <verse eid="EZR 7:8"/><verse number="9" style="v" sid="EZR 7:9"/>正月初一日，他從<char style="pn" closed="true">巴比倫</char>起程；因他上帝施恩的手幫助他，五月初一日就到了<char style="pn" closed="true">耶路撒冷</char>。  
 <verse eid="EZR 7:9"/><verse number="10" style="v" sid="EZR 7:10"/><char style="pn" closed="true">以斯拉</char>定志考究遵行耶和華的律法，又將律例典章教訓<char style="pn" closed="true">以色列</char>人。   
 <verse eid="EZR 7:10"/></para>
-  <para style="s1">亞達薛西王給以斯拉的文件  
+  <para style="s1" vid="EZR 7:10">亞達薛西王給以斯拉的文件  
 </para>
   <para style="p"><verse number="11" style="v" sid="EZR 7:11"/>祭司<char style="pn" closed="true">以斯拉</char>是通達耶和華誡命和賜<char style="pn" closed="true">以色列</char>之律例的文士。<char style="pn" closed="true">亞達薛西</char>王賜給他們諭旨，上面寫着說：  
 <verse eid="EZR 7:11"/><verse number="12" style="v" sid="EZR 7:12"/>「諸王之王<char style="pn" closed="true">亞達薛西</char>，達於祭司<char style="pn" closed="true">以斯拉</char>通達天上上帝律法大德的文士，云云。  
@@ -273,11 +273,11 @@
   <para style="p"><verse number="25" style="v" sid="EZR 7:25"/>「<char style="pn" closed="true">以斯拉</char>啊，要照着你上帝賜你的智慧，將所有明白你上帝律法的人立為士師、審判官，治理<char style="pn" closed="true">河西</char>的百姓，使他們教訓一切不明白<char style="add" closed="true">上帝</char>律法的人。  
 <verse eid="EZR 7:25"/><verse number="26" style="v" sid="EZR 7:26"/>凡不遵行你上帝律法和王命令的人就當速速定他的罪，或治死，或充軍，或抄家，或囚禁。」   
 <verse eid="EZR 7:26"/></para>
-  <para style="s1">以斯拉稱頌耶和華  
+  <para style="s1" vid="EZR 7:26">以斯拉稱頌耶和華  
 </para>
   <para style="p"><verse number="27" style="v" sid="EZR 7:27"/><char style="pn" closed="true">以斯拉</char>說：「耶和華－我們列祖的上帝是應當稱頌的！因他使王起這心意修飾<char style="pn" closed="true">耶路撒冷</char>耶和華的殿，  
 <verse eid="EZR 7:27"/><verse number="28" style="v" sid="EZR 7:28"/>又在王和謀士，並大能的軍長面前施恩於我。因耶和華－我上帝的手幫助我，我就得以堅強，從<char style="pn" closed="true">以色列</char>中招聚首領，與我一同上來。」   
-<verse eid="EZR 7:28"/><verse eid="EZR 7:28"/></para>
+<verse eid="EZR 7:28"/></para>
   <chapter eid="EZR 7"/>
   <chapter number="8" style="c" sid="EZR 8"/>
   <para style="s1">從被擄之地回來的人  
@@ -297,7 +297,7 @@
 <verse eid="EZR 8:12"/><verse number="13" style="v" sid="EZR 8:13"/>屬<char style="pn" closed="true">亞多尼干</char>的子孫，就是末尾的，他們的名字是<char style="pn" closed="true">以利法列</char>、<char style="pn" closed="true">耶利</char>、<char style="pn" closed="true">示瑪雅</char>，同着他們有男丁六十；  
 <verse eid="EZR 8:13"/><verse number="14" style="v" sid="EZR 8:14"/>屬<char style="pn" closed="true">比革瓦伊</char>的子孫有<char style="pn" closed="true">烏太</char>和<char style="pn" closed="true">撒布</char>，同着他們有男丁七十。   
 <verse eid="EZR 8:14"/></para>
-  <para style="s1">以斯拉為聖殿招集利未人  
+  <para style="s1" vid="EZR 8:14">以斯拉為聖殿招集利未人  
 </para>
   <para style="p"><verse number="15" style="v" sid="EZR 8:15"/>我招聚這些人在流入<char style="pn" closed="true">亞哈瓦</char>的河邊，我們在那裏住了三日。我查看百姓和祭司，見沒有<char style="pn" closed="true">利未</char>人在那裏，  
 <verse eid="EZR 8:15"/><verse number="16" style="v" sid="EZR 8:16"/>就召首領<char style="pn" closed="true">以利以謝</char>、<char style="pn" closed="true">亞列</char>、<char style="pn" closed="true">示瑪雅</char>、<char style="pn" closed="true">以利拿單</char>、<char style="pn" closed="true">雅立</char>、<char style="pn" closed="true">以利拿單</char>、<char style="pn" closed="true">拿單</char>、<char style="pn" closed="true">撒迦利亞</char>、<char style="pn" closed="true">米書蘭</char>，又召教習<char style="pn" closed="true">約雅立</char>和<char style="pn" closed="true">以利拿單</char>。  
@@ -306,13 +306,13 @@
 <verse eid="EZR 8:18"/><verse number="19" style="v" sid="EZR 8:19"/>又有<char style="pn" closed="true">哈沙比雅</char>，同着他有<char style="pn" closed="true">米拉利</char>的子孫<char style="pn" closed="true">耶篩亞</char>，並他的眾子和弟兄共二十人。  
 <verse eid="EZR 8:19"/><verse number="20" style="v" sid="EZR 8:20"/>從前<char style="pn" closed="true">大衛</char>和眾首領派尼提寧服事<char style="pn" closed="true">利未</char>人，現在從這尼提寧中也帶了二百二十人來，都是按名指定的。   
 <verse eid="EZR 8:20"/></para>
-  <para style="s1">以斯拉領百姓禁食禱告  
+  <para style="s1" vid="EZR 8:20">以斯拉領百姓禁食禱告  
 </para>
   <para style="p"><verse number="21" style="v" sid="EZR 8:21"/>那時，我在<char style="pn" closed="true">亞哈瓦河</char>邊宣告禁食，為要在我們上帝面前克苦己心，求他使我們和<char style="add" closed="true">婦人</char>孩子，並一切所有的，都得平坦的道路。  
 <verse eid="EZR 8:21"/><verse number="22" style="v" sid="EZR 8:22"/>我求王撥步兵馬兵幫助我們抵擋路上的仇敵，本以為羞恥；因我曾對王說：「我們上帝施恩的手必幫助一切尋求他的；但他的能力和忿怒必攻擊一切離棄他的。」  
 <verse eid="EZR 8:22"/><verse number="23" style="v" sid="EZR 8:23"/>所以我們禁食祈求我們的上帝，他就應允了我們。   
 <verse eid="EZR 8:23"/></para>
-  <para style="s1">獻給聖殿的禮物  
+  <para style="s1" vid="EZR 8:23">獻給聖殿的禮物  
 </para>
   <para style="p"><verse number="24" style="v" sid="EZR 8:24"/>我分派祭司長十二人，就是<char style="pn" closed="true">示利比</char>、<char style="pn" closed="true">哈沙比雅</char>，和他們的弟兄十人，  
 <verse eid="EZR 8:24"/><verse number="25" style="v" sid="EZR 8:25"/>將王和謀士、軍長，並在那裏的<char style="pn" closed="true">以色列</char>眾人為我們上帝殿所獻的金銀和器皿，都秤了交給他們。  
@@ -322,7 +322,7 @@
 <verse eid="EZR 8:28"/><verse number="29" style="v" sid="EZR 8:29"/>你們當警醒看守，直到你們在<char style="pn" closed="true">耶路撒冷</char>耶和華殿的庫內，在祭司長和<char style="pn" closed="true">利未</char>族長，並<char style="pn" closed="true">以色列</char>的各族長面前過了秤。」  
 <verse eid="EZR 8:29"/><verse number="30" style="v" sid="EZR 8:30"/>於是，祭司、<char style="pn" closed="true">利未</char>人按着分量接受金銀和器皿，要帶到<char style="pn" closed="true">耶路撒冷</char>我們上帝的殿裏。   
 <verse eid="EZR 8:30"/></para>
-  <para style="s1">返回耶路撒冷  
+  <para style="s1" vid="EZR 8:30">返回耶路撒冷  
 </para>
   <para style="p"><verse number="31" style="v" sid="EZR 8:31"/>正月十二日，我們從<char style="pn" closed="true">亞哈瓦河</char>邊起行，要往<char style="pn" closed="true">耶路撒冷</char>去。我們上帝的手保佑我們，救我們脫離仇敵和路上埋伏之人的手。  
 <verse eid="EZR 8:31"/><verse number="32" style="v" sid="EZR 8:32"/>我們到了<char style="pn" closed="true">耶路撒冷</char>，在那裏住了三日。  
@@ -331,7 +331,7 @@
 <verse eid="EZR 8:34"/></para>
   <para style="p"><verse number="35" style="v" sid="EZR 8:35"/>從擄到之地歸回的人向<char style="pn" closed="true">以色列</char>的上帝獻燔祭，就是為<char style="pn" closed="true">以色列</char>眾人獻公牛十二隻，公綿羊九十六隻，綿羊羔七十七隻，又獻公山羊十二隻作贖罪祭，這都是向耶和華焚獻的。  
 <verse eid="EZR 8:35"/><verse number="36" style="v" sid="EZR 8:36"/>他們將王的諭旨交給王所派的總督與<char style="pn" closed="true">河西</char>的省長，他們就幫助百姓，又供給上帝殿裏所需用的。   
-<verse eid="EZR 8:36"/><verse eid="EZR 8:36"/></para>
+<verse eid="EZR 8:36"/></para>
   <chapter eid="EZR 8"/>
   <chapter number="9" style="c" sid="EZR 9"/>
   <para style="s1">譴責跟異族通婚  
@@ -353,7 +353,7 @@
 <verse eid="EZR 9:12"/><verse number="13" style="v" sid="EZR 9:13"/>上帝啊，我們因自己的惡行和大罪，遭遇了這一切的事，並且你刑罰我們輕於我們罪所當得的，又給我們留下這些人。  
 <verse eid="EZR 9:13"/><verse number="14" style="v" sid="EZR 9:14"/>我們豈可再違背你的命令，與這行可憎之事的民結親呢？<char style="add" closed="true">若這樣行</char>，你豈不向我們發怒，將我們滅絕，以致沒有一個剩下逃脫的人嗎？  
 <verse eid="EZR 9:14"/><verse number="15" style="v" sid="EZR 9:15"/>耶和華－<char style="pn" closed="true">以色列</char>的上帝啊，因你是公義的，我們這剩下的人才得逃脫，正如今日的光景。看哪，我們在你面前有罪惡，因此無人在你面前站立得住。」   
-<verse eid="EZR 9:15"/><verse eid="EZR 9:15"/></para>
+<verse eid="EZR 9:15"/></para>
   <chapter eid="EZR 9"/>
   <chapter number="10" style="c" sid="EZR 10"/>
   <para style="s1">終止與異族通婚的措施  
@@ -379,7 +379,7 @@
   <para style="p"><verse number="16" style="v" sid="EZR 10:16"/>被擄歸回的人如此而行。祭司<char style="pn" closed="true">以斯拉</char>和些族長按着宗族都指名見派；在十月初一日，一同在座查辦這事，  
 <verse eid="EZR 10:16"/><verse number="17" style="v" sid="EZR 10:17"/>到正月初一日，才查清娶外邦女子的人數。   
 <verse eid="EZR 10:17"/></para>
-  <para style="s1">娶外邦女子的人  
+  <para style="s1" vid="EZR 10:17">娶外邦女子的人  
 </para>
   <para style="p"><verse number="18" style="v" sid="EZR 10:18"/>在祭司中查出娶外邦女子為妻的，就是<char style="pn" closed="true">耶書亞</char>的子孫<char style="pn" closed="true">約薩達</char>的兒子，和他弟兄<char style="pn" closed="true">瑪西雅</char>、<char style="pn" closed="true">以利以謝</char>、<char style="pn" closed="true">雅立</char>、<char style="pn" closed="true">基大利</char>；  
 <verse eid="EZR 10:18"/><verse number="19" style="v" sid="EZR 10:19"/>他們便應許必休他們的妻。他們因有罪，就<char style="add" closed="true">獻</char>群中的一隻公綿羊贖罪。  

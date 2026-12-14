@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="3JN" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">約翰三書 
 </para>
@@ -16,7 +16,7 @@
 <verse eid="3JN 1:2"/><verse number="3" style="v" sid="3JN 1:3"/>有弟兄來證明你心裏存的真理，正如你按真理而行，我就甚喜樂。  
 <verse eid="3JN 1:3"/><verse number="4" style="v" sid="3JN 1:4"/>我聽見我的兒女們按真理而行，我的喜樂就沒有比這個大的。   
 <verse eid="3JN 1:4"/></para>
-  <para style="s1">合作和反對  
+  <para style="s1" vid="3JN 1:4">合作和反對  
 </para>
   <para style="p"><verse number="5" style="v" sid="3JN 1:5"/>親愛的<char style="add" closed="true">兄弟</char>啊，凡你向作客旅之弟兄所行的都是忠心的。  
 <verse eid="3JN 1:5"/><verse number="6" style="v" sid="3JN 1:6"/>他們在教會面前證明了你的愛；你若配得過上帝，幫助他們往前行，這就好了。  
@@ -28,7 +28,7 @@
   <para style="p"><verse number="11" style="v" sid="3JN 1:11"/>親愛的<char style="add" closed="true">兄弟</char>啊，不要效法惡，只要效法善。行善的屬乎上帝；行惡的未曾見過上帝。  
 <verse eid="3JN 1:11"/><verse number="12" style="v" sid="3JN 1:12"/><char style="pn" closed="true">低米丟</char><char style="add" closed="true">行善</char>，有眾人給他作見證，又有真理給他作見證，就是我們也給他作見證。你也知道我們的見證是真的。   
 <verse eid="3JN 1:12"/></para>
-  <para style="s1">問安  
+  <para style="s1" vid="3JN 1:12">問安  
 </para>
   <para style="p"><verse number="13" style="v" sid="3JN 1:13"/>我原有許多事要寫給你，卻不願意用筆墨寫給你，  
 <verse eid="3JN 1:13"/><verse number="14" style="v" sid="3JN 1:14"/>但盼望快快地見你，我們就當面談論。  

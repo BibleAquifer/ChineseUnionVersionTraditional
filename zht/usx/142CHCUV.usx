@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="2CH" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">歷代志下 
 </para>
@@ -29,15 +29,15 @@
 <verse eid="2CH 1:11"/><verse number="12" style="v" sid="2CH 1:12"/>我必賜你智慧聰明，也必賜你資財、豐富、尊榮。在你以前的列王都沒有這樣，在你以後也必沒有這樣的。」  
 <verse eid="2CH 1:12"/><verse number="13" style="v" sid="2CH 1:13"/>於是，<char style="pn" closed="true">所羅門</char>從<char style="pn" closed="true">基遍</char>邱壇會幕前回到<char style="pn" closed="true">耶路撒冷</char>，治理<char style="pn" closed="true">以色列</char>人。   
 <verse eid="2CH 1:13"/></para>
-  <para style="s1">所羅門的權力和財力  
+  <para style="s1" vid="2CH 1:13">所羅門的權力和財力  
 </para>
-  <para style="r">（王上10‧26－29）  
+  <para style="r" vid="2CH 1:13">（王上10‧26－29）  
 </para>
   <para style="p"><verse number="14" style="v" sid="2CH 1:14"/><char style="pn" closed="true">所羅門</char>聚集戰車馬兵，有戰車一千四百輛，馬兵一萬二千名，安置在屯車的城邑和<char style="pn" closed="true">耶路撒冷</char>，就是王那裏。  
 <verse eid="2CH 1:14"/><verse number="15" style="v" sid="2CH 1:15"/>王在<char style="pn" closed="true">耶路撒冷</char>使金銀多如石頭，香柏木多如高原的桑樹。  
 <verse eid="2CH 1:15"/><verse number="16" style="v" sid="2CH 1:16"/><char style="pn" closed="true">所羅門</char>的馬是從<char style="pn" closed="true">埃及</char>帶來的，是王的商人一群一群按着定價買來的。  
 <verse eid="2CH 1:16"/><verse number="17" style="v" sid="2CH 1:17"/>他們從<char style="pn" closed="true">埃及</char>買來的車，每輛價銀六百<char style="add" closed="true">舍客勒</char>，馬每匹一百五十<char style="pn" closed="true">舍客勒</char>。<char style="pn" closed="true">赫</char>人諸王和<char style="pn" closed="true">亞蘭</char>諸王所買的車馬，也是按這價值經他們手買來的。   
-<verse eid="2CH 1:17"/><verse eid="2CH 1:17"/></para>
+<verse eid="2CH 1:17"/></para>
   <chapter eid="2CH 1"/>
   <chapter number="2" style="c" sid="2CH 2"/>
   <para style="s1">籌備建造聖殿  
@@ -63,13 +63,13 @@
 <verse eid="2CH 2:14"/><verse number="15" style="v" sid="2CH 2:15"/>我主所說的小麥、大麥、酒、油，願我主運來給眾僕人。  
 <verse eid="2CH 2:15"/><verse number="16" style="v" sid="2CH 2:16"/>我們必照你所需用的，從<char style="pn" closed="true">黎巴嫩</char>砍伐樹木，紮成筏子，浮海運到<char style="pn" closed="true">約帕</char>；你可以從那裏運到<char style="pn" closed="true">耶路撒冷</char>。」   
 <verse eid="2CH 2:16"/></para>
-  <para style="s1">聖殿工程動工  
+  <para style="s1" vid="2CH 2:16">聖殿工程動工  
 </para>
-  <para style="r">（王上6‧1－38）  
+  <para style="r" vid="2CH 2:16">（王上6‧1－38）  
 </para>
   <para style="p"><verse number="17" style="v" sid="2CH 2:17"/><char style="pn" closed="true">所羅門</char>仿照他父<char style="pn" closed="true">大衛</char>數點住在<char style="pn" closed="true">以色列</char>地所有寄居的外邦人，共有十五萬三千六百名；  
 <verse eid="2CH 2:17"/><verse number="18" style="v" sid="2CH 2:18"/>使七萬人扛抬材料，八萬人在山上鑿石頭，三千六百人督理工作。   
-<verse eid="2CH 2:18"/><verse eid="2CH 2:18"/></para>
+<verse eid="2CH 2:18"/></para>
   <chapter eid="2CH 2"/>
   <chapter number="3" style="c" sid="2CH 3"/>
   <para style="p"><verse number="1" style="v" sid="2CH 3:1"/><char style="pn" closed="true">所羅門</char>就在<char style="pn" closed="true">耶路撒冷</char>、<char style="add" closed="true">耶和華</char>向他父<char style="pn" closed="true">大衛</char>顯現的<char style="pn" closed="true">摩利亞山</char>上，就是<char style="pn" closed="true">耶布斯</char>人<char style="pn" closed="true">阿珥楠</char>的禾場上、<char style="pn" closed="true">大衛</char>所指定的地方預備好了，開工建造耶和華的殿。  
@@ -88,14 +88,14 @@
 <verse eid="2CH 3:12"/><verse number="13" style="v" sid="2CH 3:13"/>兩個基路伯張開翅膀，共長二十肘，面向<char style="add" closed="true">外</char>殿而立。  
 <verse eid="2CH 3:13"/><verse number="14" style="v" sid="2CH 3:14"/>又用藍色、紫色、朱紅色<char style="add" closed="true">線</char>和細麻織幔子，在其上繡出基路伯來。   
 <verse eid="2CH 3:14"/></para>
-  <para style="s1">兩根銅柱  
+  <para style="s1" vid="2CH 3:14">兩根銅柱  
 </para>
-  <para style="r">（王上7‧15－22）  
+  <para style="r" vid="2CH 3:14">（王上7‧15－22）  
 </para>
   <para style="p"><verse number="15" style="v" sid="2CH 3:15"/>在殿前造了兩根柱子，高三十五肘；每柱頂高五肘。  
 <verse eid="2CH 3:15"/><verse number="16" style="v" sid="2CH 3:16"/>又<char style="add" closed="true">照</char>聖所內<char style="add" closed="true">鍊子</char>的樣式做鍊子，安在柱頂上；又做一百石榴，安在鍊子上。  
 <verse eid="2CH 3:16"/><verse number="17" style="v" sid="2CH 3:17"/>將兩根柱子立在殿前，一根在右邊，一根在左邊；右邊的起名叫<char style="pn" closed="true">雅斤</char>，左邊的起名叫<char style="pn" closed="true">波阿斯</char>。   
-<verse eid="2CH 3:17"/><verse eid="2CH 3:17"/></para>
+<verse eid="2CH 3:17"/></para>
   <chapter eid="2CH 3"/>
   <chapter number="4" style="c" sid="2CH 4"/>
   <para style="s1">聖殿的設備  
@@ -127,14 +127,14 @@
 <verse eid="2CH 4:19"/><verse number="20" style="v" sid="2CH 4:20"/>並精金的燈臺和燈盞，可以照例點在內殿前。  
 <verse eid="2CH 4:20"/><verse number="21" style="v" sid="2CH 4:21"/>燈臺上的花和燈盞，並蠟剪都是金的，且是純金的；  
 <verse eid="2CH 4:21"/><verse number="22" style="v" sid="2CH 4:22"/>又用精金製造鑷子、盤子、調羹、火鼎。至於殿門和至聖所的門扇，並殿的門扇，都是金子妝飾的。   
-<verse eid="2CH 4:22"/><verse eid="2CH 4:22"/></para>
+<verse eid="2CH 4:22"/></para>
   <chapter eid="2CH 4"/>
   <chapter number="5" style="c" sid="2CH 5"/>
   <para style="p"><verse number="1" style="v" sid="2CH 5:1"/><char style="pn" closed="true">所羅門</char>做完了耶和華殿的一切工，就把他父<char style="pn" closed="true">大衛</char>分別為聖的金銀和器皿都帶來，放在上帝殿的府庫裏。   
 <verse eid="2CH 5:1"/></para>
-  <para style="s1">運約櫃入殿  
+  <para style="s1" vid="2CH 5:1">運約櫃入殿  
 </para>
-  <para style="r">（王上8‧1－9）  
+  <para style="r" vid="2CH 5:1">（王上8‧1－9）  
 </para>
   <para style="p"><verse number="2" style="v" sid="2CH 5:2"/>那時，<char style="pn" closed="true">所羅門</char>將<char style="pn" closed="true">以色列</char>的長老、各支派的首領，並<char style="pn" closed="true">以色列</char>的族長招聚到<char style="pn" closed="true">耶路撒冷</char>，要把耶和華的約櫃從<char style="pn" closed="true">大衛城</char>－就是<char style="pn" closed="true">錫安</char>－運上來。  
 <verse eid="2CH 5:2"/><verse number="3" style="v" sid="2CH 5:3"/>於是<char style="pn" closed="true">以色列</char>眾人在七月節<char style="add" closed="true">前</char>都聚集到王那裏。  
@@ -146,19 +146,19 @@
 <verse eid="2CH 5:8"/><verse number="9" style="v" sid="2CH 5:9"/>這槓甚長，槓頭在內殿前可以看見，在殿外卻不能看見，直到如今還在那裏。  
 <verse eid="2CH 5:9"/><verse number="10" style="v" sid="2CH 5:10"/><char style="add" closed="true">約</char>櫃裏惟有兩塊石版，就是<char style="pn" closed="true">以色列</char>人出<char style="pn" closed="true">埃及</char>後，耶和華與他們立約的時候，<char style="pn" closed="true">摩西</char>在<char style="pn" closed="true">何烈山</char>所放的。除此以外，並無別物。   
 <verse eid="2CH 5:10"/></para>
-  <para style="s1">上帝的榮光  
+  <para style="s1" vid="2CH 5:10">上帝的榮光  
 </para>
   <para style="p"><verse number="11" style="v" sid="2CH 5:11"/>當時，在那裏所有的祭司都已自潔，並不分班供職。  
 <verse eid="2CH 5:11"/><verse number="12" style="v" sid="2CH 5:12"/>他們出聖所的時候，歌唱的<char style="pn" closed="true">利未</char>人<char style="pn" closed="true">亞薩</char>、<char style="pn" closed="true">希幔</char>、<char style="pn" closed="true">耶杜頓</char>，和他們的眾子眾弟兄都穿細麻布衣服，站在壇的東邊，敲鈸、鼓瑟、彈琴，同着他們有一百二十個祭司吹號。  
 <verse eid="2CH 5:12"/><verse number="13" style="v" sid="2CH 5:13"/>吹號的、歌唱的都一齊發聲，聲合為一，讚美感謝耶和華。吹號、敲鈸，用各種樂器，揚聲讚美耶和華<char style="add" closed="true">說</char>：  
 </para>
-  <para style="q1">耶和華本為善，  
+  <para style="q1" vid="2CH 5:13">耶和華本為善，  
 </para>
-  <para style="q1">他的慈愛永遠長存！  
+  <para style="q1" vid="2CH 5:13">他的慈愛永遠長存！  
 </para>
-  <para style="p">那時，耶和華的殿有雲充滿，  
+  <para style="p" vid="2CH 5:13">那時，耶和華的殿有雲充滿，  
 <verse eid="2CH 5:13"/><verse number="14" style="v" sid="2CH 5:14"/>甚至祭司不能站立供職，因為耶和華的榮光充滿了上帝的殿。   
-<verse eid="2CH 5:14"/><verse eid="2CH 5:14"/></para>
+<verse eid="2CH 5:14"/></para>
   <chapter eid="2CH 5"/>
   <chapter number="6" style="c" sid="2CH 6"/>
   <para style="s1">所羅門向人民宣告  
@@ -167,11 +167,11 @@
 </para>
   <para style="p"><verse number="1" style="v" sid="2CH 6:1"/>那時，<char style="pn" closed="true">所羅門</char>說：  
 </para>
-  <para style="q1">耶和華曾說他必住在幽暗之處。   
+  <para style="q1" vid="2CH 6:1">耶和華曾說他必住在幽暗之處。   
 <verse eid="2CH 6:1"/></para>
   <para style="q1"><verse number="2" style="v" sid="2CH 6:2"/>但我已經建造殿宇作你的居所，  
 </para>
-  <para style="q1">為你永遠的住處。   
+  <para style="q1" vid="2CH 6:2">為你永遠的住處。   
 <verse eid="2CH 6:2"/></para>
   <para style="p"><verse number="3" style="v" sid="2CH 6:3"/>王轉臉為<char style="pn" closed="true">以色列</char>會眾祝福，<char style="pn" closed="true">以色列</char>會眾就都站立。  
 <verse eid="2CH 6:3"/><verse number="4" style="v" sid="2CH 6:4"/><char style="pn" closed="true">所羅門</char>說：「耶和華－<char style="pn" closed="true">以色列</char>的上帝是應當稱頌的！因他親口向我父<char style="pn" closed="true">大衛</char>所應許的，也親手成就了。  
@@ -185,9 +185,9 @@
   <para style="p"><verse number="10" style="v" sid="2CH 6:10"/>「現在耶和華成就了他所應許的話，使我接續我父<char style="pn" closed="true">大衛</char>坐<char style="pn" closed="true">以色列</char>的國位，是照耶和華所說的，又為耶和華－<char style="pn" closed="true">以色列</char>上帝的名建造了殿。  
 <verse eid="2CH 6:10"/><verse number="11" style="v" sid="2CH 6:11"/>我將<char style="add" closed="true">約</char>櫃安置在其中，櫃內有耶和華的約，就是他與<char style="pn" closed="true">以色列</char>人所立的約。」   
 <verse eid="2CH 6:11"/></para>
-  <para style="s1">所羅門的禱告  
+  <para style="s1" vid="2CH 6:11">所羅門的禱告  
 </para>
-  <para style="r">（王上8‧22－53）  
+  <para style="r" vid="2CH 6:11">（王上8‧22－53）  
 </para>
   <para style="p"><verse number="12" style="v" sid="2CH 6:12"/><char style="pn" closed="true">所羅門</char>當着<char style="pn" closed="true">以色列</char>會眾，站在耶和華的壇前，舉起手來，  
 <verse eid="2CH 6:12"/><verse number="13" style="v" sid="2CH 6:13"/>（<char style="pn" closed="true">所羅門</char>曾造一個銅臺，長五肘，寬五肘，高三肘，放在院中）就站在臺上，當着<char style="pn" closed="true">以色列</char>的會眾跪下，向天舉手，  
@@ -230,16 +230,16 @@
 <verse eid="2CH 6:40"/></para>
   <para style="q1"><verse number="41" style="v" sid="2CH 6:41"/>耶和華上帝啊，求你起來，  
 </para>
-  <para style="q1">和你有能力的<char style="add" closed="true">約</char>櫃同入安息之所。  
+  <para style="q1" vid="2CH 6:41">和你有能力的<char style="add" closed="true">約</char>櫃同入安息之所。  
 </para>
-  <para style="q1">耶和華上帝啊，願你的祭司披上救恩；  
+  <para style="q1" vid="2CH 6:41">耶和華上帝啊，願你的祭司披上救恩；  
 </para>
-  <para style="q1">願你的聖民蒙福歡樂。   
+  <para style="q1" vid="2CH 6:41">願你的聖民蒙福歡樂。   
 <verse eid="2CH 6:41"/></para>
   <para style="q1"><verse number="42" style="v" sid="2CH 6:42"/>耶和華上帝啊，求你不要厭棄你的受膏者，  
 </para>
-  <para style="q1">要記念向你僕人<char style="pn" closed="true">大衛</char>所施的慈愛。」   
-<verse eid="2CH 6:42"/><verse eid="2CH 6:42"/></para>
+  <para style="q1" vid="2CH 6:42">要記念向你僕人<char style="pn" closed="true">大衛</char>所施的慈愛。」   
+<verse eid="2CH 6:42"/></para>
   <chapter eid="2CH 6"/>
   <chapter number="7" style="c" sid="2CH 7"/>
   <para style="s1">聖殿的奉獻禮  
@@ -250,9 +250,9 @@
 <verse eid="2CH 7:1"/><verse number="2" style="v" sid="2CH 7:2"/>因耶和華的榮光充滿了耶和華殿，所以祭司不能進殿。  
 <verse eid="2CH 7:2"/><verse number="3" style="v" sid="2CH 7:3"/>那火降下、耶和華的榮光在殿上的時候，<char style="pn" closed="true">以色列</char>眾人看見，就在鋪石地俯伏叩拜，稱謝耶和華<char style="add" closed="true">說</char>：  
 </para>
-  <para style="q1">耶和華本為善，  
+  <para style="q1" vid="2CH 7:3">耶和華本為善，  
 </para>
-  <para style="q1">他的慈愛永遠長存！   
+  <para style="q1" vid="2CH 7:3">他的慈愛永遠長存！   
 <verse eid="2CH 7:3"/></para>
   <para style="p"><verse number="4" style="v" sid="2CH 7:4"/>王和眾民在耶和華面前獻祭。  
 <verse eid="2CH 7:4"/><verse number="5" style="v" sid="2CH 7:5"/><char style="pn" closed="true">所羅門</char>王用牛二萬二千，羊十二萬獻祭。這樣，王和眾民為上帝的殿行奉獻之禮。  
@@ -264,9 +264,9 @@
 <verse eid="2CH 7:8"/><verse number="9" style="v" sid="2CH 7:9"/>第八日設立嚴肅會，行奉獻壇的禮七日，守節七日。  
 <verse eid="2CH 7:9"/><verse number="10" style="v" sid="2CH 7:10"/>七月二十三日，王遣散眾民；他們因見耶和華向<char style="pn" closed="true">大衛</char>和<char style="pn" closed="true">所羅門</char>與他民<char style="pn" closed="true">以色列</char>所施的恩惠，就都心中喜樂，各歸各家去了。   
 <verse eid="2CH 7:10"/></para>
-  <para style="s1">上帝再次向所羅門顯現  
+  <para style="s1" vid="2CH 7:10">上帝再次向所羅門顯現  
 </para>
-  <para style="r">（王上9‧1－9）  
+  <para style="r" vid="2CH 7:10">（王上9‧1－9）  
 </para>
   <para style="p"><verse number="11" style="v" sid="2CH 7:11"/><char style="pn" closed="true">所羅門</char>造成了耶和華殿和王宮；在耶和華殿和王宮凡他心中所要做的，都順順利利地做成了。  
 <verse eid="2CH 7:11"/><verse number="12" style="v" sid="2CH 7:12"/>夜間耶和華向<char style="pn" closed="true">所羅門</char>顯現，對他說：「我已聽了你的禱告，也選擇這地方作為祭祀我的殿宇。  
@@ -281,7 +281,7 @@
 <verse eid="2CH 7:19"/><verse number="20" style="v" sid="2CH 7:20"/>我就必將<char style="pn" closed="true">以色列</char>人從我賜給他們的地上拔出根來，並且我為己名所分別為聖的殿也必捨棄不顧，使他在萬民中作笑談，被譏誚。  
 <verse eid="2CH 7:20"/><verse number="21" style="v" sid="2CH 7:21"/>這殿雖然甚高，將來經過的人必驚訝說：『耶和華為何向這地和這殿如此行呢？』  
 <verse eid="2CH 7:21"/><verse number="22" style="v" sid="2CH 7:22"/>人必回答說：『是因此地的人離棄耶和華－他們列祖的上帝，就是領他們出<char style="pn" closed="true">埃及</char>地的上帝，去親近別神，敬拜事奉他，所以耶和華使這一切災禍臨到他們。』」   
-<verse eid="2CH 7:22"/><verse eid="2CH 7:22"/></para>
+<verse eid="2CH 7:22"/></para>
   <chapter eid="2CH 7"/>
   <chapter number="8" style="c" sid="2CH 8"/>
   <para style="s1">所羅門的成就  
@@ -310,7 +310,7 @@
 <verse eid="2CH 8:16"/></para>
   <para style="p"><verse number="17" style="v" sid="2CH 8:17"/>那時，<char style="pn" closed="true">所羅門</char>往<char style="pn" closed="true">以東</char>地靠海的<char style="pn" closed="true">以旬‧迦別</char>和<char style="pn" closed="true">以祿</char>去。  
 <verse eid="2CH 8:17"/><verse number="18" style="v" sid="2CH 8:18"/><char style="pn" closed="true">希蘭</char>差遣他的臣僕，將船隻和熟悉泛海的僕人送到<char style="pn" closed="true">所羅門</char>那裏。他們同着<char style="pn" closed="true">所羅門</char>的僕人到了<char style="pn" closed="true">俄斐</char>，得了四百五十他連得金子，運到<char style="pn" closed="true">所羅門</char>王那裏。   
-<verse eid="2CH 8:18"/><verse eid="2CH 8:18"/></para>
+<verse eid="2CH 8:18"/></para>
   <chapter eid="2CH 8"/>
   <chapter number="9" style="c" sid="2CH 9"/>
   <para style="s1">示巴女王訪問所羅門  
@@ -332,9 +332,9 @@
 <verse eid="2CH 9:11"/></para>
   <para style="p"><verse number="12" style="v" sid="2CH 9:12"/><char style="pn" closed="true">所羅門</char>王按<char style="pn" closed="true">示巴</char>女王所帶來的，還她禮物，另外照她一切所要所求的，都送給她。於是女王和她臣僕轉回本國去了。   
 <verse eid="2CH 9:12"/></para>
-  <para style="s1">所羅門王的財富  
+  <para style="s1" vid="2CH 9:12">所羅門王的財富  
 </para>
-  <para style="r">（王上10‧14－25）  
+  <para style="r" vid="2CH 9:12">（王上10‧14－25）  
 </para>
   <para style="p"><verse number="13" style="v" sid="2CH 9:13"/><char style="pn" closed="true">所羅門</char>每年所得的金子共有六百六十六他連得，  
 <verse eid="2CH 9:13"/><verse number="14" style="v" sid="2CH 9:14"/>另外還有商人所進的金子，並且<char style="pn" closed="true">阿拉伯</char>諸王與<char style="add" closed="true">屬</char>國的省長都帶金銀給<char style="pn" closed="true">所羅門</char>。  
@@ -354,14 +354,14 @@
 <verse eid="2CH 9:26"/><verse number="27" style="v" sid="2CH 9:27"/>王在<char style="pn" closed="true">耶路撒冷</char>使銀子多如石頭，香柏木多如高原的桑樹。  
 <verse eid="2CH 9:27"/><verse number="28" style="v" sid="2CH 9:28"/>有人從<char style="pn" closed="true">埃及</char>和各國為<char style="pn" closed="true">所羅門</char>趕馬群來。   
 <verse eid="2CH 9:28"/></para>
-  <para style="s1">所羅門政績簡述  
+  <para style="s1" vid="2CH 9:28">所羅門政績簡述  
 </para>
-  <para style="r">（王上11‧41－43）  
+  <para style="r" vid="2CH 9:28">（王上11‧41－43）  
 </para>
   <para style="p"><verse number="29" style="v" sid="2CH 9:29"/><char style="pn" closed="true">所羅門</char>其餘的事，自始至終，不都寫在先知<char style="pn" closed="true">拿單</char>的書上和<char style="pn" closed="true">示羅</char>人<char style="pn" closed="true">亞希雅</char>的預言書上，並先見<char style="pn" closed="true">易多</char>論<char style="pn" closed="true">尼八</char>兒子<char style="pn" closed="true">耶羅波安</char>的默示書上嗎？  
 <verse eid="2CH 9:29"/><verse number="30" style="v" sid="2CH 9:30"/><char style="pn" closed="true">所羅門</char>在<char style="pn" closed="true">耶路撒冷</char>作<char style="pn" closed="true">以色列</char>眾人的王共四十年。  
 <verse eid="2CH 9:30"/><verse number="31" style="v" sid="2CH 9:31"/><char style="pn" closed="true">所羅門</char>與他列祖同睡，葬在他父<char style="pn" closed="true">大衛城</char>裏。他兒子<char style="pn" closed="true">羅波安</char>接續他作王。   
-<verse eid="2CH 9:31"/><verse eid="2CH 9:31"/></para>
+<verse eid="2CH 9:31"/></para>
   <chapter eid="2CH 9"/>
   <chapter number="10" style="c" sid="2CH 10"/>
   <para style="s1">北部支派的反叛  
@@ -388,19 +388,19 @@
 <verse eid="2CH 10:15"/></para>
   <para style="p"><verse number="16" style="v" sid="2CH 10:16"/><char style="pn" closed="true">以色列</char>眾民見王不依從他們，就對王說：  
 </para>
-  <para style="q1">我們與<char style="pn" closed="true">大衛</char>有甚麼分兒呢？  
+  <para style="q1" vid="2CH 10:16">我們與<char style="pn" closed="true">大衛</char>有甚麼分兒呢？  
 </para>
-  <para style="q1">與<char style="pn" closed="true">耶西</char>的兒子並沒有關涉！  
+  <para style="q1" vid="2CH 10:16">與<char style="pn" closed="true">耶西</char>的兒子並沒有關涉！  
 </para>
-  <para style="q1"><char style="pn" closed="true">以色列</char>人哪，各回各家去吧！  
+  <para style="q1" vid="2CH 10:16"><char style="pn" closed="true">以色列</char>人哪，各回各家去吧！  
 </para>
-  <para style="q1"><char style="pn" closed="true">大衛</char>家啊，自己顧自己吧！  
+  <para style="q1" vid="2CH 10:16"><char style="pn" closed="true">大衛</char>家啊，自己顧自己吧！  
 </para>
-  <para style="p">於是，<char style="pn" closed="true">以色列</char>眾人都回自己家裏去了。  
+  <para style="p" vid="2CH 10:16">於是，<char style="pn" closed="true">以色列</char>眾人都回自己家裏去了。  
 <verse eid="2CH 10:16"/><verse number="17" style="v" sid="2CH 10:17"/>惟獨住在<char style="pn" closed="true">猶大</char>城邑的<char style="pn" closed="true">以色列</char>人，<char style="pn" closed="true">羅波安</char>仍作他們的王。  
 <verse eid="2CH 10:17"/><verse number="18" style="v" sid="2CH 10:18"/><char style="pn" closed="true">羅波安</char>王差遣掌管服苦之人的<char style="pn" closed="true">哈多蘭</char>往<char style="pn" closed="true">以色列</char>人那裏去，<char style="pn" closed="true">以色列</char>人就用石頭打死他。<char style="pn" closed="true">羅波安</char>王急忙上車，逃回<char style="pn" closed="true">耶路撒冷</char>去了。  
 <verse eid="2CH 10:18"/><verse number="19" style="v" sid="2CH 10:19"/>這樣，<char style="pn" closed="true">以色列</char>人背叛<char style="pn" closed="true">大衛</char>家，直到今日。   
-<verse eid="2CH 10:19"/><verse eid="2CH 10:19"/></para>
+<verse eid="2CH 10:19"/></para>
   <chapter eid="2CH 10"/>
   <chapter number="11" style="c" sid="2CH 11"/>
   <para style="s1">示瑪雅的預言  
@@ -412,7 +412,7 @@
 <verse eid="2CH 11:2"/><verse number="3" style="v" sid="2CH 11:3"/>「你去告訴<char style="pn" closed="true">所羅門</char>的兒子<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">羅波安</char>和住<char style="pn" closed="true">猶大</char>、<char style="pn" closed="true">便雅憫</char>的<char style="pn" closed="true">以色列</char>眾人說，  
 <verse eid="2CH 11:3"/><verse number="4" style="v" sid="2CH 11:4"/>耶和華如此說：『你們不可上去與你們的弟兄爭戰，各歸各家去吧！因為這事出於我。』」眾人就聽從耶和華的話歸回，不去與<char style="pn" closed="true">耶羅波安</char>爭戰。   
 <verse eid="2CH 11:4"/></para>
-  <para style="s1">羅波安修築諸城  
+  <para style="s1" vid="2CH 11:4">羅波安修築諸城  
 </para>
   <para style="p"><verse number="5" style="v" sid="2CH 11:5"/><char style="pn" closed="true">羅波安</char>住在<char style="pn" closed="true">耶路撒冷</char>，在<char style="pn" closed="true">猶大</char>地修築城邑，  
 <verse eid="2CH 11:5"/><verse number="6" style="v" sid="2CH 11:6"/>為保障修築<char style="pn" closed="true">伯利恆</char>、<char style="pn" closed="true">以坦</char>、<char style="pn" closed="true">提哥亞</char>、  
@@ -423,7 +423,7 @@
 <verse eid="2CH 11:10"/><verse number="11" style="v" sid="2CH 11:11"/><char style="pn" closed="true">羅波安</char>又堅固各處的保障，在其中安置軍長，又預備下糧食、油、酒。  
 <verse eid="2CH 11:11"/><verse number="12" style="v" sid="2CH 11:12"/>他在各城裏<char style="add" closed="true">預備</char>盾牌和槍，且使城極其堅固。<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">便雅憫</char>都歸了他。   
 <verse eid="2CH 11:12"/></para>
-  <para style="s1">祭司和利未人都歸猶大  
+  <para style="s1" vid="2CH 11:12">祭司和利未人都歸猶大  
 </para>
   <para style="p"><verse number="13" style="v" sid="2CH 11:13"/><char style="pn" closed="true">以色列</char>全地的祭司和<char style="pn" closed="true">利未</char>人都從四方來歸<char style="pn" closed="true">羅波安</char>。  
 <verse eid="2CH 11:13"/><verse number="14" style="v" sid="2CH 11:14"/><char style="pn" closed="true">利未</char>人撇下他們的郊野和產業，來到<char style="pn" closed="true">猶大</char>與<char style="pn" closed="true">耶路撒冷</char>，是因<char style="pn" closed="true">耶羅波安</char>和他的兒子拒絕他們，不許他們供祭司職分事奉耶和華。  
@@ -431,7 +431,7 @@
 <verse eid="2CH 11:15"/><verse number="16" style="v" sid="2CH 11:16"/><char style="pn" closed="true">以色列</char>各支派中，凡立定心意尋求耶和華－<char style="pn" closed="true">以色列</char>上帝的，都隨從<char style="pn" closed="true">利未</char>人，來到<char style="pn" closed="true">耶路撒冷</char>祭祀耶和華－他們列祖的上帝。  
 <verse eid="2CH 11:16"/><verse number="17" style="v" sid="2CH 11:17"/>這樣，就堅固<char style="pn" closed="true">猶大</char>國，使<char style="pn" closed="true">所羅門</char>的兒子<char style="pn" closed="true">羅波安</char>強盛三年，因為他們三年遵行<char style="pn" closed="true">大衛</char>和<char style="pn" closed="true">所羅門</char>的道。   
 <verse eid="2CH 11:17"/></para>
-  <para style="s1">羅波安的家室  
+  <para style="s1" vid="2CH 11:17">羅波安的家室  
 </para>
   <para style="p"><verse number="18" style="v" sid="2CH 11:18"/><char style="pn" closed="true">羅波安</char>娶<char style="pn" closed="true">大衛</char>兒子<char style="pn" closed="true">耶利摩</char>的女兒<char style="pn" closed="true">瑪哈拉</char>為妻，又娶<char style="pn" closed="true">耶西</char>兒子<char style="pn" closed="true">以利押</char>的女兒<char style="pn" closed="true">亞比孩</char>為妻。  
 <verse eid="2CH 11:18"/><verse number="19" style="v" sid="2CH 11:19"/>從她生了幾個兒子，就是<char style="pn" closed="true">耶烏施</char>、<char style="pn" closed="true">示瑪利雅</char>、<char style="pn" closed="true">撒罕</char>。  
@@ -439,7 +439,7 @@
 <verse eid="2CH 11:20"/><verse number="21" style="v" sid="2CH 11:21"/><char style="pn" closed="true">羅波安</char>娶十八個妻，立六十個妾，生二十八個兒子，六十個女兒；他卻愛<char style="pn" closed="true">押沙龍</char>的女兒<char style="pn" closed="true">瑪迦</char>，比愛別的妻妾更甚。  
 <verse eid="2CH 11:21"/><verse number="22" style="v" sid="2CH 11:22"/><char style="pn" closed="true">羅波安</char>立<char style="pn" closed="true">瑪迦</char>的兒子<char style="pn" closed="true">亞比雅</char>作太子，在他弟兄中為首，因為<char style="add" closed="true">想要</char>立他接續作王。  
 <verse eid="2CH 11:22"/><verse number="23" style="v" sid="2CH 11:23"/><char style="pn" closed="true">羅波安</char>辦事精明，使他眾子分散在<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">便雅憫</char>全地各堅固城裏，又賜他們許多糧食，<char style="add" closed="true">為他們</char>多尋妻子。   
-<verse eid="2CH 11:23"/><verse eid="2CH 11:23"/></para>
+<verse eid="2CH 11:23"/></para>
   <chapter eid="2CH 11"/>
   <chapter number="12" style="c" sid="2CH 12"/>
   <para style="s1">埃及侵犯猶大  
@@ -460,14 +460,14 @@
 <verse eid="2CH 12:10"/><verse number="11" style="v" sid="2CH 12:11"/>王每逢進耶和華的殿，護衛兵就拿這盾牌，隨後仍將盾牌送回，放在護衛房。  
 <verse eid="2CH 12:11"/><verse number="12" style="v" sid="2CH 12:12"/>王自卑的時候，耶和華的怒氣就轉消了，不將他滅盡，並且在<char style="pn" closed="true">猶大</char>中間也有善益的事。   
 <verse eid="2CH 12:12"/></para>
-  <para style="s1">羅波安政績簡述  
+  <para style="s1" vid="2CH 12:12">羅波安政績簡述  
 </para>
   <para style="p"><verse number="13" style="v" sid="2CH 12:13"/><char style="pn" closed="true">羅波安</char>王自強，在<char style="pn" closed="true">耶路撒冷</char>作王。他登基的時候年四十一歲，在<char style="pn" closed="true">耶路撒冷</char>，就是耶和華從<char style="pn" closed="true">以色列</char>眾支派中所選擇立他名的城，作王十七年。<char style="pn" closed="true">羅波安</char>的母親名叫<char style="pn" closed="true">拿瑪</char>，是<char style="pn" closed="true">亞捫</char>人。  
 <verse eid="2CH 12:13"/><verse number="14" style="v" sid="2CH 12:14"/><char style="pn" closed="true">羅波安</char>行惡，因他不立定心意尋求耶和華。   
 <verse eid="2CH 12:14"/></para>
   <para style="p"><verse number="15" style="v" sid="2CH 12:15"/><char style="pn" closed="true">羅波安</char>所行的事，自始至終不都寫在先知<char style="pn" closed="true">示瑪雅</char>和先見<char style="pn" closed="true">易多</char>的史記上嗎？<char style="pn" closed="true">羅波安</char>與<char style="pn" closed="true">耶羅波安</char>時常爭戰。  
 <verse eid="2CH 12:15"/><verse number="16" style="v" sid="2CH 12:16"/><char style="pn" closed="true">羅波安</char>與他列祖同睡，葬在<char style="pn" closed="true">大衛城</char>裏。他兒子<char style="pn" closed="true">亞比雅</char>接續他作王。   
-<verse eid="2CH 12:16"/><verse eid="2CH 12:16"/></para>
+<verse eid="2CH 12:16"/></para>
   <chapter eid="2CH 12"/>
   <chapter number="13" style="c" sid="2CH 13"/>
   <para style="s1">亞比雅與耶羅波安爭戰  
@@ -477,7 +477,7 @@
   <para style="p"><verse number="1" style="v" sid="2CH 13:1"/><char style="pn" closed="true">耶羅波安</char>王十八年，<char style="pn" closed="true">亞比雅</char>登基作<char style="pn" closed="true">猶大</char>王，  
 <verse eid="2CH 13:1"/><verse number="2" style="v" sid="2CH 13:2"/>在<char style="pn" closed="true">耶路撒冷</char>作王三年。他母親名叫<char style="pn" closed="true">米該亞</char><note style="f" caller="-"> <char style="fr" closed="false">13:2 </char><char style="ft" closed="false">又作瑪迦</char></note>，是<char style="pn" closed="true">基比亞</char>人<char style="pn" closed="true">烏列</char>的女兒。  
 </para>
-  <para style="p"><char style="pn" closed="true">亞比雅</char>常與<char style="pn" closed="true">耶羅波安</char>爭戰。  
+  <para style="p" vid="2CH 13:2"><char style="pn" closed="true">亞比雅</char>常與<char style="pn" closed="true">耶羅波安</char>爭戰。  
 <verse eid="2CH 13:2"/><verse number="3" style="v" sid="2CH 13:3"/>有一次<char style="pn" closed="true">亞比雅</char>率領挑選的兵四十萬擺陣，都是勇敢的戰士；<char style="pn" closed="true">耶羅波安</char>也挑選大能的勇士八十萬，對<char style="pn" closed="true">亞比雅</char>擺陣。   
 <verse eid="2CH 13:3"/></para>
   <para style="p"><verse number="4" style="v" sid="2CH 13:4"/><char style="pn" closed="true">亞比雅</char>站在<char style="pn" closed="true">以法蓮</char>山地中的<char style="pn" closed="true">洗瑪臉山</char>上，說：「<char style="pn" closed="true">耶羅波安</char>和<char style="pn" closed="true">以色列</char>眾人哪，要聽我說！  
@@ -501,7 +501,7 @@
 <verse eid="2CH 13:19"/><verse number="20" style="v" sid="2CH 13:20"/><char style="pn" closed="true">亞比雅</char>在世的時候，<char style="pn" closed="true">耶羅波安</char>不能再強盛；耶和華攻擊他，他就死了。  
 <verse eid="2CH 13:20"/><verse number="21" style="v" sid="2CH 13:21"/><char style="pn" closed="true">亞比雅</char>卻漸漸強盛，娶妻妾十四個，生了二十二個兒子，十六個女兒。  
 <verse eid="2CH 13:21"/><verse number="22" style="v" sid="2CH 13:22"/><char style="pn" closed="true">亞比雅</char>其餘的事和他的言行都寫在先知<char style="pn" closed="true">易多</char>的傳上。   
-<verse eid="2CH 13:22"/><verse eid="2CH 13:22"/></para>
+<verse eid="2CH 13:22"/></para>
   <chapter eid="2CH 13"/>
   <chapter number="14" style="c" sid="2CH 14"/>
   <para style="s1">亞撒王擊敗古實人  
@@ -522,7 +522,7 @@
 <verse eid="2CH 14:12"/><verse number="13" style="v" sid="2CH 14:13"/><char style="pn" closed="true">亞撒</char>和跟隨他的軍兵追趕他們，直到<char style="pn" closed="true">基拉耳</char>。<char style="pn" closed="true">古實</char>人被殺的甚多，不能再強盛，因為敗在耶和華與他軍兵面前。<char style="pn" closed="true">猶大</char>人就奪了許多財物，  
 <verse eid="2CH 14:13"/><verse number="14" style="v" sid="2CH 14:14"/>又打破<char style="pn" closed="true">基拉耳</char>四圍的城邑；耶和華使其中的人都甚恐懼。<char style="pn" closed="true">猶大</char>人又將所有的城擄掠一空，因其中的財物甚多，  
 <verse eid="2CH 14:14"/><verse number="15" style="v" sid="2CH 14:15"/>又毀壞了群畜的圈，奪取許多的羊和駱駝，就回<char style="pn" closed="true">耶路撒冷</char>去了。   
-<verse eid="2CH 14:15"/><verse eid="2CH 14:15"/></para>
+<verse eid="2CH 14:15"/></para>
   <chapter eid="2CH 14"/>
   <chapter number="15" style="c" sid="2CH 15"/>
   <para style="s1">亞撒的改革  
@@ -548,7 +548,7 @@
 <verse eid="2CH 15:16"/><verse number="17" style="v" sid="2CH 15:17"/>只是邱壇還沒有從<char style="pn" closed="true">以色列</char>中廢去，然而<char style="pn" closed="true">亞撒</char>的心一生誠實。  
 <verse eid="2CH 15:17"/><verse number="18" style="v" sid="2CH 15:18"/><char style="pn" closed="true">亞撒</char>將他父所分別為聖、與自己所分別為聖的金銀和器皿都奉到上帝的殿裏。  
 <verse eid="2CH 15:18"/><verse number="19" style="v" sid="2CH 15:19"/>從這時直到<char style="pn" closed="true">亞撒</char>三十五年，都沒有爭戰的事。   
-<verse eid="2CH 15:19"/><verse eid="2CH 15:19"/></para>
+<verse eid="2CH 15:19"/></para>
   <chapter eid="2CH 15"/>
   <chapter number="16" style="c" sid="2CH 16"/>
   <para style="s1">猶大與以色列爭戰  
@@ -562,22 +562,22 @@
 <verse eid="2CH 16:4"/><verse number="5" style="v" sid="2CH 16:5"/><char style="pn" closed="true">巴沙</char>聽見就停工，不修築<char style="pn" closed="true">拉瑪</char>了。  
 <verse eid="2CH 16:5"/><verse number="6" style="v" sid="2CH 16:6"/>於是<char style="pn" closed="true">亞撒</char>王率領<char style="pn" closed="true">猶大</char>眾人，將<char style="pn" closed="true">巴沙</char>修築<char style="pn" closed="true">拉瑪</char>所用的石頭、木頭都運去，用以修築<char style="pn" closed="true">迦巴</char>和<char style="pn" closed="true">米斯巴</char>。   
 <verse eid="2CH 16:6"/></para>
-  <para style="s1">先知哈拿尼  
+  <para style="s1" vid="2CH 16:6">先知哈拿尼  
 </para>
   <para style="p"><verse number="7" style="v" sid="2CH 16:7"/>那時，先見<char style="pn" closed="true">哈拿尼</char>來見<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">亞撒</char>，對他說：「因你仰賴<char style="pn" closed="true">亞蘭</char>王，沒有仰賴耶和華－你的上帝，所以<char style="pn" closed="true">亞蘭</char>王的軍兵脫離了你的手。  
 <verse eid="2CH 16:7"/><verse number="8" style="v" sid="2CH 16:8"/><char style="pn" closed="true">古實</char>人、<char style="pn" closed="true">路比</char>人的軍隊不是甚大嗎？戰車馬兵不是極多嗎？只因你仰賴耶和華，他便將他們交在你手裏。  
 <verse eid="2CH 16:8"/><verse number="9" style="v" sid="2CH 16:9"/>耶和華的眼目遍察全地，要顯大能幫助向他心存誠實的人。你這事行得愚昧；此後，你必有爭戰的事。」  
 <verse eid="2CH 16:9"/><verse number="10" style="v" sid="2CH 16:10"/><char style="pn" closed="true">亞撒</char>因此惱恨先見，將他囚在監裏。那時<char style="pn" closed="true">亞撒</char>也虐待一些人民。   
 <verse eid="2CH 16:10"/></para>
-  <para style="s1">亞撒逝世  
+  <para style="s1" vid="2CH 16:10">亞撒逝世  
 </para>
-  <para style="r">（王上15‧23－24）  
+  <para style="r" vid="2CH 16:10">（王上15‧23－24）  
 </para>
   <para style="p"><verse number="11" style="v" sid="2CH 16:11"/><char style="pn" closed="true">亞撒</char>所行的事，自始至終都寫在<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">以色列</char>諸王記上。  
 <verse eid="2CH 16:11"/><verse number="12" style="v" sid="2CH 16:12"/><char style="pn" closed="true">亞撒</char>作王三十九年，他腳上有病，而且甚重。病的時候沒有求耶和華，只求醫生。  
 <verse eid="2CH 16:12"/><verse number="13" style="v" sid="2CH 16:13"/>他作王四十一年而死，與他列祖同睡，  
 <verse eid="2CH 16:13"/><verse number="14" style="v" sid="2CH 16:14"/>葬在<char style="pn" closed="true">大衛城</char>自己所鑿的墳墓裏，放在床上，其床堆滿各樣馨香的香料，就是按做香的作法調和的香料，又為他燒了許多的物件。   
-<verse eid="2CH 16:14"/><verse eid="2CH 16:14"/></para>
+<verse eid="2CH 16:14"/></para>
   <chapter eid="2CH 16"/>
   <chapter number="17" style="c" sid="2CH 17"/>
   <para style="s1">猶大王約沙法  
@@ -593,7 +593,7 @@
 <verse eid="2CH 17:7"/><verse number="8" style="v" sid="2CH 17:8"/>同着他們有<char style="pn" closed="true">利未</char>人<char style="pn" closed="true">示瑪雅</char>、<char style="pn" closed="true">尼探雅</char>、<char style="pn" closed="true">西巴第雅</char>、<char style="pn" closed="true">亞撒黑</char>、<char style="pn" closed="true">示米拉末</char>、<char style="pn" closed="true">約拿單</char>、<char style="pn" closed="true">亞多尼雅</char>、<char style="pn" closed="true">多比雅</char>、<char style="pn" closed="true">駝‧巴多尼雅</char>，又有祭司<char style="pn" closed="true">以利沙瑪</char>、<char style="pn" closed="true">約蘭</char>同着他們。  
 <verse eid="2CH 17:8"/><verse number="9" style="v" sid="2CH 17:9"/>他們帶着耶和華的律法書，走遍<char style="pn" closed="true">猶大</char>各城教訓百姓。   
 <verse eid="2CH 17:9"/></para>
-  <para style="s1">約沙法的功績  
+  <para style="s1" vid="2CH 17:9">約沙法的功績  
 </para>
   <para style="p"><verse number="10" style="v" sid="2CH 17:10"/>耶和華使<char style="pn" closed="true">猶大</char>四圍的列國都甚恐懼，不敢與<char style="pn" closed="true">約沙法</char>爭戰。  
 <verse eid="2CH 17:10"/><verse number="11" style="v" sid="2CH 17:11"/>有些<char style="pn" closed="true">非利士</char>人與<char style="pn" closed="true">約沙法</char>送禮物，納貢銀。<char style="pn" closed="true">阿拉伯</char>人也送他公綿羊七千七百隻，公山羊七千七百隻。  
@@ -605,7 +605,7 @@
 <verse eid="2CH 17:16"/><verse number="17" style="v" sid="2CH 17:17"/><char style="pn" closed="true">便雅憫</char>族，是大能的勇士<char style="pn" closed="true">以利雅大</char>率領拿弓箭和盾牌的－二十萬；  
 <verse eid="2CH 17:17"/><verse number="18" style="v" sid="2CH 17:18"/>其次是，<char style="pn" closed="true">約薩拔</char>率領預備打仗的－十八萬。  
 <verse eid="2CH 17:18"/><verse number="19" style="v" sid="2CH 17:19"/>這都是伺候王的，還有王在<char style="pn" closed="true">猶大</char>全地堅固城所安置的不在其內。   
-<verse eid="2CH 17:19"/><verse eid="2CH 17:19"/></para>
+<verse eid="2CH 17:19"/></para>
   <chapter eid="2CH 17"/>
   <chapter number="18" style="c" sid="2CH 18"/>
   <para style="s1">先知米該雅警告亞哈王  
@@ -643,9 +643,9 @@
 <verse eid="2CH 18:25"/><verse number="26" style="v" sid="2CH 18:26"/>『王如此說：把這個人下在監裏，使他受苦，吃不飽喝不足，等候我平平安安地回來。』」  
 <verse eid="2CH 18:26"/><verse number="27" style="v" sid="2CH 18:27"/><char style="pn" closed="true">米該雅</char>說：「你若能平安回來，那就是耶和華沒有藉我說這話了」；又說：「眾民哪，你們都要聽！」   
 <verse eid="2CH 18:27"/></para>
-  <para style="s1">亞哈陣亡  
+  <para style="s1" vid="2CH 18:27">亞哈陣亡  
 </para>
-  <para style="r">（王上22‧29－35）  
+  <para style="r" vid="2CH 18:27">（王上22‧29－35）  
 </para>
   <para style="p"><verse number="28" style="v" sid="2CH 18:28"/><char style="pn" closed="true">以色列</char>王和<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">約沙法</char>上<char style="pn" closed="true">基列</char>的<char style="pn" closed="true">拉末</char>去了。  
 <verse eid="2CH 18:28"/><verse number="29" style="v" sid="2CH 18:29"/><char style="pn" closed="true">以色列</char>王對<char style="pn" closed="true">約沙法</char>說：「我要改裝上陣，你可以仍穿王服。」於是<char style="pn" closed="true">以色列</char>王改裝，他們就上陣去了。  
@@ -654,7 +654,7 @@
 <verse eid="2CH 18:31"/><verse number="32" style="v" sid="2CH 18:32"/>車兵長見不是<char style="pn" closed="true">以色列</char>王，就轉去不追他了。  
 <verse eid="2CH 18:32"/><verse number="33" style="v" sid="2CH 18:33"/>有一人隨便開弓，恰巧射入<char style="pn" closed="true">以色列</char>王的甲縫裏。王對趕車的說：「我受了重傷，你轉過車來，拉我出陣吧！」  
 <verse eid="2CH 18:33"/><verse number="34" style="v" sid="2CH 18:34"/>那日陣勢越戰越猛，<char style="pn" closed="true">以色列</char>王勉強站在車上抵擋<char style="pn" closed="true">亞蘭</char>人，直到晚上。約在日落的時候，王就死了。   
-<verse eid="2CH 18:34"/><verse eid="2CH 18:34"/></para>
+<verse eid="2CH 18:34"/></para>
   <chapter eid="2CH 18"/>
   <chapter number="19" style="c" sid="2CH 19"/>
   <para style="s1">先知斥責約沙法  
@@ -663,7 +663,7 @@
 <verse eid="2CH 19:1"/><verse number="2" style="v" sid="2CH 19:2"/>先見<char style="pn" closed="true">哈拿尼</char>的兒子<char style="pn" closed="true">耶戶</char>出來迎接<char style="pn" closed="true">約沙法</char>王，對他說：「你豈當幫助惡人，愛那恨惡耶和華的人呢？因此耶和華的忿怒臨到你。  
 <verse eid="2CH 19:2"/><verse number="3" style="v" sid="2CH 19:3"/>然而你還有善行，因你從國中除掉木偶，立定心意尋求上帝。」   
 <verse eid="2CH 19:3"/></para>
-  <para style="s1">約沙法的改革  
+  <para style="s1" vid="2CH 19:3">約沙法的改革  
 </para>
   <para style="p"><verse number="4" style="v" sid="2CH 19:4"/><char style="pn" closed="true">約沙法</char>住在<char style="pn" closed="true">耶路撒冷</char>，以後又出巡民間，從<char style="pn" closed="true">別是巴</char>直到<char style="pn" closed="true">以法蓮</char>山地，引導民歸向耶和華－他們列祖的上帝；  
 <verse eid="2CH 19:4"/><verse number="5" style="v" sid="2CH 19:5"/>又在<char style="pn" closed="true">猶大</char>國中遍地的堅固城裏設立審判官，  
@@ -674,7 +674,7 @@
 <verse eid="2CH 19:8"/><verse number="9" style="v" sid="2CH 19:9"/><char style="pn" closed="true">約沙法</char>囑咐他們說：「你們當敬畏耶和華，忠心誠實辦事。  
 <verse eid="2CH 19:9"/><verse number="10" style="v" sid="2CH 19:10"/>住在各城裏你們的弟兄，若有爭訟的事來到你們這裏，或為流血，或犯律法、誡命、律例、典章，你們要警戒他們，免得他們得罪耶和華，以致他的忿怒臨到你們和你們的弟兄；這樣行，你們就沒有罪了。  
 <verse eid="2CH 19:10"/><verse number="11" style="v" sid="2CH 19:11"/>凡屬耶和華的事，有大祭司<char style="pn" closed="true">亞瑪利雅</char>管理你們；凡屬王的事，有<char style="pn" closed="true">猶大</char>支派的族長<char style="pn" closed="true">以實瑪利</char>的兒子<char style="pn" closed="true">西巴第雅</char>管理你們；在你們面前有<char style="pn" closed="true">利未</char>人作官長。你們應當壯膽辦事，願耶和華與善人同在。」   
-<verse eid="2CH 19:11"/><verse eid="2CH 19:11"/></para>
+<verse eid="2CH 19:11"/></para>
   <chapter eid="2CH 19"/>
   <chapter number="20" style="c" sid="2CH 20"/>
   <para style="s1">與以東交戰  
@@ -716,9 +716,9 @@
 <verse eid="2CH 20:28"/><verse number="29" style="v" sid="2CH 20:29"/>列邦諸國聽見耶和華戰敗<char style="pn" closed="true">以色列</char>的仇敵，就甚懼怕。  
 <verse eid="2CH 20:29"/><verse number="30" style="v" sid="2CH 20:30"/>這樣，<char style="pn" closed="true">約沙法</char>的國得享太平，因為上帝賜他四境平安。   
 <verse eid="2CH 20:30"/></para>
-  <para style="s1">約沙法逝世  
+  <para style="s1" vid="2CH 20:30">約沙法逝世  
 </para>
-  <para style="r">（王上22‧41－50）  
+  <para style="r" vid="2CH 20:30">（王上22‧41－50）  
 </para>
   <para style="p"><verse number="31" style="v" sid="2CH 20:31"/><char style="pn" closed="true">約沙法</char>作<char style="pn" closed="true">猶大</char>王，登基的時候年三十五歲，在<char style="pn" closed="true">耶路撒冷</char>作王二十五年。他母親名叫<char style="pn" closed="true">阿蘇巴</char>，乃<char style="pn" closed="true">示利希</char>的女兒。  
 <verse eid="2CH 20:31"/><verse number="32" style="v" sid="2CH 20:32"/><char style="pn" closed="true">約沙法</char>效法他父<char style="pn" closed="true">亞撒</char>所行的，不偏左右，行耶和華眼中看為正的事。  
@@ -729,14 +729,14 @@
   <para style="p"><verse number="35" style="v" sid="2CH 20:35"/>此後，<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">約沙法</char>與<char style="pn" closed="true">以色列</char>王<char style="pn" closed="true">亞哈謝</char>交好；<char style="pn" closed="true">亞哈謝</char>行惡太甚。  
 <verse eid="2CH 20:35"/><verse number="36" style="v" sid="2CH 20:36"/>二王合夥造船要往<char style="pn" closed="true">他施</char>去，遂在<char style="pn" closed="true">以旬‧迦別</char>造船。  
 <verse eid="2CH 20:36"/><verse number="37" style="v" sid="2CH 20:37"/>那時<char style="pn" closed="true">瑪利沙</char>人、<char style="pn" closed="true">多大瓦</char>的兒子<char style="pn" closed="true">以利以謝</char>向<char style="pn" closed="true">約沙法</char>預言說：「因你與<char style="pn" closed="true">亞哈謝</char>交好，耶和華必破壞你所造的。」後來那船果然破壞，不能往<char style="pn" closed="true">他施</char>去了。   
-<verse eid="2CH 20:37"/><verse eid="2CH 20:37"/></para>
+<verse eid="2CH 20:37"/></para>
   <chapter eid="2CH 20"/>
   <chapter number="21" style="c" sid="2CH 21"/>
   <para style="p"><verse number="1" style="v" sid="2CH 21:1"/><char style="pn" closed="true">約沙法</char>與他列祖同睡，葬在<char style="pn" closed="true">大衛城</char>他列祖的墳地裏。他兒子<char style="pn" closed="true">約蘭</char>接續他作王。   
 <verse eid="2CH 21:1"/></para>
-  <para style="s1">猶大王約蘭  
+  <para style="s1" vid="2CH 21:1">猶大王約蘭  
 </para>
-  <para style="r">（王下8‧17－24）  
+  <para style="r" vid="2CH 21:1">（王下8‧17－24）  
 </para>
   <para style="p"><verse number="2" style="v" sid="2CH 21:2"/><char style="pn" closed="true">約蘭</char>有幾個兄弟，就是<char style="pn" closed="true">約沙法</char>的兒子<char style="pn" closed="true">亞撒利雅</char>、<char style="pn" closed="true">耶歇</char>、<char style="pn" closed="true">撒迦利雅</char>、<char style="pn" closed="true">亞撒利雅</char>、<char style="pn" closed="true">米迦勒</char>、<char style="pn" closed="true">示法提雅</char>。這都是<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">約沙法</char>的兒子。  
 <verse eid="2CH 21:2"/><verse number="3" style="v" sid="2CH 21:3"/>他們的父親將許多金銀、財寶，和<char style="pn" closed="true">猶大</char>地的堅固城賜給他們；但將國賜給<char style="pn" closed="true">約蘭</char>，因為他是長子。  
@@ -761,7 +761,7 @@
   <para style="p"><verse number="18" style="v" sid="2CH 21:18"/>這些事以後，耶和華使<char style="pn" closed="true">約蘭</char>的腸子患不能醫治的病。  
 <verse eid="2CH 21:18"/><verse number="19" style="v" sid="2CH 21:19"/>他患此病纏綿日久，過了二年，腸子墜落下來，病重而死。他的民沒有為他燒甚麼物件，像從前為他列祖所燒的一樣。  
 <verse eid="2CH 21:19"/><verse number="20" style="v" sid="2CH 21:20"/><char style="pn" closed="true">約蘭</char>登基的時候年三十二歲，在<char style="pn" closed="true">耶路撒冷</char>作王八年。他去世無人思慕，眾人葬他在<char style="pn" closed="true">大衛城</char>，只是不在列王的墳墓裏。   
-<verse eid="2CH 21:20"/><verse eid="2CH 21:20"/></para>
+<verse eid="2CH 21:20"/></para>
   <chapter eid="2CH 21"/>
   <chapter number="22" style="c" sid="2CH 22"/>
   <para style="s1">猶大王亞哈謝  
@@ -780,14 +780,14 @@
 <verse eid="2CH 22:7"/><verse number="8" style="v" sid="2CH 22:8"/><char style="pn" closed="true">耶戶</char>討<char style="pn" closed="true">亞哈</char>家罪的時候，遇見<char style="pn" closed="true">猶大</char>的眾首領和<char style="pn" closed="true">亞哈謝</char>的眾姪子服事<char style="pn" closed="true">亞哈謝</char>，就把他們都殺了。  
 <verse eid="2CH 22:8"/><verse number="9" style="v" sid="2CH 22:9"/><char style="pn" closed="true">亞哈謝</char>藏在<char style="pn" closed="true">撒馬利亞</char>，<char style="pn" closed="true">耶戶</char>尋找他，眾人將他拿住，送到<char style="pn" closed="true">耶戶</char>那裏，就殺了他，將他葬埋；因他們說，他是那盡心尋求耶和華之<char style="pn" closed="true">約沙法</char>的兒子。這樣，<char style="pn" closed="true">亞哈謝</char>的家無力保守國權。   
 <verse eid="2CH 22:9"/></para>
-  <para style="s1">亞她利雅篡位  
+  <para style="s1" vid="2CH 22:9">亞她利雅篡位  
 </para>
-  <para style="r">（王下11‧1－3）  
+  <para style="r" vid="2CH 22:9">（王下11‧1－3）  
 </para>
   <para style="p"><verse number="10" style="v" sid="2CH 22:10"/><char style="pn" closed="true">亞哈謝</char>的母親<char style="pn" closed="true">亞她利雅</char>見她兒子死了，就起來剿滅<char style="pn" closed="true">猶大</char>王室。  
 <verse eid="2CH 22:10"/><verse number="11" style="v" sid="2CH 22:11"/>但王的女兒<char style="pn" closed="true">約示巴</char>將<char style="pn" closed="true">亞哈謝</char>的兒子<char style="pn" closed="true">約阿施</char>從那被殺的王子中偷出來，把他和他的乳母都藏在臥房裏。<char style="pn" closed="true">約示巴</char>是<char style="pn" closed="true">約蘭</char>王的女兒，<char style="pn" closed="true">亞哈謝</char>的妹子，祭司<char style="pn" closed="true">耶何耶大</char>的妻。她收藏<char style="pn" closed="true">約阿施</char>，躲避<char style="pn" closed="true">亞她利雅</char>，免得被殺。  
 <verse eid="2CH 22:11"/><verse number="12" style="v" sid="2CH 22:12"/><char style="pn" closed="true">約阿施</char>和她們一同藏在上帝殿裏六年；<char style="pn" closed="true">亞她利雅</char>篡了國位。   
-<verse eid="2CH 22:12"/><verse eid="2CH 22:12"/></para>
+<verse eid="2CH 22:12"/></para>
   <chapter eid="2CH 22"/>
   <chapter number="23" style="c" sid="2CH 23"/>
   <para style="s1">推翻亞她利雅  
@@ -812,9 +812,9 @@
 <verse eid="2CH 23:13"/><verse number="14" style="v" sid="2CH 23:14"/>祭司<char style="pn" closed="true">耶何耶大</char>帶管轄軍兵的百夫長出來，吩咐他們說：「將她趕到班外，凡跟隨她的必用刀殺死！」因為祭司說：「不可在耶和華殿裏殺她。」  
 <verse eid="2CH 23:14"/><verse number="15" style="v" sid="2CH 23:15"/>眾兵就閃開，讓她去；她走到王宮的<char style="pn" closed="true">馬門</char>，便在那裏把她殺了。   
 <verse eid="2CH 23:15"/></para>
-  <para style="s1">耶何耶大的改革  
+  <para style="s1" vid="2CH 23:15">耶何耶大的改革  
 </para>
-  <para style="r">（王下11‧17－20）  
+  <para style="r" vid="2CH 23:15">（王下11‧17－20）  
 </para>
   <para style="p"><verse number="16" style="v" sid="2CH 23:16"/><char style="pn" closed="true">耶何耶大</char>與眾民和王立約，都要作耶和華的民。  
 <verse eid="2CH 23:16"/><verse number="17" style="v" sid="2CH 23:17"/>於是眾民都到<char style="pn" closed="true">巴力</char>廟，拆毀了廟，打碎壇和像，又在壇前將<char style="pn" closed="true">巴力</char>的祭司<char style="pn" closed="true">瑪坦</char>殺了。  
@@ -822,7 +822,7 @@
 <verse eid="2CH 23:18"/><verse number="19" style="v" sid="2CH 23:19"/>且設立守門的把守耶和華殿的各門，無論為何事，不潔淨的人都不准進去。  
 <verse eid="2CH 23:19"/><verse number="20" style="v" sid="2CH 23:20"/>又率領百夫長和貴冑，與民間的官長，並國中的眾民，請王從耶和華殿下來，由上門進入王宮，立王坐在國位上。  
 <verse eid="2CH 23:20"/><verse number="21" style="v" sid="2CH 23:21"/>國民都歡樂，合城都安靜。眾人已將<char style="pn" closed="true">亞她利雅</char>用刀殺了。   
-<verse eid="2CH 23:21"/><verse eid="2CH 23:21"/></para>
+<verse eid="2CH 23:21"/></para>
   <chapter eid="2CH 23"/>
   <chapter number="24" style="c" sid="2CH 24"/>
   <para style="s1">猶大王約阿施  
@@ -846,9 +846,9 @@
 <verse eid="2CH 24:12"/><verse number="13" style="v" sid="2CH 24:13"/>工人操作，漸漸修成，將上帝殿修造得與從前一樣，而且甚是堅固。  
 <verse eid="2CH 24:13"/><verse number="14" style="v" sid="2CH 24:14"/>工程完了，他們就把其餘的銀子拿到王與<char style="pn" closed="true">耶何耶大</char>面前，用以製造耶和華殿供奉所用的器皿和調羹，並金銀的器皿。  
 </para>
-  <para style="s1">耶何耶大的政策被廢棄  
+  <para style="s1" vid="2CH 24:14">耶何耶大的政策被廢棄  
 </para>
-  <para style="p"><char style="pn" closed="true">耶何耶大</char>在世的時候，眾人常在耶和華殿裏獻燔祭。  
+  <para style="p" vid="2CH 24:14"><char style="pn" closed="true">耶何耶大</char>在世的時候，眾人常在耶和華殿裏獻燔祭。  
 <verse eid="2CH 24:14"/><verse number="15" style="v" sid="2CH 24:15"/><char style="pn" closed="true">耶何耶大</char>年紀老邁，日子滿足而死。死的時候年一百三十歲，  
 <verse eid="2CH 24:15"/><verse number="16" style="v" sid="2CH 24:16"/>葬在<char style="pn" closed="true">大衛城</char>列王的墳墓裏；因為他在<char style="pn" closed="true">以色列</char>人中行善，又事奉上帝，修理上帝的殿。   
 <verse eid="2CH 24:16"/></para>
@@ -860,7 +860,7 @@
 <verse eid="2CH 24:20"/><verse number="21" style="v" sid="2CH 24:21"/>眾民同心謀害<char style="pn" closed="true">撒迦利亞</char>，就照王的吩咐，在耶和華殿的院內用石頭打死他。  
 <verse eid="2CH 24:21"/><verse number="22" style="v" sid="2CH 24:22"/>這樣，<char style="pn" closed="true">約阿施</char>王不想念<char style="pn" closed="true">撒迦利亞</char>的父親<char style="pn" closed="true">耶何耶大</char>向自己所施的恩，殺了他的兒子。<char style="pn" closed="true">撒迦利亞</char>臨死的時候說：「願耶和華鑒察伸冤！」   
 <verse eid="2CH 24:22"/></para>
-  <para style="s1">約阿施被殺  
+  <para style="s1" vid="2CH 24:22">約阿施被殺  
 </para>
   <para style="p"><verse number="23" style="v" sid="2CH 24:23"/>滿了一年，<char style="pn" closed="true">亞蘭</char>的軍兵上來攻擊<char style="pn" closed="true">約阿施</char>，來到<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">耶路撒冷</char>，殺了民中的眾首領，將所掠的財貨送到<char style="pn" closed="true">大馬士革</char>王那裏。  
 <verse eid="2CH 24:23"/><verse number="24" style="v" sid="2CH 24:24"/><char style="pn" closed="true">亞蘭</char>的軍兵雖來了一小隊，耶和華卻將大隊的軍兵交在他們手裏，是因<char style="pn" closed="true">猶大</char>人離棄耶和華－他們列祖的上帝，所以藉<char style="pn" closed="true">亞蘭</char>人懲罰<char style="pn" closed="true">約阿施</char>。   
@@ -868,7 +868,7 @@
   <para style="p"><verse number="25" style="v" sid="2CH 24:25"/><char style="pn" closed="true">亞蘭</char>人離開<char style="pn" closed="true">約阿施</char>的時候，他患重病；臣僕背叛他，要報祭司<char style="pn" closed="true">耶何耶大</char>兒子流血之仇，殺他在床上，葬他在<char style="pn" closed="true">大衛城</char>，只是不葬在列王的墳墓裏。  
 <verse eid="2CH 24:25"/><verse number="26" style="v" sid="2CH 24:26"/>背叛他的是<char style="pn" closed="true">亞捫</char>婦人<char style="pn" closed="true">示米押</char>的兒子<char style="pn" closed="true">撒拔</char>和<char style="pn" closed="true">摩押</char>婦人<char style="pn" closed="true">示米利</char>的兒子<char style="pn" closed="true">約薩拔</char>。  
 <verse eid="2CH 24:26"/><verse number="27" style="v" sid="2CH 24:27"/>至於他的眾子和他所受的警戒，並他重修上帝殿的事，都寫在列王的傳上。他兒子<char style="pn" closed="true">亞瑪謝</char>接續他作王。   
-<verse eid="2CH 24:27"/><verse eid="2CH 24:27"/></para>
+<verse eid="2CH 24:27"/></para>
   <chapter eid="2CH 24"/>
   <chapter number="25" style="c" sid="2CH 25"/>
   <para style="s1">猶大王亞瑪謝  
@@ -880,9 +880,9 @@
 <verse eid="2CH 25:2"/><verse number="3" style="v" sid="2CH 25:3"/>國一堅定，就把殺他父王的臣僕殺了，  
 <verse eid="2CH 25:3"/><verse number="4" style="v" sid="2CH 25:4"/>卻沒有治死他們的兒子，是照<char style="pn" closed="true">摩西</char>律法書上耶和華所吩咐的說：「不可因子殺父，也不可因父殺子，各人要為本身的罪而死。」   
 <verse eid="2CH 25:4"/></para>
-  <para style="s1">與以東交戰  
+  <para style="s1" vid="2CH 25:4">與以東交戰  
 </para>
-  <para style="r">（王下14‧7）  
+  <para style="r" vid="2CH 25:4">（王下14‧7）  
 </para>
   <para style="p"><verse number="5" style="v" sid="2CH 25:5"/><char style="pn" closed="true">亞瑪謝</char>招聚<char style="pn" closed="true">猶大</char>人，按着<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">便雅憫</char>的宗族設立千夫長、百夫長，又數點人數，從二十歲以外，能拿槍拿盾牌出去打仗的精兵共有三十萬；  
 <verse eid="2CH 25:5"/><verse number="6" style="v" sid="2CH 25:6"/>又用銀子一百他連得，從<char style="pn" closed="true">以色列</char>招募了十萬大能的勇士。  
@@ -898,9 +898,9 @@
 <verse eid="2CH 25:14"/><verse number="15" style="v" sid="2CH 25:15"/>因此，耶和華的怒氣向<char style="pn" closed="true">亞瑪謝</char>發作，就差一個先知去見他，說：「這些神不能救它的民脫離你的手，你為何尋求它呢？」  
 <verse eid="2CH 25:15"/><verse number="16" style="v" sid="2CH 25:16"/>先知與王說話的時候，王對他說：「誰立你作王的謀士呢？你住口吧！為何找打呢？」先知就止住了，又說：「你行這事，不聽從我的勸戒，我知道上帝定意要滅你。」   
 <verse eid="2CH 25:16"/></para>
-  <para style="s1">與以色列爭戰  
+  <para style="s1" vid="2CH 25:16">與以色列爭戰  
 </para>
-  <para style="r">（王下14‧8－20）  
+  <para style="r" vid="2CH 25:16">（王下14‧8－20）  
 </para>
   <para style="p"><verse number="17" style="v" sid="2CH 25:17"/><char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">亞瑪謝</char><char style="add" closed="true">與群臣</char>商議，就差遣使者去見<char style="pn" closed="true">耶戶</char>的孫子、<char style="pn" closed="true">約哈斯</char>的兒子、<char style="pn" closed="true">以色列</char>王<char style="pn" closed="true">約阿施</char>，說：「你來，我們二人相見<char style="add" closed="true">於戰場</char>。」  
 <verse eid="2CH 25:17"/><verse number="18" style="v" sid="2CH 25:18"/><char style="pn" closed="true">以色列</char>王<char style="pn" closed="true">約阿施</char>差遣使者去見<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">亞瑪謝</char>，說：「<char style="pn" closed="true">黎巴嫩</char>的蒺藜差遣使者去見<char style="pn" closed="true">黎巴嫩</char>的香柏樹，說：『將你的女兒給我兒子為妻。』後來<char style="pn" closed="true">黎巴嫩</char>有一個野獸經過，把蒺藜踐踏了。  
@@ -916,7 +916,7 @@
 <verse eid="2CH 25:25"/><verse number="26" style="v" sid="2CH 25:26"/><char style="pn" closed="true">亞瑪謝</char>其餘的事，自始至終不都寫在<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">以色列</char>諸王記上嗎？  
 <verse eid="2CH 25:26"/><verse number="27" style="v" sid="2CH 25:27"/>自從<char style="pn" closed="true">亞瑪謝</char>離棄耶和華之後，在<char style="pn" closed="true">耶路撒冷</char>有人背叛他，他就逃到<char style="pn" closed="true">拉吉</char>；叛黨卻打發人到<char style="pn" closed="true">拉吉</char>，將他殺了。  
 <verse eid="2CH 25:27"/><verse number="28" style="v" sid="2CH 25:28"/>人就用馬將他的屍首馱回，葬在<char style="pn" closed="true">猶大</char><char style="add" closed="true">京</char>城他列祖的墳地裏。   
-<verse eid="2CH 25:28"/><verse eid="2CH 25:28"/></para>
+<verse eid="2CH 25:28"/></para>
   <chapter eid="2CH 25"/>
   <chapter number="26" style="c" sid="2CH 26"/>
   <para style="s1">猶大王烏西雅  
@@ -940,7 +940,7 @@
 <verse eid="2CH 26:13"/><verse number="14" style="v" sid="2CH 26:14"/><char style="pn" closed="true">烏西雅</char>為全軍預備盾牌、槍、盔、甲、弓，和甩石的機弦，  
 <verse eid="2CH 26:14"/><verse number="15" style="v" sid="2CH 26:15"/>又在<char style="pn" closed="true">耶路撒冷</char>使巧匠做機器，安在城樓和角樓上，用以射箭發石。<char style="pn" closed="true">烏西雅</char>的名聲傳到遠方；因為他得了非常的幫助，甚是強盛。   
 <verse eid="2CH 26:15"/></para>
-  <para style="s1">烏西雅因驕傲受懲  
+  <para style="s1" vid="2CH 26:15">烏西雅因驕傲受懲  
 </para>
   <para style="p"><verse number="16" style="v" sid="2CH 26:16"/>他既強盛，就心高氣傲，以致行事邪僻，干犯耶和華－他的上帝，進耶和華的殿，要在香壇上燒香。  
 <verse eid="2CH 26:16"/><verse number="17" style="v" sid="2CH 26:17"/>祭司<char style="pn" closed="true">亞撒利雅</char>率領耶和華勇敢的祭司八十人，跟隨他進去。  
@@ -951,7 +951,7 @@
 <verse eid="2CH 26:21"/></para>
   <para style="p"><verse number="22" style="v" sid="2CH 26:22"/><char style="pn" closed="true">烏西雅</char>其餘的事，自始至終都是<char style="pn" closed="true">亞摩斯</char>的兒子先知<char style="pn" closed="true">以賽亞</char>所記的。  
 <verse eid="2CH 26:22"/><verse number="23" style="v" sid="2CH 26:23"/><char style="pn" closed="true">烏西雅</char>與他列祖同睡，葬在王陵的田間他列祖的墳地裏；因為人說，他是長大痲瘋的。他兒子<char style="pn" closed="true">約坦</char>接續他作王。   
-<verse eid="2CH 26:23"/><verse eid="2CH 26:23"/></para>
+<verse eid="2CH 26:23"/></para>
   <chapter eid="2CH 26"/>
   <chapter number="27" style="c" sid="2CH 27"/>
   <para style="s1">猶大王約坦  
@@ -967,7 +967,7 @@
 <verse eid="2CH 27:6"/><verse number="7" style="v" sid="2CH 27:7"/><char style="pn" closed="true">約坦</char>其餘的事和一切爭戰，並他的行為，都寫在<char style="pn" closed="true">以色列</char>和<char style="pn" closed="true">猶大</char>列王記上。  
 <verse eid="2CH 27:7"/><verse number="8" style="v" sid="2CH 27:8"/>他登基的時候年二十五歲，在<char style="pn" closed="true">耶路撒冷</char>作王十六年。  
 <verse eid="2CH 27:8"/><verse number="9" style="v" sid="2CH 27:9"/><char style="pn" closed="true">約坦</char>與他列祖同睡，葬在<char style="pn" closed="true">大衛城</char>裏。他兒子<char style="pn" closed="true">亞哈斯</char>接續他作王。   
-<verse eid="2CH 27:9"/><verse eid="2CH 27:9"/></para>
+<verse eid="2CH 27:9"/></para>
   <chapter eid="2CH 27"/>
   <chapter number="28" style="c" sid="2CH 28"/>
   <para style="s1">猶大王亞哈斯  
@@ -979,16 +979,16 @@
 <verse eid="2CH 28:2"/><verse number="3" style="v" sid="2CH 28:3"/>並且在<char style="pn" closed="true">欣嫩子谷</char>燒香，用火焚燒他的兒女，行耶和華在<char style="pn" closed="true">以色列</char>人面前所驅逐的外邦人那可憎的事；  
 <verse eid="2CH 28:3"/><verse number="4" style="v" sid="2CH 28:4"/>並在邱壇上、山岡上、各青翠樹下獻祭燒香。   
 <verse eid="2CH 28:4"/></para>
-  <para style="s1">跟亞蘭和以色列交戰  
+  <para style="s1" vid="2CH 28:4">跟亞蘭和以色列交戰  
 </para>
-  <para style="r">（王下16‧5）  
+  <para style="r" vid="2CH 28:4">（王下16‧5）  
 </para>
   <para style="p"><verse number="5" style="v" sid="2CH 28:5"/>所以，耶和華－他的上帝將他交在<char style="pn" closed="true">亞蘭</char>王手裏。<char style="pn" closed="true">亞蘭</char>王打敗他，擄了他許多的民，帶到<char style="pn" closed="true">大馬士革</char>去。上帝又將他交在<char style="pn" closed="true">以色列</char>王手裏，<char style="pn" closed="true">以色列</char>王向他大行殺戮。  
 <verse eid="2CH 28:5"/><verse number="6" style="v" sid="2CH 28:6"/><char style="pn" closed="true">利瑪利</char>的兒子<char style="pn" closed="true">比加</char>一日殺了<char style="pn" closed="true">猶大</char>人十二萬，都是勇士，因為他們離棄了耶和華－他們列祖的上帝。  
 <verse eid="2CH 28:6"/><verse number="7" style="v" sid="2CH 28:7"/>有一個<char style="pn" closed="true">以法蓮</char>中的勇士，名叫<char style="pn" closed="true">細基利</char>，殺了王的兒子<char style="pn" closed="true">瑪西雅</char>和管理王宮的<char style="pn" closed="true">押斯利甘</char>，並宰相<char style="pn" closed="true">以利加拿</char>。  
 <verse eid="2CH 28:7"/><verse number="8" style="v" sid="2CH 28:8"/><char style="pn" closed="true">以色列</char>人擄了他們的弟兄，連婦人帶兒女共有二十萬，又掠了許多的財物，帶到<char style="pn" closed="true">撒馬利亞</char>去了。   
 <verse eid="2CH 28:8"/></para>
-  <para style="s1">先知俄德  
+  <para style="s1" vid="2CH 28:8">先知俄德  
 </para>
   <para style="p"><verse number="9" style="v" sid="2CH 28:9"/>但那裏有耶和華的一個先知，名叫<char style="pn" closed="true">俄德</char>，出來迎接往<char style="pn" closed="true">撒馬利亞</char>去的軍兵，對他們說：「因為耶和華－你們列祖的上帝惱怒<char style="pn" closed="true">猶大</char>人，所以將他們交在你們手裏，你們竟怒氣沖天，大行殺戮。  
 <verse eid="2CH 28:9"/><verse number="10" style="v" sid="2CH 28:10"/>如今你們又有意強逼<char style="pn" closed="true">猶大</char>人和<char style="pn" closed="true">耶路撒冷</char>人作你們的奴婢，你們豈不也有得罪耶和華－你們上帝的事嗎？  
@@ -999,9 +999,9 @@
 <verse eid="2CH 28:13"/><verse number="14" style="v" sid="2CH 28:14"/>於是帶兵器的人將擄來的人口和掠來的財物都留在眾首領和會眾的面前。  
 <verse eid="2CH 28:14"/><verse number="15" style="v" sid="2CH 28:15"/>以上提名的那些人就站起，使被擄的人前來；其中有赤身的，就從所掠的財物中拿出衣服和鞋來，給他們穿，又給他們吃喝，用膏抹他們；其中有軟弱的，就使他們騎驢，送到棕樹城<char style="pn" closed="true">耶利哥</char>他們弟兄那裏；隨後就回<char style="pn" closed="true">撒馬利亞</char>去了。   
 <verse eid="2CH 28:15"/></para>
-  <para style="s1">亞哈斯向亞述王求援  
+  <para style="s1" vid="2CH 28:15">亞哈斯向亞述王求援  
 </para>
-  <para style="r">（王下16‧7－9）  
+  <para style="r" vid="2CH 28:15">（王下16‧7－9）  
 </para>
   <para style="p"><verse number="16" style="v" sid="2CH 28:16"/>那時，<char style="pn" closed="true">亞哈斯</char>王差遣人去見<char style="pn" closed="true">亞述</char>諸王，求他們幫助；  
 <verse eid="2CH 28:16"/><verse number="17" style="v" sid="2CH 28:17"/>因為<char style="pn" closed="true">以東</char>人又來攻擊<char style="pn" closed="true">猶大</char>，擄掠子民。  
@@ -1010,7 +1010,7 @@
 <verse eid="2CH 28:19"/><verse number="20" style="v" sid="2CH 28:20"/><char style="pn" closed="true">亞述</char>王<char style="pn" closed="true">提革拉‧毗列色</char>上來，卻沒有幫助他，反倒欺凌他。  
 <verse eid="2CH 28:20"/><verse number="21" style="v" sid="2CH 28:21"/><char style="pn" closed="true">亞哈斯</char>從耶和華殿裏和王宮中，並首領家內所取的財寶給了<char style="pn" closed="true">亞述</char>王，這也無濟於事。   
 <verse eid="2CH 28:21"/></para>
-  <para style="s1">亞哈斯的罪行  
+  <para style="s1" vid="2CH 28:21">亞哈斯的罪行  
 </para>
   <para style="p"><verse number="22" style="v" sid="2CH 28:22"/>這<char style="pn" closed="true">亞哈斯</char>王在急難的時候，越發得罪耶和華。  
 <verse eid="2CH 28:22"/><verse number="23" style="v" sid="2CH 28:23"/>他祭祀攻擊他的<char style="pn" closed="true">大馬士革</char>之神，說：「因為<char style="pn" closed="true">亞蘭</char>王的神幫助他們，我也獻祭與他，他好幫助我。」但那些神使他和<char style="pn" closed="true">以色列</char>眾人敗亡了。  
@@ -1018,7 +1018,7 @@
 <verse eid="2CH 28:24"/><verse number="25" style="v" sid="2CH 28:25"/>又在<char style="pn" closed="true">猶大</char>各城建立邱壇，與別神燒香，惹動耶和華－他列祖上帝的怒氣。  
 <verse eid="2CH 28:25"/><verse number="26" style="v" sid="2CH 28:26"/><char style="pn" closed="true">亞哈斯</char>其餘的事和他的行為，自始至終都寫在<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">以色列</char>諸王記上。  
 <verse eid="2CH 28:26"/><verse number="27" style="v" sid="2CH 28:27"/><char style="pn" closed="true">亞哈斯</char>與他列祖同睡，葬在<char style="pn" closed="true">耶路撒冷</char>城裏，沒有送入<char style="pn" closed="true">以色列</char>諸王的墳墓中。他兒子<char style="pn" closed="true">希西家</char>接續他作王。   
-<verse eid="2CH 28:27"/><verse eid="2CH 28:27"/></para>
+<verse eid="2CH 28:27"/></para>
   <chapter eid="2CH 28"/>
   <chapter number="29" style="c" sid="2CH 29"/>
   <para style="s1">猶大王希西家  
@@ -1028,7 +1028,7 @@
   <para style="p"><verse number="1" style="v" sid="2CH 29:1"/><char style="pn" closed="true">希西家</char>登基的時候年二十五歲，在<char style="pn" closed="true">耶路撒冷</char>作王二十九年。他母親名叫<char style="pn" closed="true">亞比雅</char>，是<char style="pn" closed="true">撒迦利雅</char>的女兒。  
 <verse eid="2CH 29:1"/><verse number="2" style="v" sid="2CH 29:2"/><char style="pn" closed="true">希西家</char>行耶和華眼中看為正的事，效法他祖<char style="pn" closed="true">大衛</char>一切所行的。   
 <verse eid="2CH 29:2"/></para>
-  <para style="s1">潔淨聖殿  
+  <para style="s1" vid="2CH 29:2">潔淨聖殿  
 </para>
   <para style="p"><verse number="3" style="v" sid="2CH 29:3"/>元年正月，開了耶和華殿的門，重新修理。  
 <verse eid="2CH 29:3"/><verse number="4" style="v" sid="2CH 29:4"/>他召眾祭司和<char style="pn" closed="true">利未</char>人來，聚集在東邊的寬闊處，  
@@ -1047,7 +1047,7 @@
 <verse eid="2CH 29:15"/><verse number="16" style="v" sid="2CH 29:16"/>祭司進入耶和華的殿要潔淨殿，將殿中所有污穢之物搬到耶和華殿的院內，<char style="pn" closed="true">利未</char>人接去，搬到外頭<char style="pn" closed="true">汲淪溪</char>邊。  
 <verse eid="2CH 29:16"/><verse number="17" style="v" sid="2CH 29:17"/>從正月初一日潔淨起，初八日到了耶和華的殿廊，用八日的工夫潔淨耶和華的殿，到正月十六日才潔淨完了。   
 <verse eid="2CH 29:17"/></para>
-  <para style="s1">重新奉獻聖殿  
+  <para style="s1" vid="2CH 29:17">重新奉獻聖殿  
 </para>
   <para style="p"><verse number="18" style="v" sid="2CH 29:18"/>於是，他們晉見<char style="pn" closed="true">希西家</char>王，說：「我們已將耶和華的全殿和燔祭壇，並壇的一切器皿、陳設餅的桌子，與桌子的一切器皿都潔淨了；  
 <verse eid="2CH 29:18"/><verse number="19" style="v" sid="2CH 29:19"/>並且<char style="pn" closed="true">亞哈斯</char>王在位犯罪的時候所廢棄的器皿，我們預備齊全，且潔淨了，現今都在耶和華的壇前。」   
@@ -1071,7 +1071,7 @@
 <verse eid="2CH 29:33"/><verse number="34" style="v" sid="2CH 29:34"/>但祭司太少，不能剝盡燔祭牲的皮，所以他們的弟兄<char style="pn" closed="true">利未</char>人幫助他們，直等燔祭的事完了，又等<char style="add" closed="true">別的</char>祭司自潔了；因為<char style="pn" closed="true">利未</char>人誠心自潔，勝過祭司。  
 <verse eid="2CH 29:34"/><verse number="35" style="v" sid="2CH 29:35"/>燔祭和平安祭牲的脂油，並燔祭同獻的奠祭甚多。這樣，耶和華殿中的事務俱都齊備了<note style="f" caller="-"> <char style="fr" closed="false">29:35 </char><char style="ft" closed="false">或譯：就整頓了</char></note>。  
 <verse eid="2CH 29:35"/><verse number="36" style="v" sid="2CH 29:36"/>這事辦的甚速，<char style="pn" closed="true">希西家</char>和眾民都喜樂，是因上帝為眾民所預備的。   
-<verse eid="2CH 29:36"/><verse eid="2CH 29:36"/></para>
+<verse eid="2CH 29:36"/></para>
   <chapter eid="2CH 29"/>
   <chapter number="30" style="c" sid="2CH 30"/>
   <para style="s1">預備守逾越節  
@@ -1090,7 +1090,7 @@
 <verse eid="2CH 30:10"/><verse number="11" style="v" sid="2CH 30:11"/>然而<char style="pn" closed="true">亞設</char>、<char style="pn" closed="true">瑪拿西</char>、<char style="pn" closed="true">西布倫</char>中也有人自卑，來到<char style="pn" closed="true">耶路撒冷</char>。  
 <verse eid="2CH 30:11"/><verse number="12" style="v" sid="2CH 30:12"/>上帝也感動<char style="pn" closed="true">猶大</char>人，使他們一心遵行王與眾首領憑耶和華之言所發的命令。   
 <verse eid="2CH 30:12"/></para>
-  <para style="s1">守逾越節  
+  <para style="s1" vid="2CH 30:12">守逾越節  
 </para>
   <para style="p"><verse number="13" style="v" sid="2CH 30:13"/>二月，有許多人在<char style="pn" closed="true">耶路撒冷</char>聚集，成為大會，要守除酵節。  
 <verse eid="2CH 30:13"/><verse number="14" style="v" sid="2CH 30:14"/>他們起來，把<char style="pn" closed="true">耶路撒冷</char>的祭壇和燒香的壇盡都除去，拋在<char style="pn" closed="true">汲淪溪</char>中。  
@@ -1102,14 +1102,14 @@
 <verse eid="2CH 30:20"/><verse number="21" style="v" sid="2CH 30:21"/>在<char style="pn" closed="true">耶路撒冷</char>的<char style="pn" closed="true">以色列</char>人大大喜樂，守除酵節七日。<char style="pn" closed="true">利未</char>人和祭司用響亮的樂器，日日頌讚耶和華。  
 <verse eid="2CH 30:21"/><verse number="22" style="v" sid="2CH 30:22"/><char style="pn" closed="true">希西家</char>慰勞一切善於<char style="add" closed="true">事奉</char>耶和華的<char style="pn" closed="true">利未</char>人。於是眾人吃節筵七日，又獻平安祭，且向耶和華－他們列祖的上帝認罪。   
 <verse eid="2CH 30:22"/></para>
-  <para style="s1">再度守節  
+  <para style="s1" vid="2CH 30:22">再度守節  
 </para>
   <para style="p"><verse number="23" style="v" sid="2CH 30:23"/>全會眾商議，要再守節七日；於是歡歡喜喜地又守節七日。  
 <verse eid="2CH 30:23"/><verse number="24" style="v" sid="2CH 30:24"/><char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">希西家</char>賜給會眾公牛一千隻，羊七千隻為祭物；眾首領也賜給會眾公牛一千隻，羊一萬隻，並有許多的祭司潔淨自己。  
 <verse eid="2CH 30:24"/><verse number="25" style="v" sid="2CH 30:25"/><char style="pn" closed="true">猶大</char>全會眾、祭司、<char style="pn" closed="true">利未</char>人，並那從<char style="pn" closed="true">以色列</char>地來的會眾和寄居的人，以及<char style="pn" closed="true">猶大</char>寄居的人，盡都喜樂。  
 <verse eid="2CH 30:25"/><verse number="26" style="v" sid="2CH 30:26"/>這樣，在<char style="pn" closed="true">耶路撒冷</char>大有喜樂，自從<char style="pn" closed="true">以色列</char>王<char style="pn" closed="true">大衛</char>兒子<char style="pn" closed="true">所羅門</char>的時候，在<char style="pn" closed="true">耶路撒冷</char>沒有這樣的喜樂。  
 <verse eid="2CH 30:26"/><verse number="27" style="v" sid="2CH 30:27"/>那時，祭司、<char style="pn" closed="true">利未</char>人起來，為民祝福。他們的聲音蒙上帝垂聽，他們的禱告達到天上的聖所。   
-<verse eid="2CH 30:27"/><verse eid="2CH 30:27"/></para>
+<verse eid="2CH 30:27"/></para>
   <chapter eid="2CH 30"/>
   <chapter number="31" style="c" sid="2CH 31"/>
   <para style="s1">希西家的改革  
@@ -1138,7 +1138,7 @@
 <verse eid="2CH 31:19"/></para>
   <para style="p"><verse number="20" style="v" sid="2CH 31:20"/><char style="pn" closed="true">希西家</char>在<char style="pn" closed="true">猶大</char>遍地這樣辦理，行耶和華－他上帝眼中看為善為正為忠的事。  
 <verse eid="2CH 31:20"/><verse number="21" style="v" sid="2CH 31:21"/>凡他所行的，無論是辦上帝殿的事，是遵律法守誡命，是尋求他的上帝，都是盡心去行，無不亨通。   
-<verse eid="2CH 31:21"/><verse eid="2CH 31:21"/></para>
+<verse eid="2CH 31:21"/></para>
   <chapter eid="2CH 31"/>
   <chapter number="32" style="c" sid="2CH 32"/>
   <para style="s1">亞述人恐嚇耶路撒冷  
@@ -1172,15 +1172,15 @@
 <verse eid="2CH 32:21"/><verse number="22" style="v" sid="2CH 32:22"/>這樣，耶和華救<char style="pn" closed="true">希西家</char>和<char style="pn" closed="true">耶路撒冷</char>的居民脫離<char style="pn" closed="true">亞述</char>王<char style="pn" closed="true">西拿基立</char>的手，也脫離一切<char style="add" closed="true">仇敵</char>的手，又賜他們四境平安。  
 <verse eid="2CH 32:22"/><verse number="23" style="v" sid="2CH 32:23"/>有許多人到<char style="pn" closed="true">耶路撒冷</char>，將供物獻與耶和華，又將寶物送給<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">希西家</char>。此後，<char style="pn" closed="true">希西家</char>在列邦人的眼中看為尊大。   
 <verse eid="2CH 32:23"/></para>
-  <para style="s1">希西家的疾病和驕傲  
+  <para style="s1" vid="2CH 32:23">希西家的疾病和驕傲  
 </para>
-  <para style="r">*王下20‧1－3，12－19；賽38‧1－3；39‧1－8*  
+  <para style="r" vid="2CH 32:23">*王下20‧1－3，12－19；賽38‧1－3；39‧1－8*  
 </para>
   <para style="p"><verse number="24" style="v" sid="2CH 32:24"/>那時<char style="pn" closed="true">希西家</char>病得要死，就禱告耶和華，耶和華應允他，賜他一個兆頭。  
 <verse eid="2CH 32:24"/><verse number="25" style="v" sid="2CH 32:25"/><char style="pn" closed="true">希西家</char>卻沒有照他所蒙的恩報答<char style="add" closed="true">耶和華</char>；因他心裏驕傲，所以忿怒要臨到他和<char style="pn" closed="true">猶大</char>並<char style="pn" closed="true">耶路撒冷</char>。  
 <verse eid="2CH 32:25"/><verse number="26" style="v" sid="2CH 32:26"/>但<char style="pn" closed="true">希西家</char>和<char style="pn" closed="true">耶路撒冷</char>的居民覺得心裏驕傲，就一同自卑，以致耶和華的忿怒在<char style="pn" closed="true">希西家</char>的日子沒有臨到他們。   
 <verse eid="2CH 32:26"/></para>
-  <para style="s1">希西家的財富和尊榮  
+  <para style="s1" vid="2CH 32:26">希西家的財富和尊榮  
 </para>
   <para style="p"><verse number="27" style="v" sid="2CH 32:27"/><char style="pn" closed="true">希西家</char>大有尊榮資財，建造府庫，收藏金銀、寶石、香料、盾牌，和各樣的寶器，  
 <verse eid="2CH 32:27"/><verse number="28" style="v" sid="2CH 32:28"/>又建造倉房，收藏五穀、新酒，和油，又為各類牲畜蓋棚立圈；  
@@ -1188,13 +1188,13 @@
 <verse eid="2CH 32:29"/><verse number="30" style="v" sid="2CH 32:30"/>這<char style="pn" closed="true">希西家</char>也塞住<char style="pn" closed="true">基訓</char>的上源，引水直下，流在<char style="pn" closed="true">大衛城</char>的西邊。<char style="pn" closed="true">希西家</char>所行的事盡都亨通。  
 <verse eid="2CH 32:30"/><verse number="31" style="v" sid="2CH 32:31"/>惟有一件事，就是<char style="pn" closed="true">巴比倫</char>王差遣使者來見<char style="pn" closed="true">希西家</char>，訪問國中所現的奇事；這件事上帝離開他，要試驗他，好知道他心內如何。   
 <verse eid="2CH 32:31"/></para>
-  <para style="s1">希西家逝世  
+  <para style="s1" vid="2CH 32:31">希西家逝世  
 </para>
-  <para style="r">（王下20‧20－21）  
+  <para style="r" vid="2CH 32:31">（王下20‧20－21）  
 </para>
   <para style="p"><verse number="32" style="v" sid="2CH 32:32"/><char style="pn" closed="true">希西家</char>其餘的事和他的善行都寫在<char style="pn" closed="true">亞摩斯</char>的兒子先知<char style="pn" closed="true">以賽亞</char>的默示書上和<char style="pn" closed="true">猶大</char>、<char style="pn" closed="true">以色列</char>的諸王記上。  
 <verse eid="2CH 32:32"/><verse number="33" style="v" sid="2CH 32:33"/><char style="pn" closed="true">希西家</char>與他列祖同睡，葬在<char style="pn" closed="true">大衛</char>子孫的高陵上。他死的時候，<char style="pn" closed="true">猶大</char>人和<char style="pn" closed="true">耶路撒冷</char>的居民都尊敬他。他兒子<char style="pn" closed="true">瑪拿西</char>接續他作王。   
-<verse eid="2CH 32:33"/><verse eid="2CH 32:33"/></para>
+<verse eid="2CH 32:33"/></para>
   <chapter eid="2CH 32"/>
   <chapter number="33" style="c" sid="2CH 33"/>
   <para style="s1">猶大王瑪拿西  
@@ -1211,7 +1211,7 @@
 <verse eid="2CH 33:7"/><verse number="8" style="v" sid="2CH 33:8"/><char style="pn" closed="true">以色列</char>人若謹守遵行我藉<char style="pn" closed="true">摩西</char>所吩咐他們的一切法度、律例、典章，我就不再使他們挪移離開我所賜給他們列祖之地。」  
 <verse eid="2CH 33:8"/><verse number="9" style="v" sid="2CH 33:9"/><char style="pn" closed="true">瑪拿西</char>引誘<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">耶路撒冷</char>的居民，以致他們行惡比耶和華在<char style="pn" closed="true">以色列</char>人面前所滅的列國更甚。   
 <verse eid="2CH 33:9"/></para>
-  <para style="s1">瑪拿西悔改  
+  <para style="s1" vid="2CH 33:9">瑪拿西悔改  
 </para>
   <para style="p"><verse number="10" style="v" sid="2CH 33:10"/>耶和華警戒<char style="pn" closed="true">瑪拿西</char>和他的百姓，他們卻是不聽。  
 <verse eid="2CH 33:10"/><verse number="11" style="v" sid="2CH 33:11"/>所以耶和華使<char style="pn" closed="true">亞述</char>王的將帥來攻擊他們，用鐃鉤鉤住<char style="pn" closed="true">瑪拿西</char>，用銅鍊鎖住他，帶到<char style="pn" closed="true">巴比倫</char>去。  
@@ -1223,24 +1223,24 @@
 <verse eid="2CH 33:15"/><verse number="16" style="v" sid="2CH 33:16"/>重修耶和華的祭壇，在壇上獻平安祭、感謝祭，吩咐<char style="pn" closed="true">猶大</char>人事奉耶和華－<char style="pn" closed="true">以色列</char>的上帝。  
 <verse eid="2CH 33:16"/><verse number="17" style="v" sid="2CH 33:17"/>百姓卻仍在邱壇上獻祭，只獻給耶和華－他們的上帝。   
 <verse eid="2CH 33:17"/></para>
-  <para style="s1">瑪拿西逝世  
+  <para style="s1" vid="2CH 33:17">瑪拿西逝世  
 </para>
-  <para style="r">（王下21‧17－18）  
+  <para style="r" vid="2CH 33:17">（王下21‧17－18）  
 </para>
   <para style="p"><verse number="18" style="v" sid="2CH 33:18"/><char style="pn" closed="true">瑪拿西</char>其餘的事和禱告他上帝的話，並先見奉耶和華－<char style="pn" closed="true">以色列</char>上帝的名警戒他的言語，都寫在<char style="pn" closed="true">以色列</char>諸王記上。  
 <verse eid="2CH 33:18"/><verse number="19" style="v" sid="2CH 33:19"/>他的禱告，與<char style="add" closed="true">上帝</char>怎樣應允他，他未自卑以前的罪愆過犯，並在何處建築邱壇，設立<char style="pn" closed="true">亞舍拉</char>和雕刻的偶像，都寫在<char style="pn" closed="true">何賽</char>的書上。  
 <verse eid="2CH 33:19"/><verse number="20" style="v" sid="2CH 33:20"/><char style="pn" closed="true">瑪拿西</char>與他列祖同睡，葬在自己的宮院裏。他兒子<char style="pn" closed="true">亞們</char>接續他作王。   
 <verse eid="2CH 33:20"/></para>
-  <para style="s1">猶大王亞們  
+  <para style="s1" vid="2CH 33:20">猶大王亞們  
 </para>
-  <para style="r">（王下21‧19－26）  
+  <para style="r" vid="2CH 33:20">（王下21‧19－26）  
 </para>
   <para style="p"><verse number="21" style="v" sid="2CH 33:21"/><char style="pn" closed="true">亞們</char>登基的時候年二十二歲，在<char style="pn" closed="true">耶路撒冷</char>作王二年。  
 <verse eid="2CH 33:21"/><verse number="22" style="v" sid="2CH 33:22"/>他行耶和華眼中看為惡的事，效法他父<char style="pn" closed="true">瑪拿西</char>所行的，祭祀事奉他父<char style="pn" closed="true">瑪拿西</char>所雕刻的偶像，  
 <verse eid="2CH 33:22"/><verse number="23" style="v" sid="2CH 33:23"/>不在耶和華面前像他父<char style="pn" closed="true">瑪拿西</char>自卑。這<char style="pn" closed="true">亞們</char>所犯的罪越犯越大。  
 <verse eid="2CH 33:23"/><verse number="24" style="v" sid="2CH 33:24"/>他的臣僕背叛，在宮裏殺了他。  
 <verse eid="2CH 33:24"/><verse number="25" style="v" sid="2CH 33:25"/>但國民殺了那些背叛<char style="pn" closed="true">亞們</char>王的人，立他兒子<char style="pn" closed="true">約西亞</char>接續他作王。   
-<verse eid="2CH 33:25"/><verse eid="2CH 33:25"/></para>
+<verse eid="2CH 33:25"/></para>
   <chapter eid="2CH 33"/>
   <chapter number="34" style="c" sid="2CH 34"/>
   <para style="s1">猶大王約西亞  
@@ -1250,7 +1250,7 @@
   <para style="p"><verse number="1" style="v" sid="2CH 34:1"/><char style="pn" closed="true">約西亞</char>登基的時候年八歲，在<char style="pn" closed="true">耶路撒冷</char>作王三十一年。  
 <verse eid="2CH 34:1"/><verse number="2" style="v" sid="2CH 34:2"/>他行耶和華眼中看為正的事，效法他祖<char style="pn" closed="true">大衛</char>所行的，不偏左右。   
 <verse eid="2CH 34:2"/></para>
-  <para style="s1">約西亞清除偶像  
+  <para style="s1" vid="2CH 34:2">約西亞清除偶像  
 </para>
   <para style="p"><verse number="3" style="v" sid="2CH 34:3"/>他作王第八年，尚且年幼，就尋求他祖<char style="pn" closed="true">大衛</char>的上帝。到了十二年才潔淨<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">耶路撒冷</char>，除掉邱壇、木偶、雕刻的像，和鑄造的像。  
 <verse eid="2CH 34:3"/><verse number="4" style="v" sid="2CH 34:4"/>眾人在他面前拆毀<char style="pn" closed="true">巴力</char>的壇，砍斷壇上高高的日像，又把木偶和雕刻的像，並鑄造的像打碎成灰，撒在祭偶像人的墳上，  
@@ -1258,9 +1258,9 @@
 <verse eid="2CH 34:5"/><verse number="6" style="v" sid="2CH 34:6"/>又在<char style="pn" closed="true">瑪拿西</char>、<char style="pn" closed="true">以法蓮</char>、<char style="pn" closed="true">西緬</char>、<char style="pn" closed="true">拿弗他利</char>各城，和四圍破壞之處，<char style="add" closed="true">都這樣行</char>；  
 <verse eid="2CH 34:6"/><verse number="7" style="v" sid="2CH 34:7"/>又拆毀祭壇，把木偶和雕刻的像打碎成灰，砍斷<char style="pn" closed="true">以色列</char>遍地所有的日像，就回<char style="pn" closed="true">耶路撒冷</char>去了。   
 <verse eid="2CH 34:7"/></para>
-  <para style="s1">發現律法書  
+  <para style="s1" vid="2CH 34:7">發現律法書  
 </para>
-  <para style="r">（王下22‧3－20）  
+  <para style="r" vid="2CH 34:7">（王下22‧3－20）  
 </para>
   <para style="p"><verse number="8" style="v" sid="2CH 34:8"/><char style="pn" closed="true">約西亞</char>王十八年，淨地淨殿之後，就差遣<char style="pn" closed="true">亞薩利雅</char>的兒子<char style="pn" closed="true">沙番</char>、邑宰<char style="pn" closed="true">瑪西雅</char>、<char style="pn" closed="true">約哈斯</char>的兒子史官<char style="pn" closed="true">約亞</char>去修理耶和華－他上帝的殿。  
 <verse eid="2CH 34:8"/><verse number="9" style="v" sid="2CH 34:9"/>他們就去見大祭司<char style="pn" closed="true">希勒家</char>，將奉到上帝殿的銀子交給他；這銀子是看守殿門的<char style="pn" closed="true">利未</char>人從<char style="pn" closed="true">瑪拿西</char>、<char style="pn" closed="true">以法蓮</char>，和一切<char style="pn" closed="true">以色列</char>剩下的人，以及<char style="pn" closed="true">猶大</char>、<char style="pn" closed="true">便雅憫</char>眾人，並<char style="pn" closed="true">耶路撒冷</char>的居民收來的。  
@@ -1287,16 +1287,16 @@
 <verse eid="2CH 34:26"/><verse number="27" style="v" sid="2CH 34:27"/>就是聽見我指着這地和其上居民所說的話，你便心裏敬服，在我面前自卑，撕裂衣服，向我哭泣，因此我應允了你。這是我－耶和華說的。  
 <verse eid="2CH 34:27"/><verse number="28" style="v" sid="2CH 34:28"/>我必使你平平安安地歸到墳墓，到你列祖那裏，我要降與這地和其上居民的一切災禍，你也不致親眼看見。』」他們就回覆王去了。   
 <verse eid="2CH 34:28"/></para>
-  <para style="s1">約西亞立約順從主  
+  <para style="s1" vid="2CH 34:28">約西亞立約順從主  
 </para>
-  <para style="r">（王下23‧1－20）  
+  <para style="r" vid="2CH 34:28">（王下23‧1－20）  
 </para>
   <para style="p"><verse number="29" style="v" sid="2CH 34:29"/>王差遣人招聚<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">耶路撒冷</char>的眾長老來。  
 <verse eid="2CH 34:29"/><verse number="30" style="v" sid="2CH 34:30"/>王和<char style="pn" closed="true">猶大</char>眾人，與<char style="pn" closed="true">耶路撒冷</char>的居民，並祭司<char style="pn" closed="true">利未</char>人，以及所有的百姓，無論大小，都一同上到耶和華的殿；王就把殿裏所得的約書念給他們聽。  
 <verse eid="2CH 34:30"/><verse number="31" style="v" sid="2CH 34:31"/>王站在他的地位上，在耶和華面前立約，要盡心盡性地順從耶和華，遵守他的誡命、法度、律例，成就這書上所記的約言；  
 <verse eid="2CH 34:31"/><verse number="32" style="v" sid="2CH 34:32"/>又使住<char style="pn" closed="true">耶路撒冷</char>和<char style="pn" closed="true">便雅憫</char>的人都服從<char style="add" closed="true">這約</char>。於是<char style="pn" closed="true">耶路撒冷</char>的居民都遵行他們列祖之上帝的約。  
 <verse eid="2CH 34:32"/><verse number="33" style="v" sid="2CH 34:33"/><char style="pn" closed="true">約西亞</char>從<char style="pn" closed="true">以色列</char>各處將一切可憎之物盡都除掉，使<char style="pn" closed="true">以色列</char>境內的人都事奉耶和華－他們的上帝。<char style="pn" closed="true">約西亞</char>在世的日子，就跟從耶和華－他們列祖的上帝，總不離開。   
-<verse eid="2CH 34:33"/><verse eid="2CH 34:33"/></para>
+<verse eid="2CH 34:33"/></para>
   <chapter eid="2CH 34"/>
   <chapter number="35" style="c" sid="2CH 35"/>
   <para style="s1">約西亞守逾越節  
@@ -1326,9 +1326,9 @@
 <verse eid="2CH 35:17"/><verse number="18" style="v" sid="2CH 35:18"/>自從先知<char style="pn" closed="true">撒母耳</char>以來，在<char style="pn" closed="true">以色列</char>中沒有守過這樣的逾越節，<char style="pn" closed="true">以色列</char>諸王也沒有守過，像<char style="pn" closed="true">約西亞</char>、祭司、<char style="pn" closed="true">利未</char>人、在那裏的<char style="pn" closed="true">猶大</char>人，和<char style="pn" closed="true">以色列</char>人，以及<char style="pn" closed="true">耶路撒冷</char>居民所守的逾越節。  
 <verse eid="2CH 35:18"/><verse number="19" style="v" sid="2CH 35:19"/>這逾越節是<char style="pn" closed="true">約西亞</char>作王十八年守的。   
 <verse eid="2CH 35:19"/></para>
-  <para style="s1">約西亞逝世  
+  <para style="s1" vid="2CH 35:19">約西亞逝世  
 </para>
-  <para style="r">（王下23‧28－30）  
+  <para style="r" vid="2CH 35:19">（王下23‧28－30）  
 </para>
   <para style="p"><verse number="20" style="v" sid="2CH 35:20"/>這事以後，<char style="pn" closed="true">約西亞</char>修完了殿，有<char style="pn" closed="true">埃及</char>王<char style="pn" closed="true">尼哥</char>上來，要攻擊靠近<char style="pn" closed="true">幼發拉底河</char>的<char style="pn" closed="true">迦基米施</char>；<char style="pn" closed="true">約西亞</char>出去抵擋他。  
 <verse eid="2CH 35:20"/><verse number="21" style="v" sid="2CH 35:21"/>他差遣使者來見<char style="pn" closed="true">約西亞</char>，說：「<char style="pn" closed="true">猶大</char>王啊，我與你何干？我今日來不是要攻擊你，乃是要攻擊與我爭戰之家，並且上帝吩咐我速行，你不要<char style="add" closed="true">干預</char>上帝的事，免得他毀滅你，因為上帝是與我同在。」  
@@ -1338,7 +1338,7 @@
 <verse eid="2CH 35:24"/><verse number="25" style="v" sid="2CH 35:25"/><char style="pn" closed="true">耶利米</char>為<char style="pn" closed="true">約西亞</char>作哀歌。所有歌唱的男女也唱哀歌，追悼<char style="pn" closed="true">約西亞</char>，直到今日；而且在<char style="pn" closed="true">以色列</char>中成了定例。這歌載在哀歌書上。  
 <verse eid="2CH 35:25"/><verse number="26" style="v" sid="2CH 35:26"/><char style="pn" closed="true">約西亞</char>其餘的事和他遵着耶和華律法上所記而行的善事，  
 <verse eid="2CH 35:26"/><verse number="27" style="v" sid="2CH 35:27"/>並他自始至終所行的，都寫在<char style="pn" closed="true">以色列</char>和<char style="pn" closed="true">猶大</char>列王記上。   
-<verse eid="2CH 35:27"/><verse eid="2CH 35:27"/></para>
+<verse eid="2CH 35:27"/></para>
   <chapter eid="2CH 35"/>
   <chapter number="36" style="c" sid="2CH 36"/>
   <para style="s1">猶大王約哈斯  
@@ -1350,32 +1350,32 @@
 <verse eid="2CH 36:2"/><verse number="3" style="v" sid="2CH 36:3"/><char style="pn" closed="true">埃及</char>王在<char style="pn" closed="true">耶路撒冷</char>廢了他，又罰<char style="add" closed="true"><char style="pn" closed="true">猶大</char></char>國銀子一百他連得，金子一他連得。  
 <verse eid="2CH 36:3"/><verse number="4" style="v" sid="2CH 36:4"/><char style="pn" closed="true">埃及</char>王<char style="pn" closed="true">尼哥</char>立<char style="pn" closed="true">約哈斯</char>的哥哥<char style="pn" closed="true">以利雅敬</char>作<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">耶路撒冷</char>的王，改名叫<char style="pn" closed="true">約雅敬</char>，又將<char style="pn" closed="true">約哈斯</char>帶到<char style="pn" closed="true">埃及</char>去了。   
 <verse eid="2CH 36:4"/></para>
-  <para style="s1">猶大王約雅敬  
+  <para style="s1" vid="2CH 36:4">猶大王約雅敬  
 </para>
-  <para style="r">（王下23‧36－24‧7）  
+  <para style="r" vid="2CH 36:4">（王下23‧36－24‧7）  
 </para>
   <para style="p"><verse number="5" style="v" sid="2CH 36:5"/><char style="pn" closed="true">約雅敬</char>登基的時候年二十五歲，在<char style="pn" closed="true">耶路撒冷</char>作王十一年，行耶和華－他上帝眼中看為惡的事。  
 <verse eid="2CH 36:5"/><verse number="6" style="v" sid="2CH 36:6"/><char style="pn" closed="true">巴比倫</char>王<char style="pn" closed="true">尼布甲尼撒</char>上來攻擊他，用銅鍊鎖着他，要將他帶到<char style="pn" closed="true">巴比倫</char>去。  
 <verse eid="2CH 36:6"/><verse number="7" style="v" sid="2CH 36:7"/><char style="pn" closed="true">尼布甲尼撒</char>又將耶和華殿裏的器皿帶到<char style="pn" closed="true">巴比倫</char>，放在他神的廟裏<note style="f" caller="-"> <char style="fr" closed="false">36:7 </char><char style="ft" closed="false">或譯：自己的宮裏</char></note>。  
 <verse eid="2CH 36:7"/><verse number="8" style="v" sid="2CH 36:8"/><char style="pn" closed="true">約雅敬</char>其餘的事和他所行可憎的事，並他一切的行為，都寫在<char style="pn" closed="true">以色列</char>和<char style="pn" closed="true">猶大</char>列王記上。他兒子<char style="pn" closed="true">約雅斤</char>接續他作王。   
 <verse eid="2CH 36:8"/></para>
-  <para style="s1">猶大王約雅斤  
+  <para style="s1" vid="2CH 36:8">猶大王約雅斤  
 </para>
-  <para style="r">（王下24‧8－17）  
+  <para style="r" vid="2CH 36:8">（王下24‧8－17）  
 </para>
   <para style="p"><verse number="9" style="v" sid="2CH 36:9"/><char style="pn" closed="true">約雅斤</char>登基的時候年八歲<note style="f" caller="-"> <char style="fr" closed="false">36:9 </char><char style="ft" closed="false">在列王下二十四章八節是十八歲</char></note>，在<char style="pn" closed="true">耶路撒冷</char>作王三個月零十天，行耶和華眼中看為惡的事。  
 <verse eid="2CH 36:9"/><verse number="10" style="v" sid="2CH 36:10"/>過了一年，<char style="pn" closed="true">尼布甲尼撒</char>差遣人將<char style="pn" closed="true">約雅斤</char>和耶和華殿裏各樣寶貴的器皿帶到<char style="pn" closed="true">巴比倫</char>，就立<char style="pn" closed="true">約雅斤</char>的叔叔 <note style="f" caller="-"> <char style="fr" closed="false">36:10 </char><char style="ft" closed="false">原文是兄</char></note> <char style="pn" closed="true">西底家</char>作<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">耶路撒冷</char>的王。   
 <verse eid="2CH 36:10"/></para>
-  <para style="s1">猶大王西底家  
+  <para style="s1" vid="2CH 36:10">猶大王西底家  
 </para>
-  <para style="r">（王下24‧18－20；耶52‧1－3）  
+  <para style="r" vid="2CH 36:10">（王下24‧18－20；耶52‧1－3）  
 </para>
   <para style="p"><verse number="11" style="v" sid="2CH 36:11"/><char style="pn" closed="true">西底家</char>登基的時候年二十一歲，在<char style="pn" closed="true">耶路撒冷</char>作王十一年，  
 <verse eid="2CH 36:11"/><verse number="12" style="v" sid="2CH 36:12"/>行耶和華－他上帝眼中看為惡的事。先知<char style="pn" closed="true">耶利米</char>以耶和華的話勸他，他仍不在<char style="pn" closed="true">耶利米</char>面前自卑。   
 <verse eid="2CH 36:12"/></para>
-  <para style="s1">耶路撒冷陷落  
+  <para style="s1" vid="2CH 36:12">耶路撒冷陷落  
 </para>
-  <para style="r">（王下25‧1－21；耶52‧3－11）  
+  <para style="r" vid="2CH 36:12">（王下25‧1－21；耶52‧3－11）  
 </para>
   <para style="p"><verse number="13" style="v" sid="2CH 36:13"/><char style="pn" closed="true">尼布甲尼撒</char>曾使他指着上帝起誓，他卻背叛，強項硬心，不歸服耶和華－<char style="pn" closed="true">以色列</char>的上帝。  
 <verse eid="2CH 36:13"/><verse number="14" style="v" sid="2CH 36:14"/>眾祭司長和百姓也大大犯罪，效法外邦人一切可憎的事，污穢耶和華在<char style="pn" closed="true">耶路撒冷</char>分別為聖的殿。  
@@ -1388,9 +1388,9 @@
 <verse eid="2CH 36:19"/><verse number="20" style="v" sid="2CH 36:20"/>凡脫離刀劍的，<char style="pn" closed="true">迦勒底</char>王都擄到<char style="pn" closed="true">巴比倫</char>去，作他和他子孫的僕婢，直到<char style="pn" closed="true">波斯</char>國興起來。  
 <verse eid="2CH 36:20"/><verse number="21" style="v" sid="2CH 36:21"/>這就應驗耶和華藉<char style="pn" closed="true">耶利米</char>口所說的話：地享受安息；因為地土荒涼便守安息，直滿了七十年。   
 <verse eid="2CH 36:21"/></para>
-  <para style="s1">塞魯士王下令猶大人返國  
+  <para style="s1" vid="2CH 36:21">塞魯士王下令猶大人返國  
 </para>
-  <para style="r">（拉1‧1－4）  
+  <para style="r" vid="2CH 36:21">（拉1‧1－4）  
 </para>
   <para style="p"><verse number="22" style="v" sid="2CH 36:22"/><char style="pn" closed="true">波斯</char>王<char style="pn" closed="true">塞魯士</char>元年，耶和華為要應驗藉<char style="pn" closed="true">耶利米</char>口所說的話，就激動<char style="pn" closed="true">波斯</char>王<char style="pn" closed="true">塞魯士</char>的心，使他下詔通告全國，說：   
 <verse eid="2CH 36:22"/></para>

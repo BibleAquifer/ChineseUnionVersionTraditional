@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="1JN" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">約翰一書 
 </para>
@@ -16,7 +16,7 @@
 <verse eid="1JN 1:2"/><verse number="3" style="v" sid="1JN 1:3"/>我們將所看見、所聽見的傳給你們，使你們與我們相交。我們乃是與父並他兒子耶穌基督相交的。  
 <verse eid="1JN 1:3"/><verse number="4" style="v" sid="1JN 1:4"/>我們將這些話寫給你們，使你們<note style="f" caller="-"> <char style="fr" closed="false">1:4 </char><char style="ft" closed="false">有古卷：我們</char></note>的喜樂充足。   
 <verse eid="1JN 1:4"/></para>
-  <para style="s1">上帝就是光  
+  <para style="s1" vid="1JN 1:4">上帝就是光  
 </para>
   <para style="p"><verse number="5" style="v" sid="1JN 1:5"/>上帝就是光，在他毫無黑暗。這是我們從主所聽見、又報給你們的信息。  
 <verse eid="1JN 1:5"/><verse number="6" style="v" sid="1JN 1:6"/>我們若說是與上帝相交，卻仍在黑暗裏行，就是說謊話，不行真理了。  
@@ -24,7 +24,7 @@
 <verse eid="1JN 1:7"/><verse number="8" style="v" sid="1JN 1:8"/>我們若說自己無罪，便是自欺，真理不在我們心裏了。  
 <verse eid="1JN 1:8"/><verse number="9" style="v" sid="1JN 1:9"/>我們若認自己的罪，上帝是信實的，是公義的，必要赦免我們的罪，洗淨我們一切的不義。  
 <verse eid="1JN 1:9"/><verse number="10" style="v" sid="1JN 1:10"/>我們若說自己沒有犯過罪，便是以上帝為說謊的，他的道也不在我們心裏了。   
-<verse eid="1JN 1:10"/><verse eid="1JN 1:10"/></para>
+<verse eid="1JN 1:10"/></para>
   <chapter eid="1JN 1"/>
   <chapter number="2" style="c" sid="1JN 2"/>
   <para style="s1">我們的中保基督  
@@ -36,7 +36,7 @@
 <verse eid="1JN 2:4"/><verse number="5" style="v" sid="1JN 2:5"/>凡遵守主道的，愛上帝的心在他裏面實在是完全的。從此，我們知道我們是在主裏面。  
 <verse eid="1JN 2:5"/><verse number="6" style="v" sid="1JN 2:6"/>人若說他住在主裏面，就該自己照主所行的去行。   
 <verse eid="1JN 2:6"/></para>
-  <para style="s1">新命令  
+  <para style="s1" vid="1JN 2:6">新命令  
 </para>
   <para style="p"><verse number="7" style="v" sid="1JN 2:7"/>親愛的<char style="add" closed="true">弟兄</char>啊，我寫給你們的，不是一條新命令，乃是你們從起初所受的舊命令；這舊命令就是你們所聽見的道。  
 <verse eid="1JN 2:7"/><verse number="8" style="v" sid="1JN 2:8"/>再者，我寫給你們的，是一條新命令，在主是真的，在你們也是真的；因為黑暗漸漸過去，真光已經照耀。  
@@ -46,37 +46,37 @@
 <verse eid="1JN 2:11"/></para>
   <para style="q1"><verse number="12" style="v" sid="1JN 2:12"/>小子們哪，我寫信給你們，  
 </para>
-  <para style="q1">因為你們的罪藉着主名得了赦免。   
+  <para style="q1" vid="1JN 2:12">因為你們的罪藉着主名得了赦免。   
 <verse eid="1JN 2:12"/></para>
   <para style="q1"><verse number="13" style="v" sid="1JN 2:13"/>父老啊，我寫信給你們，  
 </para>
-  <para style="q1">因為你們認識那從起初原有的。  
+  <para style="q1" vid="1JN 2:13">因為你們認識那從起初原有的。  
 </para>
-  <para style="q1">少年人哪，我寫信給你們，  
+  <para style="q1" vid="1JN 2:13">少年人哪，我寫信給你們，  
 </para>
-  <para style="q1">因為你們勝了那惡者。   
+  <para style="q1" vid="1JN 2:13">因為你們勝了那惡者。   
 <verse eid="1JN 2:13"/></para>
   <para style="q1"><verse number="14" style="v" sid="1JN 2:14"/>小子們哪，我曾寫信給你們，  
 </para>
-  <para style="q1">因為你們認識父。  
+  <para style="q1" vid="1JN 2:14">因為你們認識父。  
 </para>
-  <para style="q1">父老啊，我曾寫信給你們，  
+  <para style="q1" vid="1JN 2:14">父老啊，我曾寫信給你們，  
 </para>
-  <para style="q1">因為你們認識那從起初原有的。  
+  <para style="q1" vid="1JN 2:14">因為你們認識那從起初原有的。  
 </para>
-  <para style="q1">少年人哪，我曾寫信給你們；  
+  <para style="q1" vid="1JN 2:14">少年人哪，我曾寫信給你們；  
 </para>
-  <para style="q1">因為你們剛強，  
+  <para style="q1" vid="1JN 2:14">因為你們剛強，  
 </para>
-  <para style="q1">上帝的道常存在你們心裏；  
+  <para style="q1" vid="1JN 2:14">上帝的道常存在你們心裏；  
 </para>
-  <para style="q1">你們也勝了那惡者。   
+  <para style="q1" vid="1JN 2:14">你們也勝了那惡者。   
 <verse eid="1JN 2:14"/></para>
   <para style="p"><verse number="15" style="v" sid="1JN 2:15"/>不要愛世界和世界上的事。人若愛世界，愛父的心就不在他裏面了。  
 <verse eid="1JN 2:15"/><verse number="16" style="v" sid="1JN 2:16"/>因為，凡世界上的事，就像肉體的情慾、眼目的情慾，並今生的驕傲，都不是從父來的，乃是從世界來的。  
 <verse eid="1JN 2:16"/><verse number="17" style="v" sid="1JN 2:17"/>這世界和其上的情慾都要過去，惟獨遵行上帝旨意的，是永遠常存。   
 <verse eid="1JN 2:17"/></para>
-  <para style="s1">敵基督者  
+  <para style="s1" vid="1JN 2:17">敵基督者  
 </para>
   <para style="p"><verse number="18" style="v" sid="1JN 2:18"/>小子們哪，如今是末時了。你們曾聽見說，那敵基督的要來；現在已經有好些敵基督的出來了，從此我們就知道如今是末時了。  
 <verse eid="1JN 2:18"/><verse number="19" style="v" sid="1JN 2:19"/>他們從我們中間出去，卻不是屬我們的；若是屬我們的，就必仍舊與我們同在；<char style="add" closed="true">他們出去</char>，顯明都不是屬我們的。  
@@ -90,11 +90,11 @@
   <para style="p"><verse number="26" style="v" sid="1JN 2:26"/>我將這些話寫給你們，是指着那引誘你們的人說的。  
 <verse eid="1JN 2:26"/><verse number="27" style="v" sid="1JN 2:27"/>你們從主所受的<char style="add" closed="true">恩</char>膏常存在你們心裏，並不用人教訓你們，自有主的<char style="add" closed="true">恩</char>膏在凡事上教訓你們。這<char style="add" closed="true">恩</char>膏是真的，不是假的；你們要按這<char style="add" closed="true">恩</char>膏的教訓住在主裏面。   
 <verse eid="1JN 2:27"/></para>
-  <para style="s1">上帝的兒女  
+  <para style="s1" vid="1JN 2:27">上帝的兒女  
 </para>
   <para style="p"><verse number="28" style="v" sid="1JN 2:28"/>小子們哪，你們要住在主裏面。這樣，他若顯現，我們就可以坦然無懼；當他來的時候，在他面前也不至於慚愧。  
 <verse eid="1JN 2:28"/><verse number="29" style="v" sid="1JN 2:29"/>你們若知道他是公義的，就知道凡行公義之人都是他所生的。   
-<verse eid="1JN 2:29"/><verse eid="1JN 2:29"/></para>
+<verse eid="1JN 2:29"/></para>
   <chapter eid="1JN 2"/>
   <chapter number="3" style="c" sid="1JN 3"/>
   <para style="p"><verse number="1" style="v" sid="1JN 3:1"/>你看父賜給我們是何等的慈愛，使我們得稱為上帝的兒女；我們也真是他的兒女。世人所以不認識我們，是因未曾認識他。  
@@ -109,7 +109,7 @@
 <verse eid="1JN 3:8"/><verse number="9" style="v" sid="1JN 3:9"/>凡從上帝生的，就不犯罪，因上帝的道<note style="f" caller="-"> <char style="fr" closed="false">3:9 </char><char style="ft" closed="false">原文是種</char></note>存在他心裏；他也不能犯罪，因為他是由上帝生的。  
 <verse eid="1JN 3:9"/><verse number="10" style="v" sid="1JN 3:10"/>從此就顯出誰是上帝的兒女，誰是魔鬼的兒女。凡不行義的就不屬上帝，不愛弟兄的也是如此。   
 <verse eid="1JN 3:10"/></para>
-  <para style="s1">彼此相愛  
+  <para style="s1" vid="1JN 3:10">彼此相愛  
 </para>
   <para style="p"><verse number="11" style="v" sid="1JN 3:11"/>我們應當彼此相愛。這就是你們從起初所聽見的命令。  
 <verse eid="1JN 3:11"/><verse number="12" style="v" sid="1JN 3:12"/>不可像<char style="pn" closed="true">該隱</char>；他是屬那惡者，殺了他的兄弟。為甚麼殺了他呢？因自己的行為是惡的，兄弟的行為是善的。  
@@ -120,7 +120,7 @@
 <verse eid="1JN 3:16"/><verse number="17" style="v" sid="1JN 3:17"/>凡有世上財物的，看見弟兄窮乏，卻塞住憐恤的心，愛上帝的心怎能存在他裏面呢？  
 <verse eid="1JN 3:17"/><verse number="18" style="v" sid="1JN 3:18"/>小子們哪，我們相愛，不要只在言語和舌頭上，總要在行為和誠實上。   
 <verse eid="1JN 3:18"/></para>
-  <para style="s1">在上帝面前安穩  
+  <para style="s1" vid="1JN 3:18">在上帝面前安穩  
 </para>
   <para style="p"><verse number="19" style="v" sid="1JN 3:19"/>從此就知道我們是屬真理的，並且我們的心在上帝面前可以安穩。  
 <verse eid="1JN 3:19"/><verse number="20" style="v" sid="1JN 3:20"/>我們的心若責備我們，上帝比我們的心大，一切事沒有不知道的。  
@@ -128,7 +128,7 @@
 <verse eid="1JN 3:21"/><verse number="22" style="v" sid="1JN 3:22"/>並且我們一切所求的，就從他得着；因為我們遵守他的命令，行他所喜悅的事。  
 <verse eid="1JN 3:22"/><verse number="23" style="v" sid="1JN 3:23"/>上帝的命令就是叫我們信他兒子耶穌基督的名，且照他所賜給我們的命令彼此相愛。  
 <verse eid="1JN 3:23"/><verse number="24" style="v" sid="1JN 3:24"/>遵守上帝命令的，就住在上帝裏面，上帝也住在他裏面。我們所以知道上帝住在我們裏面是因他所賜給我們的<char style="add" closed="true">聖</char>靈。   
-<verse eid="1JN 3:24"/><verse eid="1JN 3:24"/></para>
+<verse eid="1JN 3:24"/></para>
   <chapter eid="1JN 3"/>
   <chapter number="4" style="c" sid="1JN 4"/>
   <para style="s1">上帝的靈和敵基督者的靈  
@@ -140,7 +140,7 @@
 <verse eid="1JN 4:4"/><verse number="5" style="v" sid="1JN 4:5"/>他們是屬世界的，所以論世界的事，世人也聽從他們。  
 <verse eid="1JN 4:5"/><verse number="6" style="v" sid="1JN 4:6"/>我們是屬上帝的，認識上帝的就聽從我們；不屬上帝的就不聽從我們。從此我們可以認出真理的靈和謬妄的靈來。   
 <verse eid="1JN 4:6"/></para>
-  <para style="s1">上帝就是愛  
+  <para style="s1" vid="1JN 4:6">上帝就是愛  
 </para>
   <para style="p"><verse number="7" style="v" sid="1JN 4:7"/>親愛的<char style="add" closed="true">弟兄</char>啊，我們應當彼此相愛，因為愛是從上帝來的。凡有愛心的，都是由上帝而生，並且認識上帝。  
 <verse eid="1JN 4:7"/><verse number="8" style="v" sid="1JN 4:8"/>沒有愛心的，就不認識上帝，因為上帝就是愛。  
@@ -154,13 +154,13 @@
 <verse eid="1JN 4:14"/><verse number="15" style="v" sid="1JN 4:15"/>凡認耶穌為上帝兒子的，上帝就住在他裏面，他也住在上帝裏面。  
 <verse eid="1JN 4:15"/><verse number="16" style="v" sid="1JN 4:16"/>上帝愛我們的心，我們也知道也信。  
 </para>
-  <para style="p">上帝就是愛；住在愛裏面的，就是住在上帝裏面，上帝也住在他裏面。  
+  <para style="p" vid="1JN 4:16">上帝就是愛；住在愛裏面的，就是住在上帝裏面，上帝也住在他裏面。  
 <verse eid="1JN 4:16"/><verse number="17" style="v" sid="1JN 4:17"/>這樣，愛在我們裏面得以完全，我們就可以在審判的日子坦然無懼。因為他如何，我們在這世上也如何。  
 <verse eid="1JN 4:17"/><verse number="18" style="v" sid="1JN 4:18"/>愛裏沒有懼怕；愛既完全，就把懼怕除去。因為懼怕裏含着刑罰，懼怕的人在愛裏未得完全。  
 <verse eid="1JN 4:18"/><verse number="19" style="v" sid="1JN 4:19"/>我們愛，因為上帝先愛我們。  
 <verse eid="1JN 4:19"/><verse number="20" style="v" sid="1JN 4:20"/>人若說「我愛上帝」，卻恨他的弟兄，就是說謊話的；不愛他所看見的弟兄，就不能愛沒有看見的上帝<note style="f" caller="-"> <char style="fr" closed="false">4:20 </char><char style="ft" closed="false">有古卷：怎能愛沒有看見的上帝呢</char></note>。  
 <verse eid="1JN 4:20"/><verse number="21" style="v" sid="1JN 4:21"/>愛上帝的，也當愛弟兄，這是我們從上帝所受的命令。   
-<verse eid="1JN 4:21"/><verse eid="1JN 4:21"/></para>
+<verse eid="1JN 4:21"/></para>
   <chapter eid="1JN 4"/>
   <chapter number="5" style="c" sid="1JN 5"/>
   <para style="s1">勝了世界的就是信心  
@@ -171,7 +171,7 @@
 <verse eid="1JN 5:3"/><verse number="4" style="v" sid="1JN 5:4"/>因為凡從上帝生的，就勝過世界；使我們勝了世界的，就是我們的信心。  
 <verse eid="1JN 5:4"/><verse number="5" style="v" sid="1JN 5:5"/>勝過世界的是誰呢？不是那信耶穌是上帝兒子的嗎？   
 <verse eid="1JN 5:5"/></para>
-  <para style="s1">上帝為他兒子作的見證  
+  <para style="s1" vid="1JN 5:5">上帝為他兒子作的見證  
 </para>
   <para style="p"><verse number="6" style="v" sid="1JN 5:6"/>這藉着水和血而來的，就是耶穌基督；不是單用水，乃是用水又用血，  
 <verse eid="1JN 5:6"/><verse number="7" style="v" sid="1JN 5:7"/>並且有<char style="add" closed="true">聖</char>靈作見證，因為<char style="add" closed="true">聖</char>靈就是真理。  
@@ -181,7 +181,7 @@
 <verse eid="1JN 5:10"/><verse number="11" style="v" sid="1JN 5:11"/>這見證就是上帝賜給我們永生；這<char style="add" closed="true">永</char>生也是在他兒子裏面。  
 <verse eid="1JN 5:11"/><verse number="12" style="v" sid="1JN 5:12"/>人有了<char style="add" closed="true">上帝的</char>兒子就有生命，沒有上帝的兒子就沒有生命。   
 <verse eid="1JN 5:12"/></para>
-  <para style="s1">知道自己有永生  
+  <para style="s1" vid="1JN 5:12">知道自己有永生  
 </para>
   <para style="p"><verse number="13" style="v" sid="1JN 5:13"/>我將這些話寫給你們信奉上帝兒子之名的人，要叫你們知道自己有永生。  
 <verse eid="1JN 5:13"/><verse number="14" style="v" sid="1JN 5:14"/>我們若照他的旨意求甚麼，他就聽我們，這是我們向他所存坦然無懼的心。  

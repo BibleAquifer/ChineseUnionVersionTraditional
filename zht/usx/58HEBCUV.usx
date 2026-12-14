@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="HEB" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">希伯來書 
 </para>
@@ -16,66 +16,66 @@
 <verse eid="HEB 1:2"/><verse number="3" style="v" sid="HEB 1:3"/>他是上帝榮耀所發的光輝，是上帝本體的真像，常用他權能的命令托住萬有。他洗淨了人的罪，就坐在高天至大者的右邊。  
 <verse eid="HEB 1:3"/><verse number="4" style="v" sid="HEB 1:4"/>他所承受的名，既比天使的名更尊貴，就遠超過天使。   
 <verse eid="HEB 1:4"/></para>
-  <para style="s1">兒子遠超過天使  
+  <para style="s1" vid="HEB 1:4">兒子遠超過天使  
 </para>
   <para style="p"><verse number="5" style="v" sid="HEB 1:5"/>所有的天使，上帝從來對哪一個說：  
 </para>
-  <para style="q1">你是我的兒子，  
+  <para style="q1" vid="HEB 1:5">你是我的兒子，  
 </para>
-  <para style="q1">我今日生你？  
+  <para style="q1" vid="HEB 1:5">我今日生你？  
 </para>
-  <para style="m">又指着哪一個說：  
+  <para style="m" vid="HEB 1:5">又指着哪一個說：  
 </para>
-  <para style="q1">我要作他的父，  
+  <para style="q1" vid="HEB 1:5">我要作他的父，  
 </para>
-  <para style="q1">他要作我的子？   
+  <para style="q1" vid="HEB 1:5">他要作我的子？   
 <verse eid="HEB 1:5"/></para>
   <para style="m"><verse number="6" style="v" sid="HEB 1:6"/>再者，上帝使長子到世上來的時候<note style="f" caller="-"> <char style="fr" closed="false">1:6 </char><char style="ft" closed="false">或譯：上帝再使長子到世上來的時候</char></note>，就說：  
 </para>
-  <para style="q1">上帝的使者都要拜他。   
+  <para style="q1" vid="HEB 1:6">上帝的使者都要拜他。   
 <verse eid="HEB 1:6"/></para>
   <para style="m"><verse number="7" style="v" sid="HEB 1:7"/>論到使者，又說：  
 </para>
-  <para style="q1">上帝以風為使者，  
+  <para style="q1" vid="HEB 1:7">上帝以風為使者，  
 </para>
-  <para style="q1">以火焰為僕役；   
+  <para style="q1" vid="HEB 1:7">以火焰為僕役；   
 <verse eid="HEB 1:7"/></para>
   <para style="m"><verse number="8" style="v" sid="HEB 1:8"/>論到子卻說：  
 </para>
-  <para style="q1">上帝啊，你的寶座是永永遠遠的；  
+  <para style="q1" vid="HEB 1:8">上帝啊，你的寶座是永永遠遠的；  
 </para>
-  <para style="q1">你的國權是正直的。   
+  <para style="q1" vid="HEB 1:8">你的國權是正直的。   
 <verse eid="HEB 1:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="HEB 1:9"/>你喜愛公義，恨惡罪惡；  
 </para>
-  <para style="q1">所以上帝，就是你的上帝，用喜樂油膏你，  
+  <para style="q1" vid="HEB 1:9">所以上帝，就是你的上帝，用喜樂油膏你，  
 </para>
-  <para style="q1">勝過膏你的同伴；   
+  <para style="q1" vid="HEB 1:9">勝過膏你的同伴；   
 <verse eid="HEB 1:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="HEB 1:10"/>又說：主啊，你起初立了地的根基；  
 </para>
-  <para style="q1">天也是你手所造的。   
+  <para style="q1" vid="HEB 1:10">天也是你手所造的。   
 <verse eid="HEB 1:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="HEB 1:11"/>天地都要滅沒，你卻要長存。  
 </para>
-  <para style="q1">天地都要像衣服漸漸舊了；   
+  <para style="q1" vid="HEB 1:11">天地都要像衣服漸漸舊了；   
 <verse eid="HEB 1:11"/></para>
   <para style="q1"><verse number="12" style="v" sid="HEB 1:12"/>你要將天地捲起來，像一件外衣，  
 </para>
-  <para style="q1">天地就都改變了。  
+  <para style="q1" vid="HEB 1:12">天地就都改變了。  
 </para>
-  <para style="q1">惟有你永不改變；  
+  <para style="q1" vid="HEB 1:12">惟有你永不改變；  
 </para>
-  <para style="q1">你的年數沒有窮盡。   
+  <para style="q1" vid="HEB 1:12">你的年數沒有窮盡。   
 <verse eid="HEB 1:12"/></para>
   <para style="p"><verse number="13" style="v" sid="HEB 1:13"/>所有的天使，上帝從來對哪一個說：  
 </para>
-  <para style="q1">你坐在我的右邊，  
+  <para style="q1" vid="HEB 1:13">你坐在我的右邊，  
 </para>
-  <para style="q1">等我使你仇敵作你的腳凳？   
+  <para style="q1" vid="HEB 1:13">等我使你仇敵作你的腳凳？   
 <verse eid="HEB 1:13"/></para>
   <para style="m"><verse number="14" style="v" sid="HEB 1:14"/>天使豈不都是服役的靈、奉差遣為那將要承受救恩的人效力嗎？   
-<verse eid="HEB 1:14"/><verse eid="HEB 1:14"/></para>
+<verse eid="HEB 1:14"/></para>
   <chapter eid="HEB 1"/>
   <chapter number="2" style="c" sid="HEB 2"/>
   <para style="s1">這麼大的救恩  
@@ -85,47 +85,47 @@
 <verse eid="HEB 2:2"/><verse number="3" style="v" sid="HEB 2:3"/>我們若忽略這麼大的救恩，怎能逃罪呢？這救恩起先是主親自講的，後來是聽見的人給我們證實了。  
 <verse eid="HEB 2:3"/><verse number="4" style="v" sid="HEB 2:4"/>上帝又按自己的旨意，用神蹟、奇事和百般的異能，並聖靈的恩賜，同他們作見證。   
 <verse eid="HEB 2:4"/></para>
-  <para style="s1">救恩的元帥  
+  <para style="s1" vid="HEB 2:4">救恩的元帥  
 </para>
   <para style="p"><verse number="5" style="v" sid="HEB 2:5"/>我們所說將來的世界，上帝原沒有交給天使管轄。  
 <verse eid="HEB 2:5"/><verse number="6" style="v" sid="HEB 2:6"/>但有人在<char style="add" closed="true">經上</char>某處證明說：  
 </para>
-  <para style="q1">人算甚麼，你竟顧念他？  
+  <para style="q1" vid="HEB 2:6">人算甚麼，你竟顧念他？  
 </para>
-  <para style="q1">世人算甚麼，你竟眷顧他？   
+  <para style="q1" vid="HEB 2:6">世人算甚麼，你竟眷顧他？   
 <verse eid="HEB 2:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="HEB 2:7"/>你叫他比天使微小一點<note style="f" caller="-"> <char style="fr" closed="false">2:7 </char><char style="ft" closed="false">或譯：你叫他暫時比天使小</char></note>，  
 </para>
-  <para style="q1">賜他榮耀尊貴為冠冕，  
+  <para style="q1" vid="HEB 2:7">賜他榮耀尊貴為冠冕，  
 </para>
-  <para style="q1">並將你手所造的都派他管理，   
+  <para style="q1" vid="HEB 2:7">並將你手所造的都派他管理，   
 <verse eid="HEB 2:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="HEB 2:8"/>叫萬物都服在他的腳下。  
 </para>
-  <para style="m">既叫萬物都服他，就沒有剩下一樣不服他的。只是如今我們還不見萬物都服他。  
+  <para style="m" vid="HEB 2:8">既叫萬物都服他，就沒有剩下一樣不服他的。只是如今我們還不見萬物都服他。  
 <verse eid="HEB 2:8"/><verse number="9" style="v" sid="HEB 2:9"/>惟獨見那成為比天使小一點的耶穌<note style="f" caller="-"> <char style="fr" closed="false">2:9 </char><char style="ft" closed="false">或譯：惟獨見耶穌暫時比天使小</char></note>；因為受死的苦，就得了尊貴榮耀為冠冕，叫他因着上帝的恩，為人人嘗了死味。  
 <verse eid="HEB 2:9"/><verse number="10" style="v" sid="HEB 2:10"/>原來那為萬物所屬、為萬物所本的，要領許多的兒子進榮耀裏去，使救他們的元帥，因受苦難得以完全，本是合宜的。  
 <verse eid="HEB 2:10"/><verse number="11" style="v" sid="HEB 2:11"/>因那使人成聖的和那些得以成聖的，都是出於一。所以，他稱他們為弟兄也不以為恥，  
 <verse eid="HEB 2:11"/><verse number="12" style="v" sid="HEB 2:12"/>說：  
 </para>
-  <para style="q1">我要將你的名傳與我的弟兄，  
+  <para style="q1" vid="HEB 2:12">我要將你的名傳與我的弟兄，  
 </para>
-  <para style="q1">在會中我要頌揚你；   
+  <para style="q1" vid="HEB 2:12">在會中我要頌揚你；   
 <verse eid="HEB 2:12"/></para>
   <para style="p"><verse number="13" style="v" sid="HEB 2:13"/>又說：  
 </para>
-  <para style="q1">我要倚賴他；  
+  <para style="q1" vid="HEB 2:13">我要倚賴他；  
 </para>
-  <para style="m">又說：  
+  <para style="m" vid="HEB 2:13">又說：  
 </para>
-  <para style="q1">看哪，我與上帝所給我的兒女。   
+  <para style="q1" vid="HEB 2:13">看哪，我與上帝所給我的兒女。   
 <verse eid="HEB 2:13"/></para>
   <para style="m"><verse number="14" style="v" sid="HEB 2:14"/>兒女既同有血肉之體，他也照樣親自成了血肉之體，特要藉着死敗壞那掌死權的，就是魔鬼，  
 <verse eid="HEB 2:14"/><verse number="15" style="v" sid="HEB 2:15"/>並要釋放那些一生因怕死而為奴僕的人。  
 <verse eid="HEB 2:15"/><verse number="16" style="v" sid="HEB 2:16"/>他並不救拔天使，乃是救拔<char style="pn" closed="true">亞伯拉罕</char>的後裔。  
 <verse eid="HEB 2:16"/><verse number="17" style="v" sid="HEB 2:17"/>所以，他凡事該與他的弟兄相同，為要在上帝的事上成為慈悲忠信的大祭司，為百姓的罪獻上挽回祭。  
 <verse eid="HEB 2:17"/><verse number="18" style="v" sid="HEB 2:18"/>他自己既然被試探而受苦，就能搭救被試探的人。   
-<verse eid="HEB 2:18"/><verse eid="HEB 2:18"/></para>
+<verse eid="HEB 2:18"/></para>
   <chapter eid="HEB 2"/>
   <chapter number="3" style="c" sid="HEB 3"/>
   <para style="s1">耶穌超越摩西  
@@ -137,31 +137,31 @@
 <verse eid="HEB 3:4"/><verse number="5" style="v" sid="HEB 3:5"/><char style="pn" closed="true">摩西</char>為僕人，在上帝的全家誠然盡忠，為要證明將來必傳說的事。  
 <verse eid="HEB 3:5"/><verse number="6" style="v" sid="HEB 3:6"/>但基督為兒子，治理上帝的家；我們若將可誇的盼望和膽量堅持到底，便是他的家了。   
 <verse eid="HEB 3:6"/></para>
-  <para style="s1">上帝子民的安息  
+  <para style="s1" vid="HEB 3:6">上帝子民的安息  
 </para>
   <para style="p"><verse number="7" style="v" sid="HEB 3:7"/>聖靈有話說：  
 </para>
-  <para style="q1">你們今日若聽他的話，   
+  <para style="q1" vid="HEB 3:7">你們今日若聽他的話，   
 <verse eid="HEB 3:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="HEB 3:8"/>就不可硬着心，  
 </para>
-  <para style="q1">像在曠野惹他發怒、  
+  <para style="q1" vid="HEB 3:8">像在曠野惹他發怒、  
 </para>
-  <para style="q1">試探他的時候一樣。   
+  <para style="q1" vid="HEB 3:8">試探他的時候一樣。   
 <verse eid="HEB 3:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="HEB 3:9"/>在那裏，你們的祖宗試我探我，  
 </para>
-  <para style="q1">並且觀看我的作為有四十年之久。   
+  <para style="q1" vid="HEB 3:9">並且觀看我的作為有四十年之久。   
 <verse eid="HEB 3:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="HEB 3:10"/>所以，我厭煩那世代的人，說：  
 </para>
-  <para style="q1">他們心裏常常迷糊，  
+  <para style="q1" vid="HEB 3:10">他們心裏常常迷糊，  
 </para>
-  <para style="q1">竟不曉得我的作為！   
+  <para style="q1" vid="HEB 3:10">竟不曉得我的作為！   
 <verse eid="HEB 3:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="HEB 3:11"/>我就在怒中起誓說：  
 </para>
-  <para style="q1">他們斷不可進入我的安息。   
+  <para style="q1" vid="HEB 3:11">他們斷不可進入我的安息。   
 <verse eid="HEB 3:11"/></para>
   <para style="p"><verse number="12" style="v" sid="HEB 3:12"/>弟兄們，你們要謹慎，免得你們中間或有人存着不信的惡心，把永生上帝離棄了。  
 <verse eid="HEB 3:12"/><verse number="13" style="v" sid="HEB 3:13"/>總要趁着還有今日，天天彼此相勸，免得你們中間有人被罪迷惑，心裏就剛硬了。  
@@ -171,7 +171,7 @@
 <verse eid="HEB 3:16"/><verse number="17" style="v" sid="HEB 3:17"/>上帝四十年之久，又厭煩誰呢？豈不是那些犯罪、屍首倒在曠野的人嗎？  
 <verse eid="HEB 3:17"/><verse number="18" style="v" sid="HEB 3:18"/>又向誰起誓，不容他們進入他的安息呢？豈不是向那些不信從的人嗎？  
 <verse eid="HEB 3:18"/><verse number="19" style="v" sid="HEB 3:19"/>這樣看來，他們不能進入<char style="add" closed="true">安息</char>是因為不信的緣故了。   
-<verse eid="HEB 3:19"/><verse eid="HEB 3:19"/></para>
+<verse eid="HEB 3:19"/></para>
   <chapter eid="HEB 3"/>
   <chapter number="4" style="c" sid="HEB 4"/>
   <para style="p"><verse number="1" style="v" sid="HEB 4:1"/>我們既蒙留下，有進入他安息的應許，就當畏懼，免得我們<note style="f" caller="-"> <char style="fr" closed="false">4:1 </char><char style="ft" closed="false">原文是你們</char></note>中間或有人似乎是趕不上了。  
@@ -189,12 +189,12 @@
   <para style="p"><verse number="12" style="v" sid="HEB 4:12"/>上帝的道是活潑的，是有功效的，比一切兩刃的劍更快，甚至魂與靈，骨節與骨髓，都能刺入、剖開，連心中的思念和主意都能辨明。  
 <verse eid="HEB 4:12"/><verse number="13" style="v" sid="HEB 4:13"/>並且被造的沒有一樣在他面前不顯然的；原來萬物在那與我們有關係的主眼前，都是赤露敞開的。   
 <verse eid="HEB 4:13"/></para>
-  <para style="s1">大祭司耶穌  
+  <para style="s1" vid="HEB 4:13">大祭司耶穌  
 </para>
   <para style="p"><verse number="14" style="v" sid="HEB 4:14"/>我們既然有一位已經升入高天尊榮的大祭司，就是上帝的兒子耶穌，便當持定所承認的道。  
 <verse eid="HEB 4:14"/><verse number="15" style="v" sid="HEB 4:15"/>因我們的大祭司並非不能體恤我們的軟弱。他也曾凡事受過試探，與我們一樣，只是他沒有犯罪。  
 <verse eid="HEB 4:15"/><verse number="16" style="v" sid="HEB 4:16"/>所以，我們只管坦然無懼地來到施恩的寶座前，為要得憐恤，蒙恩惠，作隨時的幫助。   
-<verse eid="HEB 4:16"/><verse eid="HEB 4:16"/></para>
+<verse eid="HEB 4:16"/></para>
   <chapter eid="HEB 4"/>
   <chapter number="5" style="c" sid="HEB 5"/>
   <para style="p"><verse number="1" style="v" sid="HEB 5:1"/>凡從人間挑選的大祭司，是奉派替人辦理屬上帝的事，為要獻上禮物和贖罪祭<note style="f" caller="-"> <char style="fr" closed="false">5:1 </char><char style="ft" closed="false">或譯：要為罪獻上禮物和祭物</char></note>。  
@@ -209,13 +209,13 @@
 <verse eid="HEB 5:8"/><verse number="9" style="v" sid="HEB 5:9"/>他既得以完全，就為凡順從他的人成了永遠得救的根源，  
 <verse eid="HEB 5:9"/><verse number="10" style="v" sid="HEB 5:10"/>並蒙上帝照着<char style="pn" closed="true">麥基洗德</char>的等次稱他為大祭司。   
 <verse eid="HEB 5:10"/></para>
-  <para style="s1">警戒叛道的人  
+  <para style="s1" vid="HEB 5:10">警戒叛道的人  
 </para>
   <para style="p"><verse number="11" style="v" sid="HEB 5:11"/>論到<char style="pn" closed="true">麥基洗德</char>，我們有好些話，並且難以解明，因為你們聽不進去。  
 <verse eid="HEB 5:11"/><verse number="12" style="v" sid="HEB 5:12"/>看你們學習的工夫，本該作師傅，誰知還得有人將上帝聖言小學的開端另教導你們，並且成了那必須吃奶、不能吃乾糧的人。  
 <verse eid="HEB 5:12"/><verse number="13" style="v" sid="HEB 5:13"/>凡只能吃奶的都不熟練仁義的道理，因為他是嬰孩；  
 <verse eid="HEB 5:13"/><verse number="14" style="v" sid="HEB 5:14"/>惟獨長大成人的才能吃乾糧；他們的心竅習練得通達，就能分辨好歹了。   
-<verse eid="HEB 5:14"/><verse eid="HEB 5:14"/></para>
+<verse eid="HEB 5:14"/></para>
   <chapter eid="HEB 5"/>
   <chapter number="6" style="c" sid="HEB 6"/>
   <para style="p"><verse number="1" style="v" sid="HEB 6:1"/>所以，我們應當離開基督道理的開端，竭力進到完全的地步，不必再立根基，就如那懊悔死行、信靠上帝、  
@@ -231,7 +231,7 @@
 <verse eid="HEB 6:10"/><verse number="11" style="v" sid="HEB 6:11"/>我們願你們各人都顯出這樣的殷勤，使你們有滿足的指望，一直到底。  
 <verse eid="HEB 6:11"/><verse number="12" style="v" sid="HEB 6:12"/>並且不懈怠，總要效法那些憑信心和忍耐承受應許的人。   
 <verse eid="HEB 6:12"/></para>
-  <para style="s1">上帝確切的應許  
+  <para style="s1" vid="HEB 6:12">上帝確切的應許  
 </para>
   <para style="p"><verse number="13" style="v" sid="HEB 6:13"/>當初上帝應許<char style="pn" closed="true">亞伯拉罕</char>的時候，因為沒有比自己更大可以指着起誓的，就指着自己起誓，說：  
 <verse eid="HEB 6:13"/><verse number="14" style="v" sid="HEB 6:14"/>「論福，我必賜大福給你；論子孫，我必叫你的子孫多起來。」  
@@ -241,7 +241,7 @@
 <verse eid="HEB 6:17"/><verse number="18" style="v" sid="HEB 6:18"/>藉這兩件不更改的事，上帝決不能說謊，好叫我們這逃往避難所、持定擺在我們前頭指望的人可以大得勉勵。  
 <verse eid="HEB 6:18"/><verse number="19" style="v" sid="HEB 6:19"/>我們有這指望，如同靈魂的錨，又堅固又牢靠，且通入幔內。  
 <verse eid="HEB 6:19"/><verse number="20" style="v" sid="HEB 6:20"/>作先鋒的耶穌，既照着<char style="pn" closed="true">麥基洗德</char>的等次成了永遠的大祭司，就為我們進入幔內。   
-<verse eid="HEB 6:20"/><verse eid="HEB 6:20"/></para>
+<verse eid="HEB 6:20"/></para>
   <chapter eid="HEB 6"/>
   <chapter number="7" style="c" sid="HEB 7"/>
   <para style="s1">麥基洗德的祭司等次  
@@ -278,7 +278,7 @@
   <para style="p"><verse number="26" style="v" sid="HEB 7:26"/>像這樣聖潔、無邪惡、無玷污、遠離罪人、高過諸天的大祭司，原是與我們合宜的。  
 <verse eid="HEB 7:26"/><verse number="27" style="v" sid="HEB 7:27"/>他不像那些大祭司，每日必須先為自己的罪，後為百姓的罪獻祭；因為他只一次將自己獻上，就把這事成全了。  
 <verse eid="HEB 7:27"/><verse number="28" style="v" sid="HEB 7:28"/>律法本是立軟弱的人為大祭司；但在律法以後起誓的話，是立兒子為大祭司，乃是成全到永遠的。   
-<verse eid="HEB 7:28"/><verse eid="HEB 7:28"/></para>
+<verse eid="HEB 7:28"/></para>
   <chapter eid="HEB 7"/>
   <chapter number="8" style="c" sid="HEB 8"/>
   <para style="s1">更美之約的大祭司  
@@ -293,48 +293,48 @@
 <verse eid="HEB 8:6"/><verse number="7" style="v" sid="HEB 8:7"/>那前約若沒有瑕疵，就無處尋求後約了。  
 <verse eid="HEB 8:7"/><verse number="8" style="v" sid="HEB 8:8"/>所以主指責他的百姓說<note style="f" caller="-"> <char style="fr" closed="false">8:8 </char><char style="ft" closed="false">或譯：所以主指前約的缺欠說</char></note>：  
 </para>
-  <para style="q1">日子將到，  
+  <para style="q1" vid="HEB 8:8">日子將到，  
 </para>
-  <para style="q1">我要與<char style="pn" closed="true">以色列</char>家和<char style="pn" closed="true">猶大</char>家另立新約，   
+  <para style="q1" vid="HEB 8:8">我要與<char style="pn" closed="true">以色列</char>家和<char style="pn" closed="true">猶大</char>家另立新約，   
 <verse eid="HEB 8:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="HEB 8:9"/>不像我拉着他們祖宗的手，  
 </para>
-  <para style="q1">領他們出<char style="pn" closed="true">埃及</char>的時候，  
+  <para style="q1" vid="HEB 8:9">領他們出<char style="pn" closed="true">埃及</char>的時候，  
 </para>
-  <para style="q1">與他們所立的約。  
+  <para style="q1" vid="HEB 8:9">與他們所立的約。  
 </para>
-  <para style="q1">因為他們不恆心守我的約，  
+  <para style="q1" vid="HEB 8:9">因為他們不恆心守我的約，  
 </para>
-  <para style="q1">我也不理他們。  
+  <para style="q1" vid="HEB 8:9">我也不理他們。  
 </para>
-  <para style="q1">這是主說的。   
+  <para style="q1" vid="HEB 8:9">這是主說的。   
 <verse eid="HEB 8:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="HEB 8:10"/>主又說：  
 </para>
-  <para style="q1">那些日子以後，  
+  <para style="q1" vid="HEB 8:10">那些日子以後，  
 </para>
-  <para style="q1">我與<char style="pn" closed="true">以色列</char>家所立的約乃是這樣：  
+  <para style="q1" vid="HEB 8:10">我與<char style="pn" closed="true">以色列</char>家所立的約乃是這樣：  
 </para>
-  <para style="q1">我要將我的律法放在他們裏面，  
+  <para style="q1" vid="HEB 8:10">我要將我的律法放在他們裏面，  
 </para>
-  <para style="q1">寫在他們心上；  
+  <para style="q1" vid="HEB 8:10">寫在他們心上；  
 </para>
-  <para style="q1">我要作他們的上帝；  
+  <para style="q1" vid="HEB 8:10">我要作他們的上帝；  
 </para>
-  <para style="q1">他們要作我的子民。   
+  <para style="q1" vid="HEB 8:10">他們要作我的子民。   
 <verse eid="HEB 8:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="HEB 8:11"/>他們不用各人教導自己的鄉鄰和自己的弟兄，  
 </para>
-  <para style="q1">說：你該認識主；  
+  <para style="q1" vid="HEB 8:11">說：你該認識主；  
 </para>
-  <para style="q1">因為他們從最小的到至大的，都必認識我。   
+  <para style="q1" vid="HEB 8:11">因為他們從最小的到至大的，都必認識我。   
 <verse eid="HEB 8:11"/></para>
   <para style="q1"><verse number="12" style="v" sid="HEB 8:12"/>我要寬恕他們的不義，  
 </para>
-  <para style="q1">不再記念他們的罪愆。   
+  <para style="q1" vid="HEB 8:12">不再記念他們的罪愆。   
 <verse eid="HEB 8:12"/></para>
   <para style="m"><verse number="13" style="v" sid="HEB 8:13"/>既說新約，就以前約為舊了；但那漸舊漸衰的，就必快歸無有了。   
-<verse eid="HEB 8:13"/><verse eid="HEB 8:13"/></para>
+<verse eid="HEB 8:13"/></para>
   <chapter eid="HEB 8"/>
   <chapter number="9" style="c" sid="HEB 9"/>
   <para style="s1">地上和天上的聖所  
@@ -365,7 +365,7 @@
 <verse eid="HEB 9:20"/><verse number="21" style="v" sid="HEB 9:21"/>他又照樣把血灑在帳幕和各樣器皿上。  
 <verse eid="HEB 9:21"/><verse number="22" style="v" sid="HEB 9:22"/>按着律法，凡物差不多都是用血潔淨的；若不流血，罪就不得赦免了。   
 <verse eid="HEB 9:22"/></para>
-  <para style="s1">基督獻己為祭除掉了罪  
+  <para style="s1" vid="HEB 9:22">基督獻己為祭除掉了罪  
 </para>
   <para style="p"><verse number="23" style="v" sid="HEB 9:23"/>照着天上樣式做的物件必須用這些祭物去潔淨；但那天上的本物自然當用更美的祭物去潔淨。  
 <verse eid="HEB 9:23"/><verse number="24" style="v" sid="HEB 9:24"/>因為基督並不是進了人手所造的聖所（這不過是真聖所的影像），乃是進了天堂，如今為我們顯在上帝面前；  
@@ -373,7 +373,7 @@
 <verse eid="HEB 9:25"/><verse number="26" style="v" sid="HEB 9:26"/>如果這樣，他從創世以來，就必多次受苦了。但如今在這末世顯現一次，把自己獻為祭，好除掉罪。  
 <verse eid="HEB 9:26"/><verse number="27" style="v" sid="HEB 9:27"/>按着定命，人人都有一死，死後且有審判。  
 <verse eid="HEB 9:27"/><verse number="28" style="v" sid="HEB 9:28"/>像這樣，基督既然一次被獻，擔當了多人的罪，將來要向那等候他的人第二次顯現，並與罪無關，乃是為拯救他們。   
-<verse eid="HEB 9:28"/><verse eid="HEB 9:28"/></para>
+<verse eid="HEB 9:28"/></para>
   <chapter eid="HEB 9"/>
   <chapter number="10" style="c" sid="HEB 10"/>
   <para style="p"><verse number="1" style="v" sid="HEB 10:1"/>律法既是將來美事的影兒，不是本物的真像，總不能藉着每年常獻一樣的祭物叫那近前來的人得以完全。  
@@ -383,17 +383,17 @@
 <verse eid="HEB 10:4"/></para>
   <para style="p"><verse number="5" style="v" sid="HEB 10:5"/>所以基督到世上來的時候，就說：  
 </para>
-  <para style="q1"><char style="add" closed="true">上帝啊</char>，祭物和禮物是你不願意的；  
+  <para style="q1" vid="HEB 10:5"><char style="add" closed="true">上帝啊</char>，祭物和禮物是你不願意的；  
 </para>
-  <para style="q1">你曾給我預備了身體。   
+  <para style="q1" vid="HEB 10:5">你曾給我預備了身體。   
 <verse eid="HEB 10:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="HEB 10:6"/>燔祭和贖罪<char style="add" closed="true">祭</char>是你不喜歡的。   
 <verse eid="HEB 10:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="HEB 10:7"/>那時我說：上帝啊，我來了，  
 </para>
-  <para style="q1">為要照你的旨意行；  
+  <para style="q1" vid="HEB 10:7">為要照你的旨意行；  
 </para>
-  <para style="q1">我的事在經卷上已經記載了。   
+  <para style="q1" vid="HEB 10:7">我的事在經卷上已經記載了。   
 <verse eid="HEB 10:7"/></para>
   <para style="m"><verse number="8" style="v" sid="HEB 10:8"/>以上說：「祭物和禮物，燔祭和贖罪祭，是你不願意的，也是你不喜歡的（這都是按着律法獻的）」；  
 <verse eid="HEB 10:8"/><verse number="9" style="v" sid="HEB 10:9"/>後又說：「我來了為要照你的旨意行」；<char style="add" closed="true">可見</char>他是除去在先的，為要立定在後的。  
@@ -407,19 +407,19 @@
 <verse eid="HEB 10:15"/></para>
   <para style="q1"><verse number="16" style="v" sid="HEB 10:16"/>主說：那些日子以後，  
 </para>
-  <para style="q1">我與他們所立的約乃是這樣：  
+  <para style="q1" vid="HEB 10:16">我與他們所立的約乃是這樣：  
 </para>
-  <para style="q1">我要將我的律法寫在他們心上，  
+  <para style="q1" vid="HEB 10:16">我要將我的律法寫在他們心上，  
 </para>
-  <para style="q1">又要放在他們的裏面。   
+  <para style="q1" vid="HEB 10:16">又要放在他們的裏面。   
 <verse eid="HEB 10:16"/></para>
   <para style="q1"><verse number="17" style="v" sid="HEB 10:17"/><char style="add" closed="true">以後就說</char>：  
 </para>
-  <para style="q1">我不再記念他們的罪愆和他們的過犯。   
+  <para style="q1" vid="HEB 10:17">我不再記念他們的罪愆和他們的過犯。   
 <verse eid="HEB 10:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="HEB 10:18"/>這些罪過既已赦免，就不用再為罪獻祭了。   
 <verse eid="HEB 10:18"/></para>
-  <para style="s1">勸勉和警告  
+  <para style="s1" vid="HEB 10:18">勸勉和警告  
 </para>
   <para style="p"><verse number="19" style="v" sid="HEB 10:19"/>弟兄們，我們既因耶穌的血得以坦然進入至聖所，  
 <verse eid="HEB 10:19"/><verse number="20" style="v" sid="HEB 10:20"/>是藉着他給我們開了一條又新又活的路，從幔子經過，這幔子就是他的身體。  
@@ -444,14 +444,14 @@
 <verse eid="HEB 10:36"/></para>
   <para style="q1"><verse number="37" style="v" sid="HEB 10:37"/>因為還有一點點時候，  
 </para>
-  <para style="q1">那要來的就來，並不遲延；   
+  <para style="q1" vid="HEB 10:37">那要來的就來，並不遲延；   
 <verse eid="HEB 10:37"/></para>
   <para style="q1"><verse number="38" style="v" sid="HEB 10:38"/>只是義人<note style="f" caller="-"> <char style="fr" closed="false">10:38 </char><char style="ft" closed="false">有古卷：我的義人</char></note>必因信得生。  
 </para>
-  <para style="q1">他若退後，我心裏就不喜歡他。   
+  <para style="q1" vid="HEB 10:38">他若退後，我心裏就不喜歡他。   
 <verse eid="HEB 10:38"/></para>
   <para style="p"><verse number="39" style="v" sid="HEB 10:39"/>我們卻不是退後入沉淪的那等人，乃是有信心以致靈魂得救的人。   
-<verse eid="HEB 10:39"/><verse eid="HEB 10:39"/></para>
+<verse eid="HEB 10:39"/></para>
   <chapter eid="HEB 10"/>
   <chapter number="11" style="c" sid="HEB 11"/>
   <para style="s1">論信  
@@ -504,7 +504,7 @@
 <verse eid="HEB 11:38"/></para>
   <para style="p"><verse number="39" style="v" sid="HEB 11:39"/>這些人都是因信得了美好的證據，卻仍未得着所應許的；  
 <verse eid="HEB 11:39"/><verse number="40" style="v" sid="HEB 11:40"/>因為上帝給我們預備了更美的事，叫他們若不與我們同得，就不能完全。   
-<verse eid="HEB 11:40"/><verse eid="HEB 11:40"/></para>
+<verse eid="HEB 11:40"/></para>
   <chapter eid="HEB 11"/>
   <chapter number="12" style="c" sid="HEB 12"/>
   <para style="s1">主的管教  
@@ -516,13 +516,13 @@
   <para style="p"><verse number="4" style="v" sid="HEB 12:4"/>你們與罪惡相爭，還沒有抵擋到流血的地步。  
 <verse eid="HEB 12:4"/><verse number="5" style="v" sid="HEB 12:5"/>你們又忘了那勸你們如同勸兒子的話，說：  
 </para>
-  <para style="q1">我兒，你不可輕看主的管教，  
+  <para style="q1" vid="HEB 12:5">我兒，你不可輕看主的管教，  
 </para>
-  <para style="q1">被他責備的時候也不可灰心；   
+  <para style="q1" vid="HEB 12:5">被他責備的時候也不可灰心；   
 <verse eid="HEB 12:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="HEB 12:6"/>因為主所愛的，他必管教，  
 </para>
-  <para style="q1">又鞭打凡所收納的兒子。   
+  <para style="q1" vid="HEB 12:6">又鞭打凡所收納的兒子。   
 <verse eid="HEB 12:6"/></para>
   <para style="m"><verse number="7" style="v" sid="HEB 12:7"/>你們所忍受的，是上帝管教你們，待你們如同待兒子。焉有兒子不被父親管教的呢？  
 <verse eid="HEB 12:7"/><verse number="8" style="v" sid="HEB 12:8"/>管教原是眾子所共受的。你們若不受管教，就是私子，不是兒子了。  
@@ -533,7 +533,7 @@
   <para style="p"><verse number="12" style="v" sid="HEB 12:12"/>所以，你們要把下垂的手、發酸的腿挺起來；  
 <verse eid="HEB 12:12"/><verse number="13" style="v" sid="HEB 12:13"/>也要為自己的腳，把道路修直了，使瘸子不致歪腳<note style="f" caller="-"> <char style="fr" closed="false">12:13 </char><char style="ft" closed="false">或譯：差路</char></note>，反得痊癒。   
 <verse eid="HEB 12:13"/></para>
-  <para style="s1">警告棄絕上帝恩典的人  
+  <para style="s1" vid="HEB 12:13">警告棄絕上帝恩典的人  
 </para>
   <para style="p"><verse number="14" style="v" sid="HEB 12:14"/>你們要追求與眾人和睦，並要追求聖潔；非聖潔沒有人能見主。  
 <verse eid="HEB 12:14"/><verse number="15" style="v" sid="HEB 12:15"/>又要謹慎，恐怕有人失了上帝的恩；恐怕有毒根生出來擾亂你們，因此叫眾人沾染污穢；  
@@ -553,7 +553,7 @@
 <verse eid="HEB 12:26"/><verse number="27" style="v" sid="HEB 12:27"/>這再一次的話，是指明被震動的，就是受造之物都要挪去，使那不被震動的常存。  
 <verse eid="HEB 12:27"/><verse number="28" style="v" sid="HEB 12:28"/>所以我們既得了不能震動的國，就當感恩，照上帝所喜悅的，用虔誠、敬畏的心事奉上帝。  
 <verse eid="HEB 12:28"/><verse number="29" style="v" sid="HEB 12:29"/>因為我們的上帝乃是烈火。   
-<verse eid="HEB 12:29"/><verse eid="HEB 12:29"/></para>
+<verse eid="HEB 12:29"/></para>
   <chapter eid="HEB 12"/>
   <chapter number="13" style="c" sid="HEB 13"/>
   <para style="s1">蒙上帝悅納的服務  
@@ -565,9 +565,9 @@
 <verse eid="HEB 13:4"/><verse number="5" style="v" sid="HEB 13:5"/>你們存心不可貪愛錢財，要以自己所有的為足；因為主曾說：「我總不撇下你，也不丟棄你。」  
 <verse eid="HEB 13:5"/><verse number="6" style="v" sid="HEB 13:6"/>所以我們可以放膽說：  
 </para>
-  <para style="q1">主是幫助我的，我必不懼怕；  
+  <para style="q1" vid="HEB 13:6">主是幫助我的，我必不懼怕；  
 </para>
-  <para style="q1">人能把我怎麼樣呢？   
+  <para style="q1" vid="HEB 13:6">人能把我怎麼樣呢？   
 <verse eid="HEB 13:6"/></para>
   <para style="p"><verse number="7" style="v" sid="HEB 13:7"/>從前引導你們、傳上帝之道給你們的人，你們要想念他們，效法他們的信心，留心看他們為人的結局。  
 <verse eid="HEB 13:7"/><verse number="8" style="v" sid="HEB 13:8"/>耶穌基督昨日、今日、一直到永遠，是一樣的。  
@@ -585,7 +585,7 @@
   <para style="p"><verse number="18" style="v" sid="HEB 13:18"/>請你們為我們禱告，因我們自覺良心無虧，願意凡事按正道而行。  
 <verse eid="HEB 13:18"/><verse number="19" style="v" sid="HEB 13:19"/>我更求你們為我禱告，使我快些回到你們那裏去。   
 <verse eid="HEB 13:19"/></para>
-  <para style="s1">祝福和問安  
+  <para style="s1" vid="HEB 13:19">祝福和問安  
 </para>
   <para style="p"><verse number="20" style="v" sid="HEB 13:20"/>但願賜平安的上帝，就是那憑永約之血、使群羊的大牧人－我主耶穌從死裏復活的上帝，  
 <verse eid="HEB 13:20"/><verse number="21" style="v" sid="HEB 13:21"/>在各樣善事上成全你們，叫你們遵行他的旨意；又藉着耶穌基督在你們心裏行他所喜悅的事。願榮耀歸給他，直到永永遠遠。阿們！   

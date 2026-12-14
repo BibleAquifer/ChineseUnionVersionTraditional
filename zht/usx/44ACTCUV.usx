@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="ACT" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">使徒行傳 
 </para>
@@ -17,7 +17,7 @@
 <verse eid="ACT 1:3"/><verse number="4" style="v" sid="ACT 1:4"/>耶穌和他們聚集的時候，囑咐他們說：「不要離開<char style="pn" closed="true">耶路撒冷</char>，要等候父所應許的，就是你們聽見我說過的。  
 <verse eid="ACT 1:4"/><verse number="5" style="v" sid="ACT 1:5"/><char style="pn" closed="true">約翰</char>是用水施洗，但不多幾日，你們要受聖靈的洗。」   
 <verse eid="ACT 1:5"/></para>
-  <para style="s1">耶穌升天  
+  <para style="s1" vid="ACT 1:5">耶穌升天  
 </para>
   <para style="p"><verse number="6" style="v" sid="ACT 1:6"/>他們聚集的時候，問耶穌說：「主啊，你復興<char style="pn" closed="true">以色列</char>國就在這時候嗎？」  
 <verse eid="ACT 1:6"/><verse number="7" style="v" sid="ACT 1:7"/>耶穌對他們說：「父憑着自己的權柄所定的時候、日期，不是你們可以知道的。  
@@ -26,7 +26,7 @@
 <verse eid="ACT 1:9"/><verse number="10" style="v" sid="ACT 1:10"/>當他往上去，他們定睛望天的時候，忽然有兩個人身穿白衣，站在旁邊，說：  
 <verse eid="ACT 1:10"/><verse number="11" style="v" sid="ACT 1:11"/>「<char style="pn" closed="true">加利利</char>人哪，你們為甚麼站着望天呢？這離開你們被接升天的耶穌，你們見他怎樣往天上去，他還要怎樣來。」   
 <verse eid="ACT 1:11"/></para>
-  <para style="s1">接替猶大職分的人  
+  <para style="s1" vid="ACT 1:11">接替猶大職分的人  
 </para>
   <para style="p"><verse number="12" style="v" sid="ACT 1:12"/>有一座山，名叫<char style="pn" closed="true">橄欖山</char>，離<char style="pn" closed="true">耶路撒冷</char>不遠，約有安息日可走的路程。當下，門徒從那裏回<char style="pn" closed="true">耶路撒冷</char>去，  
 <verse eid="ACT 1:12"/><verse number="13" style="v" sid="ACT 1:13"/>進了城，就上了所住的一間樓房；在那裏有<char style="pn" closed="true">彼得</char>、<char style="pn" closed="true">約翰</char>、<char style="pn" closed="true">雅各</char>、<char style="pn" closed="true">安得烈</char>、<char style="pn" closed="true">腓力</char>、<char style="pn" closed="true">多馬</char>、<char style="pn" closed="true">巴多羅買</char>、<char style="pn" closed="true">馬太</char>、<char style="pn" closed="true">亞勒腓</char>的兒子<char style="pn" closed="true">雅各</char>、奮銳黨的<char style="pn" closed="true">西門</char>，和<char style="pn" closed="true">雅各</char>的兒子<note style="f" caller="-"> <char style="fr" closed="false">1:13 </char><char style="ft" closed="false">或譯：兄弟</char></note><char style="pn" closed="true">猶大</char>。  
@@ -39,20 +39,20 @@
 <verse eid="ACT 1:18"/><verse number="19" style="v" sid="ACT 1:19"/>住在<char style="pn" closed="true">耶路撒冷</char>的眾人都知道這事，所以按着他們那裏的話給那塊田起名叫<char style="pn" closed="true">亞革大馬</char>，就是「血田」的意思。  
 <verse eid="ACT 1:19"/><verse number="20" style="v" sid="ACT 1:20"/>因為詩篇上寫着，說：  
 </para>
-  <para style="q1">願他的住處變為荒場，  
+  <para style="q1" vid="ACT 1:20">願他的住處變為荒場，  
 </para>
-  <para style="q1">無人在內居住；  
+  <para style="q1" vid="ACT 1:20">無人在內居住；  
 </para>
-  <para style="m">又說：  
+  <para style="m" vid="ACT 1:20">又說：  
 </para>
-  <para style="q1">願別人得他的職分。   
+  <para style="q1" vid="ACT 1:20">願別人得他的職分。   
 <verse eid="ACT 1:20"/></para>
   <para style="m"><verse number="21" style="v" sid="ACT 1:21"/>所以，主耶穌在我們中間始終出入的時候，  
 <verse eid="ACT 1:21"/><verse number="22" style="v" sid="ACT 1:22"/>就是從<char style="pn" closed="true">約翰</char>施洗起，直到主離開我們被接上升的日子為止，必須從那常與我們作伴的人中立一位與我們同作耶穌復活的見證。」  
 <verse eid="ACT 1:22"/><verse number="23" style="v" sid="ACT 1:23"/>於是選舉兩個人，就是那叫做<char style="pn" closed="true">巴撒巴</char>，又稱呼<char style="pn" closed="true">猶士都</char>的<char style="pn" closed="true">約瑟</char>，和<char style="pn" closed="true">馬提亞</char>。  
 <verse eid="ACT 1:23"/><verse number="24-25" style="v" sid="ACT 1:24-25"/>眾人就禱告說：「主啊，你知道萬人的心，求你從這兩個人中，指明你所揀選的是誰，叫他得這使徒的位分。這位分<char style="pn" closed="true">猶大</char>已經丟棄，往自己的地方去了。」  
 <verse eid="ACT 1:24-25"/><verse number="26" style="v" sid="ACT 1:26"/>於是眾人為他們搖籤，搖出<char style="pn" closed="true">馬提亞</char>來；他就和十一個使徒同列。   
-<verse eid="ACT 1:26"/><verse eid="ACT 1:26"/></para>
+<verse eid="ACT 1:26"/></para>
   <chapter eid="ACT 1"/>
   <chapter number="2" style="c" sid="ACT 2"/>
   <para style="s1">聖靈降臨  
@@ -72,7 +72,7 @@
 <verse eid="ACT 2:11"/><verse number="12" style="v" sid="ACT 2:12"/>眾人就都驚訝猜疑，彼此說：「這是甚麼意思呢？」  
 <verse eid="ACT 2:12"/><verse number="13" style="v" sid="ACT 2:13"/>還有人譏誚說：「他們無非是新酒灌滿了。」   
 <verse eid="ACT 2:13"/></para>
-  <para style="s1">彼得在五旬節的講論  
+  <para style="s1" vid="ACT 2:13">彼得在五旬節的講論  
 </para>
   <para style="p"><verse number="14" style="v" sid="ACT 2:14"/><char style="pn" closed="true">彼得</char>和十一個使徒站起，高聲說：「<char style="pn" closed="true">猶太</char>人和一切住在<char style="pn" closed="true">耶路撒冷</char>的人哪，這件事你們當知道，也當側耳聽我的話。  
 <verse eid="ACT 2:14"/><verse number="15" style="v" sid="ACT 2:15"/>你們想這些人是醉了；其實不是醉了，因為時候剛到巳初。  
@@ -80,76 +80,76 @@
 <verse eid="ACT 2:16"/></para>
   <para style="q1"><verse number="17" style="v" sid="ACT 2:17"/>上帝說：在末後的日子，  
 </para>
-  <para style="q1">我要將我的靈澆灌凡有血氣的。  
+  <para style="q1" vid="ACT 2:17">我要將我的靈澆灌凡有血氣的。  
 </para>
-  <para style="q1">你們的兒女要說預言；  
+  <para style="q1" vid="ACT 2:17">你們的兒女要說預言；  
 </para>
-  <para style="q1">你們的少年人要見異象；  
+  <para style="q1" vid="ACT 2:17">你們的少年人要見異象；  
 </para>
-  <para style="q1">老年人要做異夢。   
+  <para style="q1" vid="ACT 2:17">老年人要做異夢。   
 <verse eid="ACT 2:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="ACT 2:18"/>在那些日子，  
 </para>
-  <para style="q1">我要將我的靈澆灌我的僕人和使女，  
+  <para style="q1" vid="ACT 2:18">我要將我的靈澆灌我的僕人和使女，  
 </para>
-  <para style="q1">他們就要說預言。   
+  <para style="q1" vid="ACT 2:18">他們就要說預言。   
 <verse eid="ACT 2:18"/></para>
   <para style="q1"><verse number="19" style="v" sid="ACT 2:19"/>在天上，我要顯出奇事；  
 </para>
-  <para style="q1">在地下， 我要顯出神蹟；  
+  <para style="q1" vid="ACT 2:19">在地下， 我要顯出神蹟；  
 </para>
-  <para style="q1">有血，有火，有煙霧。   
+  <para style="q1" vid="ACT 2:19">有血，有火，有煙霧。   
 <verse eid="ACT 2:19"/></para>
   <para style="q1"><verse number="20" style="v" sid="ACT 2:20"/>日頭要變為黑暗，  
 </para>
-  <para style="q1">月亮要變為血；  
+  <para style="q1" vid="ACT 2:20">月亮要變為血；  
 </para>
-  <para style="q1">這都在主大而明顯的日子未到以前。   
+  <para style="q1" vid="ACT 2:20">這都在主大而明顯的日子未到以前。   
 <verse eid="ACT 2:20"/></para>
   <para style="q1"><verse number="21" style="v" sid="ACT 2:21"/>到那時候，  
 </para>
-  <para style="q1">凡求告主名的，就必得救。   
+  <para style="q1" vid="ACT 2:21">凡求告主名的，就必得救。   
 <verse eid="ACT 2:21"/></para>
   <para style="p"><verse number="22" style="v" sid="ACT 2:22"/>「<char style="pn" closed="true">以色列</char>人哪，請聽我的話：上帝藉着<char style="pn" closed="true">拿撒勒</char>人耶穌在你們中間施行異能、奇事、神蹟，將他證明出來，這是你們自己知道的。  
 <verse eid="ACT 2:22"/><verse number="23" style="v" sid="ACT 2:23"/>他既按着上帝的定旨先見被交與人，你們就藉着無法之人的手，把他釘在十字架上，殺了。  
 <verse eid="ACT 2:23"/><verse number="24" style="v" sid="ACT 2:24"/>上帝卻將死的痛苦解釋了，叫他復活，因為他原不能被死拘禁。  
 <verse eid="ACT 2:24"/><verse number="25" style="v" sid="ACT 2:25"/><char style="pn" closed="true">大衛</char>指着他說：  
 </para>
-  <para style="q1">我看見主常在我眼前；  
+  <para style="q1" vid="ACT 2:25">我看見主常在我眼前；  
 </para>
-  <para style="q1">他在我右邊，叫我不至於搖動。   
+  <para style="q1" vid="ACT 2:25">他在我右邊，叫我不至於搖動。   
 <verse eid="ACT 2:25"/></para>
   <para style="p"><verse number="26" style="v" sid="ACT 2:26"/>所以，我心裏歡喜，  
 </para>
-  <para style="q1">我的靈<note style="f" caller="-"> <char style="fr" closed="false">2:26 </char><char style="ft" closed="false">原文是舌</char></note>快樂；  
+  <para style="q1" vid="ACT 2:26">我的靈<note style="f" caller="-"> <char style="fr" closed="false">2:26 </char><char style="ft" closed="false">原文是舌</char></note>快樂；  
 </para>
-  <para style="q1">並且我的肉身要安居在指望中。   
+  <para style="q1" vid="ACT 2:26">並且我的肉身要安居在指望中。   
 <verse eid="ACT 2:26"/></para>
   <para style="q1"><verse number="27" style="v" sid="ACT 2:27"/>因你必不將我的靈魂撇在陰間，  
 </para>
-  <para style="q1">也不叫你的聖者見朽壞。   
+  <para style="q1" vid="ACT 2:27">也不叫你的聖者見朽壞。   
 <verse eid="ACT 2:27"/></para>
   <para style="q1"><verse number="28" style="v" sid="ACT 2:28"/>你已將生命的道路指示我，  
 </para>
-  <para style="q1">必叫我因見你的面<note style="f" caller="-"> <char style="fr" closed="false">2:28 </char><char style="ft" closed="false">或譯：叫我在你面前</char></note>  
+  <para style="q1" vid="ACT 2:28">必叫我因見你的面<note style="f" caller="-"> <char style="fr" closed="false">2:28 </char><char style="ft" closed="false">或譯：叫我在你面前</char></note>  
 </para>
-  <para style="q1">得着滿足的快樂。   
+  <para style="q1" vid="ACT 2:28">得着滿足的快樂。   
 <verse eid="ACT 2:28"/></para>
   <para style="p"><verse number="29" style="v" sid="ACT 2:29"/>「弟兄們！先祖<char style="pn" closed="true">大衛</char>的事，我可以明明地對你們說：他死了，也葬埋了，並且他的墳墓直到今日還在我們這裏。  
 <verse eid="ACT 2:29"/><verse number="30" style="v" sid="ACT 2:30"/><char style="pn" closed="true">大衛</char>既是先知，又曉得上帝曾向他起誓，要從他的後裔中立一位坐在他的寶座上，  
 <verse eid="ACT 2:30"/><verse number="31" style="v" sid="ACT 2:31"/>就預先看明這事，講論基督復活說：  
 </para>
-  <para style="q1">他的靈魂不撇在陰間；  
+  <para style="q1" vid="ACT 2:31">他的靈魂不撇在陰間；  
 </para>
-  <para style="q1">他的肉身也不見朽壞。   
+  <para style="q1" vid="ACT 2:31">他的肉身也不見朽壞。   
 <verse eid="ACT 2:31"/></para>
   <para style="m"><verse number="32" style="v" sid="ACT 2:32"/>這耶穌，上帝已經叫他復活了，我們都為這事作見證。  
 <verse eid="ACT 2:32"/><verse number="33" style="v" sid="ACT 2:33"/>他既被上帝的右手高舉<note style="f" caller="-"> <char style="fr" closed="false">2:33 </char><char style="ft" closed="false">或譯：他既高舉在上帝的右邊</char></note>，又從父受了所應許的聖靈，就把你們所看見所聽見的，澆灌下來。  
 <verse eid="ACT 2:33"/><verse number="34" style="v" sid="ACT 2:34"/><char style="pn" closed="true">大衛</char>並沒有升到天上，但自己說：  
 </para>
-  <para style="q1">主對我主說：  
+  <para style="q1" vid="ACT 2:34">主對我主說：  
 </para>
-  <para style="q1">你坐在我的右邊，   
+  <para style="q1" vid="ACT 2:34">你坐在我的右邊，   
 <verse eid="ACT 2:34"/></para>
   <para style="p"><verse number="35" style="v" sid="ACT 2:35"/>等我使你仇敵作你的腳凳。   
 <verse eid="ACT 2:35"/></para>
@@ -162,14 +162,14 @@
 <verse eid="ACT 2:40"/><verse number="41" style="v" sid="ACT 2:41"/>於是領受他話的人就受了洗。那一天，<char style="add" closed="true">門徒</char>約添了三千人，  
 <verse eid="ACT 2:41"/><verse number="42" style="v" sid="ACT 2:42"/>都恆心遵守使徒的教訓，彼此交接，擘餅，祈禱。   
 <verse eid="ACT 2:42"/></para>
-  <para style="s1">在聖徒中間的生活  
+  <para style="s1" vid="ACT 2:42">在聖徒中間的生活  
 </para>
   <para style="p"><verse number="43" style="v" sid="ACT 2:43"/>眾人都懼怕；使徒又行了許多奇事神蹟。  
 <verse eid="ACT 2:43"/><verse number="44" style="v" sid="ACT 2:44"/>信的人都在一處，凡物公用，  
 <verse eid="ACT 2:44"/><verse number="45" style="v" sid="ACT 2:45"/>並且賣了田產、家業，照各人所需用的分給各人。  
 <verse eid="ACT 2:45"/><verse number="46" style="v" sid="ACT 2:46"/>他們天天同心合意恆切地在殿裏，且在家中擘餅，存着歡喜、誠實的心用飯，  
 <verse eid="ACT 2:46"/><verse number="47" style="v" sid="ACT 2:47"/>讚美上帝，得眾民的喜愛。主將得救的人天天加給他們。   
-<verse eid="ACT 2:47"/><verse eid="ACT 2:47"/></para>
+<verse eid="ACT 2:47"/></para>
   <chapter eid="ACT 2"/>
   <chapter number="3" style="c" sid="ACT 3"/>
   <para style="s1">聖殿門口的瘸腿者得醫治  
@@ -185,7 +185,7 @@
 <verse eid="ACT 3:8"/><verse number="9" style="v" sid="ACT 3:9"/>百姓都看見他行走，讚美上帝；  
 <verse eid="ACT 3:9"/><verse number="10" style="v" sid="ACT 3:10"/>認得他是那素常坐在殿的美門口求賙濟的，就因他所遇着的事滿心希奇、驚訝。   
 <verse eid="ACT 3:10"/></para>
-  <para style="s1">彼得在所羅門廊下的講論  
+  <para style="s1" vid="ACT 3:10">彼得在所羅門廊下的講論  
 </para>
   <para style="p"><verse number="11" style="v" sid="ACT 3:11"/>那人正在稱為<char style="pn" closed="true">所羅門</char>的廊下，拉着<char style="pn" closed="true">彼得</char>、<char style="pn" closed="true">約翰</char>；眾百姓一齊跑到他們那裏，很覺希奇。  
 <verse eid="ACT 3:11"/><verse number="12" style="v" sid="ACT 3:12"/><char style="pn" closed="true">彼得</char>看見，就對百姓說：「<char style="pn" closed="true">以色列</char>人哪，為甚麼把這事當作希奇呢？為甚麼定睛看我們，以為我們憑自己的能力和虔誠使這人行走呢？  
@@ -203,7 +203,7 @@
 <verse eid="ACT 3:23"/><verse number="24" style="v" sid="ACT 3:24"/>從<char style="pn" closed="true">撒母耳</char>以來的眾先知，凡說預言的，也都說到這些日子。  
 <verse eid="ACT 3:24"/><verse number="25" style="v" sid="ACT 3:25"/>你們是先知的子孫，也承受上帝與你們祖宗所立的約，就是對<char style="pn" closed="true">亞伯拉罕</char>說：『地上萬族都要因你的後裔得福。』  
 <verse eid="ACT 3:25"/><verse number="26" style="v" sid="ACT 3:26"/>上帝既興起他的僕人<note style="f" caller="-"> <char style="fr" closed="false">3:26 </char><char style="ft" closed="false">或譯：兒子</char></note>，就先差他到你們這裏來，賜福給你們，叫你們各人回轉，離開罪惡。」   
-<verse eid="ACT 3:26"/><verse eid="ACT 3:26"/></para>
+<verse eid="ACT 3:26"/></para>
   <chapter eid="ACT 3"/>
   <chapter number="4" style="c" sid="ACT 4"/>
   <para style="s1">彼得、約翰在公會被查問  
@@ -221,9 +221,9 @@
 <verse eid="ACT 4:9"/><verse number="10" style="v" sid="ACT 4:10"/>你們眾人和<char style="pn" closed="true">以色列</char>百姓都當知道，站在你們面前的這人得痊癒是因你們所釘十字架、上帝叫他從死裏復活的<char style="pn" closed="true">拿撒勒</char>人耶穌基督的名。  
 <verse eid="ACT 4:10"/><verse number="11" style="v" sid="ACT 4:11"/>他是  
 </para>
-  <para style="q1">你們匠人所棄的石頭，  
+  <para style="q1" vid="ACT 4:11">你們匠人所棄的石頭，  
 </para>
-  <para style="q1">已成了房角的頭塊石頭。   
+  <para style="q1" vid="ACT 4:11">已成了房角的頭塊石頭。   
 <verse eid="ACT 4:11"/></para>
   <para style="m"><verse number="12" style="v" sid="ACT 4:12"/>除他以外，別無拯救；因為在天下人間，沒有賜下別的名，我們可以靠着得救。」  
 <verse eid="ACT 4:12"/><verse number="13" style="v" sid="ACT 4:13"/>他們見<char style="pn" closed="true">彼得</char>、<char style="pn" closed="true">約翰</char>的膽量，又看出他們原是沒有學問的小民，就希奇，認明他們是跟過耶穌的；  
@@ -237,30 +237,30 @@
 <verse eid="ACT 4:20"/><verse number="21" style="v" sid="ACT 4:21"/>官長為百姓的緣故，想不出法子刑罰他們，又恐嚇一番，把他們釋放了。這是因眾人為所行的奇事都歸榮耀與上帝。  
 <verse eid="ACT 4:21"/><verse number="22" style="v" sid="ACT 4:22"/>原來藉着神蹟醫好的那人有四十多歲了。   
 <verse eid="ACT 4:22"/></para>
-  <para style="s1">門徒求主賜膽量  
+  <para style="s1" vid="ACT 4:22">門徒求主賜膽量  
 </para>
   <para style="p"><verse number="23" style="v" sid="ACT 4:23"/>二人既被釋放，就到會友那裏去，把祭司長和長老所說的話都告訴他們。  
 <verse eid="ACT 4:23"/><verse number="24" style="v" sid="ACT 4:24"/>他們聽見了，就同心合意地高聲向上帝說：「主啊！你是造天、地、海，和其中萬物的，  
 <verse eid="ACT 4:24"/><verse number="25" style="v" sid="ACT 4:25"/>你曾藉着聖靈，<char style="add" closed="true">託</char>你僕人－我們祖宗<char style="pn" closed="true">大衛</char>的口，說：  
 </para>
-  <para style="q1">外邦為甚麼爭鬧？  
+  <para style="q1" vid="ACT 4:25">外邦為甚麼爭鬧？  
 </para>
-  <para style="q1">萬民為甚麼謀算虛妄的事？   
+  <para style="q1" vid="ACT 4:25">萬民為甚麼謀算虛妄的事？   
 <verse eid="ACT 4:25"/></para>
   <para style="q1"><verse number="26" style="v" sid="ACT 4:26"/>世上的君王一齊起來，  
 </para>
-  <para style="q1">臣宰也聚集，  
+  <para style="q1" vid="ACT 4:26">臣宰也聚集，  
 </para>
-  <para style="q1">要敵擋主，  
+  <para style="q1" vid="ACT 4:26">要敵擋主，  
 </para>
-  <para style="q1">並主的受膏者<note style="f" caller="-"> <char style="fr" closed="false">4:26 </char><char style="ft" closed="false">或譯：基督</char></note>。   
+  <para style="q1" vid="ACT 4:26">並主的受膏者<note style="f" caller="-"> <char style="fr" closed="false">4:26 </char><char style="ft" closed="false">或譯：基督</char></note>。   
 <verse eid="ACT 4:26"/></para>
   <para style="m"><verse number="27" style="v" sid="ACT 4:27"/><char style="pn" closed="true">希律</char>和<char style="pn" closed="true">本丟‧彼拉多</char>，外邦人和<char style="pn" closed="true">以色列</char>民，果然在這城裏聚集，要攻打你所膏的聖僕<note style="f" caller="-"> <char style="fr" closed="false">4:27 </char><char style="ft" closed="false">僕：或譯子</char></note>耶穌，  
 <verse eid="ACT 4:27"/><verse number="28" style="v" sid="ACT 4:28"/>成就你手和你意旨所預定必有的事。  
 <verse eid="ACT 4:28"/><verse number="29-30" style="v" sid="ACT 4:29-30"/>他們恐嚇我們，現在求主鑒察，一面叫你僕人大放膽量講你的道，一面伸出你的手來醫治疾病，並且使神蹟奇事因着你聖僕<note style="f" caller="-"> <char style="fr" closed="false">4:29-30 </char><char style="ft" closed="false">僕：或譯子</char></note>耶穌的名行出來。」  
 <verse eid="ACT 4:29-30"/><verse number="31" style="v" sid="ACT 4:31"/>禱告完了，聚會的地方震動，他們就都被聖靈充滿，放膽講論上帝的道。   
 <verse eid="ACT 4:31"/></para>
-  <para style="s1">凡物公用  
+  <para style="s1" vid="ACT 4:31">凡物公用  
 </para>
   <para style="p"><verse number="32" style="v" sid="ACT 4:32"/>那許多信的人都是一心一意的，沒有一人說他的東西有一樣是自己的，都是大家公用。  
 <verse eid="ACT 4:32"/><verse number="33" style="v" sid="ACT 4:33"/>使徒大有能力，見證主耶穌復活；眾人也都蒙大恩。  
@@ -268,7 +268,7 @@
 <verse eid="ACT 4:34"/><verse number="35" style="v" sid="ACT 4:35"/>放在使徒腳前，照各人所需用的，分給各人。  
 <verse eid="ACT 4:35"/><verse number="36" style="v" sid="ACT 4:36"/>有一個<char style="pn" closed="true">利未</char>人，生在<char style="pn" closed="true">塞浦路斯</char>，名叫<char style="pn" closed="true">約瑟</char>，使徒稱他為<char style="pn" closed="true">巴拿巴</char>（<char style="pn" closed="true">巴拿巴</char>翻出來就是勸慰子）。  
 <verse eid="ACT 4:36"/><verse number="37" style="v" sid="ACT 4:37"/>他有田地，也賣了，把價銀拿來，放在使徒腳前。   
-<verse eid="ACT 4:37"/><verse eid="ACT 4:37"/></para>
+<verse eid="ACT 4:37"/></para>
   <chapter eid="ACT 4"/>
   <chapter number="5" style="c" sid="ACT 5"/>
   <para style="s1">亞拿尼亞和撒非喇  
@@ -286,7 +286,7 @@
 <verse eid="ACT 5:9"/><verse number="10" style="v" sid="ACT 5:10"/>婦人立刻仆倒在<char style="pn" closed="true">彼得</char>腳前，斷了氣。那些少年人進來，見她已經死了，就抬出去，埋在她丈夫旁邊。  
 <verse eid="ACT 5:10"/><verse number="11" style="v" sid="ACT 5:11"/>全教會和聽見這事的人都甚懼怕。   
 <verse eid="ACT 5:11"/></para>
-  <para style="s1">主藉使徒行了許多神蹟奇事  
+  <para style="s1" vid="ACT 5:11">主藉使徒行了許多神蹟奇事  
 </para>
   <para style="p"><verse number="12" style="v" sid="ACT 5:12"/>主藉使徒的手在民間行了許多神蹟奇事；他們<note style="f" caller="-"> <char style="fr" closed="false">5:12 </char><char style="ft" closed="false">或譯：信的人</char></note>都同心合意地在<char style="pn" closed="true">所羅門</char>的廊下。  
 <verse eid="ACT 5:12"/><verse number="13" style="v" sid="ACT 5:13"/>其餘的人沒有一個敢貼近他們，百姓卻尊重他們。  
@@ -294,7 +294,7 @@
 <verse eid="ACT 5:14"/><verse number="15" style="v" sid="ACT 5:15"/>甚至有人將病人抬到街上，放在床上或褥子上，指望<char style="pn" closed="true">彼得</char>過來的時候，或者得他的影兒照在甚麼人身上。  
 <verse eid="ACT 5:15"/><verse number="16" style="v" sid="ACT 5:16"/>還有許多人帶着病人和被污鬼纏磨的，從<char style="pn" closed="true">耶路撒冷</char>四圍的城邑來，全都得了醫治。   
 <verse eid="ACT 5:16"/></para>
-  <para style="s1">使徒受迫害  
+  <para style="s1" vid="ACT 5:16">使徒受迫害  
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 5:17"/>大祭司和他的一切同人，就是撒都該教門的人，都起來，滿心忌恨，  
 <verse eid="ACT 5:17"/><verse number="18" style="v" sid="ACT 5:18"/>就下手拿住使徒，收在外監。  
@@ -324,7 +324,7 @@
 <verse eid="ACT 5:39"/><verse number="40" style="v" sid="ACT 5:40"/>公會的人聽從了他，便叫使徒來，把他們打了，又吩咐他們不可奉耶穌的名講道，就把他們釋放了。  
 <verse eid="ACT 5:40"/><verse number="41" style="v" sid="ACT 5:41"/>他們離開公會，心裏歡喜，因被算是配為這名受辱。  
 <verse eid="ACT 5:41"/><verse number="42" style="v" sid="ACT 5:42"/>他們就每日在殿裏、在家裏不住地教訓人，傳耶穌是基督。   
-<verse eid="ACT 5:42"/><verse eid="ACT 5:42"/></para>
+<verse eid="ACT 5:42"/></para>
   <chapter eid="ACT 5"/>
   <chapter number="6" style="c" sid="ACT 6"/>
   <para style="s1">揀選七人辦理供給的事  
@@ -338,7 +338,7 @@
 <verse eid="ACT 6:6"/></para>
   <para style="p"><verse number="7" style="v" sid="ACT 6:7"/>上帝的道興旺起來；在<char style="pn" closed="true">耶路撒冷</char>門徒數目加增的甚多，也有許多祭司信從了這道。   
 <verse eid="ACT 6:7"/></para>
-  <para style="s1">司提反被捕  
+  <para style="s1" vid="ACT 6:7">司提反被捕  
 </para>
   <para style="p"><verse number="8" style="v" sid="ACT 6:8"/><char style="pn" closed="true">司提反</char>滿得恩惠、能力，在民間行了大奇事和神蹟。  
 <verse eid="ACT 6:8"/><verse number="9" style="v" sid="ACT 6:9"/>當時有稱<char style="pn" closed="true">利百地拿</char>會堂的幾個人，並有<char style="pn" closed="true">古利奈</char>、<char style="pn" closed="true">亞歷山大</char>、<char style="pn" closed="true">基利家</char>、<char style="pn" closed="true">亞細亞</char>各處會堂的幾個人，都起來和<char style="pn" closed="true">司提反</char>辯論。  
@@ -348,7 +348,7 @@
 <verse eid="ACT 6:12"/><verse number="13" style="v" sid="ACT 6:13"/>設下假見證，說：「這個人說話，不住地糟踐聖所和律法。  
 <verse eid="ACT 6:13"/><verse number="14" style="v" sid="ACT 6:14"/>我們曾聽見他說，這<char style="pn" closed="true">拿撒勒</char>人耶穌要毀壞此地，也要改變<char style="pn" closed="true">摩西</char>所交給我們的規條。」  
 <verse eid="ACT 6:14"/><verse number="15" style="v" sid="ACT 6:15"/>在公會裏坐着的人都定睛看他，見他的面貌，好像天使的面貌。   
-<verse eid="ACT 6:15"/><verse eid="ACT 6:15"/></para>
+<verse eid="ACT 6:15"/></para>
   <chapter eid="ACT 6"/>
   <chapter number="7" style="c" sid="ACT 7"/>
   <para style="s1">司提反當眾申訴  
@@ -400,17 +400,17 @@
 <verse eid="ACT 7:40"/><verse number="41" style="v" sid="ACT 7:41"/>那時，他們造了一個牛犢，又拿祭物獻給那像，歡喜自己手中的工作。  
 <verse eid="ACT 7:41"/><verse number="42" style="v" sid="ACT 7:42"/>上帝就轉臉不顧，任憑他們事奉天上的日月星辰，正如先知書上所寫的說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">以色列</char>家啊，  
+  <para style="q1" vid="ACT 7:42"><char style="pn" closed="true">以色列</char>家啊，  
 </para>
-  <para style="q1">你們四十年間在曠野，  
+  <para style="q1" vid="ACT 7:42">你們四十年間在曠野，  
 </para>
-  <para style="q1">豈是將犧牲和祭物獻給我嗎？   
+  <para style="q1" vid="ACT 7:42">豈是將犧牲和祭物獻給我嗎？   
 <verse eid="ACT 7:42"/></para>
   <para style="q1"><verse number="43" style="v" sid="ACT 7:43"/>你們抬着摩洛的帳幕和理番神的星，  
 </para>
-  <para style="q1">就是你們所造為要敬拜的像。  
+  <para style="q1" vid="ACT 7:43">就是你們所造為要敬拜的像。  
 </para>
-  <para style="q1"><char style="add" closed="true">因此</char>，我要把你們遷到<char style="pn" closed="true">巴比倫</char>外去。   
+  <para style="q1" vid="ACT 7:43"><char style="add" closed="true">因此</char>，我要把你們遷到<char style="pn" closed="true">巴比倫</char>外去。   
 <verse eid="ACT 7:43"/></para>
   <para style="p"><verse number="44" style="v" sid="ACT 7:44"/>「我們的祖宗在曠野，有法櫃的帳幕，是<char style="add" closed="true">上帝</char>吩咐<char style="pn" closed="true">摩西</char>叫他照所看見的樣式做的。  
 <verse eid="ACT 7:44"/><verse number="45" style="v" sid="ACT 7:45"/>這帳幕，我們的祖宗相繼承受。當上帝在他們面前趕出外邦人去的時候，他們同<char style="pn" closed="true">約書亞</char>把帳幕搬進承受為業之地，直存到<char style="pn" closed="true">大衛</char>的日子。  
@@ -420,11 +420,11 @@
 <verse eid="ACT 7:48"/></para>
   <para style="p"><verse number="49" style="v" sid="ACT 7:49"/>主說：天是我的座位，  
 </para>
-  <para style="q1">地是我的腳凳；  
+  <para style="q1" vid="ACT 7:49">地是我的腳凳；  
 </para>
-  <para style="q1">你們要為我造何等的殿宇？  
+  <para style="q1" vid="ACT 7:49">你們要為我造何等的殿宇？  
 </para>
-  <para style="q1">哪裏是我安息的地方呢？   
+  <para style="q1" vid="ACT 7:49">哪裏是我安息的地方呢？   
 <verse eid="ACT 7:49"/></para>
   <para style="q1"><verse number="50" style="v" sid="ACT 7:50"/>這一切不都是我手所造的嗎？   
 <verse eid="ACT 7:50"/></para>
@@ -432,7 +432,7 @@
 <verse eid="ACT 7:51"/><verse number="52" style="v" sid="ACT 7:52"/>哪一個先知不是你們祖宗逼迫呢？他們也把預先傳說那義者要來的人殺了；如今你們又把那義者賣了，殺了。  
 <verse eid="ACT 7:52"/><verse number="53" style="v" sid="ACT 7:53"/>你們受了天使所傳的律法，竟不遵守。」   
 <verse eid="ACT 7:53"/></para>
-  <para style="s1">眾人用石頭打死司提反  
+  <para style="s1" vid="ACT 7:53">眾人用石頭打死司提反  
 </para>
   <para style="p"><verse number="54" style="v" sid="ACT 7:54"/>眾人聽見這話就極其惱怒，向<char style="pn" closed="true">司提反</char>咬牙切齒。  
 <verse eid="ACT 7:54"/><verse number="55" style="v" sid="ACT 7:55"/>但<char style="pn" closed="true">司提反</char>被聖靈充滿，定睛望天，看見上帝的榮耀，又看見耶穌站在上帝的右邊，  
@@ -441,7 +441,7 @@
 <verse eid="ACT 7:57"/><verse number="58" style="v" sid="ACT 7:58"/>把他推到城外，用石頭打他。作見證的人把衣裳放在一個少年人名叫<char style="pn" closed="true">掃羅</char>的腳前。  
 <verse eid="ACT 7:58"/><verse number="59" style="v" sid="ACT 7:59"/>他們正用石頭打的時候，<char style="pn" closed="true">司提反</char>呼籲<char style="add" closed="true">主</char>說：「求主耶穌接收我的靈魂！」  
 <verse eid="ACT 7:59"/><verse number="60" style="v" sid="ACT 7:60"/>又跪下大聲喊着說：「主啊，不要將這罪歸於他們！」說了這話，就睡了。<char style="pn" closed="true">掃羅</char>也喜悅他被害。   
-<verse eid="ACT 7:60"/><verse eid="ACT 7:60"/></para>
+<verse eid="ACT 7:60"/></para>
   <chapter eid="ACT 7"/>
   <chapter number="8" style="c" sid="ACT 8"/>
   <para style="s1">掃羅逼迫教會  
@@ -450,7 +450,7 @@
 <verse eid="ACT 8:1"/><verse number="2" style="v" sid="ACT 8:2"/>有虔誠的人把<char style="pn" closed="true">司提反</char>埋葬了，為他捶胸大哭。  
 <verse eid="ACT 8:2"/><verse number="3" style="v" sid="ACT 8:3"/><char style="pn" closed="true">掃羅</char>卻殘害教會，進各人的家，拉着男女下在監裏。   
 <verse eid="ACT 8:3"/></para>
-  <para style="s1">福音傳到撒馬利亞  
+  <para style="s1" vid="ACT 8:3">福音傳到撒馬利亞  
 </para>
   <para style="p"><verse number="4" style="v" sid="ACT 8:4"/>那些分散的人往各處去傳道。  
 <verse eid="ACT 8:4"/><verse number="5" style="v" sid="ACT 8:5"/><char style="pn" closed="true">腓利</char>下<char style="pn" closed="true">撒馬利亞</char>城去，宣講基督。  
@@ -478,7 +478,7 @@
 <verse eid="ACT 8:24"/></para>
   <para style="p"><verse number="25" style="v" sid="ACT 8:25"/>使徒既證明主道，而且傳講，就回<char style="pn" closed="true">耶路撒冷</char>去，一路在<char style="pn" closed="true">撒馬利亞</char>好些村莊傳揚福音。   
 <verse eid="ACT 8:25"/></para>
-  <para style="s1">腓利和衣索匹亞的太監  
+  <para style="s1" vid="ACT 8:25">腓利和衣索匹亞的太監  
 </para>
   <para style="p"><verse number="26" style="v" sid="ACT 8:26"/>有主的一個使者對<char style="pn" closed="true">腓利</char>說：「起來！向南走，往那從<char style="pn" closed="true">耶路撒冷</char>下<char style="pn" closed="true">迦薩</char>的路上去。」那路是曠野。  
 <verse eid="ACT 8:26"/><verse number="27" style="v" sid="ACT 8:27"/><char style="pn" closed="true">腓利</char>就起身去了，不料，有一個<char style="pn" closed="true">衣索匹亞</char><note style="f" caller="-"> <char style="fr" closed="false">8:27 </char><char style="ft" closed="false">就是古實，見以賽亞十八章一節</char></note>人，是個有大權的太監，在<char style="pn" closed="true">衣索匹亞</char>女王<char style="pn" closed="true">甘大基</char>的手下總管銀庫，他上<char style="pn" closed="true">耶路撒冷</char>禮拜去了。  
@@ -488,19 +488,19 @@
 <verse eid="ACT 8:30"/><verse number="31" style="v" sid="ACT 8:31"/>他說：「沒有人指教我，怎能明白呢？」於是請<char style="pn" closed="true">腓利</char>上車，與他同坐。  
 <verse eid="ACT 8:31"/><verse number="32" style="v" sid="ACT 8:32"/>他所念的那段經，說：  
 </para>
-  <para style="q1">他像羊被牽到宰殺之地，  
+  <para style="q1" vid="ACT 8:32">他像羊被牽到宰殺之地，  
 </para>
-  <para style="q1">又像羊羔在剪毛的人手下無聲；  
+  <para style="q1" vid="ACT 8:32">又像羊羔在剪毛的人手下無聲；  
 </para>
-  <para style="q1">他也是這樣不開口。   
+  <para style="q1" vid="ACT 8:32">他也是這樣不開口。   
 <verse eid="ACT 8:32"/></para>
   <para style="q1"><verse number="33" style="v" sid="ACT 8:33"/>他卑微的時候，  
 </para>
-  <para style="q1">人不按公義審判他<note style="f" caller="-"> <char style="fr" closed="false">8:33 </char><char style="ft" closed="false">原文是他的審判被奪去</char></note>；  
+  <para style="q1" vid="ACT 8:33">人不按公義審判他<note style="f" caller="-"> <char style="fr" closed="false">8:33 </char><char style="ft" closed="false">原文是他的審判被奪去</char></note>；  
 </para>
-  <para style="q1">誰能述說他的世代？  
+  <para style="q1" vid="ACT 8:33">誰能述說他的世代？  
 </para>
-  <para style="q1">因為他的生命從地上奪去。   
+  <para style="q1" vid="ACT 8:33">因為他的生命從地上奪去。   
 <verse eid="ACT 8:33"/></para>
   <para style="p"><verse number="34" style="v" sid="ACT 8:34"/>太監對<char style="pn" closed="true">腓利</char>說：「請問，先知說這話是指着誰？是指着自己呢？是指着別人呢？」  
 <verse eid="ACT 8:34"/><verse number="35" style="v" sid="ACT 8:35"/><char style="pn" closed="true">腓利</char>就開口從這經上起，對他傳講耶穌。  
@@ -508,7 +508,7 @@
 <verse eid="ACT 8:36"/><verse number="38" style="v" sid="ACT 8:38"/>於是吩咐車站住，<char style="pn" closed="true">腓利</char>和太監二人同下水裏去，<char style="pn" closed="true">腓利</char>就給他施洗。  
 <verse eid="ACT 8:38"/><verse number="39" style="v" sid="ACT 8:39"/>從水裏上來，主的靈把<char style="pn" closed="true">腓利</char>提了去，太監也不再見他了，就歡歡喜喜地走路。  
 <verse eid="ACT 8:39"/><verse number="40" style="v" sid="ACT 8:40"/>後來有人在<char style="pn" closed="true">亞鎖都</char>遇見<char style="pn" closed="true">腓利</char>；他走遍那地方，在各城宣傳福音，直到<char style="pn" closed="true">凱撒利亞</char>。   
-<verse eid="ACT 8:40"/><verse eid="ACT 8:40"/></para>
+<verse eid="ACT 8:40"/></para>
   <chapter eid="ACT 8"/>
   <chapter number="9" style="c" sid="ACT 9"/>
   <para style="s1">掃羅的轉變  
@@ -536,20 +536,20 @@
 <verse eid="ACT 9:17"/><verse number="18" style="v" sid="ACT 9:18"/><char style="pn" closed="true">掃羅</char>的眼睛上，好像有鱗立刻掉下來，他就能看見。於是起來受了洗；  
 <verse eid="ACT 9:18"/><verse number="19" style="v" sid="ACT 9:19"/>吃過飯就健壯了。  
 </para>
-  <para style="s1">掃羅在大馬士革傳道  
+  <para style="s1" vid="ACT 9:19">掃羅在大馬士革傳道  
 </para>
-  <para style="p"><char style="pn" closed="true">掃羅</char>和<char style="pn" closed="true">大馬士革</char>的門徒同住了些日子，  
+  <para style="p" vid="ACT 9:19"><char style="pn" closed="true">掃羅</char>和<char style="pn" closed="true">大馬士革</char>的門徒同住了些日子，  
 <verse eid="ACT 9:19"/><verse number="20" style="v" sid="ACT 9:20"/>就在各會堂裏宣傳耶穌，說他是上帝的兒子。  
 <verse eid="ACT 9:20"/><verse number="21" style="v" sid="ACT 9:21"/>凡聽見的人都驚奇，說：「在<char style="pn" closed="true">耶路撒冷</char>殘害求告這名的，不是這人嗎？並且他到這裏來，特要捆綁他們，帶到祭司長那裏。」  
 <verse eid="ACT 9:21"/><verse number="22" style="v" sid="ACT 9:22"/>但<char style="pn" closed="true">掃羅</char>越發有能力，駁倒住<char style="pn" closed="true">大馬士革</char>的<char style="pn" closed="true">猶太</char>人，證明耶穌是基督。   
 <verse eid="ACT 9:22"/></para>
-  <para style="s1">未受猶太人的謀害  
+  <para style="s1" vid="ACT 9:22">未受猶太人的謀害  
 </para>
   <para style="p"><verse number="23" style="v" sid="ACT 9:23"/>過了好些日子，<char style="pn" closed="true">猶太</char>人商議要殺<char style="pn" closed="true">掃羅</char>，  
 <verse eid="ACT 9:23"/><verse number="24" style="v" sid="ACT 9:24"/>但他們的計謀被<char style="pn" closed="true">掃羅</char>知道了。他們又晝夜在城門守候，要殺他。  
 <verse eid="ACT 9:24"/><verse number="25" style="v" sid="ACT 9:25"/>他的門徒就在夜間用筐子把他從城牆上縋下去。   
 <verse eid="ACT 9:25"/></para>
-  <para style="s1">掃羅在耶路撒冷  
+  <para style="s1" vid="ACT 9:25">掃羅在耶路撒冷  
 </para>
   <para style="p"><verse number="26" style="v" sid="ACT 9:26"/><char style="pn" closed="true">掃羅</char>到了<char style="pn" closed="true">耶路撒冷</char>，想與門徒結交，他們卻都怕他，不信他是門徒。  
 <verse eid="ACT 9:26"/><verse number="27" style="v" sid="ACT 9:27"/>惟有<char style="pn" closed="true">巴拿巴</char>接待他，領去見使徒，把他在路上怎麼看見主，主怎麼向他說話，他在<char style="pn" closed="true">大馬士革</char>怎麼奉耶穌的名放膽傳道，都述說出來。  
@@ -559,14 +559,14 @@
 <verse eid="ACT 9:30"/></para>
   <para style="p"><verse number="31" style="v" sid="ACT 9:31"/>那時，<char style="pn" closed="true">猶太</char>、<char style="pn" closed="true">加利利</char>、<char style="pn" closed="true">撒馬利亞</char>各處的教會都得平安，被建立；凡事敬畏主，蒙聖靈的安慰，人數就增多了。   
 <verse eid="ACT 9:31"/></para>
-  <para style="s1">以尼雅得醫治  
+  <para style="s1" vid="ACT 9:31">以尼雅得醫治  
 </para>
   <para style="p"><verse number="32" style="v" sid="ACT 9:32"/><char style="pn" closed="true">彼得</char>周流四方的時候，也到了居住<char style="pn" closed="true">呂大</char>的聖徒那裏；  
 <verse eid="ACT 9:32"/><verse number="33" style="v" sid="ACT 9:33"/>遇見一個人，名叫<char style="pn" closed="true">以尼雅</char>，得了癱瘓，在褥子上躺臥八年。  
 <verse eid="ACT 9:33"/><verse number="34" style="v" sid="ACT 9:34"/><char style="pn" closed="true">彼得</char>對他說：「<char style="pn" closed="true">以尼雅</char>，耶穌基督醫好你了， 起來！收拾你的褥子。」他就立刻起來了。  
 <verse eid="ACT 9:34"/><verse number="35" style="v" sid="ACT 9:35"/>凡住<char style="pn" closed="true">呂大</char>和<char style="pn" closed="true">沙崙</char>的人都看見了他，就歸服主。   
 <verse eid="ACT 9:35"/></para>
-  <para style="s1">多加復活  
+  <para style="s1" vid="ACT 9:35">多加復活  
 </para>
   <para style="p"><verse number="36" style="v" sid="ACT 9:36"/>在<char style="pn" closed="true">約帕</char>有一個女徒，名叫<char style="pn" closed="true">大比大</char>，翻<char style="add" closed="true">希臘</char>話就是<char style="pn" closed="true">多加</char><note style="f" caller="-"> <char style="fr" closed="false">9:36 </char><char style="ft" closed="false">就是羚羊的意思</char></note>；她廣行善事，多施賙濟。  
 <verse eid="ACT 9:36"/><verse number="37" style="v" sid="ACT 9:37"/>當時，她患病而死，有人把她洗了，停在樓上。  
@@ -576,7 +576,7 @@
 <verse eid="ACT 9:40"/><verse number="41" style="v" sid="ACT 9:41"/><char style="pn" closed="true">彼得</char>伸手扶她起來，叫眾聖徒和寡婦進去，把<char style="pn" closed="true">多加</char>活活地交給他們。  
 <verse eid="ACT 9:41"/><verse number="42" style="v" sid="ACT 9:42"/>這事傳遍了<char style="pn" closed="true">約帕</char>，就有許多人信了主。  
 <verse eid="ACT 9:42"/><verse number="43" style="v" sid="ACT 9:43"/>此後，<char style="pn" closed="true">彼得</char>在<char style="pn" closed="true">約帕</char>一個硝皮匠<char style="pn" closed="true">西門</char>的家裏住了多日。   
-<verse eid="ACT 9:43"/><verse eid="ACT 9:43"/></para>
+<verse eid="ACT 9:43"/></para>
   <chapter eid="ACT 9"/>
   <chapter number="10" style="c" sid="ACT 10"/>
   <para style="s1">彼得和哥尼流  
@@ -607,7 +607,7 @@
 <verse eid="ACT 10:21"/><verse number="22" style="v" sid="ACT 10:22"/>他們說：「百夫長<char style="pn" closed="true">哥尼流</char>是個義人，敬畏上帝，為<char style="pn" closed="true">猶太</char>通國所稱讚。他蒙一位聖天使指示，叫他請你到他家裏去，聽你的話。」  
 <verse eid="ACT 10:22"/><verse number="23" style="v" sid="ACT 10:23"/><char style="pn" closed="true">彼得</char>就請他們進去，住了一宿。  
 </para>
-  <para style="p">次日，起身和他們同去，還有<char style="pn" closed="true">約帕</char>的幾個弟兄同着他去；  
+  <para style="p" vid="ACT 10:23">次日，起身和他們同去，還有<char style="pn" closed="true">約帕</char>的幾個弟兄同着他去；  
 <verse eid="ACT 10:23"/><verse number="24" style="v" sid="ACT 10:24"/>又次日，他們進入<char style="pn" closed="true">凱撒利亞</char>，<char style="pn" closed="true">哥尼流</char>已經請了他的親屬密友等候他們。  
 <verse eid="ACT 10:24"/><verse number="25" style="v" sid="ACT 10:25"/><char style="pn" closed="true">彼得</char>一進去，<char style="pn" closed="true">哥尼流</char>就迎接他，俯伏在他腳前拜他。  
 <verse eid="ACT 10:25"/><verse number="26" style="v" sid="ACT 10:26"/><char style="pn" closed="true">彼得</char>卻拉他，說：「你起來，我也是人。」  
@@ -619,7 +619,7 @@
 <verse eid="ACT 10:31"/><verse number="32" style="v" sid="ACT 10:32"/>你當打發人往<char style="pn" closed="true">約帕</char>去，請那稱呼<char style="pn" closed="true">彼得</char>的<char style="pn" closed="true">西門</char>來，他住在海邊一個硝皮匠<char style="pn" closed="true">西門</char>的家裏。』  
 <verse eid="ACT 10:32"/><verse number="33" style="v" sid="ACT 10:33"/>所以我立時打發人去請你。你來了很好；現今我們都在上帝面前，要聽主所吩咐你的一切話。」   
 <verse eid="ACT 10:33"/></para>
-  <para style="s1">在哥尼流家中講道  
+  <para style="s1" vid="ACT 10:33">在哥尼流家中講道  
 </para>
   <para style="p"><verse number="34" style="v" sid="ACT 10:34"/><char style="pn" closed="true">彼得</char>就開口說：「我真看出上帝是不偏待人。  
 <verse eid="ACT 10:34"/><verse number="35" style="v" sid="ACT 10:35"/>原來，各國中那敬畏主、行義的人都為主所悅納。  
@@ -632,14 +632,14 @@
 <verse eid="ACT 10:41"/><verse number="42" style="v" sid="ACT 10:42"/>他吩咐我們傳道給眾人，證明他是上帝所立定的，要作審判活人、死人的主。  
 <verse eid="ACT 10:42"/><verse number="43" style="v" sid="ACT 10:43"/>眾先知也為他作見證說：『凡信他的人必因他的名得蒙赦罪。』」   
 <verse eid="ACT 10:43"/></para>
-  <para style="s1">外邦人領受聖靈  
+  <para style="s1" vid="ACT 10:43">外邦人領受聖靈  
 </para>
   <para style="p"><verse number="44" style="v" sid="ACT 10:44"/><char style="pn" closed="true">彼得</char>還說這話的時候，聖靈降在一切聽道的人身上。  
 <verse eid="ACT 10:44"/><verse number="45" style="v" sid="ACT 10:45"/>那些奉割禮、和<char style="pn" closed="true">彼得</char>同來的信徒，見聖靈的恩賜也澆在外邦人身上，就都希奇；  
 <verse eid="ACT 10:45"/><verse number="46" style="v" sid="ACT 10:46"/>因聽見他們說方言，稱讚上帝為大。  
 <verse eid="ACT 10:46"/><verse number="47" style="v" sid="ACT 10:47"/>於是<char style="pn" closed="true">彼得</char>說：「這些人既受了聖靈，與我們一樣，誰能禁止用水給他們施洗呢？」  
 <verse eid="ACT 10:47"/><verse number="48" style="v" sid="ACT 10:48"/>就吩咐奉耶穌基督的名給他們施洗。他們又請<char style="pn" closed="true">彼得</char>住了幾天。   
-<verse eid="ACT 10:48"/><verse eid="ACT 10:48"/></para>
+<verse eid="ACT 10:48"/></para>
   <chapter eid="ACT 10"/>
   <chapter number="11" style="c" sid="ACT 11"/>
   <para style="s1">向耶路撒冷教會報告  
@@ -663,7 +663,7 @@
 <verse eid="ACT 11:16"/><verse number="17" style="v" sid="ACT 11:17"/>上帝既然給他們恩賜，像在我們信主耶穌基督的時候給了我們一樣；我是誰，能攔阻上帝呢？」  
 <verse eid="ACT 11:17"/><verse number="18" style="v" sid="ACT 11:18"/>眾人聽見這話，就不言語了，只歸榮耀與上帝，說：「這樣看來，上帝也賜恩給外邦人，叫他們悔改得生命了。」   
 <verse eid="ACT 11:18"/></para>
-  <para style="s1">安提阿的教會  
+  <para style="s1" vid="ACT 11:18">安提阿的教會  
 </para>
   <para style="p"><verse number="19" style="v" sid="ACT 11:19"/>那些因<char style="pn" closed="true">司提反</char>的事遭患難四散的門徒直走到<char style="pn" closed="true">腓尼基</char>和<char style="pn" closed="true">塞浦路斯</char>，並<char style="pn" closed="true">安提阿</char>；他們不向別人講道，只向<char style="pn" closed="true">猶太</char>人講。  
 <verse eid="ACT 11:19"/><verse number="20" style="v" sid="ACT 11:20"/>但內中有<char style="pn" closed="true">塞浦路斯</char>和<char style="pn" closed="true">古利奈</char>人，他們到了<char style="pn" closed="true">安提阿</char>也向<char style="pn" closed="true">希臘</char>人傳講主耶穌<note style="f" caller="-"> <char style="fr" closed="false">11:20 </char><char style="ft" closed="false">有古卷：也向說希臘話的猶太人傳講主耶穌</char></note>。  
@@ -678,7 +678,7 @@
 <verse eid="ACT 11:27"/><verse number="28" style="v" sid="ACT 11:28"/>內中有一位，名叫<char style="pn" closed="true">亞迦布</char>，站起來，藉着<char style="add" closed="true">聖</char>靈指明天下將有大饑荒。（這事到<char style="pn" closed="true">克勞第</char>年間果然有了。）  
 <verse eid="ACT 11:28"/><verse number="29" style="v" sid="ACT 11:29"/>於是門徒定意照各人的力量捐錢，送去供給住在<char style="pn" closed="true">猶太</char>的弟兄。  
 <verse eid="ACT 11:29"/><verse number="30" style="v" sid="ACT 11:30"/>他們就這樣行，把捐項託<char style="pn" closed="true">巴拿巴</char>和<char style="pn" closed="true">掃羅</char>送到眾長老那裏。   
-<verse eid="ACT 11:30"/><verse eid="ACT 11:30"/></para>
+<verse eid="ACT 11:30"/></para>
   <chapter eid="ACT 11"/>
   <chapter number="12" style="c" sid="ACT 12"/>
   <para style="s1">雅各被殺，彼得被囚  
@@ -689,7 +689,7 @@
 <verse eid="ACT 12:3"/><verse number="4" style="v" sid="ACT 12:4"/><char style="pn" closed="true">希律</char>拿了<char style="pn" closed="true">彼得</char>，收在監裏，交付四班兵丁看守，每班四個人，意思要在逾越節後把他提出來，當着百姓<char style="add" closed="true">辦他</char>。  
 <verse eid="ACT 12:4"/><verse number="5" style="v" sid="ACT 12:5"/>於是<char style="pn" closed="true">彼得</char>被囚在監裏；教會卻為他切切地禱告上帝。   
 <verse eid="ACT 12:5"/></para>
-  <para style="s1">彼得獲救出獄  
+  <para style="s1" vid="ACT 12:5">彼得獲救出獄  
 </para>
   <para style="p"><verse number="6" style="v" sid="ACT 12:6"/><char style="pn" closed="true">希律</char>將要提他出來的前一夜，<char style="pn" closed="true">彼得</char>被兩條鐵鍊鎖着，睡在兩個兵丁當中；看守的人也在門外看守。  
 <verse eid="ACT 12:6"/><verse number="7" style="v" sid="ACT 12:7"/>忽然，有主的一個使者站在旁邊，屋裏有光照耀，天使拍<char style="pn" closed="true">彼得</char>的肋旁，拍醒了他，說：「快快起來！」那鐵鍊就從他手上脫落下來。  
@@ -706,7 +706,7 @@
 <verse eid="ACT 12:17"/><verse number="18" style="v" sid="ACT 12:18"/>到了天亮，兵丁擾亂得很，不知道<char style="pn" closed="true">彼得</char>往哪裏去了。  
 <verse eid="ACT 12:18"/><verse number="19" style="v" sid="ACT 12:19"/><char style="pn" closed="true">希律</char>找他，找不着，就審問看守的人，吩咐把他們拉去殺了。後來<char style="pn" closed="true">希律</char>離開<char style="pn" closed="true">猶太</char>，下<char style="pn" closed="true">凱撒利亞</char>去，住在那裏。   
 <verse eid="ACT 12:19"/></para>
-  <para style="s1">希律的死  
+  <para style="s1" vid="ACT 12:19">希律的死  
 </para>
   <para style="p"><verse number="20" style="v" sid="ACT 12:20"/><char style="pn" closed="true">希律</char>惱怒<char style="pn" closed="true">泰爾</char>、<char style="pn" closed="true">西頓</char>的人。他們那一帶地方是從王的地土得糧，因此就託了王的內侍臣<char style="pn" closed="true">伯拉斯都</char>的情，一心來求和。  
 <verse eid="ACT 12:20"/><verse number="21" style="v" sid="ACT 12:21"/><char style="pn" closed="true">希律</char>在所定的日子，穿上朝服，坐在位上，對他們講論一番。  
@@ -715,7 +715,7 @@
 <verse eid="ACT 12:23"/></para>
   <para style="p"><verse number="24" style="v" sid="ACT 12:24"/>上帝的道日見興旺，越發廣傳。  
 <verse eid="ACT 12:24"/><verse number="25" style="v" sid="ACT 12:25"/><char style="pn" closed="true">巴拿巴</char>和<char style="pn" closed="true">掃羅</char>辦完了他們供給的事，就從<char style="pn" closed="true">耶路撒冷</char>回來，帶着稱呼<char style="pn" closed="true">馬可</char>的<char style="pn" closed="true">約翰</char>同去。   
-<verse eid="ACT 12:25"/><verse eid="ACT 12:25"/></para>
+<verse eid="ACT 12:25"/></para>
   <chapter eid="ACT 12"/>
   <chapter number="13" style="c" sid="ACT 13"/>
   <para style="s1">巴拿巴和掃羅奉差遣  
@@ -724,7 +724,7 @@
 <verse eid="ACT 13:1"/><verse number="2" style="v" sid="ACT 13:2"/>他們事奉主、禁食的時候，聖靈說：「要為我分派<char style="pn" closed="true">巴拿巴</char>和<char style="pn" closed="true">掃羅</char>，去做我召他們所做的工。」  
 <verse eid="ACT 13:2"/><verse number="3" style="v" sid="ACT 13:3"/>於是禁食禱告，按手在他們<char style="add" closed="true">頭</char>上，就打發他們去了。   
 <verse eid="ACT 13:3"/></para>
-  <para style="s1">在塞浦路斯傳道  
+  <para style="s1" vid="ACT 13:3">在塞浦路斯傳道  
 </para>
   <para style="p"><verse number="4" style="v" sid="ACT 13:4"/>他們既被聖靈差遣，就下到<char style="pn" closed="true">西流基</char>，從那裏坐船往<char style="pn" closed="true">塞浦路斯</char>去。  
 <verse eid="ACT 13:4"/><verse number="5" style="v" sid="ACT 13:5"/>到了<char style="pn" closed="true">撒拉米</char>，就在<char style="pn" closed="true">猶太</char>人各會堂裏傳講上帝的道，也有<char style="pn" closed="true">約翰</char>作他們的幫手。  
@@ -736,7 +736,7 @@
 <verse eid="ACT 13:10"/><verse number="11" style="v" sid="ACT 13:11"/>現在主的手加在你身上，你要瞎眼，暫且不見日光。」他的眼睛立刻昏蒙黑暗，四下裏求人拉着手領他。  
 <verse eid="ACT 13:11"/><verse number="12" style="v" sid="ACT 13:12"/>方伯看見所做的事，很希奇主的道，就信了。   
 <verse eid="ACT 13:12"/></para>
-  <para style="s1">在彼西底的安提阿傳道  
+  <para style="s1" vid="ACT 13:12">在彼西底的安提阿傳道  
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 13:13"/><char style="pn" closed="true">保羅</char>和他的同人從<char style="pn" closed="true">帕弗</char>開船，來到<char style="pn" closed="true">旁非利亞</char>的<char style="pn" closed="true">別加</char>，<char style="pn" closed="true">約翰</char>就離開他們，回<char style="pn" closed="true">耶路撒冷</char>去。  
 <verse eid="ACT 13:13"/><verse number="14" style="v" sid="ACT 13:14"/>他們離了<char style="pn" closed="true">別加</char>往前行，來到<char style="pn" closed="true">彼西底</char>的<char style="pn" closed="true">安提阿</char>，在安息日進會堂坐下。  
@@ -762,19 +762,19 @@
 <verse eid="ACT 13:31"/><verse number="32" style="v" sid="ACT 13:32"/>我們也報好信息給你們，就是那應許祖宗的話，  
 <verse eid="ACT 13:32"/><verse number="33" style="v" sid="ACT 13:33"/>上帝已經向我們這作兒女的應驗，叫耶穌復活了。正如詩篇第二篇上記着說：  
 </para>
-  <para style="q1">你是我的兒子，  
+  <para style="q1" vid="ACT 13:33">你是我的兒子，  
 </para>
-  <para style="q1">我今日生你。   
+  <para style="q1" vid="ACT 13:33">我今日生你。   
 <verse eid="ACT 13:33"/></para>
   <para style="m"><verse number="34" style="v" sid="ACT 13:34"/>論到上帝叫他從死裏復活，不再歸於朽壞，就這樣說：  
 </para>
-  <para style="q1">我必將<char style="add" closed="true">所應許</char><char style="pn" closed="true">大衛</char>那聖潔、  
+  <para style="q1" vid="ACT 13:34">我必將<char style="add" closed="true">所應許</char><char style="pn" closed="true">大衛</char>那聖潔、  
 </para>
-  <para style="q1">可靠的<char style="add" closed="true">恩典</char>賜給你們。   
+  <para style="q1" vid="ACT 13:34">可靠的<char style="add" closed="true">恩典</char>賜給你們。   
 <verse eid="ACT 13:34"/></para>
   <para style="q1"><verse number="35" style="v" sid="ACT 13:35"/>又有一篇上說：  
 </para>
-  <para style="q1">你必不叫你的聖者見朽壞。   
+  <para style="q1" vid="ACT 13:35">你必不叫你的聖者見朽壞。   
 <verse eid="ACT 13:35"/></para>
   <para style="p"><verse number="36" style="v" sid="ACT 13:36"/>「<char style="pn" closed="true">大衛</char>在世的時候遵行了上帝的旨意，就睡了<note style="f" caller="-"> <char style="fr" closed="false">13:36 </char><char style="ft" closed="false">或譯：大衛按上帝的旨意服事了他那一世的人，就睡了</char></note>，歸到他祖宗那裏，已見朽壞；  
 <verse eid="ACT 13:36"/><verse number="37" style="v" sid="ACT 13:37"/>惟獨上帝所復活的，他並未見朽壞。  
@@ -783,13 +783,13 @@
 <verse eid="ACT 13:39"/><verse number="40" style="v" sid="ACT 13:40"/>所以，你們務要小心，免得先知書上所說的臨到你們。  
 <verse eid="ACT 13:40"/><verse number="41" style="v" sid="ACT 13:41"/>主<char style="add" closed="true">說</char>：  
 </para>
-  <para style="q1">你們這輕慢的人要觀看，要驚奇，要滅亡；  
+  <para style="q1" vid="ACT 13:41">你們這輕慢的人要觀看，要驚奇，要滅亡；  
 </para>
-  <para style="q1">因為在你們的時候，我行一件事，  
+  <para style="q1" vid="ACT 13:41">因為在你們的時候，我行一件事，  
 </para>
-  <para style="q1">雖有人告訴你們，  
+  <para style="q1" vid="ACT 13:41">雖有人告訴你們，  
 </para>
-  <para style="q1">你們總是不信。」   
+  <para style="q1" vid="ACT 13:41">你們總是不信。」   
 <verse eid="ACT 13:41"/></para>
   <para style="p"><verse number="42" style="v" sid="ACT 13:42"/>他們出會堂的時候，眾人請他們到下安息日再講這話給他們聽。  
 <verse eid="ACT 13:42"/><verse number="43" style="v" sid="ACT 13:43"/>散會以後，<char style="pn" closed="true">猶太</char>人和敬虔進<char style="pn" closed="true">猶太</char>教的人多有跟從<char style="pn" closed="true">保羅</char>、<char style="pn" closed="true">巴拿巴</char>的。二人對他們講道，勸他們務要恆久在上帝的恩中。   
@@ -799,16 +799,16 @@
 <verse eid="ACT 13:45"/><verse number="46" style="v" sid="ACT 13:46"/><char style="pn" closed="true">保羅</char>和<char style="pn" closed="true">巴拿巴</char>放膽說：「上帝的道先講給你們原是應當的；只因你們棄絕這道，斷定自己不配得永生，我們就轉向外邦人去。  
 <verse eid="ACT 13:46"/><verse number="47" style="v" sid="ACT 13:47"/>因為主曾這樣吩咐我們說：  
 </para>
-  <para style="q1">我已經立你作外邦人的光，  
+  <para style="q1" vid="ACT 13:47">我已經立你作外邦人的光，  
 </para>
-  <para style="q1">叫你施行救恩，直到地極。」   
+  <para style="q1" vid="ACT 13:47">叫你施行救恩，直到地極。」   
 <verse eid="ACT 13:47"/></para>
   <para style="p"><verse number="48" style="v" sid="ACT 13:48"/>外邦人聽見這話，就歡喜了，讚美上帝的道；凡預定得永生的人都信了。  
 <verse eid="ACT 13:48"/><verse number="49" style="v" sid="ACT 13:49"/>於是主的道傳遍了那一帶地方。  
 <verse eid="ACT 13:49"/><verse number="50" style="v" sid="ACT 13:50"/>但<char style="pn" closed="true">猶太</char>人挑唆虔敬、尊貴的婦女和城內有名望的人，逼迫<char style="pn" closed="true">保羅</char>、<char style="pn" closed="true">巴拿巴</char>，將他們趕出境外。  
 <verse eid="ACT 13:50"/><verse number="51" style="v" sid="ACT 13:51"/>二人對着眾人跺下腳上的塵土，就往<char style="pn" closed="true">以哥念</char>去了。  
 <verse eid="ACT 13:51"/><verse number="52" style="v" sid="ACT 13:52"/>門徒滿心喜樂，又被聖靈充滿。   
-<verse eid="ACT 13:52"/><verse eid="ACT 13:52"/></para>
+<verse eid="ACT 13:52"/></para>
   <chapter eid="ACT 13"/>
   <chapter number="14" style="c" sid="ACT 14"/>
   <para style="s1">在以哥念傳道  
@@ -821,7 +821,7 @@
 <verse eid="ACT 14:5"/><verse number="6" style="v" sid="ACT 14:6"/>使徒知道了，就逃往<char style="pn" closed="true">呂高尼</char>的<char style="pn" closed="true">路司得</char>、<char style="pn" closed="true">特庇</char>兩個城和周圍地方去，  
 <verse eid="ACT 14:6"/><verse number="7" style="v" sid="ACT 14:7"/>在那裏傳福音。   
 <verse eid="ACT 14:7"/></para>
-  <para style="s1">在路司得傳道  
+  <para style="s1" vid="ACT 14:7">在路司得傳道  
 </para>
   <para style="p"><verse number="8" style="v" sid="ACT 14:8"/><char style="pn" closed="true">路司得</char>城裏坐着一個兩腳無力的人，生來是瘸腿的，從來沒有走過。  
 <verse eid="ACT 14:8"/><verse number="9" style="v" sid="ACT 14:9"/>他聽<char style="pn" closed="true">保羅</char>講道，<char style="pn" closed="true">保羅</char>定睛看他，見他有信心，可得痊癒，  
@@ -837,9 +837,9 @@
 <verse eid="ACT 14:18"/><verse number="19" style="v" sid="ACT 14:19"/>但有些<char style="pn" closed="true">猶太</char>人從<char style="pn" closed="true">安提阿</char>和<char style="pn" closed="true">以哥念</char>來，挑唆眾人，就用石頭打<char style="pn" closed="true">保羅</char>，以為他是死了，便拖到城外。  
 <verse eid="ACT 14:19"/><verse number="20" style="v" sid="ACT 14:20"/>門徒正圍着他，他就起來，走進城去。  
 </para>
-  <para style="s1">回到敘利亞的安提阿  
+  <para style="s1" vid="ACT 14:20">回到敘利亞的安提阿  
 </para>
-  <para style="p">第二天，同<char style="pn" closed="true">巴拿巴</char>往<char style="pn" closed="true">特庇</char>去，  
+  <para style="p" vid="ACT 14:20">第二天，同<char style="pn" closed="true">巴拿巴</char>往<char style="pn" closed="true">特庇</char>去，  
 <verse eid="ACT 14:20"/><verse number="21" style="v" sid="ACT 14:21"/>對那城裏<char style="add" closed="true">的人</char>傳了福音，使好些人作門徒，就回<char style="pn" closed="true">路司得</char>、<char style="pn" closed="true">以哥念</char>、<char style="pn" closed="true">安提阿</char>去，  
 <verse eid="ACT 14:21"/><verse number="22" style="v" sid="ACT 14:22"/>堅固門徒的心，勸他們恆守所信的道；又說：「我們進入上帝的國，必須經歷許多艱難。」  
 <verse eid="ACT 14:22"/><verse number="23" style="v" sid="ACT 14:23"/>二人在各教會中選立了長老，又禁食禱告，就把他們交託所信的主。  
@@ -848,7 +848,7 @@
 <verse eid="ACT 14:25"/><verse number="26" style="v" sid="ACT 14:26"/>從那裏坐船，往<char style="pn" closed="true">安提阿</char>去。當初，他們被眾人所託、蒙上帝之恩、要辦現在所做之工，就是在這地方。  
 <verse eid="ACT 14:26"/><verse number="27" style="v" sid="ACT 14:27"/>到了那裏，聚集了會眾，就述說上帝藉他們所行的一切事，並上帝怎樣為外邦人開了信道的門。  
 <verse eid="ACT 14:27"/><verse number="28" style="v" sid="ACT 14:28"/>二人就在那裏同門徒住了多日。   
-<verse eid="ACT 14:28"/><verse eid="ACT 14:28"/></para>
+<verse eid="ACT 14:28"/></para>
   <chapter eid="ACT 14"/>
   <chapter number="15" style="c" sid="ACT 15"/>
   <para style="s1">耶路撒冷會議  
@@ -872,17 +872,17 @@
 <verse eid="ACT 15:14"/><verse number="15" style="v" sid="ACT 15:15"/>眾先知的話也與這意思相合。  
 <verse eid="ACT 15:15"/><verse number="16" style="v" sid="ACT 15:16"/>正如<char style="add" closed="true">經上</char>所寫的：  
 </para>
-  <para style="q1">此後，我要回來，  
+  <para style="q1" vid="ACT 15:16">此後，我要回來，  
 </para>
-  <para style="q1">重新修造<char style="pn" closed="true">大衛</char>倒塌的帳幕，  
+  <para style="q1" vid="ACT 15:16">重新修造<char style="pn" closed="true">大衛</char>倒塌的帳幕，  
 </para>
-  <para style="q1">把那破壞的重新修造建立起來，   
+  <para style="q1" vid="ACT 15:16">把那破壞的重新修造建立起來，   
 <verse eid="ACT 15:16"/></para>
   <para style="q1"><verse number="17" style="v" sid="ACT 15:17"/>叫餘剩的人，  
 </para>
-  <para style="q1">就是凡稱為我名下的外邦人，  
+  <para style="q1" vid="ACT 15:17">就是凡稱為我名下的外邦人，  
 </para>
-  <para style="q1">都尋求主。   
+  <para style="q1" vid="ACT 15:17">都尋求主。   
 <verse eid="ACT 15:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="ACT 15:18"/>這話是從創世以來顯明這事的主說的。   
 <verse eid="ACT 15:18"/></para>
@@ -890,7 +890,7 @@
 <verse eid="ACT 15:19"/><verse number="20" style="v" sid="ACT 15:20"/>只要寫信，吩咐他們禁戒偶像的污穢和姦淫，並勒死的牲畜和血。  
 <verse eid="ACT 15:20"/><verse number="21" style="v" sid="ACT 15:21"/>因為從古以來，<char style="pn" closed="true">摩西</char><char style="add" closed="true">的書</char>在各城有人傳講，每逢安息日，在會堂裏誦讀。」   
 <verse eid="ACT 15:21"/></para>
-  <para style="s1">會議的覆函  
+  <para style="s1" vid="ACT 15:21">會議的覆函  
 </para>
   <para style="p"><verse number="22" style="v" sid="ACT 15:22"/>那時，使徒和長老並全教會定意從他們中間揀選人，差他們和<char style="pn" closed="true">保羅</char>、<char style="pn" closed="true">巴拿巴</char>同往<char style="pn" closed="true">安提阿</char>去；<char style="add" closed="true">所揀選的</char>就是稱呼<char style="pn" closed="true">巴撒巴</char>的<char style="pn" closed="true">猶大</char>和<char style="pn" closed="true">西拉</char>。這兩個人在弟兄中是作首領的。  
 <verse eid="ACT 15:22"/><verse number="23" style="v" sid="ACT 15:23"/>於是寫信交付他們，內中說：「使徒和作長老的弟兄們問<char style="pn" closed="true">安提阿</char>、<char style="pn" closed="true">敘利亞</char>、<char style="pn" closed="true">基利家</char>外邦眾弟兄的安。  
@@ -907,7 +907,7 @@
 <verse eid="ACT 15:32"/><verse number="33" style="v" sid="ACT 15:33"/>住了些日子，弟兄們打發他們平平安安地回到差遣他們的人那裏去。<note style="f" caller="-"> <char style="fr" closed="false">15:33 </char><char style="ft" closed="false">有古卷加：<char style="fv" closed="true">34</char></char><char style="ft" closed="false">惟有西拉定意仍住在那裏。</char></note>  
 <verse eid="ACT 15:33"/><verse number="35" style="v" sid="ACT 15:35"/>但<char style="pn" closed="true">保羅</char>和<char style="pn" closed="true">巴拿巴</char>仍住在<char style="pn" closed="true">安提阿</char>，和許多別人一同教訓人，傳主的道。   
 <verse eid="ACT 15:35"/></para>
-  <para style="s1">保羅和巴拿巴分手  
+  <para style="s1" vid="ACT 15:35">保羅和巴拿巴分手  
 </para>
   <para style="p"><verse number="36" style="v" sid="ACT 15:36"/>過了些日子，<char style="pn" closed="true">保羅</char>對<char style="pn" closed="true">巴拿巴</char>說：「我們可以回到從前宣傳主道的各城，看望弟兄們景況如何。」  
 <verse eid="ACT 15:36"/><verse number="37" style="v" sid="ACT 15:37"/><char style="pn" closed="true">巴拿巴</char>有意要帶稱呼<char style="pn" closed="true">馬可</char>的<char style="pn" closed="true">約翰</char>同去；  
@@ -915,7 +915,7 @@
 <verse eid="ACT 15:38"/><verse number="39" style="v" sid="ACT 15:39"/>於是二人起了爭論，甚至彼此分開。<char style="pn" closed="true">巴拿巴</char>帶着<char style="pn" closed="true">馬可</char>，坐船往<char style="pn" closed="true">塞浦路斯</char>去；  
 <verse eid="ACT 15:39"/><verse number="40" style="v" sid="ACT 15:40"/><char style="pn" closed="true">保羅</char>揀選了<char style="pn" closed="true">西拉</char>，也出去，蒙弟兄們把他交於主的恩中。  
 <verse eid="ACT 15:40"/><verse number="41" style="v" sid="ACT 15:41"/>他就走遍<char style="pn" closed="true">敘利亞</char>、<char style="pn" closed="true">基利家</char>，堅固眾教會。   
-<verse eid="ACT 15:41"/><verse eid="ACT 15:41"/></para>
+<verse eid="ACT 15:41"/></para>
   <chapter eid="ACT 15"/>
   <chapter number="16" style="c" sid="ACT 16"/>
   <para style="s1">提摩太跟保羅、西拉同工  
@@ -926,7 +926,7 @@
 <verse eid="ACT 16:3"/><verse number="4" style="v" sid="ACT 16:4"/>他們經過各城，把<char style="pn" closed="true">耶路撒冷</char>使徒和長老所定的條規交給門徒遵守。  
 <verse eid="ACT 16:4"/><verse number="5" style="v" sid="ACT 16:5"/>於是眾教會信心越發堅固，人數天天加增。   
 <verse eid="ACT 16:5"/></para>
-  <para style="s1">保羅看見馬其頓人的異象  
+  <para style="s1" vid="ACT 16:5">保羅看見馬其頓人的異象  
 </para>
   <para style="p"><verse number="6" style="v" sid="ACT 16:6"/>聖靈既然禁止他們在<char style="pn" closed="true">亞細亞</char>講道，他們就經過<char style="pn" closed="true">弗呂家</char>、<char style="pn" closed="true">加拉太</char>一帶地方。  
 <verse eid="ACT 16:6"/><verse number="7" style="v" sid="ACT 16:7"/>到了<char style="pn" closed="true">每西亞</char>的邊界，他們想要往<char style="pn" closed="true">庇推尼</char>去，耶穌的靈卻不許。  
@@ -934,7 +934,7 @@
 <verse eid="ACT 16:8"/><verse number="9" style="v" sid="ACT 16:9"/>在夜間有異象現與<char style="pn" closed="true">保羅</char>。有一個<char style="pn" closed="true">馬其頓</char>人站着求他說：「請你過到<char style="pn" closed="true">馬其頓</char>來幫助我們。」  
 <verse eid="ACT 16:9"/><verse number="10" style="v" sid="ACT 16:10"/><char style="pn" closed="true">保羅</char>既看見這異象，我們隨即想要往<char style="pn" closed="true">馬其頓</char>去，以為上帝召我們傳福音給那裏的人聽。   
 <verse eid="ACT 16:10"/></para>
-  <para style="s1">呂底亞歸主  
+  <para style="s1" vid="ACT 16:10">呂底亞歸主  
 </para>
   <para style="p"><verse number="11" style="v" sid="ACT 16:11"/>於是從<char style="pn" closed="true">特羅亞</char>開船，一直行到<char style="pn" closed="true">撒摩特喇</char>，第二天到了<char style="pn" closed="true">尼亞坡里</char>。  
 <verse eid="ACT 16:11"/><verse number="12" style="v" sid="ACT 16:12"/>從那裏來到<char style="pn" closed="true">腓立比</char>，就是<char style="pn" closed="true">馬其頓</char>這一方的頭一個城，也是<char style="add" closed="true"><char style="pn" closed="true">羅馬</char></char>的駐防城。我們在這城裏住了幾天。  
@@ -942,7 +942,7 @@
 <verse eid="ACT 16:13"/><verse number="14" style="v" sid="ACT 16:14"/>有一個賣紫色布疋的婦人，名叫<char style="pn" closed="true">呂底亞</char>，是<char style="pn" closed="true">推雅推喇</char>城的人，素來敬拜上帝。她聽見了，主就開導她的心，叫她留心聽<char style="pn" closed="true">保羅</char>所講的話。  
 <verse eid="ACT 16:14"/><verse number="15" style="v" sid="ACT 16:15"/>她和她一家既領了洗，便求我們說：「你們若以為我是真信主的<note style="f" caller="-"> <char style="fr" closed="false">16:15 </char><char style="ft" closed="false">或譯：你們若以為我是忠心事主的</char></note>，請到我家裏來住」；於是強留我們。   
 <verse eid="ACT 16:15"/></para>
-  <para style="s1">在腓立比被囚  
+  <para style="s1" vid="ACT 16:15">在腓立比被囚  
 </para>
   <para style="p"><verse number="16" style="v" sid="ACT 16:16"/>後來，我們往那禱告的地方去。有一個使女迎着面來，她被巫鬼所附，用法術，叫她主人們大得財利。  
 <verse eid="ACT 16:16"/><verse number="17" style="v" sid="ACT 16:17"/>她跟隨<char style="pn" closed="true">保羅</char>和我們，喊着說：「這些人是至高上帝的僕人，對你們傳說救人的道。」  
@@ -971,7 +971,7 @@
 <verse eid="ACT 16:37"/><verse number="38" style="v" sid="ACT 16:38"/>差役把這話回稟官長。官長聽見他們是<char style="pn" closed="true">羅馬</char>人，就害怕了，  
 <verse eid="ACT 16:38"/><verse number="39" style="v" sid="ACT 16:39"/>於是來勸他們，領他們出來，請他們離開那城。  
 <verse eid="ACT 16:39"/><verse number="40" style="v" sid="ACT 16:40"/>二人出了監，往<char style="pn" closed="true">呂底亞</char>家裏去， 見了弟兄們，勸慰他們一番，就走了。   
-<verse eid="ACT 16:40"/><verse eid="ACT 16:40"/></para>
+<verse eid="ACT 16:40"/></para>
   <chapter eid="ACT 16"/>
   <chapter number="17" style="c" sid="ACT 17"/>
   <para style="s1">帖撒羅尼迦的騷動  
@@ -986,7 +986,7 @@
 <verse eid="ACT 17:7"/><verse number="8" style="v" sid="ACT 17:8"/>眾人和地方官聽見這話，就驚慌了；  
 <verse eid="ACT 17:8"/><verse number="9" style="v" sid="ACT 17:9"/>於是取了<char style="pn" closed="true">耶孫</char>和其餘之人的保狀，就釋放了他們。   
 <verse eid="ACT 17:9"/></para>
-  <para style="s1">使徒們在庇哩亞傳道  
+  <para style="s1" vid="ACT 17:9">使徒們在庇哩亞傳道  
 </para>
   <para style="p"><verse number="10" style="v" sid="ACT 17:10"/>弟兄們隨即在夜間打發<char style="pn" closed="true">保羅</char>和<char style="pn" closed="true">西拉</char>往<char style="pn" closed="true">庇哩亞</char>去。二人到了，就進入<char style="pn" closed="true">猶太</char>人的會堂。  
 <verse eid="ACT 17:10"/><verse number="11" style="v" sid="ACT 17:11"/>這地方的人賢於<char style="pn" closed="true">帖撒羅尼迦</char>的人，甘心領受這道，天天考查聖經，要曉得這道是與不是。  
@@ -995,7 +995,7 @@
 <verse eid="ACT 17:13"/><verse number="14" style="v" sid="ACT 17:14"/>當時弟兄們便打發<char style="pn" closed="true">保羅</char>往海邊去，<char style="pn" closed="true">西拉</char>和<char style="pn" closed="true">提摩太</char>仍住在<char style="pn" closed="true">庇哩亞</char>。  
 <verse eid="ACT 17:14"/><verse number="15" style="v" sid="ACT 17:15"/>送<char style="pn" closed="true">保羅</char>的人帶他到了<char style="pn" closed="true">雅典</char>，既領了<char style="pn" closed="true">保羅</char>的命，叫<char style="pn" closed="true">西拉</char>和<char style="pn" closed="true">提摩太</char>速速到他這裏來，就回去了。   
 <verse eid="ACT 17:15"/></para>
-  <para style="s1">保羅在雅典  
+  <para style="s1" vid="ACT 17:15">保羅在雅典  
 </para>
   <para style="p"><verse number="16" style="v" sid="ACT 17:16"/><char style="pn" closed="true">保羅</char>在<char style="pn" closed="true">雅典</char>等候他們的時候，看見滿城都是偶像，就心裏着急；  
 <verse eid="ACT 17:16"/><verse number="17" style="v" sid="ACT 17:17"/>於是在會堂裏與<char style="pn" closed="true">猶太</char>人和虔敬的人，並每日在市上所遇見的人，辯論。  
@@ -1018,7 +1018,7 @@
   <para style="p"><verse number="32" style="v" sid="ACT 17:32"/>眾人聽見從死裏復活的話，就有譏誚他的；又有人說：「我們再聽你講這個吧！」  
 <verse eid="ACT 17:32"/><verse number="33" style="v" sid="ACT 17:33"/>於是<char style="pn" closed="true">保羅</char>從他們當中出去了。  
 <verse eid="ACT 17:33"/><verse number="34" style="v" sid="ACT 17:34"/>但有幾個人貼近他，信了<char style="add" closed="true">主</char>，其中有<char style="pn" closed="true">亞略‧巴古</char>的官<char style="pn" closed="true">丟尼修</char>，並一個婦人，名叫<char style="pn" closed="true">大馬哩</char>，還有別人一同信從。   
-<verse eid="ACT 17:34"/><verse eid="ACT 17:34"/></para>
+<verse eid="ACT 17:34"/></para>
   <chapter eid="ACT 17"/>
   <chapter number="18" style="c" sid="ACT 18"/>
   <para style="s1">保羅在哥林多  
@@ -1043,7 +1043,7 @@
 <verse eid="ACT 18:15"/><verse number="16" style="v" sid="ACT 18:16"/>就把他們攆出公堂。  
 <verse eid="ACT 18:16"/><verse number="17" style="v" sid="ACT 18:17"/>眾人便揪住管會堂的<char style="pn" closed="true">所提尼</char>，在堂前打他。這些事<char style="pn" closed="true">迦流</char>都不管。   
 <verse eid="ACT 18:17"/></para>
-  <para style="s1">保羅回到安提阿  
+  <para style="s1" vid="ACT 18:17">保羅回到安提阿  
 </para>
   <para style="p"><verse number="18" style="v" sid="ACT 18:18"/><char style="pn" closed="true">保羅</char>又住了多日，就辭別了弟兄，坐船往<char style="pn" closed="true">敘利亞</char>去；<char style="pn" closed="true">百基拉</char>、<char style="pn" closed="true">亞居拉</char>和他同去。他因為許過願，就在<char style="pn" closed="true">堅革哩</char>剪了頭髮。  
 <verse eid="ACT 18:18"/><verse number="19" style="v" sid="ACT 18:19"/>到了<char style="pn" closed="true">以弗所</char>，<char style="pn" closed="true">保羅</char>就把他們留在那裏，自己進了會堂，和<char style="pn" closed="true">猶太</char>人辯論。  
@@ -1052,14 +1052,14 @@
 <verse eid="ACT 18:21"/><verse number="22" style="v" sid="ACT 18:22"/>在<char style="pn" closed="true">凱撒利亞</char>下了船，就上<char style="add" closed="true"><char style="pn" closed="true">耶路撒冷</char></char>去問教會安，隨後下<char style="pn" closed="true">安提阿</char>去。  
 <verse eid="ACT 18:22"/><verse number="23" style="v" sid="ACT 18:23"/>住了些日子，又離開那裏，挨次經過<char style="pn" closed="true">加拉太</char>和<char style="pn" closed="true">弗呂家</char>地方，堅固眾門徒。   
 <verse eid="ACT 18:23"/></para>
-  <para style="s1">亞波羅在以弗所講道  
+  <para style="s1" vid="ACT 18:23">亞波羅在以弗所講道  
 </para>
   <para style="p"><verse number="24" style="v" sid="ACT 18:24"/>有一個<char style="pn" closed="true">猶太</char>人，名叫<char style="pn" closed="true">亞波羅</char>，來到<char style="pn" closed="true">以弗所</char>。他生在<char style="pn" closed="true">亞歷山大</char>，是有學問<note style="f" caller="-"> <char style="fr" closed="false">18:24 </char><char style="ft" closed="false">或譯：口才</char></note>的，最能講解聖經。  
 <verse eid="ACT 18:24"/><verse number="25" style="v" sid="ACT 18:25"/>這人已經在主的道上受了教訓，心裏火熱，將耶穌的事詳細講論教訓人；只是他單曉得<char style="pn" closed="true">約翰</char>的洗禮。  
 <verse eid="ACT 18:25"/><verse number="26" style="v" sid="ACT 18:26"/>他在會堂裏放膽講道；<char style="pn" closed="true">百基拉</char>、<char style="pn" closed="true">亞居拉</char>聽見，就接他來，將上帝的道給他講解更加詳細。  
 <verse eid="ACT 18:26"/><verse number="27" style="v" sid="ACT 18:27"/>他想要往<char style="pn" closed="true">亞該亞</char>去，弟兄們就勉勵他，並寫信請門徒接待他<note style="f" caller="-"> <char style="fr" closed="false">18:27 </char><char style="ft" closed="false">或譯：弟兄們就寫信勸門徒接待他</char></note>。他到了那裏，多幫助那蒙恩信主的人，  
 <verse eid="ACT 18:27"/><verse number="28" style="v" sid="ACT 18:28"/>在眾人面前極有能力駁倒<char style="pn" closed="true">猶太</char>人，引聖經證明耶穌是基督。   
-<verse eid="ACT 18:28"/><verse eid="ACT 18:28"/></para>
+<verse eid="ACT 18:28"/></para>
   <chapter eid="ACT 18"/>
   <chapter number="19" style="c" sid="ACT 19"/>
   <para style="s1">保羅在以弗所  
@@ -1076,7 +1076,7 @@
 <verse eid="ACT 19:8"/><verse number="9" style="v" sid="ACT 19:9"/>後來，有些人心裏剛硬不信，在眾人面前毀謗這道，<char style="pn" closed="true">保羅</char>就離開他們，也叫門徒與他們分離，便在<char style="pn" closed="true">推喇奴</char>的學房天天辯論。  
 <verse eid="ACT 19:9"/><verse number="10" style="v" sid="ACT 19:10"/>這樣有兩年之久，叫一切住在<char style="pn" closed="true">亞細亞</char>的，無論是<char style="pn" closed="true">猶太</char>人，是<char style="pn" closed="true">希臘</char>人，都聽見主的道。   
 <verse eid="ACT 19:10"/></para>
-  <para style="s1">士基瓦的兒子們  
+  <para style="s1" vid="ACT 19:10">士基瓦的兒子們  
 </para>
   <para style="p"><verse number="11" style="v" sid="ACT 19:11"/>上帝藉<char style="pn" closed="true">保羅</char>的手行了些非常的奇事；  
 <verse eid="ACT 19:11"/><verse number="12" style="v" sid="ACT 19:12"/>甚至有人從<char style="pn" closed="true">保羅</char>身上拿手巾或圍裙放在病人身上，病就退了，惡鬼也出去了。  
@@ -1089,7 +1089,7 @@
 <verse eid="ACT 19:18"/><verse number="19" style="v" sid="ACT 19:19"/>平素行邪術的，也有許多人把書拿來，堆積在眾人面前焚燒。他們算計書價，便知道共合五萬塊錢。  
 <verse eid="ACT 19:19"/><verse number="20" style="v" sid="ACT 19:20"/>主的道大大興旺，而且得勝，就是這樣。   
 <verse eid="ACT 19:20"/></para>
-  <para style="s1">以弗所的暴動  
+  <para style="s1" vid="ACT 19:20">以弗所的暴動  
 </para>
   <para style="p"><verse number="21" style="v" sid="ACT 19:21"/>這些事完了，<char style="pn" closed="true">保羅</char>心裏定意經過了<char style="pn" closed="true">馬其頓</char>、<char style="pn" closed="true">亞該亞</char>，就往<char style="pn" closed="true">耶路撒冷</char>去；又說：「我到了那裏以後，也必須往<char style="pn" closed="true">羅馬</char>去看看。」  
 <verse eid="ACT 19:21"/><verse number="22" style="v" sid="ACT 19:22"/>於是從幫助他的人中打發<char style="pn" closed="true">提摩太</char>、<char style="pn" closed="true">以拉都</char>二人往<char style="pn" closed="true">馬其頓</char>去，自己暫時等在<char style="pn" closed="true">亞細亞</char>。   
@@ -1114,7 +1114,7 @@
 <verse eid="ACT 19:38"/><verse number="39" style="v" sid="ACT 19:39"/>你們若問別的事，就可以照常例聚集斷定。  
 <verse eid="ACT 19:39"/><verse number="40" style="v" sid="ACT 19:40"/>今日的擾亂本是無緣無故，我們難免被查問。論到這樣聚眾，我們也說不出所以然來。」  
 <verse eid="ACT 19:40"/><verse number="41" style="v" sid="ACT 19:41"/>說了這話，便叫眾人散去。   
-<verse eid="ACT 19:41"/><verse eid="ACT 19:41"/></para>
+<verse eid="ACT 19:41"/></para>
   <chapter eid="ACT 19"/>
   <chapter number="20" style="c" sid="ACT 20"/>
   <para style="s1">保羅再訪問馬其頓和希臘  
@@ -1126,7 +1126,7 @@
 <verse eid="ACT 20:4"/><verse number="5" style="v" sid="ACT 20:5"/>這些人先走，在<char style="pn" closed="true">特羅亞</char>等候我們。  
 <verse eid="ACT 20:5"/><verse number="6" style="v" sid="ACT 20:6"/>過了除酵的日子，我們從<char style="pn" closed="true">腓立比</char>開船，五天到了<char style="pn" closed="true">特羅亞</char>，和他們相會，在那裏住了七天。   
 <verse eid="ACT 20:6"/></para>
-  <para style="s1">保羅最後一次訪問特羅亞  
+  <para style="s1" vid="ACT 20:6">保羅最後一次訪問特羅亞  
 </para>
   <para style="p"><verse number="7" style="v" sid="ACT 20:7"/>七日的第一日，我們聚會擘餅的時候，<char style="pn" closed="true">保羅</char>因為要次日起行，就與他們講論，直講到半夜。  
 <verse eid="ACT 20:7"/><verse number="8" style="v" sid="ACT 20:8"/>我們聚會的那座樓上，有好些燈燭。  
@@ -1135,14 +1135,14 @@
 <verse eid="ACT 20:10"/><verse number="11" style="v" sid="ACT 20:11"/><char style="pn" closed="true">保羅</char>又上去，擘餅，吃了，談論許久，直到天亮，這才走了。  
 <verse eid="ACT 20:11"/><verse number="12" style="v" sid="ACT 20:12"/>有人把那童子活活地領來，得的安慰不小。   
 <verse eid="ACT 20:12"/></para>
-  <para style="s1">從特羅亞到米利都  
+  <para style="s1" vid="ACT 20:12">從特羅亞到米利都  
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 20:13"/>我們先上船，開往<char style="pn" closed="true">亞朔</char>去，意思要在那裏接<char style="pn" closed="true">保羅</char>；因為他是這樣安排的，他自己打算要步行。  
 <verse eid="ACT 20:13"/><verse number="14" style="v" sid="ACT 20:14"/>他既在<char style="pn" closed="true">亞朔</char>與我們相會，我們就接他上船，來到<char style="pn" closed="true">米推利尼</char>。  
 <verse eid="ACT 20:14"/><verse number="15" style="v" sid="ACT 20:15"/>從那裏開船，次日到了<char style="pn" closed="true">基阿</char>的對面；又次日，在<char style="pn" closed="true">撒摩</char>靠岸；又次日，來到<char style="pn" closed="true">米利都</char>。  
 <verse eid="ACT 20:15"/><verse number="16" style="v" sid="ACT 20:16"/>乃因<char style="pn" closed="true">保羅</char>早已定意越過<char style="pn" closed="true">以弗所</char>，免得在<char style="pn" closed="true">亞細亞</char>耽延，他急忙前走，巴不得趕五旬節能到<char style="pn" closed="true">耶路撒冷</char>。   
 <verse eid="ACT 20:16"/></para>
-  <para style="s1">保羅向以弗所長老發表談話  
+  <para style="s1" vid="ACT 20:16">保羅向以弗所長老發表談話  
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 20:17"/><char style="pn" closed="true">保羅</char>從<char style="pn" closed="true">米利都</char>打發人往<char style="pn" closed="true">以弗所</char>去，請教會的長老來。  
 <verse eid="ACT 20:17"/><verse number="18" style="v" sid="ACT 20:18"/>他們來了，<char style="pn" closed="true">保羅</char>就說：「你們知道，自從我到<char style="pn" closed="true">亞細亞</char>的日子以來，在你們中間始終為人如何，  
@@ -1168,7 +1168,7 @@
   <para style="p"><verse number="36" style="v" sid="ACT 20:36"/><char style="pn" closed="true">保羅</char>說完了這話，就跪下同眾人禱告。  
 <verse eid="ACT 20:36"/><verse number="37" style="v" sid="ACT 20:37"/>眾人痛哭，抱着<char style="pn" closed="true">保羅</char>的頸項，和他親嘴。  
 <verse eid="ACT 20:37"/><verse number="38" style="v" sid="ACT 20:38"/>叫他們最傷心的，就是他說「以後不能再見我的面」那句話，於是送他上船去了。   
-<verse eid="ACT 20:38"/><verse eid="ACT 20:38"/></para>
+<verse eid="ACT 20:38"/></para>
   <chapter eid="ACT 20"/>
   <chapter number="21" style="c" sid="ACT 21"/>
   <para style="s1">保羅上耶路撒冷  
@@ -1192,7 +1192,7 @@
   <para style="p"><verse number="15" style="v" sid="ACT 21:15"/>過了幾日，我們收拾行李上<char style="pn" closed="true">耶路撒冷</char>去。  
 <verse eid="ACT 21:15"/><verse number="16" style="v" sid="ACT 21:16"/>有<char style="pn" closed="true">凱撒利亞</char>的幾個門徒和我們同去，帶我們到一個久為<note style="f" caller="-"> <char style="fr" closed="false">21:16 </char><char style="ft" closed="false">久為：或譯老</char></note>門徒的家裏，叫我們與他同住；他名叫<char style="pn" closed="true">拿孫</char>，是<char style="pn" closed="true">塞浦路斯</char>人。   
 <verse eid="ACT 21:16"/></para>
-  <para style="s1">保羅訪問雅各  
+  <para style="s1" vid="ACT 21:16">保羅訪問雅各  
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 21:17"/>到了<char style="pn" closed="true">耶路撒冷</char>，弟兄們歡歡喜喜地接待我們。  
 <verse eid="ACT 21:17"/><verse number="18" style="v" sid="ACT 21:18"/>第二天，<char style="pn" closed="true">保羅</char>同我們去見<char style="pn" closed="true">雅各</char>；長老們也都在那裏。  
@@ -1205,7 +1205,7 @@
 <verse eid="ACT 21:24"/><verse number="25" style="v" sid="ACT 21:25"/>至於信主的外邦人，我們已經寫信擬定，叫他們謹忌那祭偶像之物，和血，並勒死的牲畜，與姦淫。」  
 <verse eid="ACT 21:25"/><verse number="26" style="v" sid="ACT 21:26"/>於是<char style="pn" closed="true">保羅</char>帶着那四個人，第二天與他們一同行了潔淨的禮，進了殿，報明潔淨的日期滿足，只等<char style="add" closed="true">祭司</char>為他們各人獻祭。   
 <verse eid="ACT 21:26"/></para>
-  <para style="s1">保羅在聖殿裏被捕  
+  <para style="s1" vid="ACT 21:26">保羅在聖殿裏被捕  
 </para>
   <para style="p"><verse number="27" style="v" sid="ACT 21:27"/>那七日將完，從<char style="pn" closed="true">亞細亞</char>來的<char style="pn" closed="true">猶太</char>人看見<char style="pn" closed="true">保羅</char>在殿裏，就聳動了眾人，下手拿他，  
 <verse eid="ACT 21:27"/><verse number="28" style="v" sid="ACT 21:28"/>喊叫說：「<char style="pn" closed="true">以色列</char>人來幫助，這就是在各處教訓眾人糟踐<char style="add" closed="true">我們</char>百姓和律法，並這地方的。他又帶着<char style="pn" closed="true">希臘</char>人進殿，污穢了這聖地。」（  
@@ -1218,13 +1218,13 @@
 <verse eid="ACT 21:34"/><verse number="35" style="v" sid="ACT 21:35"/>到了臺階上，眾人擠得兇猛，兵丁只得將<char style="pn" closed="true">保羅</char>抬起來。  
 <verse eid="ACT 21:35"/><verse number="36" style="v" sid="ACT 21:36"/>眾人跟在後面，喊着說：「除掉他！」   
 <verse eid="ACT 21:36"/></para>
-  <para style="s1">保羅為自己辯護  
+  <para style="s1" vid="ACT 21:36">保羅為自己辯護  
 </para>
   <para style="p"><verse number="37" style="v" sid="ACT 21:37"/>將要帶他進營樓，<char style="pn" closed="true">保羅</char>對千夫長說：「我對你說句話可以不可以？」他說：「你懂得希臘話嗎？  
 <verse eid="ACT 21:37"/><verse number="38" style="v" sid="ACT 21:38"/>你莫非是從前作亂、帶領四千兇徒往曠野去的那<char style="pn" closed="true">埃及</char>人嗎？」  
 <verse eid="ACT 21:38"/><verse number="39" style="v" sid="ACT 21:39"/><char style="pn" closed="true">保羅</char>說：「我本是<char style="pn" closed="true">猶太</char>人，生在<char style="pn" closed="true">基利家</char>的<char style="pn" closed="true">大數</char>，並不是無名小城的人。求你准我對百姓說話。」  
 <verse eid="ACT 21:39"/><verse number="40" style="v" sid="ACT 21:40"/>千夫長准了。<char style="pn" closed="true">保羅</char>就站在臺階上，向百姓擺手，他們都靜默無聲，<char style="pn" closed="true">保羅</char>便用希伯來話對他們說：   
-<verse eid="ACT 21:40"/><verse eid="ACT 21:40"/></para>
+<verse eid="ACT 21:40"/></para>
   <chapter eid="ACT 21"/>
   <chapter number="22" style="c" sid="ACT 22"/>
   <para style="p"><verse number="1" style="v" sid="ACT 22:1"/>「諸位父兄請聽，我現在對你們分訴。」  
@@ -1233,9 +1233,9 @@
 <verse eid="ACT 22:3"/><verse number="4" style="v" sid="ACT 22:4"/>我也曾逼迫奉這道的人，直到死地，無論男女都鎖拿下監。  
 <verse eid="ACT 22:4"/><verse number="5" style="v" sid="ACT 22:5"/>這是大祭司和眾長老都可以給我作見證的。我又領了他們達與弟兄的書信，往<char style="pn" closed="true">大馬士革</char>去，要把在那裏<char style="add" closed="true">奉這道</char>的人鎖拿，帶到<char style="pn" closed="true">耶路撒冷</char>受刑。」   
 <verse eid="ACT 22:5"/></para>
-  <para style="s1">保羅敘述歸主的經過  
+  <para style="s1" vid="ACT 22:5">保羅敘述歸主的經過  
 </para>
-  <para style="r">（9‧1－19；26‧12－18）  
+  <para style="r" vid="ACT 22:5">（9‧1－19；26‧12－18）  
 </para>
   <para style="p"><verse number="6" style="v" sid="ACT 22:6"/>「我將到<char style="pn" closed="true">大馬士革</char>，正走的時候，約在晌午，忽然從天上發大光，四面照着我。  
 <verse eid="ACT 22:6"/><verse number="7" style="v" sid="ACT 22:7"/>我就仆倒在地，聽見有聲音對我說：『<char style="pn" closed="true">掃羅</char>！<char style="pn" closed="true">掃羅</char>！你為甚麼逼迫我？』  
@@ -1249,7 +1249,7 @@
 <verse eid="ACT 22:14"/><verse number="15" style="v" sid="ACT 22:15"/>因為你要將所看見的，所聽見的，對着萬人為他作見證。  
 <verse eid="ACT 22:15"/><verse number="16" style="v" sid="ACT 22:16"/>現在你為甚麼耽延呢？起來，求告他的名受洗，洗去你的罪。』」   
 <verse eid="ACT 22:16"/></para>
-  <para style="s1">保羅奉召向外邦人傳道  
+  <para style="s1" vid="ACT 22:16">保羅奉召向外邦人傳道  
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 22:17"/>「後來，我回到<char style="pn" closed="true">耶路撒冷</char>，在殿裏禱告的時候，魂遊象外，  
 <verse eid="ACT 22:17"/><verse number="18" style="v" sid="ACT 22:18"/>看見主向我說：『你趕緊地離開<char style="pn" closed="true">耶路撒冷</char>，不可遲延；因你為我作的見證，這裏的人必不領受。』  
@@ -1257,7 +1257,7 @@
 <verse eid="ACT 22:19"/><verse number="20" style="v" sid="ACT 22:20"/>並且你的見證人<char style="pn" closed="true">司提反</char>被害流血的時候，我也站在旁邊歡喜；又看守害死他之人的衣裳。』  
 <verse eid="ACT 22:20"/><verse number="21" style="v" sid="ACT 22:21"/>主向我說：『你去吧！我要差你遠遠地往外邦人那裏去。』」   
 <verse eid="ACT 22:21"/></para>
-  <para style="s1">保羅與長官交涉  
+  <para style="s1" vid="ACT 22:21">保羅與長官交涉  
 </para>
   <para style="p"><verse number="22" style="v" sid="ACT 22:22"/>眾人聽他說到這句話，就高聲說：「這樣的人，從世上除掉他吧！他是不當活着的。」  
 <verse eid="ACT 22:22"/><verse number="23" style="v" sid="ACT 22:23"/>眾人喧嚷，摔掉衣裳，把塵土向空中揚起來。  
@@ -1268,10 +1268,10 @@
 <verse eid="ACT 22:27"/><verse number="28" style="v" sid="ACT 22:28"/>千夫長說：「我用許多銀子才入了<char style="pn" closed="true">羅馬</char>的民籍。」<char style="pn" closed="true">保羅</char>說：「我生來就是。」  
 <verse eid="ACT 22:28"/><verse number="29" style="v" sid="ACT 22:29"/>於是那些要拷問<char style="pn" closed="true">保羅</char>的人就離開他去了。千夫長既知道他是<char style="pn" closed="true">羅馬</char>人，又因為捆綁了他，也害怕了。   
 <verse eid="ACT 22:29"/></para>
-  <para style="s1">保羅在公會前申訴  
+  <para style="s1" vid="ACT 22:29">保羅在公會前申訴  
 </para>
   <para style="p"><verse number="30" style="v" sid="ACT 22:30"/>第二天，千夫長為要知道<char style="pn" closed="true">猶太</char>人控告<char style="pn" closed="true">保羅</char>的實情，便解開他，吩咐祭司長和全公會的人都聚集，將<char style="pn" closed="true">保羅</char>帶下來，叫他站在他們面前。   
-<verse eid="ACT 22:30"/><verse eid="ACT 22:30"/></para>
+<verse eid="ACT 22:30"/></para>
   <chapter eid="ACT 22"/>
   <chapter number="23" style="c" sid="ACT 23"/>
   <para style="p"><verse number="1" style="v" sid="ACT 23:1"/><char style="pn" closed="true">保羅</char>定睛看着公會的人，說：「弟兄們，我在上帝面前行事為人都是憑着良心，直到今日。」  
@@ -1288,7 +1288,7 @@
 <verse eid="ACT 23:10"/></para>
   <para style="p"><verse number="11" style="v" sid="ACT 23:11"/>當夜，主站在<char style="pn" closed="true">保羅</char>旁邊，說：「放心吧！你怎樣在<char style="pn" closed="true">耶路撒冷</char>為我作見證，也必怎樣在<char style="pn" closed="true">羅馬</char><char style="add" closed="true">為我</char>作見證。」   
 <verse eid="ACT 23:11"/></para>
-  <para style="s1">殺害保羅的陰謀  
+  <para style="s1" vid="ACT 23:11">殺害保羅的陰謀  
 </para>
   <para style="p"><verse number="12" style="v" sid="ACT 23:12"/>到了天亮，<char style="pn" closed="true">猶太</char>人同謀起誓，說：「若不先殺<char style="pn" closed="true">保羅</char>就不吃不喝。」  
 <verse eid="ACT 23:12"/><verse number="13" style="v" sid="ACT 23:13"/>這樣同心起誓的有四十多人。  
@@ -1302,7 +1302,7 @@
 <verse eid="ACT 23:20"/><verse number="21" style="v" sid="ACT 23:21"/>你切不要隨從他們；因為他們有四十多人埋伏，已經起誓說，若不先殺<char style="pn" closed="true">保羅</char>就不吃不喝。現在預備好了，只等你應允。」  
 <verse eid="ACT 23:21"/><verse number="22" style="v" sid="ACT 23:22"/>於是千夫長打發少年人走，囑咐他說：「不要告訴人你將這事報給我了。」   
 <verse eid="ACT 23:22"/></para>
-  <para style="s1">保羅被解交腓力斯巡撫  
+  <para style="s1" vid="ACT 23:22">保羅被解交腓力斯巡撫  
 </para>
   <para style="p"><verse number="23" style="v" sid="ACT 23:23"/>千夫長便叫了兩個百夫長來，說：「預備步兵二百，馬兵七十，長槍手二百，今夜亥初往<char style="pn" closed="true">凱撒利亞</char>去；  
 <verse eid="ACT 23:23"/><verse number="24" style="v" sid="ACT 23:24"/>也要預備牲口叫<char style="pn" closed="true">保羅</char>騎上，護送到巡撫<char style="pn" closed="true">腓力斯</char>那裏去。」  
@@ -1318,7 +1318,7 @@
 <verse eid="ACT 23:32"/><verse number="33" style="v" sid="ACT 23:33"/>馬兵來到<char style="pn" closed="true">凱撒利亞</char>，把文書呈給巡撫，便叫<char style="pn" closed="true">保羅</char>站在他面前。  
 <verse eid="ACT 23:33"/><verse number="34" style="v" sid="ACT 23:34"/>巡撫看了文書，問<char style="pn" closed="true">保羅</char>是哪省的人，既曉得他是<char style="pn" closed="true">基利家</char>人，  
 <verse eid="ACT 23:34"/><verse number="35" style="v" sid="ACT 23:35"/>就說：「等告你的人來到，我要細聽你的事」；便吩咐人把他看守在<char style="pn" closed="true">希律</char>的衙門裏。   
-<verse eid="ACT 23:35"/><verse eid="ACT 23:35"/></para>
+<verse eid="ACT 23:35"/></para>
   <chapter eid="ACT 23"/>
   <chapter number="24" style="c" sid="ACT 24"/>
   <para style="s1">猶太人控告保羅  
@@ -1332,7 +1332,7 @@
 <verse eid="ACT 24:6"/><verse number="8" style="v" sid="ACT 24:8"/>你自己究問他，就可以知道我們告他的一切事了。」  
 <verse eid="ACT 24:8"/><verse number="9" style="v" sid="ACT 24:9"/>眾<char style="pn" closed="true">猶太</char>人也隨着告他說：「事情誠然是這樣。」   
 <verse eid="ACT 24:9"/></para>
-  <para style="s1">保羅為自己辯護  
+  <para style="s1" vid="ACT 24:9">保羅為自己辯護  
 </para>
   <para style="p"><verse number="10" style="v" sid="ACT 24:10"/>巡撫點頭叫<char style="pn" closed="true">保羅</char>說話。他就說：「我知道你在這國裏斷事多年，所以我樂意為自己分訴。  
 <verse eid="ACT 24:10"/><verse number="11" style="v" sid="ACT 24:11"/>你查問就可以知道，從我上<char style="pn" closed="true">耶路撒冷</char>禮拜到今日不過有十二天。  
@@ -1350,13 +1350,13 @@
   <para style="p"><verse number="22" style="v" sid="ACT 24:22"/><char style="pn" closed="true">腓力斯</char>本是詳細曉得這道，就支吾他們說：「且等千夫長<char style="pn" closed="true">呂西亞</char>下來，我要審斷你們的事。」  
 <verse eid="ACT 24:22"/><verse number="23" style="v" sid="ACT 24:23"/>於是吩咐百夫長看守<char style="pn" closed="true">保羅</char>，並且寬待他，也不攔阻他的親友來供給他。   
 <verse eid="ACT 24:23"/></para>
-  <para style="s1">腓力斯留保羅在監裏  
+  <para style="s1" vid="ACT 24:23">腓力斯留保羅在監裏  
 </para>
   <para style="p"><verse number="24" style="v" sid="ACT 24:24"/>過了幾天，<char style="pn" closed="true">腓力斯</char>和他夫人－<char style="pn" closed="true">猶太</char>的女子<char style="pn" closed="true">土西拉</char>－一同來到，就叫了<char style="pn" closed="true">保羅</char>來，聽他講論信基督耶穌的道。  
 <verse eid="ACT 24:24"/><verse number="25" style="v" sid="ACT 24:25"/><char style="pn" closed="true">保羅</char>講論公義、節制，和將來的審判。<char style="pn" closed="true">腓力斯</char>甚覺恐懼，說：「你暫且去吧，等我得便再叫你來。」  
 <verse eid="ACT 24:25"/><verse number="26" style="v" sid="ACT 24:26"/><char style="pn" closed="true">腓力斯</char>又指望<char style="pn" closed="true">保羅</char>送他銀錢，所以屢次叫他來，和他談論。  
 <verse eid="ACT 24:26"/><verse number="27" style="v" sid="ACT 24:27"/>過了兩年，<char style="pn" closed="true">波求‧非斯都</char>接了<char style="pn" closed="true">腓力斯</char>的任；<char style="pn" closed="true">腓力斯</char>要討<char style="pn" closed="true">猶太</char>人的喜歡，就留<char style="pn" closed="true">保羅</char>在監裏。   
-<verse eid="ACT 24:27"/><verse eid="ACT 24:27"/></para>
+<verse eid="ACT 24:27"/></para>
   <chapter eid="ACT 24"/>
   <chapter number="25" style="c" sid="ACT 25"/>
   <para style="s1">保羅要向凱撒上訴  
@@ -1375,7 +1375,7 @@
 <verse eid="ACT 25:10"/><verse number="11" style="v" sid="ACT 25:11"/>我若行了不義的事，犯了甚麼該死的罪，就是死，我也不辭。他們所告我的事若都不實，就沒有人可以把我交給他們。我要上告於凱撒。」  
 <verse eid="ACT 25:11"/><verse number="12" style="v" sid="ACT 25:12"/><char style="pn" closed="true">非斯都</char>和議會商量了，就說：「你既上告於凱撒，可以往凱撒那裏去。」   
 <verse eid="ACT 25:12"/></para>
-  <para style="s1">保羅被帶到亞基帕王面前  
+  <para style="s1" vid="ACT 25:12">保羅被帶到亞基帕王面前  
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 25:13"/>過了些日子，<char style="pn" closed="true">亞基帕</char>王和<char style="pn" closed="true">百妮基</char>氏來到<char style="pn" closed="true">凱撒利亞</char>，問<char style="pn" closed="true">非斯都</char>安。  
 <verse eid="ACT 25:13"/><verse number="14" style="v" sid="ACT 25:14"/>在那裏住了多日，<char style="pn" closed="true">非斯都</char>將<char style="pn" closed="true">保羅</char>的事告訴王，說：「這裏有一個人，是<char style="pn" closed="true">腓力斯</char>留在監裏的。  
@@ -1393,7 +1393,7 @@
 <verse eid="ACT 25:24"/><verse number="25" style="v" sid="ACT 25:25"/>但我查明他沒有犯甚麼該死的罪，並且他自己上告於皇帝，所以我定意把他解去。  
 <verse eid="ACT 25:25"/><verse number="26" style="v" sid="ACT 25:26"/>論到這人，我沒有確實的事可以奏明主上。因此，我帶他到你們面前，也特意帶他到你<char style="pn" closed="true">亞基帕</char>王面前，為要在查問之後有所陳奏。  
 <verse eid="ACT 25:26"/><verse number="27" style="v" sid="ACT 25:27"/>據我看來，解送囚犯，不指明他的罪案是不合理的。」   
-<verse eid="ACT 25:27"/><verse eid="ACT 25:27"/></para>
+<verse eid="ACT 25:27"/></para>
   <chapter eid="ACT 25"/>
   <chapter number="26" style="c" sid="ACT 26"/>
   <para style="s1">保羅在亞基帕王面前申辯  
@@ -1410,9 +1410,9 @@
 <verse eid="ACT 26:9"/><verse number="10" style="v" sid="ACT 26:10"/>我在<char style="pn" closed="true">耶路撒冷</char>也曾這樣行了。既從祭司長得了權柄，我就把許多聖徒囚在監裏。他們被殺，我也出名定案。  
 <verse eid="ACT 26:10"/><verse number="11" style="v" sid="ACT 26:11"/>在各會堂，我屢次用刑強逼他們說褻瀆的話，又分外惱恨他們，甚至追逼他們，直到外邦的城邑。」   
 <verse eid="ACT 26:11"/></para>
-  <para style="s1">保羅敘述歸主經過  
+  <para style="s1" vid="ACT 26:11">保羅敘述歸主經過  
 </para>
-  <para style="r">（9‧1－19；22‧6－16）  
+  <para style="r" vid="ACT 26:11">（9‧1－19；22‧6－16）  
 </para>
   <para style="p"><verse number="12" style="v" sid="ACT 26:12"/>「那時，我領了祭司長的權柄和命令，往<char style="pn" closed="true">大馬士革</char>去。  
 <verse eid="ACT 26:12"/><verse number="13" style="v" sid="ACT 26:13"/>王啊，我在路上，晌午的時候，看見從天發光，比日頭還亮，四面照着我並與我同行的人。  
@@ -1422,7 +1422,7 @@
 <verse eid="ACT 26:16"/><verse number="17" style="v" sid="ACT 26:17"/>我也要救你脫離百姓和外邦人的手。  
 <verse eid="ACT 26:17"/><verse number="18" style="v" sid="ACT 26:18"/>我差你到他們那裏去，要叫他們的眼睛得開，從黑暗中歸向光明，從撒但權下歸向上帝；又因信我，得蒙赦罪，和一切成聖的人同得基業。』」   
 <verse eid="ACT 26:18"/></para>
-  <para style="s1">保羅向猶太和外邦人作見證  
+  <para style="s1" vid="ACT 26:18">保羅向猶太和外邦人作見證  
 </para>
   <para style="p"><verse number="19" style="v" sid="ACT 26:19"/>「<char style="pn" closed="true">亞基帕</char>王啊，我故此沒有違背那從天上來的異象；  
 <verse eid="ACT 26:19"/><verse number="20" style="v" sid="ACT 26:20"/>先在<char style="pn" closed="true">大馬士革</char>，後在<char style="pn" closed="true">耶路撒冷</char>和<char style="pn" closed="true">猶太</char>全地，以及外邦，勸勉他們應當悔改歸向上帝，行事與悔改的心相稱。  
@@ -1430,7 +1430,7 @@
 <verse eid="ACT 26:21"/><verse number="22" style="v" sid="ACT 26:22"/>然而我蒙上帝的幫助，直到今日還站得住，對着尊貴、卑賤、老幼作見證；所講的並不外乎眾先知和<char style="pn" closed="true">摩西</char>所說將來必成的事，  
 <verse eid="ACT 26:22"/><verse number="23" style="v" sid="ACT 26:23"/>就是基督必須受害，並且因從死裏復活，要首先把光明的道傳給百姓和外邦人。」   
 <verse eid="ACT 26:23"/></para>
-  <para style="s1">保羅懇請亞基帕信主  
+  <para style="s1" vid="ACT 26:23">保羅懇請亞基帕信主  
 </para>
   <para style="p"><verse number="24" style="v" sid="ACT 26:24"/><char style="pn" closed="true">保羅</char>這樣分訴，<char style="pn" closed="true">非斯都</char>大聲說：「<char style="pn" closed="true">保羅</char>，你癲狂了吧。你的學問太大，反叫你癲狂了！」  
 <verse eid="ACT 26:24"/><verse number="25" style="v" sid="ACT 26:25"/><char style="pn" closed="true">保羅</char>說：「<char style="pn" closed="true">非斯都</char>大人，我不是癲狂，我說的乃是真實明白話。  
@@ -1442,7 +1442,7 @@
   <para style="p"><verse number="30" style="v" sid="ACT 26:30"/>於是，王和巡撫並<char style="pn" closed="true">百妮基</char>與同坐的人都起來，  
 <verse eid="ACT 26:30"/><verse number="31" style="v" sid="ACT 26:31"/>退到裏面，彼此談論說：「這人並沒有犯甚麼該死該綁的罪。」  
 <verse eid="ACT 26:31"/><verse number="32" style="v" sid="ACT 26:32"/><char style="pn" closed="true">亞基帕</char>又對<char style="pn" closed="true">非斯都</char>說：「這人若沒有上告於凱撒，就可以釋放了。」   
-<verse eid="ACT 26:32"/><verse eid="ACT 26:32"/></para>
+<verse eid="ACT 26:32"/></para>
   <chapter eid="ACT 26"/>
   <chapter number="27" style="c" sid="ACT 27"/>
   <para style="s1">保羅坐船往羅馬  
@@ -1461,7 +1461,7 @@
 <verse eid="ACT 27:10"/><verse number="11" style="v" sid="ACT 27:11"/>但百夫長信從掌船的和船主，不信從<char style="pn" closed="true">保羅</char>所說的。  
 <verse eid="ACT 27:11"/><verse number="12" style="v" sid="ACT 27:12"/>且因在這海口過冬不便，船上的人就多半說，不如開船離開這地方，或者能到<char style="pn" closed="true">菲尼基</char>過冬。<char style="pn" closed="true">菲尼基</char>是<char style="pn" closed="true">克里特</char>的一個海口，一面朝東北，一面朝東南。   
 <verse eid="ACT 27:12"/></para>
-  <para style="s1">海上的風暴  
+  <para style="s1" vid="ACT 27:12">海上的風暴  
 </para>
   <para style="p"><verse number="13" style="v" sid="ACT 27:13"/>這時，微微起了南風，他們以為得意，就起了錨，貼近<char style="pn" closed="true">克里特</char>行去。  
 <verse eid="ACT 27:13"/><verse number="14" style="v" sid="ACT 27:14"/>不多幾時，狂風從島上撲下來；那風名叫「友拉革羅」。  
@@ -1493,7 +1493,7 @@
 <verse eid="ACT 27:36"/><verse number="37" style="v" sid="ACT 27:37"/>我們在船上的共有二百七十六個人。  
 <verse eid="ACT 27:37"/><verse number="38" style="v" sid="ACT 27:38"/>他們吃飽了，就把船上的麥子拋在海裏，為要叫船輕一點。   
 <verse eid="ACT 27:38"/></para>
-  <para style="s1">船擱了淺  
+  <para style="s1" vid="ACT 27:38">船擱了淺  
 </para>
   <para style="p"><verse number="39" style="v" sid="ACT 27:39"/>到了天亮，他們不認識那地方，但見一個海灣，有岸可登，就商議能把船攏進去不能。  
 <verse eid="ACT 27:39"/><verse number="40" style="v" sid="ACT 27:40"/>於是砍斷纜索，棄錨在海裏；同時也鬆開舵繩，拉起頭篷，順着風向岸行去。  
@@ -1501,7 +1501,7 @@
 <verse eid="ACT 27:41"/><verse number="42" style="v" sid="ACT 27:42"/>兵丁的意思要把囚犯殺了，恐怕有洑水脫逃的。  
 <verse eid="ACT 27:42"/><verse number="43" style="v" sid="ACT 27:43"/>但百夫長要救<char style="pn" closed="true">保羅</char>，不准他們任意而行，就吩咐會洑水的，跳下水去先上岸；  
 <verse eid="ACT 27:43"/><verse number="44" style="v" sid="ACT 27:44"/>其餘的人可以用板子或船上的零碎東西上岸。這樣，眾人都得了救，上了岸。   
-<verse eid="ACT 27:44"/><verse eid="ACT 27:44"/></para>
+<verse eid="ACT 27:44"/></para>
   <chapter eid="ACT 27"/>
   <chapter number="28" style="c" sid="ACT 28"/>
   <para style="s1">保羅在馬耳他島上  
@@ -1517,7 +1517,7 @@
 <verse eid="ACT 28:8"/><verse number="9" style="v" sid="ACT 28:9"/>從此，島上其餘的病人也來，得了醫治。  
 <verse eid="ACT 28:9"/><verse number="10" style="v" sid="ACT 28:10"/>他們又多方地尊敬我們；到了開船的時候，也把我們所需用的送到船上。   
 <verse eid="ACT 28:10"/></para>
-  <para style="s1">保羅抵達羅馬  
+  <para style="s1" vid="ACT 28:10">保羅抵達羅馬  
 </para>
   <para style="p"><verse number="11" style="v" sid="ACT 28:11"/>過了三個月，我們上了<char style="pn" closed="true">亞歷山大</char>的船往前行；這船以「宙斯雙子」為記，是在那海島過了冬的。  
 <verse eid="ACT 28:11"/><verse number="12" style="v" sid="ACT 28:12"/>到了<char style="pn" closed="true">敘拉古</char>，我們停泊三日；  
@@ -1527,7 +1527,7 @@
 <verse eid="ACT 28:15"/></para>
   <para style="p"><verse number="16" style="v" sid="ACT 28:16"/>進了<char style="pn" closed="true">羅馬</char>城，<note style="f" caller="-"> <char style="fr" closed="false">28:16 </char><char style="ft" closed="false">有古卷加：百夫長把眾囚犯交給御營的統領，惟有</char></note><char style="pn" closed="true">保羅</char>蒙准和一個看守他的兵另住在一處。   
 <verse eid="ACT 28:16"/></para>
-  <para style="s1">保羅在羅馬傳道  
+  <para style="s1" vid="ACT 28:16">保羅在羅馬傳道  
 </para>
   <para style="p"><verse number="17" style="v" sid="ACT 28:17"/>過了三天，<char style="pn" closed="true">保羅</char>請<char style="pn" closed="true">猶太</char>人的首領來。他們來了，就對他們說：「弟兄們，我雖沒有做甚麼事干犯本國的百姓和我們祖宗的規條，卻被鎖綁，從<char style="pn" closed="true">耶路撒冷</char>解在<char style="pn" closed="true">羅馬</char>人的手裏。  
 <verse eid="ACT 28:17"/><verse number="18" style="v" sid="ACT 28:18"/>他們審問了我，就願意釋放我；因為在我身上，並沒有該死的罪。  
@@ -1541,25 +1541,25 @@
 <verse eid="ACT 28:24"/><verse number="25" style="v" sid="ACT 28:25"/>他們彼此不合，就散了；未散以先，<char style="pn" closed="true">保羅</char>說了一句話，說：「聖靈藉先知<char style="pn" closed="true">以賽亞</char>向你們祖宗所說的話是不錯的。  
 <verse eid="ACT 28:25"/><verse number="26" style="v" sid="ACT 28:26"/>他說：  
 </para>
-  <para style="q1">你去告訴這百姓說：  
+  <para style="q1" vid="ACT 28:26">你去告訴這百姓說：  
 </para>
-  <para style="q1">你們聽是要聽見，卻不明白；  
+  <para style="q1" vid="ACT 28:26">你們聽是要聽見，卻不明白；  
 </para>
-  <para style="q1">看是要看見，卻不曉得；   
+  <para style="q1" vid="ACT 28:26">看是要看見，卻不曉得；   
 <verse eid="ACT 28:26"/></para>
   <para style="q1"><verse number="27" style="v" sid="ACT 28:27"/>因為這百姓油蒙了心，  
 </para>
-  <para style="q1">耳朵發沉，  
+  <para style="q1" vid="ACT 28:27">耳朵發沉，  
 </para>
-  <para style="q1">眼睛閉着；  
+  <para style="q1" vid="ACT 28:27">眼睛閉着；  
 </para>
-  <para style="q1">恐怕眼睛看見，  
+  <para style="q1" vid="ACT 28:27">恐怕眼睛看見，  
 </para>
-  <para style="q1">耳朵聽見，  
+  <para style="q1" vid="ACT 28:27">耳朵聽見，  
 </para>
-  <para style="q1">心裏明白，回轉過來，  
+  <para style="q1" vid="ACT 28:27">心裏明白，回轉過來，  
 </para>
-  <para style="q1">我就醫治他們。   
+  <para style="q1" vid="ACT 28:27">我就醫治他們。   
 <verse eid="ACT 28:27"/></para>
   <para style="m"><verse number="28" style="v" sid="ACT 28:28"/>所以你們當知道，上帝這救恩，如今傳給外邦人，他們也必聽受。」<note style="f" caller="-"> <char style="fr" closed="false">28:28 </char><char style="ft" closed="false">有古卷加：</char><char style="ft" closed="false">29 </char><char style="ft" closed="false"><char style="pn" closed="true">保羅</char>說了這話，<char style="pn" closed="true">猶太</char>人議論紛紛地就走了。</char></note>   
 <verse eid="ACT 28:28"/></para>
