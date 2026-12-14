@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="NUM" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">民數記 
 </para>
@@ -67,7 +67,7 @@
 <verse eid="NUM 1:51"/><verse number="52" style="v" sid="NUM 1:52"/><char style="pn" closed="true">以色列</char>人支搭帳棚，要照他們的軍隊，各歸本營，各歸本纛。  
 <verse eid="NUM 1:52"/><verse number="53" style="v" sid="NUM 1:53"/>但<char style="pn" closed="true">利未</char>人要在法<char style="add" closed="true">櫃</char>帳幕的四圍安營，免得忿怒臨到<char style="pn" closed="true">以色列</char>會眾；<char style="pn" closed="true">利未</char>人並要謹守法<char style="add" closed="true">櫃</char>的帳幕。」  
 <verse eid="NUM 1:53"/><verse number="54" style="v" sid="NUM 1:54"/><char style="pn" closed="true">以色列</char>人就這樣行。凡耶和華所吩咐<char style="pn" closed="true">摩西</char>的，他們就照樣行了。   
-<verse eid="NUM 1:54"/><verse eid="NUM 1:54"/></para>
+<verse eid="NUM 1:54"/></para>
   <chapter eid="NUM 1"/>
   <chapter number="2" style="c" sid="NUM 2"/>
   <para style="s1">各支派在營地的位置  
@@ -112,7 +112,7 @@
 <verse eid="NUM 2:32"/><verse number="33" style="v" sid="NUM 2:33"/>惟獨<char style="pn" closed="true">利未</char>人沒有數在<char style="pn" closed="true">以色列</char>人中，是照耶和華所吩咐<char style="pn" closed="true">摩西</char>的。   
 <verse eid="NUM 2:33"/></para>
   <para style="p"><verse number="34" style="v" sid="NUM 2:34"/><char style="pn" closed="true">以色列</char>人就這樣行，各人照他們的家室、宗族歸於本纛，安營起行，都是照耶和華所吩咐<char style="pn" closed="true">摩西</char>的。   
-<verse eid="NUM 2:34"/><verse eid="NUM 2:34"/></para>
+<verse eid="NUM 2:34"/></para>
   <chapter eid="NUM 2"/>
   <chapter number="3" style="c" sid="NUM 3"/>
   <para style="s1">亞倫的兒子們  
@@ -122,7 +122,7 @@
 <verse eid="NUM 3:2"/><verse number="3" style="v" sid="NUM 3:3"/>這是<char style="pn" closed="true">亞倫</char>兒子的名字，都是受膏的祭司，是<char style="pn" closed="true">摩西</char>叫他們承接聖職供祭司職分的。  
 <verse eid="NUM 3:3"/><verse number="4" style="v" sid="NUM 3:4"/><char style="pn" closed="true">拿答</char>、<char style="pn" closed="true">亞比戶</char>在<char style="pn" closed="true">西奈</char>的曠野向耶和華獻凡火的時候就死在耶和華面前了。他們也沒有兒子。<char style="pn" closed="true">以利亞撒</char>、<char style="pn" closed="true">以他瑪</char>在他們的父親<char style="pn" closed="true">亞倫</char>面前供祭司的職分。   
 <verse eid="NUM 3:4"/></para>
-  <para style="s1">利未人被派作祭司  
+  <para style="s1" vid="NUM 3:4">利未人被派作祭司  
 </para>
   <para style="p"><verse number="5" style="v" sid="NUM 3:5"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 3:5"/><verse number="6" style="v" sid="NUM 3:6"/>「你使<char style="pn" closed="true">利未</char>支派近前來，站在祭司<char style="pn" closed="true">亞倫</char>面前好服事他，  
@@ -135,7 +135,7 @@
 <verse eid="NUM 3:11"/><verse number="12" style="v" sid="NUM 3:12"/>「我從<char style="pn" closed="true">以色列</char>人中揀選了<char style="pn" closed="true">利未</char>人，代替<char style="pn" closed="true">以色列</char>人一切頭生的；<char style="pn" closed="true">利未</char>人要歸我。  
 <verse eid="NUM 3:12"/><verse number="13" style="v" sid="NUM 3:13"/>因為凡頭生的是我的；我在<char style="pn" closed="true">埃及</char>地擊殺一切頭生的那日就把<char style="pn" closed="true">以色列</char>中一切頭生的，連人帶牲畜都分別為聖歸我；他們定要屬我。我是耶和華。」   
 <verse eid="NUM 3:13"/></para>
-  <para style="s1">利未人男丁的統計  
+  <para style="s1" vid="NUM 3:13">利未人男丁的統計  
 </para>
   <para style="p"><verse number="14" style="v" sid="NUM 3:14"/>耶和華在<char style="pn" closed="true">西奈</char>的曠野曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 3:14"/><verse number="15" style="v" sid="NUM 3:15"/>「你要照<char style="pn" closed="true">利未</char>人的宗族、家室數點他們。凡一個月以外的男子都要數點。」  
@@ -168,7 +168,7 @@
   <para style="p"><verse number="38" style="v" sid="NUM 3:38"/>在帳幕前東邊，向日出之地安營的是<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>，和<char style="pn" closed="true">亞倫</char>的兒子。他們看守聖所，替<char style="pn" closed="true">以色列</char>人守<char style="add" closed="true">耶和華</char>所吩咐的。近前來的外人必被治死。  
 <verse eid="NUM 3:38"/><verse number="39" style="v" sid="NUM 3:39"/>凡被數的<char style="pn" closed="true">利未</char>人，就是<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>照耶和華吩咐所數的，按着家室，從一個月以外的男子，共有二萬二千名。   
 <verse eid="NUM 3:39"/></para>
-  <para style="s1">利未人代替長子的地位  
+  <para style="s1" vid="NUM 3:39">利未人代替長子的地位  
 </para>
   <para style="p"><verse number="40" style="v" sid="NUM 3:40"/>耶和華對<char style="pn" closed="true">摩西</char>說：「你要從<char style="pn" closed="true">以色列</char>人中數點一個月以外、凡頭生的男子，把他們的名字記下。  
 <verse eid="NUM 3:40"/><verse number="41" style="v" sid="NUM 3:41"/>我是耶和華。你要揀選<char style="pn" closed="true">利未</char>人歸我，代替<char style="pn" closed="true">以色列</char>人所有頭生的，也取<char style="pn" closed="true">利未</char>人的牲畜代替<char style="pn" closed="true">以色列</char>所有頭生的牲畜。」  
@@ -183,7 +183,7 @@
 <verse eid="NUM 3:48"/><verse number="49" style="v" sid="NUM 3:49"/>於是<char style="pn" closed="true">摩西</char>從那被<char style="pn" closed="true">利未</char>人所贖以外的人取了贖銀。  
 <verse eid="NUM 3:49"/><verse number="50" style="v" sid="NUM 3:50"/>從<char style="pn" closed="true">以色列</char>人頭生的所取之銀，按聖所的平，有一千三百六十五<char style="add" closed="true">舍客勒</char>。  
 <verse eid="NUM 3:50"/><verse number="51" style="v" sid="NUM 3:51"/><char style="pn" closed="true">摩西</char>照耶和華的話把這贖銀給<char style="pn" closed="true">亞倫</char>和他的兒子，正如耶和華所吩咐的。   
-<verse eid="NUM 3:51"/><verse eid="NUM 3:51"/></para>
+<verse eid="NUM 3:51"/></para>
   <chapter eid="NUM 3"/>
   <chapter number="4" style="c" sid="NUM 4"/>
   <para style="s1">哥轄子孫的職責  
@@ -211,7 +211,7 @@
 <verse eid="NUM 4:18"/><verse number="19" style="v" sid="NUM 4:19"/>他們挨近至聖物的時候，<char style="pn" closed="true">亞倫</char>和他兒子要進去派他們各人所當辦的，所當抬的。這樣待他們，好使他們活着，不致死亡。  
 <verse eid="NUM 4:19"/><verse number="20" style="v" sid="NUM 4:20"/>只是他們連片時不可進去觀看聖所，免得他們死亡。」   
 <verse eid="NUM 4:20"/></para>
-  <para style="s1">革順子孫的職責  
+  <para style="s1" vid="NUM 4:20">革順子孫的職責  
 </para>
   <para style="p"><verse number="21" style="v" sid="NUM 4:21"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 4:21"/><verse number="22" style="v" sid="NUM 4:22"/>「你要將<char style="pn" closed="true">革順</char>子孫的總數，照着宗族、家室，  
@@ -222,7 +222,7 @@
 <verse eid="NUM 4:26"/><verse number="27" style="v" sid="NUM 4:27"/><char style="pn" closed="true">革順</char>的子孫在一切抬物辦事之上都要憑<char style="pn" closed="true">亞倫</char>和他兒子的吩咐；他們所當抬的，要派他們看守。  
 <verse eid="NUM 4:27"/><verse number="28" style="v" sid="NUM 4:28"/>這是<char style="pn" closed="true">革順</char>子孫的各族在會幕裏所辦的事；他們所看守的，必在祭司<char style="pn" closed="true">亞倫</char>兒子<char style="pn" closed="true">以他瑪</char>的手下。」   
 <verse eid="NUM 4:28"/></para>
-  <para style="s1">米拉利子孫的職責  
+  <para style="s1" vid="NUM 4:28">米拉利子孫的職責  
 </para>
   <para style="p"><verse number="29" style="v" sid="NUM 4:29"/>「至於<char style="pn" closed="true">米拉利</char>的子孫，你要照着家室、宗族把他們數點。  
 <verse eid="NUM 4:29"/><verse number="30" style="v" sid="NUM 4:30"/>從三十歲直到五十歲，凡前來任職、在會幕裏辦事的，你都要數點。  
@@ -230,7 +230,7 @@
 <verse eid="NUM 4:31"/><verse number="32" style="v" sid="NUM 4:32"/>院子四圍的柱子和其上帶卯的座、橛子、繩子，並一切使用的器具。他們所抬的器具，你們要按名指定。  
 <verse eid="NUM 4:32"/><verse number="33" style="v" sid="NUM 4:33"/>這是<char style="pn" closed="true">米拉利</char>子孫各族在會幕裏所辦的事，都在祭司<char style="pn" closed="true">亞倫</char>兒子<char style="pn" closed="true">以他瑪</char>的手下。」   
 <verse eid="NUM 4:33"/></para>
-  <para style="s1">利未支派男丁的統計  
+  <para style="s1" vid="NUM 4:33">利未支派男丁的統計  
 </para>
   <para style="p"><verse number="34" style="v" sid="NUM 4:34"/><char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>與會眾的諸首領將<char style="pn" closed="true">哥轄</char>的子孫，照着家室、宗族，  
 <verse eid="NUM 4:34"/><verse number="35" style="v" sid="NUM 4:35"/>從三十歲直到五十歲，凡前來任職、在會幕裏辦事的，都數點了。  
@@ -248,7 +248,7 @@
   <para style="p"><verse number="46" style="v" sid="NUM 4:46"/>凡被數的<char style="pn" closed="true">利未</char>人，就是<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>並<char style="pn" closed="true">以色列</char>眾首領，照着家室、宗族所數點的，  
 <verse eid="NUM 4:46"/><verse number="47-48" style="v" sid="NUM 4:47-48"/>從三十歲直到五十歲，凡前來任職、在會幕裏做抬物之工的，共有八千五百八十名。  
 <verse eid="NUM 4:47-48"/><verse number="49" style="v" sid="NUM 4:49"/><char style="pn" closed="true">摩西</char>按他們所辦的事、所抬的物，憑耶和華的吩咐數點他們；他們這樣被<char style="pn" closed="true">摩西</char>數點，正如耶和華所吩咐他的。   
-<verse eid="NUM 4:49"/><verse eid="NUM 4:49"/></para>
+<verse eid="NUM 4:49"/></para>
   <chapter eid="NUM 4"/>
   <chapter number="5" style="c" sid="NUM 5"/>
   <para style="s1">不潔的人  
@@ -258,7 +258,7 @@
 <verse eid="NUM 5:2"/><verse number="3" style="v" sid="NUM 5:3"/>無論男女都要使他們出到營外，免得污穢他們的營；這營是我所住的。」  
 <verse eid="NUM 5:3"/><verse number="4" style="v" sid="NUM 5:4"/><char style="pn" closed="true">以色列</char>人就這樣行，使他們出到營外。耶和華怎樣吩咐<char style="pn" closed="true">摩西</char>，<char style="pn" closed="true">以色列</char>人就怎樣行了。   
 <verse eid="NUM 5:4"/></para>
-  <para style="s1">賠償虧負  
+  <para style="s1" vid="NUM 5:4">賠償虧負  
 </para>
   <para style="p"><verse number="5" style="v" sid="NUM 5:5"/>耶和華對<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 5:5"/><verse number="6" style="v" sid="NUM 5:6"/>「你曉諭<char style="pn" closed="true">以色列</char>人說：無論男女，若犯了人所常犯的罪，以致干犯耶和華，那人就有了罪。  
@@ -267,7 +267,7 @@
 <verse eid="NUM 5:8"/><verse number="9" style="v" sid="NUM 5:9"/><char style="pn" closed="true">以色列</char>人一切的聖物中，所奉給祭司的舉祭都要歸與祭司。  
 <verse eid="NUM 5:9"/><verse number="10" style="v" sid="NUM 5:10"/>各人所分別為聖的物，無論是甚麼，都要歸給祭司。」   
 <verse eid="NUM 5:10"/></para>
-  <para style="s1">疑妻不貞的案件  
+  <para style="s1" vid="NUM 5:10">疑妻不貞的案件  
 </para>
   <para style="p"><verse number="11" style="v" sid="NUM 5:11"/>耶和華對<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 5:11"/><verse number="12" style="v" sid="NUM 5:12"/>「你曉諭<char style="pn" closed="true">以色列</char>人說：人的妻若有邪行，得罪她丈夫，  
@@ -293,7 +293,7 @@
   <para style="p"><verse number="29" style="v" sid="NUM 5:29"/>「妻子背着丈夫行了污穢的事，  
 <verse eid="NUM 5:29"/><verse number="30" style="v" sid="NUM 5:30"/>或是人生了疑恨的心，疑恨他的妻，就有這疑恨的條例。那時他要叫婦人站在耶和華面前，祭司要在她身上照這條例而行。  
 <verse eid="NUM 5:30"/><verse number="31" style="v" sid="NUM 5:31"/>男人就為無罪，婦人必擔當自己的罪孽。」   
-<verse eid="NUM 5:31"/><verse eid="NUM 5:31"/></para>
+<verse eid="NUM 5:31"/></para>
   <chapter eid="NUM 5"/>
   <chapter number="6" style="c" sid="NUM 6"/>
   <para style="s1">拿細耳人的條例  
@@ -324,7 +324,7 @@
 <verse eid="NUM 6:20"/></para>
   <para style="p"><verse number="21" style="v" sid="NUM 6:21"/>「許願的拿細耳人為離俗所獻的供物，和他以外所能得的獻給耶和華，就有這條例。他怎樣許願就當照離俗的條例行。」   
 <verse eid="NUM 6:21"/></para>
-  <para style="s1">祭司的祝福  
+  <para style="s1" vid="NUM 6:21">祭司的祝福  
 </para>
   <para style="p"><verse number="22" style="v" sid="NUM 6:22"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 6:22"/><verse number="23" style="v" sid="NUM 6:23"/>「你告訴<char style="pn" closed="true">亞倫</char>和他兒子說：你們要這樣為<char style="pn" closed="true">以色列</char>人祝福，說：  
@@ -332,7 +332,7 @@
 <verse eid="NUM 6:24"/><verse number="25" style="v" sid="NUM 6:25"/>願耶和華使他的臉光照你，賜恩給你。  
 <verse eid="NUM 6:25"/><verse number="26" style="v" sid="NUM 6:26"/>願耶和華向你仰臉，賜你平安。』  
 <verse eid="NUM 6:26"/><verse number="27" style="v" sid="NUM 6:27"/>他們要如此奉我的名為<char style="pn" closed="true">以色列</char>人祝福；我也要賜福給他們。」   
-<verse eid="NUM 6:27"/><verse eid="NUM 6:27"/></para>
+<verse eid="NUM 6:27"/></para>
   <chapter eid="NUM 6"/>
   <chapter number="7" style="c" sid="NUM 7"/>
   <para style="s1">各族長奉獻祭物  
@@ -440,7 +440,7 @@
 <verse eid="NUM 7:87"/><verse number="88" style="v" sid="NUM 7:88"/>作平安祭的，共有公牛二十四隻，公綿羊六十隻，公山羊六十隻，一歲的公羊羔六十隻。這就是用膏抹壇之後，為行奉獻壇之禮所獻的。   
 <verse eid="NUM 7:88"/></para>
   <para style="p"><verse number="89" style="v" sid="NUM 7:89"/><char style="pn" closed="true">摩西</char>進會幕要與耶和華說話的時候，聽見法櫃的施恩座以上、二基路伯中間有與他說話的聲音，就是耶和華與他說話。   
-<verse eid="NUM 7:89"/><verse eid="NUM 7:89"/></para>
+<verse eid="NUM 7:89"/></para>
   <chapter eid="NUM 7"/>
   <chapter number="8" style="c" sid="NUM 8"/>
   <para style="s1">安置七盞燈  
@@ -450,7 +450,7 @@
 <verse eid="NUM 8:2"/><verse number="3" style="v" sid="NUM 8:3"/><char style="pn" closed="true">亞倫</char>便這樣行。他點燈臺上的燈，<char style="add" closed="true">使燈</char>向前<char style="add" closed="true">發光</char>，是照耶和華所吩咐<char style="pn" closed="true">摩西</char>的。  
 <verse eid="NUM 8:3"/><verse number="4" style="v" sid="NUM 8:4"/>這燈臺的做法是用金子錘出來的，連座帶花都是錘出來的。<char style="pn" closed="true">摩西</char>製造燈臺，是照耶和華所指示的樣式。   
 <verse eid="NUM 8:4"/></para>
-  <para style="s1">為利未人行潔淨與奉獻禮  
+  <para style="s1" vid="NUM 8:4">為利未人行潔淨與奉獻禮  
 </para>
   <para style="p"><verse number="5" style="v" sid="NUM 8:5"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 8:5"/><verse number="6" style="v" sid="NUM 8:6"/>「你從<char style="pn" closed="true">以色列</char>人中選出<char style="pn" closed="true">利未</char>人來，潔淨他們。  
@@ -477,7 +477,7 @@
 <verse eid="NUM 8:23"/><verse number="24" style="v" sid="NUM 8:24"/>「<char style="pn" closed="true">利未</char>人是這樣：從二十五歲以外，他們要前來任職，辦會幕的事。  
 <verse eid="NUM 8:24"/><verse number="25" style="v" sid="NUM 8:25"/>到了五十歲要停工退任，不再辦事，  
 <verse eid="NUM 8:25"/><verse number="26" style="v" sid="NUM 8:26"/>只要在會幕裏，和他們的弟兄一同伺候，謹守所吩咐的，不再辦事了。至於所吩咐<char style="pn" closed="true">利未</char>人的，你要這樣向他們行。」   
-<verse eid="NUM 8:26"/><verse eid="NUM 8:26"/></para>
+<verse eid="NUM 8:26"/></para>
   <chapter eid="NUM 8"/>
   <chapter number="9" style="c" sid="NUM 9"/>
   <para style="s1">第二個逾越節  
@@ -498,9 +498,9 @@
 <verse eid="NUM 9:12"/><verse number="13" style="v" sid="NUM 9:13"/>那潔淨而不行路的人若推辭不守逾越節，那人要從民中剪除；因為他在所定的日期不獻耶和華的供物，應該擔當他的罪。  
 <verse eid="NUM 9:13"/><verse number="14" style="v" sid="NUM 9:14"/>若有外人寄居在你們中間，願意向耶和華守逾越節，他要照逾越節的律例典章行，不管是寄居的是本地人，同歸一例。」   
 <verse eid="NUM 9:14"/></para>
-  <para style="s1">雲彩遮蓋帳幕  
+  <para style="s1" vid="NUM 9:14">雲彩遮蓋帳幕  
 </para>
-  <para style="r">（出40‧34－38）  
+  <para style="r" vid="NUM 9:14">（出40‧34－38）  
 </para>
   <para style="p"><verse number="15" style="v" sid="NUM 9:15"/>立起帳幕的那日，有雲彩遮蓋帳幕，就是法<char style="add" closed="true">櫃</char>的帳幕；從晚上到早晨，雲彩在其上，形狀如火。  
 <verse eid="NUM 9:15"/><verse number="16" style="v" sid="NUM 9:16"/>常是這樣，雲彩遮蓋帳幕，夜間形狀如火。  
@@ -511,7 +511,7 @@
 <verse eid="NUM 9:20"/><verse number="21" style="v" sid="NUM 9:21"/>有時從晚上到早晨，有這雲彩<char style="add" closed="true">在帳幕上</char>；早晨雲彩收上去，他們就起行。有時晝夜<char style="add" closed="true">雲彩停在帳幕上</char>，收上去的時候，他們就起行。  
 <verse eid="NUM 9:21"/><verse number="22" style="v" sid="NUM 9:22"/>雲彩停留在帳幕上，無論是兩天，是一月，是一年，<char style="pn" closed="true">以色列</char>人就住營不起行；但雲彩收上去，他們就起行。  
 <verse eid="NUM 9:22"/><verse number="23" style="v" sid="NUM 9:23"/>他們遵耶和華的吩咐安營，也遵耶和華的吩咐起行。他們守耶和華所吩咐的，都是憑耶和華吩咐<char style="pn" closed="true">摩西</char>的。   
-<verse eid="NUM 9:23"/><verse eid="NUM 9:23"/></para>
+<verse eid="NUM 9:23"/></para>
   <chapter eid="NUM 9"/>
   <chapter number="10" style="c" sid="NUM 10"/>
   <para style="s1">製銀號  
@@ -528,7 +528,7 @@
 <verse eid="NUM 10:8"/><verse number="9" style="v" sid="NUM 10:9"/>你們在自己的地，與欺壓你們的敵人打仗，就要用號吹出大聲，便在耶和華－你們的上帝面前得蒙紀念，也蒙拯救脫離仇敵。  
 <verse eid="NUM 10:9"/><verse number="10" style="v" sid="NUM 10:10"/>在你們快樂的日子和節期，並月朔，獻燔祭和平安祭，也要吹號，這都要在你們的上帝面前作為紀念。我是耶和華－你們的上帝。」   
 <verse eid="NUM 10:10"/></para>
-  <para style="s1">離開西奈山  
+  <para style="s1" vid="NUM 10:10">離開西奈山  
 </para>
   <para style="p"><verse number="11" style="v" sid="NUM 10:11"/>第二年二月二十日，雲彩從法<char style="add" closed="true">櫃</char>的帳幕收上去。  
 <verse eid="NUM 10:11"/><verse number="12" style="v" sid="NUM 10:12"/><char style="pn" closed="true">以色列</char>人就按站往前行，離開<char style="pn" closed="true">西奈</char>的曠野，雲彩停住在<char style="pn" closed="true">巴蘭</char>的曠野。  
@@ -557,14 +557,14 @@
 <verse eid="NUM 10:30"/><verse number="31" style="v" sid="NUM 10:31"/><char style="pn" closed="true">摩西</char>說：「求你不要離開我們；因為你知道我們要在曠野安營，你可以當作我們的眼目。  
 <verse eid="NUM 10:31"/><verse number="32" style="v" sid="NUM 10:32"/>你若和我們同去，將來耶和華有甚麼好處待我們，我們也必以甚麼好處待你。」   
 <verse eid="NUM 10:32"/></para>
-  <para style="s1">眾民和約櫃往前行  
+  <para style="s1" vid="NUM 10:32">眾民和約櫃往前行  
 </para>
   <para style="p"><verse number="33" style="v" sid="NUM 10:33"/><char style="pn" closed="true">以色列</char>人離開耶和華的山，往前行了三天的路程；耶和華的約櫃在前頭行了三天的路程，為他們尋找安歇的地方。  
 <verse eid="NUM 10:33"/><verse number="34" style="v" sid="NUM 10:34"/>他們拔營往前行，日間有耶和華的雲彩在他們以上。   
 <verse eid="NUM 10:34"/></para>
   <para style="p"><verse number="35" style="v" sid="NUM 10:35"/>約櫃往前行的時候，<char style="pn" closed="true">摩西</char>就說：「耶和華啊，求你興起！願你的仇敵四散！願恨你的人從你面前逃跑！」  
 <verse eid="NUM 10:35"/><verse number="36" style="v" sid="NUM 10:36"/>約櫃停住的時候，他就說：「耶和華啊，求你回到<char style="pn" closed="true">以色列</char>的千萬人中！」   
-<verse eid="NUM 10:36"/><verse eid="NUM 10:36"/></para>
+<verse eid="NUM 10:36"/></para>
   <chapter eid="NUM 10"/>
   <chapter number="11" style="c" sid="NUM 11"/>
   <para style="s1">在他備拉發怨言  
@@ -573,7 +573,7 @@
 <verse eid="NUM 11:1"/><verse number="2" style="v" sid="NUM 11:2"/>百姓向<char style="pn" closed="true">摩西</char>哀求，<char style="pn" closed="true">摩西</char>祈求耶和華，火就熄了。  
 <verse eid="NUM 11:2"/><verse number="3" style="v" sid="NUM 11:3"/>那地方便叫做<char style="pn" closed="true">他備拉</char>，因為耶和華的火燒在他們中間。   
 <verse eid="NUM 11:3"/></para>
-  <para style="s1">摩西選立七十個長老  
+  <para style="s1" vid="NUM 11:3">摩西選立七十個長老  
 </para>
   <para style="p"><verse number="4" style="v" sid="NUM 11:4"/>他們中間的閒雜人大起貪慾的心；<char style="pn" closed="true">以色列</char>人又哭號說：「誰給我們肉吃呢？  
 <verse eid="NUM 11:4"/><verse number="5" style="v" sid="NUM 11:5"/>我們記得，在<char style="pn" closed="true">埃及</char>的時候不花錢就吃魚，也記得有黃瓜、西瓜、韭菜、誄、蒜。  
@@ -608,14 +608,14 @@
 <verse eid="NUM 11:28"/><verse number="29" style="v" sid="NUM 11:29"/><char style="pn" closed="true">摩西</char>對他說：「你為我的緣故嫉妒人嗎？惟願耶和華的百姓都受感說話！願耶和華把他的靈降在他們身上！」  
 <verse eid="NUM 11:29"/><verse number="30" style="v" sid="NUM 11:30"/>於是，<char style="pn" closed="true">摩西</char>和<char style="pn" closed="true">以色列</char>的長老都回到營裏去。   
 <verse eid="NUM 11:30"/></para>
-  <para style="s1">上帝賜鵪鶉為食物  
+  <para style="s1" vid="NUM 11:30">上帝賜鵪鶉為食物  
 </para>
   <para style="p"><verse number="31" style="v" sid="NUM 11:31"/>有風從耶和華那裏颳起，把鵪鶉由海面颳來，飛散在營邊和營的四圍；這邊約有一天的路程，那邊約有一天的路程，離地面約有二肘。  
 <verse eid="NUM 11:31"/><verse number="32" style="v" sid="NUM 11:32"/>百姓起來，終日終夜，並次日一整天，捕取鵪鶉；至少的也取了十賀梅珥，為自己擺列在營的四圍。  
 <verse eid="NUM 11:32"/><verse number="33" style="v" sid="NUM 11:33"/>肉在他們牙齒之間尚未嚼爛，耶和華的怒氣就向他們發作，用最重的災殃擊殺了他們。  
 <verse eid="NUM 11:33"/><verse number="34" style="v" sid="NUM 11:34"/>那地方便叫做<char style="pn" closed="true">基博羅‧哈他瓦</char><note style="f" caller="-"> <char style="fr" closed="false">11:34 </char><char style="ft" closed="false">就是貪慾之人的墳墓</char></note>，因為他們在那裏葬埋那起貪慾之心的人。  
 <verse eid="NUM 11:34"/><verse number="35" style="v" sid="NUM 11:35"/>百姓從<char style="pn" closed="true">基博羅‧哈他瓦</char>走到<char style="pn" closed="true">哈洗錄</char>，就住在<char style="pn" closed="true">哈洗錄</char>。   
-<verse eid="NUM 11:35"/><verse eid="NUM 11:35"/></para>
+<verse eid="NUM 11:35"/></para>
   <chapter eid="NUM 11"/>
   <chapter number="12" style="c" sid="NUM 12"/>
   <para style="s1">米利暗受罰  
@@ -637,7 +637,7 @@
 <verse eid="NUM 12:13"/><verse number="14" style="v" sid="NUM 12:14"/>耶和華對<char style="pn" closed="true">摩西</char>說：「她父親若吐唾沫在她臉上，她豈不蒙羞七天嗎？現在要把她在營外關鎖七天，然後才可以領她進來。」  
 <verse eid="NUM 12:14"/><verse number="15" style="v" sid="NUM 12:15"/>於是<char style="pn" closed="true">米利暗</char>關鎖在營外七天。百姓沒有行路，直等到把<char style="pn" closed="true">米利暗</char>領進來。  
 <verse eid="NUM 12:15"/><verse number="16" style="v" sid="NUM 12:16"/>以後百姓從<char style="pn" closed="true">哈洗錄</char>起行，在<char style="pn" closed="true">巴蘭</char>的曠野安營。   
-<verse eid="NUM 12:16"/><verse eid="NUM 12:16"/></para>
+<verse eid="NUM 12:16"/></para>
   <chapter eid="NUM 12"/>
   <chapter number="13" style="c" sid="NUM 13"/>
   <para style="s1">十二個探子  
@@ -681,7 +681,7 @@
 <verse eid="NUM 13:30"/><verse number="31" style="v" sid="NUM 13:31"/>但那些和他同去的人說：「我們不能上去攻擊那民，因為他們比我們強壯。」  
 <verse eid="NUM 13:31"/><verse number="32" style="v" sid="NUM 13:32"/>探子<char style="add" closed="true">中有</char>人論到所窺探之地，向<char style="pn" closed="true">以色列</char>人報惡信，說：「我們所窺探、經過之地是吞吃居民之地，我們在那裏所看見的人民都身量高大。  
 <verse eid="NUM 13:32"/><verse number="33" style="v" sid="NUM 13:33"/>我們在那裏看見<char style="pn" closed="true">亞衲</char>族人，就是偉人；他們是偉人的後裔。據我們看，自己就如蚱蜢一樣；據他們看，我們也是如此。」   
-<verse eid="NUM 13:33"/><verse eid="NUM 13:33"/></para>
+<verse eid="NUM 13:33"/></para>
   <chapter eid="NUM 13"/>
   <chapter number="14" style="c" sid="NUM 14"/>
   <para style="s1">民眾埋怨  
@@ -698,7 +698,7 @@
 <verse eid="NUM 14:8"/><verse number="9" style="v" sid="NUM 14:9"/>但你們不可背叛耶和華，也不要怕那地的居民；因為他們是我們的食物，並且蔭庇他們的已經離開他們。有耶和華與我們同在，不要怕他們！」  
 <verse eid="NUM 14:9"/><verse number="10" style="v" sid="NUM 14:10"/>但全會眾說：「拿石頭打死他們<char style="add" closed="true">二人</char>。」忽然，耶和華的榮光在會幕中向<char style="pn" closed="true">以色列</char>眾人顯現。   
 <verse eid="NUM 14:10"/></para>
-  <para style="s1">摩西為民眾禱告  
+  <para style="s1" vid="NUM 14:10">摩西為民眾禱告  
 </para>
   <para style="p"><verse number="11" style="v" sid="NUM 14:11"/>耶和華對<char style="pn" closed="true">摩西</char>說：「這百姓藐視我要到幾時呢？我在他們中間行了這一切神蹟，他們還不信我要到幾時呢？  
 <verse eid="NUM 14:11"/><verse number="12" style="v" sid="NUM 14:12"/>我要用瘟疫擊殺他們，使他們不得承受<char style="add" closed="true">那地</char>，叫你的後裔成為大國，比他們強勝。」   
@@ -718,7 +718,7 @@
 <verse eid="NUM 14:23"/><verse number="24" style="v" sid="NUM 14:24"/>惟獨我的僕人<char style="pn" closed="true">迦勒</char>，因他另有一個心志，專一跟從我，我就把他領進他所去過的那地；他的後裔也必得那地為業。  
 <verse eid="NUM 14:24"/><verse number="25" style="v" sid="NUM 14:25"/><char style="pn" closed="true">亞瑪力</char>人和<char style="pn" closed="true">迦南</char>人住在谷中，明天你們要轉回，從<char style="pn" closed="true">紅海</char>的路往曠野去。」   
 <verse eid="NUM 14:25"/></para>
-  <para style="s1">耶和華懲罰埋怨的民眾  
+  <para style="s1" vid="NUM 14:25">耶和華懲罰埋怨的民眾  
 </para>
   <para style="p"><verse number="26" style="v" sid="NUM 14:26"/>耶和華對<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>說：  
 <verse eid="NUM 14:26"/><verse number="27" style="v" sid="NUM 14:27"/>「這惡會眾向我發怨言，<char style="add" closed="true">我忍耐</char>他們要到幾時呢？<char style="pn" closed="true">以色列</char>人向我所發的怨言，我都聽見了。  
@@ -735,9 +735,9 @@
 <verse eid="NUM 14:36"/><verse number="37" style="v" sid="NUM 14:37"/>這些報惡信的人都遭瘟疫，死在耶和華面前。  
 <verse eid="NUM 14:37"/><verse number="38" style="v" sid="NUM 14:38"/>其中惟有<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>和<char style="pn" closed="true">耶孚尼</char>的兒子<char style="pn" closed="true">迦勒</char>仍然存活。   
 <verse eid="NUM 14:38"/></para>
-  <para style="s1">首次進攻迦南  
+  <para style="s1" vid="NUM 14:38">首次進攻迦南  
 </para>
-  <para style="r">（申1‧41－46）  
+  <para style="r" vid="NUM 14:38">（申1‧41－46）  
 </para>
   <para style="p"><verse number="39" style="v" sid="NUM 14:39"/><char style="pn" closed="true">摩西</char>將這些話告訴<char style="pn" closed="true">以色列</char>眾人，他們就甚悲哀。  
 <verse eid="NUM 14:39"/><verse number="40" style="v" sid="NUM 14:40"/>清早起來，上山頂去，說：「我們在這裏，我們有罪了；情願上耶和華所應許的地方去。」  
@@ -746,7 +746,7 @@
 <verse eid="NUM 14:42"/><verse number="43" style="v" sid="NUM 14:43"/><char style="pn" closed="true">亞瑪力</char>人和<char style="pn" closed="true">迦南</char>人都在你們面前，你們必倒在刀下；因你們退回不跟從耶和華，所以他必不與你們同在。」  
 <verse eid="NUM 14:43"/><verse number="44" style="v" sid="NUM 14:44"/>他們卻擅敢上山頂去，然而耶和華的約櫃和<char style="pn" closed="true">摩西</char>沒有出營。  
 <verse eid="NUM 14:44"/><verse number="45" style="v" sid="NUM 14:45"/>於是<char style="pn" closed="true">亞瑪力</char>人和住在那山上的<char style="pn" closed="true">迦南</char>人都下來擊打他們，把他們殺退了，直到<char style="pn" closed="true">何珥瑪</char>。   
-<verse eid="NUM 14:45"/><verse eid="NUM 14:45"/></para>
+<verse eid="NUM 14:45"/></para>
   <chapter eid="NUM 14"/>
   <chapter number="15" style="c" sid="NUM 15"/>
   <para style="s1">獻祭的條例  
@@ -787,7 +787,7 @@
 <verse eid="NUM 15:29"/><verse number="30" style="v" sid="NUM 15:30"/>但那擅敢行事的，無論是本地人是寄居的，他褻瀆了耶和華，必從民中剪除。  
 <verse eid="NUM 15:30"/><verse number="31" style="v" sid="NUM 15:31"/>因他藐視耶和華的言語，違背耶和華的命令，那人總要剪除；他的罪孽要歸到他身上。」   
 <verse eid="NUM 15:31"/></para>
-  <para style="s1">違反安息日的人  
+  <para style="s1" vid="NUM 15:31">違反安息日的人  
 </para>
   <para style="p"><verse number="32" style="v" sid="NUM 15:32"/><char style="pn" closed="true">以色列</char>人在曠野的時候，遇見一個人在安息日撿柴。  
 <verse eid="NUM 15:32"/><verse number="33" style="v" sid="NUM 15:33"/>遇見他撿柴的人，就把他帶到<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>並全會眾那裏，  
@@ -795,7 +795,7 @@
 <verse eid="NUM 15:34"/><verse number="35" style="v" sid="NUM 15:35"/>耶和華吩咐<char style="pn" closed="true">摩西</char>說：「總要把那人治死；全會眾要在營外用石頭把他打死。」  
 <verse eid="NUM 15:35"/><verse number="36" style="v" sid="NUM 15:36"/>於是全會眾將他帶到營外，用石頭打死他，是照耶和華所吩咐<char style="pn" closed="true">摩西</char>的。   
 <verse eid="NUM 15:36"/></para>
-  <para style="s1">有關衣服繸子的條例  
+  <para style="s1" vid="NUM 15:36">有關衣服繸子的條例  
 </para>
   <para style="p"><verse number="37" style="v" sid="NUM 15:37"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 15:37"/><verse number="38" style="v" sid="NUM 15:38"/>「你吩咐<char style="pn" closed="true">以色列</char>人，叫他們世世代代在衣服邊上做繸子，又在底邊的繸子上釘一根藍細帶子。  
@@ -803,7 +803,7 @@
 <verse eid="NUM 15:39"/><verse number="40" style="v" sid="NUM 15:40"/>使你們記念遵行我一切的命令，成為聖潔，歸與你們的上帝。   
 <verse eid="NUM 15:40"/></para>
   <para style="p"><verse number="41" style="v" sid="NUM 15:41"/>「我是耶和華－你們的上帝，曾把你們從<char style="pn" closed="true">埃及</char>地領出來，要作你們的上帝。我是耶和華－你們的上帝。」   
-<verse eid="NUM 15:41"/><verse eid="NUM 15:41"/></para>
+<verse eid="NUM 15:41"/></para>
   <chapter eid="NUM 15"/>
   <chapter number="16" style="c" sid="NUM 16"/>
   <para style="s1">可拉、大坍、亞比蘭的叛變  
@@ -849,7 +849,7 @@
 <verse eid="NUM 16:33"/><verse number="34" style="v" sid="NUM 16:34"/>在他們四圍的<char style="pn" closed="true">以色列</char>眾人聽他們呼號，就都逃跑，說：「恐怕地也把我們吞下去。」  
 <verse eid="NUM 16:34"/><verse number="35" style="v" sid="NUM 16:35"/>又有火從耶和華那裏出來，燒滅了那獻香的二百五十個人。   
 <verse eid="NUM 16:35"/></para>
-  <para style="s1">香爐  
+  <para style="s1" vid="NUM 16:35">香爐  
 </para>
   <para style="p"><verse number="36" style="v" sid="NUM 16:36"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 16:36"/><verse number="37" style="v" sid="NUM 16:37"/>「你吩咐祭司<char style="pn" closed="true">亞倫</char>的兒子<char style="pn" closed="true">以利亞撒</char>從火中撿起那些香爐來，把火撒在別處，因為那些香爐是聖的。  
@@ -857,7 +857,7 @@
 <verse eid="NUM 16:38"/><verse number="39" style="v" sid="NUM 16:39"/>於是祭司<char style="pn" closed="true">以利亞撒</char>將被燒之人所獻的銅香爐拿來，人就錘出來，用以包壇，  
 <verse eid="NUM 16:39"/><verse number="40" style="v" sid="NUM 16:40"/>給<char style="pn" closed="true">以色列</char>人作紀念，使<char style="pn" closed="true">亞倫</char>後裔之外的人不得近前來在耶和華面前燒香，免得他遭<char style="pn" closed="true">可拉</char>和他一黨所遭的。這乃是照耶和華藉着<char style="pn" closed="true">摩西</char>所吩咐的。   
 <verse eid="NUM 16:40"/></para>
-  <para style="s1">亞倫救了人民  
+  <para style="s1" vid="NUM 16:40">亞倫救了人民  
 </para>
   <para style="p"><verse number="41" style="v" sid="NUM 16:41"/>第二天，<char style="pn" closed="true">以色列</char>全會眾都向<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>發怨言說：「你們殺了耶和華的百姓了。」  
 <verse eid="NUM 16:41"/><verse number="42" style="v" sid="NUM 16:42"/>會眾聚集攻擊<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>的時候，向會幕觀看，不料，有雲彩遮蓋了，耶和華的榮光顯現。  
@@ -869,7 +869,7 @@
 <verse eid="NUM 16:47"/><verse number="48" style="v" sid="NUM 16:48"/>他站在活人死人中間，瘟疫就止住了。  
 <verse eid="NUM 16:48"/><verse number="49" style="v" sid="NUM 16:49"/>除了因<char style="pn" closed="true">可拉</char>事情死的以外，遭瘟疫死的，共有一萬四千七百人。  
 <verse eid="NUM 16:49"/><verse number="50" style="v" sid="NUM 16:50"/><char style="pn" closed="true">亞倫</char>回到會幕門口，到<char style="pn" closed="true">摩西</char>那裏，瘟疫已經止住了。   
-<verse eid="NUM 16:50"/><verse eid="NUM 16:50"/></para>
+<verse eid="NUM 16:50"/></para>
   <chapter eid="NUM 16"/>
   <chapter number="17" style="c" sid="NUM 17"/>
   <para style="s1">亞倫的杖  
@@ -889,7 +889,7 @@
 <verse eid="NUM 17:11"/></para>
   <para style="p"><verse number="12" style="v" sid="NUM 17:12"/><char style="pn" closed="true">以色列</char>人對<char style="pn" closed="true">摩西</char>說：「我們死啦！我們滅亡啦！都滅亡啦！  
 <verse eid="NUM 17:12"/><verse number="13" style="v" sid="NUM 17:13"/>凡挨近耶和華帳幕的是必死的。我們都要死亡嗎？」   
-<verse eid="NUM 17:13"/><verse eid="NUM 17:13"/></para>
+<verse eid="NUM 17:13"/></para>
   <chapter eid="NUM 17"/>
   <chapter number="18" style="c" sid="NUM 18"/>
   <para style="s1">祭司和利未人的職責  
@@ -902,7 +902,7 @@
 <verse eid="NUM 18:5"/><verse number="6" style="v" sid="NUM 18:6"/>我已將你們的弟兄<char style="pn" closed="true">利未</char>人從<char style="pn" closed="true">以色列</char>人中揀選出來歸耶和華，是給你們為賞賜的，為要辦理會幕的事。  
 <verse eid="NUM 18:6"/><verse number="7" style="v" sid="NUM 18:7"/>你和你的兒子要為一切屬壇和幔子內的事一同守祭司的職任。你們要這樣供職；我將祭司的職任給你們當作賞賜事奉我。凡挨近的外人必被治死。」   
 <verse eid="NUM 18:7"/></para>
-  <para style="s1">祭司當得之物  
+  <para style="s1" vid="NUM 18:7">祭司當得之物  
 </para>
   <para style="p"><verse number="8" style="v" sid="NUM 18:8"/>耶和華曉諭<char style="pn" closed="true">亞倫</char>說：「我已將歸我的舉祭，就是<char style="pn" closed="true">以色列</char>人一切分別為聖的物，交給你經管；因你受過膏，把這些都賜給你和你的子孫，當作永得的分。  
 <verse eid="NUM 18:8"/><verse number="9" style="v" sid="NUM 18:9"/><char style="pn" closed="true">以色列</char>人歸給我至聖的供物，就是一切的素祭、贖罪祭、贖愆祭，其中所有<char style="add" closed="true">存留</char>不經火的，都為至聖之物，要歸給你和你的子孫。  
@@ -918,14 +918,14 @@
 <verse eid="NUM 18:18"/><verse number="19" style="v" sid="NUM 18:19"/>凡<char style="pn" closed="true">以色列</char>人所獻給耶和華聖物中的舉祭，我都賜給你和你的兒女，當作永得的分。這是給你和你的後裔、在耶和華面前作為永遠的鹽約<note style="f" caller="-"> <char style="fr" closed="false">18:19 </char><char style="ft" closed="false">鹽就是不廢壞的意思</char></note>。」  
 <verse eid="NUM 18:19"/><verse number="20" style="v" sid="NUM 18:20"/>耶和華對<char style="pn" closed="true">亞倫</char>說：「你在<char style="pn" closed="true">以色列</char>人的境內不可有產業，在他們中間也不可有分。我就是你的分，是你的產業。」   
 <verse eid="NUM 18:20"/></para>
-  <para style="s1">利未人的分  
+  <para style="s1" vid="NUM 18:20">利未人的分  
 </para>
   <para style="p"><verse number="21" style="v" sid="NUM 18:21"/>「凡<char style="pn" closed="true">以色列</char>中出產的十分之一，我已賜給<char style="pn" closed="true">利未</char>的子孫為業；因他們所辦的是會幕的事，所以賜給他們為酬他們的勞。  
 <verse eid="NUM 18:21"/><verse number="22" style="v" sid="NUM 18:22"/>從今以後，<char style="pn" closed="true">以色列</char>人不可挨近會幕，免得他們擔罪而死。  
 <verse eid="NUM 18:22"/><verse number="23" style="v" sid="NUM 18:23"/>惟獨<char style="pn" closed="true">利未</char>人要辦會幕的事，擔當罪孽；這要作你們世世代代永遠的定例。他們在<char style="pn" closed="true">以色列</char>人中不可有產業；  
 <verse eid="NUM 18:23"/><verse number="24" style="v" sid="NUM 18:24"/>因為<char style="pn" closed="true">以色列</char>人中出產的十分之一，就是獻給耶和華為舉祭的，我已賜給<char style="pn" closed="true">利未</char>人為業。所以我對他們說：『在<char style="pn" closed="true">以色列</char>人中不可有產業。』」   
 <verse eid="NUM 18:24"/></para>
-  <para style="s1">利未人的十分之一奉獻  
+  <para style="s1" vid="NUM 18:24">利未人的十分之一奉獻  
 </para>
   <para style="p"><verse number="25" style="v" sid="NUM 18:25"/>耶和華吩咐<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 18:25"/><verse number="26" style="v" sid="NUM 18:26"/>「你曉諭<char style="pn" closed="true">利未</char>人說：你們從<char style="pn" closed="true">以色列</char>人中所取的十分之一，就是我給你們為業的，要再從那十分之一中取十分之一作為舉祭獻給耶和華，  
@@ -935,7 +935,7 @@
 <verse eid="NUM 18:29"/><verse number="30" style="v" sid="NUM 18:30"/>所以你要對<char style="pn" closed="true">利未</char>人說：你們從其中將至好的舉起，這就算為你們場上的糧，又如酒醡的酒。  
 <verse eid="NUM 18:30"/><verse number="31" style="v" sid="NUM 18:31"/>你們和你們家屬隨處可以吃；這原是你們的賞賜，是酬你們在會幕裏辦事的勞。  
 <verse eid="NUM 18:31"/><verse number="32" style="v" sid="NUM 18:32"/>你們從其中將至好的舉起，就不致因這物擔罪。你們不可褻瀆<char style="pn" closed="true">以色列</char>人的聖物，免得死亡。」   
-<verse eid="NUM 18:32"/><verse eid="NUM 18:32"/></para>
+<verse eid="NUM 18:32"/></para>
   <chapter eid="NUM 18"/>
   <chapter number="19" style="c" sid="NUM 19"/>
   <para style="s1">紅母牛的灰  
@@ -951,7 +951,7 @@
 <verse eid="NUM 19:8"/><verse number="9" style="v" sid="NUM 19:9"/>必有一個潔淨的人收起母牛的灰，存在營外潔淨的地方，為<char style="pn" closed="true">以色列</char>會眾調做除污穢的水。這本是除罪的。  
 <verse eid="NUM 19:9"/><verse number="10" style="v" sid="NUM 19:10"/>收起母牛灰的人必不潔淨到晚上，要洗衣服。這要給<char style="pn" closed="true">以色列</char>人和寄居在他們中間的外人作為永遠的定例。」   
 <verse eid="NUM 19:10"/></para>
-  <para style="s1">接觸屍體不潔的條例  
+  <para style="s1" vid="NUM 19:10">接觸屍體不潔的條例  
 </para>
   <para style="p"><verse number="11" style="v" sid="NUM 19:11"/>「摸了人死屍的，就必七天不潔淨。  
 <verse eid="NUM 19:11"/><verse number="12" style="v" sid="NUM 19:12"/>那人到第三天要用這除污穢的水潔淨自己，第七天就潔淨了。他若在第三天不潔淨自己，第七天就不潔淨了。  
@@ -967,7 +967,7 @@
   <para style="p"><verse number="20" style="v" sid="NUM 19:20"/>「但那污穢而不潔淨自己的，要將他從會中剪除，因為他玷污了耶和華的聖所。除污穢的水沒有灑在他身上，他是不潔淨的。  
 <verse eid="NUM 19:20"/><verse number="21" style="v" sid="NUM 19:21"/>這要給你們作為永遠的定例。並且那灑除污穢水的人要洗衣服。凡摸除污穢水的，必不潔淨到晚上。  
 <verse eid="NUM 19:21"/><verse number="22" style="v" sid="NUM 19:22"/>不潔淨人所摸的一切物就不潔淨；摸了這物的人必不潔淨到晚上。」   
-<verse eid="NUM 19:22"/><verse eid="NUM 19:22"/></para>
+<verse eid="NUM 19:22"/></para>
   <chapter eid="NUM 19"/>
   <chapter number="20" style="c" sid="NUM 20"/>
   <para style="s1">在加低斯發生的事件  
@@ -990,7 +990,7 @@
 <verse eid="NUM 20:11"/><verse number="12" style="v" sid="NUM 20:12"/>耶和華對<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>說：「因為你們不信我，不在<char style="pn" closed="true">以色列</char>人眼前尊我為聖，所以你們必不得領這會眾進我所賜給他們的地去。」  
 <verse eid="NUM 20:12"/><verse number="13" style="v" sid="NUM 20:13"/>這水名叫<char style="pn" closed="true">米利巴</char>水<note style="f" caller="-"> <char style="fr" closed="false">20:13 </char><char style="ft" closed="false">米利巴就是爭鬧的意思</char></note>，是因<char style="pn" closed="true">以色列</char>人向耶和華爭鬧，耶和華就在他們面前顯為聖。   
 <verse eid="NUM 20:13"/></para>
-  <para style="s1">以東王不容以色列人通行  
+  <para style="s1" vid="NUM 20:13">以東王不容以色列人通行  
 </para>
   <para style="p"><verse number="14" style="v" sid="NUM 20:14"/><char style="pn" closed="true">摩西</char>從<char style="pn" closed="true">加低斯</char>差遣使者去見<char style="pn" closed="true">以東</char>王，說：「你的弟兄<char style="pn" closed="true">以色列</char>人這樣說：『我們所遭遇的一切艱難，  
 <verse eid="NUM 20:14"/><verse number="15" style="v" sid="NUM 20:15"/>就是我們的列祖下到<char style="pn" closed="true">埃及</char>，我們在<char style="pn" closed="true">埃及</char>久住；<char style="pn" closed="true">埃及</char>人惡待我們的列祖和我們，  
@@ -1001,7 +1001,7 @@
 <verse eid="NUM 20:19"/><verse number="20" style="v" sid="NUM 20:20"/><char style="pn" closed="true">以東</char><char style="add" closed="true">王</char>說：「你們不可經過！」就率領許多人出來，要用強硬的手攻擊<char style="pn" closed="true">以色列</char>人。  
 <verse eid="NUM 20:20"/><verse number="21" style="v" sid="NUM 20:21"/>這樣，<char style="pn" closed="true">以東</char><char style="add" closed="true">王</char>不肯容<char style="pn" closed="true">以色列</char>人從他的境界過去。於是他們轉去，離開他。   
 <verse eid="NUM 20:21"/></para>
-  <para style="s1">亞倫逝世  
+  <para style="s1" vid="NUM 20:21">亞倫逝世  
 </para>
   <para style="p"><verse number="22" style="v" sid="NUM 20:22"/><char style="pn" closed="true">以色列</char>全會眾從<char style="pn" closed="true">加低斯</char>起行，到了<char style="pn" closed="true">何珥山</char>。  
 <verse eid="NUM 20:22"/><verse number="23" style="v" sid="NUM 20:23"/>耶和華在附近<char style="pn" closed="true">以東</char>邊界的<char style="pn" closed="true">何珥山</char>上曉諭<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>說：  
@@ -1011,7 +1011,7 @@
 <verse eid="NUM 20:26"/><verse number="27" style="v" sid="NUM 20:27"/><char style="pn" closed="true">摩西</char>就照耶和華所吩咐的行。三人當着會眾的眼前上了<char style="pn" closed="true">何珥山</char>。  
 <verse eid="NUM 20:27"/><verse number="28" style="v" sid="NUM 20:28"/><char style="pn" closed="true">摩西</char>把<char style="pn" closed="true">亞倫</char>的<char style="add" closed="true">聖</char>衣脫下來，給他的兒子<char style="pn" closed="true">以利亞撒</char>穿上，<char style="pn" closed="true">亞倫</char>就死在山頂那裏。於是<char style="pn" closed="true">摩西</char>和<char style="pn" closed="true">以利亞撒</char>下了山。  
 <verse eid="NUM 20:28"/><verse number="29" style="v" sid="NUM 20:29"/>全會眾，就是<char style="pn" closed="true">以色列</char>全家，見<char style="pn" closed="true">亞倫</char>已經死了，便都為<char style="pn" closed="true">亞倫</char>哀哭了三十天。   
-<verse eid="NUM 20:29"/><verse eid="NUM 20:29"/></para>
+<verse eid="NUM 20:29"/></para>
   <chapter eid="NUM 20"/>
   <chapter number="21" style="c" sid="NUM 21"/>
   <para style="s1">戰勝迦南人  
@@ -1020,7 +1020,7 @@
 <verse eid="NUM 21:1"/><verse number="2" style="v" sid="NUM 21:2"/><char style="pn" closed="true">以色列</char>人向耶和華發願說：「你若將這民交付我手，我就把他們的城邑盡行毀滅。」  
 <verse eid="NUM 21:2"/><verse number="3" style="v" sid="NUM 21:3"/>耶和華應允了<char style="pn" closed="true">以色列</char>人，把<char style="pn" closed="true">迦南</char>人交付他們，他們就把<char style="pn" closed="true">迦南</char>人和<char style="pn" closed="true">迦南</char>人的城邑盡行毀滅。那地方的名便叫<char style="pn" closed="true">何珥瑪</char><note style="f" caller="-"> <char style="fr" closed="false">21:3 </char><char style="ft" closed="false">就是毀滅的意思</char></note>。   
 <verse eid="NUM 21:3"/></para>
-  <para style="s1">銅製的蛇  
+  <para style="s1" vid="NUM 21:3">銅製的蛇  
 </para>
   <para style="p"><verse number="4" style="v" sid="NUM 21:4"/>他們從<char style="pn" closed="true">何珥山</char>起行，往<char style="pn" closed="true">紅海</char>那條路走，要繞過<char style="pn" closed="true">以東</char>地。百姓因這路難行，心中甚是煩躁，  
 <verse eid="NUM 21:4"/><verse number="5" style="v" sid="NUM 21:5"/>就怨讟上帝和<char style="pn" closed="true">摩西</char>說：「你們為甚麼把我們從<char style="pn" closed="true">埃及</char>領出來、使我們死在曠野呢？這裏沒有糧，沒有水，我們的心厭惡這淡薄的食物。」  
@@ -1029,7 +1029,7 @@
 <verse eid="NUM 21:7"/><verse number="8" style="v" sid="NUM 21:8"/>耶和華對<char style="pn" closed="true">摩西</char>說：「你製造一條火蛇，掛在杆子上；凡被咬的，一望這蛇，就必得活。」  
 <verse eid="NUM 21:8"/><verse number="9" style="v" sid="NUM 21:9"/><char style="pn" closed="true">摩西</char>便製造一條銅蛇，掛在杆子上；凡被蛇咬的，一望這銅蛇就活了。   
 <verse eid="NUM 21:9"/></para>
-  <para style="s1">從何珥山到摩押谷  
+  <para style="s1" vid="NUM 21:9">從何珥山到摩押谷  
 </para>
   <para style="p"><verse number="10" style="v" sid="NUM 21:10"/><char style="pn" closed="true">以色列</char>人起行，安營在<char style="pn" closed="true">阿伯</char>。  
 <verse eid="NUM 21:10"/><verse number="11" style="v" sid="NUM 21:11"/>又從<char style="pn" closed="true">阿伯</char>起行，安營在<char style="pn" closed="true">以耶‧亞巴琳</char>，與<char style="pn" closed="true">摩押</char>相對的曠野，向日出之地。  
@@ -1041,21 +1041,21 @@
   <para style="p"><verse number="16" style="v" sid="NUM 21:16"/><char style="pn" closed="true">以色列</char>人從那裏<char style="add" closed="true">起行</char>，到了<char style="pn" closed="true">比珥</char><note style="f" caller="-"> <char style="fr" closed="false">21:16 </char><char style="ft" closed="false">就是井的意思</char></note>。從前耶和華吩咐<char style="pn" closed="true">摩西</char>說：「招聚百姓，我好給他們水喝」，說的就是這井。  
 <verse eid="NUM 21:16"/><verse number="17" style="v" sid="NUM 21:17"/>當時，<char style="pn" closed="true">以色列</char>人唱歌說：  
 </para>
-  <para style="q1">井啊，湧上水來！  
+  <para style="q1" vid="NUM 21:17">井啊，湧上水來！  
 </para>
-  <para style="q1">你們要向這井歌唱。   
+  <para style="q1" vid="NUM 21:17">你們要向這井歌唱。   
 <verse eid="NUM 21:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="NUM 21:18"/>這井是首領和民中的尊貴人  
 </para>
-  <para style="q1">用圭用杖所挖所掘的。  
+  <para style="q1" vid="NUM 21:18">用圭用杖所挖所掘的。  
 </para>
-  <para style="m"><char style="pn" closed="true">以色列</char>人從曠野往<char style="pn" closed="true">瑪他拿</char>去，  
+  <para style="m" vid="NUM 21:18"><char style="pn" closed="true">以色列</char>人從曠野往<char style="pn" closed="true">瑪他拿</char>去，  
 <verse eid="NUM 21:18"/><verse number="19" style="v" sid="NUM 21:19"/>從<char style="pn" closed="true">瑪他拿</char>到<char style="pn" closed="true">拿哈列</char>，從<char style="pn" closed="true">拿哈列</char>到<char style="pn" closed="true">巴末</char>，  
 <verse eid="NUM 21:19"/><verse number="20" style="v" sid="NUM 21:20"/>從<char style="pn" closed="true">巴末</char>到<char style="pn" closed="true">摩押</char>地的谷，又到那下望曠野之<char style="pn" closed="true">毗斯迦</char>的山頂。   
 <verse eid="NUM 21:20"/></para>
-  <para style="s1">戰勝亞摩利王和巴珊王  
+  <para style="s1" vid="NUM 21:20">戰勝亞摩利王和巴珊王  
 </para>
-  <para style="r">（申2‧26－3‧11）  
+  <para style="r" vid="NUM 21:20">（申2‧26－3‧11）  
 </para>
   <para style="p"><verse number="21" style="v" sid="NUM 21:21"/><char style="pn" closed="true">以色列</char>人差遣使者去見<char style="pn" closed="true">亞摩利</char>人的王<char style="pn" closed="true">西宏</char>，說：  
 <verse eid="NUM 21:21"/><verse number="22" style="v" sid="NUM 21:22"/>「求你容我們從你的地經過；我們不偏入田間和葡萄園，也不喝井裏的水，只走大道<note style="f" caller="-"> <char style="fr" closed="false">21:22 </char><char style="ft" closed="false">原文是王道</char></note>，直到過了你的境界。」  
@@ -1065,38 +1065,38 @@
 <verse eid="NUM 21:25"/><verse number="26" style="v" sid="NUM 21:26"/>這<char style="pn" closed="true">希實本</char>是<char style="pn" closed="true">亞摩利</char>王<char style="pn" closed="true">西宏</char>的<char style="add" closed="true">京</char>城；<char style="pn" closed="true">西宏</char>曾與<char style="pn" closed="true">摩押</char>的先王爭戰，從他手中奪取了全地，直到<char style="pn" closed="true">亞嫩河</char>。  
 <verse eid="NUM 21:26"/><verse number="27" style="v" sid="NUM 21:27"/>所以那些作詩歌的說：  
 </para>
-  <para style="q1">你們來到<char style="pn" closed="true">希實本</char>；  
+  <para style="q1" vid="NUM 21:27">你們來到<char style="pn" closed="true">希實本</char>；  
 </para>
-  <para style="q1">願<char style="pn" closed="true">西宏</char>的城被修造，被建立。   
+  <para style="q1" vid="NUM 21:27">願<char style="pn" closed="true">西宏</char>的城被修造，被建立。   
 <verse eid="NUM 21:27"/></para>
   <para style="q1"><verse number="28" style="v" sid="NUM 21:28"/>因為有火從<char style="pn" closed="true">希實本</char>發出，  
 </para>
-  <para style="q1">有火焰出於<char style="pn" closed="true">西宏</char>的城，  
+  <para style="q1" vid="NUM 21:28">有火焰出於<char style="pn" closed="true">西宏</char>的城，  
 </para>
-  <para style="q1">燒盡<char style="pn" closed="true">摩押</char>的<char style="pn" closed="true">亞珥</char>和<char style="pn" closed="true">亞嫩河</char>邱壇的祭司<note style="f" caller="-"> <char style="fr" closed="false">21:28 </char><char style="ft" closed="false">祭司原文是主</char></note>。   
+  <para style="q1" vid="NUM 21:28">燒盡<char style="pn" closed="true">摩押</char>的<char style="pn" closed="true">亞珥</char>和<char style="pn" closed="true">亞嫩河</char>邱壇的祭司<note style="f" caller="-"> <char style="fr" closed="false">21:28 </char><char style="ft" closed="false">祭司原文是主</char></note>。   
 <verse eid="NUM 21:28"/></para>
   <para style="q1"><verse number="29" style="v" sid="NUM 21:29"/><char style="pn" closed="true">摩押</char>啊，你有禍了！  
 </para>
-  <para style="q1"><char style="pn" closed="true">基抹</char>的民哪，你們滅亡了！  
+  <para style="q1" vid="NUM 21:29"><char style="pn" closed="true">基抹</char>的民哪，你們滅亡了！  
 </para>
-  <para style="q1"><char style="pn" closed="true">基抹</char>的男子逃奔，  
+  <para style="q1" vid="NUM 21:29"><char style="pn" closed="true">基抹</char>的男子逃奔，  
 </para>
-  <para style="q1">女子被擄，交付<char style="pn" closed="true">亞摩利</char>的王<char style="pn" closed="true">西宏</char>。   
+  <para style="q1" vid="NUM 21:29">女子被擄，交付<char style="pn" closed="true">亞摩利</char>的王<char style="pn" closed="true">西宏</char>。   
 <verse eid="NUM 21:29"/></para>
   <para style="q1"><verse number="30" style="v" sid="NUM 21:30"/>我們射了他們；  
 </para>
-  <para style="q1"><char style="pn" closed="true">希實本</char>直到<char style="pn" closed="true">底本</char>盡皆毀滅。  
+  <para style="q1" vid="NUM 21:30"><char style="pn" closed="true">希實本</char>直到<char style="pn" closed="true">底本</char>盡皆毀滅。  
 </para>
-  <para style="q1">我們使地變成荒場，直到<char style="pn" closed="true">挪法</char>；  
+  <para style="q1" vid="NUM 21:30">我們使地變成荒場，直到<char style="pn" closed="true">挪法</char>；  
 </para>
-  <para style="q1">這<char style="pn" closed="true">挪法</char>直<char style="add" closed="true">延</char>到<char style="pn" closed="true">米底巴</char>。   
+  <para style="q1" vid="NUM 21:30">這<char style="pn" closed="true">挪法</char>直<char style="add" closed="true">延</char>到<char style="pn" closed="true">米底巴</char>。   
 <verse eid="NUM 21:30"/></para>
   <para style="p"><verse number="31" style="v" sid="NUM 21:31"/>這樣，<char style="pn" closed="true">以色列</char>人就住在<char style="pn" closed="true">亞摩利</char>人之地。  
 <verse eid="NUM 21:31"/><verse number="32" style="v" sid="NUM 21:32"/><char style="pn" closed="true">摩西</char>打發人去窺探<char style="pn" closed="true">雅謝</char>，<char style="pn" closed="true">以色列</char>人就佔了<char style="pn" closed="true">雅謝</char>的鎮市，趕出那裏的<char style="pn" closed="true">亞摩利</char>人。  
 <verse eid="NUM 21:32"/><verse number="33" style="v" sid="NUM 21:33"/><char style="pn" closed="true">以色列</char>人轉回，向<char style="pn" closed="true">巴珊</char>去。<char style="pn" closed="true">巴珊</char>王<char style="pn" closed="true">噩</char>和他的眾民都出來，在<char style="pn" closed="true">以得來</char>與他們交戰。  
 <verse eid="NUM 21:33"/><verse number="34" style="v" sid="NUM 21:34"/>耶和華對<char style="pn" closed="true">摩西</char>說：「不要怕他！因我已將他和他的眾民，並他的地，都交在你手中；你要待他像從前待住<char style="pn" closed="true">希實本</char>的<char style="pn" closed="true">亞摩利</char>王<char style="pn" closed="true">西宏</char>一般。」  
 <verse eid="NUM 21:34"/><verse number="35" style="v" sid="NUM 21:35"/>於是他們殺了他和他的眾子，並他的眾民，沒有留下一個，就得了他的地。   
-<verse eid="NUM 21:35"/><verse eid="NUM 21:35"/></para>
+<verse eid="NUM 21:35"/></para>
   <chapter eid="NUM 21"/>
   <chapter number="22" style="c" sid="NUM 22"/>
   <para style="s1">摩押王召巴蘭  
@@ -1125,7 +1125,7 @@
 <verse eid="NUM 22:18"/><verse number="19" style="v" sid="NUM 22:19"/>現在我請你們今夜在這裏住宿，等我得知耶和華還要對我說甚麼。」  
 <verse eid="NUM 22:19"/><verse number="20" style="v" sid="NUM 22:20"/>當夜，上帝臨到<char style="pn" closed="true">巴蘭</char>那裏，說：「這些人若來召你，你就起來同他們去，你只要遵行我對你所說的話。」   
 <verse eid="NUM 22:20"/></para>
-  <para style="s1">巴蘭和他的驢  
+  <para style="s1" vid="NUM 22:20">巴蘭和他的驢  
 </para>
   <para style="p"><verse number="21" style="v" sid="NUM 22:21"/><char style="pn" closed="true">巴蘭</char>早晨起來，備上驢，和<char style="pn" closed="true">摩押</char>的使臣一同去了。  
 <verse eid="NUM 22:21"/><verse number="22" style="v" sid="NUM 22:22"/>上帝因他去就發了怒；耶和華的使者站在路上敵擋他。他騎着驢，有兩個僕人跟隨他。  
@@ -1144,7 +1144,7 @@
 <verse eid="NUM 22:33"/><verse number="34" style="v" sid="NUM 22:34"/><char style="pn" closed="true">巴蘭</char>對耶和華的使者說：「我有罪了。我不知道你站在路上阻擋我；你若不喜歡我去，我就轉回。」  
 <verse eid="NUM 22:34"/><verse number="35" style="v" sid="NUM 22:35"/>耶和華的使者對<char style="pn" closed="true">巴蘭</char>說：「你同這些人去吧！你只要說我對你說的話。」於是<char style="pn" closed="true">巴蘭</char>同着<char style="pn" closed="true">巴勒</char>的使臣去了。   
 <verse eid="NUM 22:35"/></para>
-  <para style="s1">巴勒歡迎巴蘭  
+  <para style="s1" vid="NUM 22:35">巴勒歡迎巴蘭  
 </para>
   <para style="p"><verse number="36" style="v" sid="NUM 22:36"/><char style="pn" closed="true">巴勒</char>聽見<char style="pn" closed="true">巴蘭</char>來了，就往<char style="pn" closed="true">摩押</char><char style="add" closed="true">京</char>城去迎接他；這城是在邊界上，在<char style="pn" closed="true">亞嫩河</char>旁。  
 <verse eid="NUM 22:36"/><verse number="37" style="v" sid="NUM 22:37"/><char style="pn" closed="true">巴勒</char>對<char style="pn" closed="true">巴蘭</char>說：「我不是急急地打發人到你那裏去召你嗎？你為何不到我這裏來呢？我豈不能使你得尊榮嗎？」  
@@ -1152,10 +1152,10 @@
 <verse eid="NUM 22:38"/><verse number="39" style="v" sid="NUM 22:39"/><char style="pn" closed="true">巴蘭</char>和<char style="pn" closed="true">巴勒</char>同行，來到<char style="pn" closed="true">基列‧胡瑣</char>。  
 <verse eid="NUM 22:39"/><verse number="40" style="v" sid="NUM 22:40"/><char style="pn" closed="true">巴勒</char>宰了<note style="f" caller="-"> <char style="fr" closed="false">22:40 </char><char style="ft" closed="false">原文是獻</char></note>牛羊，送給<char style="pn" closed="true">巴蘭</char>和陪伴的使臣。   
 <verse eid="NUM 22:40"/></para>
-  <para style="s1">巴蘭首次預言  
+  <para style="s1" vid="NUM 22:40">巴蘭首次預言  
 </para>
   <para style="p"><verse number="41" style="v" sid="NUM 22:41"/>到了早晨，<char style="pn" closed="true">巴勒</char>領<char style="pn" closed="true">巴蘭</char>到<char style="pn" closed="true">巴力</char>的高處；<char style="pn" closed="true">巴蘭</char>從那裏觀看<char style="pn" closed="true">以色列</char><char style="add" closed="true">營</char>的邊界。   
-<verse eid="NUM 22:41"/><verse eid="NUM 22:41"/></para>
+<verse eid="NUM 22:41"/></para>
   <chapter eid="NUM 22"/>
   <chapter number="23" style="c" sid="NUM 23"/>
   <para style="p"><verse number="1" style="v" sid="NUM 23:1"/><char style="pn" closed="true">巴蘭</char>對<char style="pn" closed="true">巴勒</char>說：「你在這裏給我築七座壇，為我預備七隻公牛，七隻公羊。」  
@@ -1166,34 +1166,34 @@
 <verse eid="NUM 23:5"/><verse number="6" style="v" sid="NUM 23:6"/>他就回到<char style="pn" closed="true">巴勒</char>那裏，見他同<char style="pn" closed="true">摩押</char>的使臣都站在燔祭旁邊。  
 <verse eid="NUM 23:6"/><verse number="7" style="v" sid="NUM 23:7"/><char style="pn" closed="true">巴蘭</char>便題起詩歌說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">巴勒</char>引我出<char style="pn" closed="true">亞蘭</char>，  
+  <para style="q1" vid="NUM 23:7"><char style="pn" closed="true">巴勒</char>引我出<char style="pn" closed="true">亞蘭</char>，  
 </para>
-  <para style="q1"><char style="pn" closed="true">摩押</char>王引我出東山，<char style="add" closed="true">說</char>：  
+  <para style="q1" vid="NUM 23:7"><char style="pn" closed="true">摩押</char>王引我出東山，<char style="add" closed="true">說</char>：  
 </para>
-  <para style="q1">來啊，為我咒詛<char style="pn" closed="true">雅各</char>；  
+  <para style="q1" vid="NUM 23:7">來啊，為我咒詛<char style="pn" closed="true">雅各</char>；  
 </para>
-  <para style="q1">來啊，怒罵<char style="pn" closed="true">以色列</char>。   
+  <para style="q1" vid="NUM 23:7">來啊，怒罵<char style="pn" closed="true">以色列</char>。   
 <verse eid="NUM 23:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="NUM 23:8"/>上帝沒有咒詛的，我焉能咒詛？  
 </para>
-  <para style="q1">耶和華沒有怒罵的，我焉能怒罵？   
+  <para style="q1" vid="NUM 23:8">耶和華沒有怒罵的，我焉能怒罵？   
 <verse eid="NUM 23:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="NUM 23:9"/>我從高峰看他，從小山望他；  
 </para>
-  <para style="q1">這是獨居的民，不列在萬民中。   
+  <para style="q1" vid="NUM 23:9">這是獨居的民，不列在萬民中。   
 <verse eid="NUM 23:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="NUM 23:10"/>誰能數點<char style="pn" closed="true">雅各</char>的塵土？  
 </para>
-  <para style="q1">誰能計算<char style="pn" closed="true">以色列</char>的四分之一？  
+  <para style="q1" vid="NUM 23:10">誰能計算<char style="pn" closed="true">以色列</char>的四分之一？  
 </para>
-  <para style="q1">我願如義人之死而死；  
+  <para style="q1" vid="NUM 23:10">我願如義人之死而死；  
 </para>
-  <para style="q1">我願如義人之終而終。   
+  <para style="q1" vid="NUM 23:10">我願如義人之終而終。   
 <verse eid="NUM 23:10"/></para>
   <para style="p"><verse number="11" style="v" sid="NUM 23:11"/><char style="pn" closed="true">巴勒</char>對<char style="pn" closed="true">巴蘭</char>說：「你向我做的是甚麼事呢？我領你來咒詛我的仇敵，不料，你竟為他們祝福。」  
 <verse eid="NUM 23:11"/><verse number="12" style="v" sid="NUM 23:12"/>他回答說：「耶和華傳給我的話，我能不謹慎傳說嗎？」   
 <verse eid="NUM 23:12"/></para>
-  <para style="s1">巴蘭第二次預言  
+  <para style="s1" vid="NUM 23:12">巴蘭第二次預言  
 </para>
   <para style="p"><verse number="13" style="v" sid="NUM 23:13"/><char style="pn" closed="true">巴勒</char>說：「求你同我往別處去，在那裏可以看見他們；你不能全看見，只能看見他們邊界上的人。在那裏要為我咒詛他們。」  
 <verse eid="NUM 23:13"/><verse number="14" style="v" sid="NUM 23:14"/>於是領<char style="pn" closed="true">巴蘭</char>到了<char style="pn" closed="true">瑣腓田</char>，上了<char style="pn" closed="true">毗斯迦山</char>頂，築了七座壇；每座壇上獻一隻公牛，一隻公羊。  
@@ -1202,182 +1202,182 @@
 <verse eid="NUM 23:16"/><verse number="17" style="v" sid="NUM 23:17"/>他就回到<char style="pn" closed="true">巴勒</char>那裏，見他站在燔祭旁邊；<char style="pn" closed="true">摩押</char>的使臣也和他在一處。<char style="pn" closed="true">巴勒</char>問他說：「耶和華說了甚麼話呢？」  
 <verse eid="NUM 23:17"/><verse number="18" style="v" sid="NUM 23:18"/><char style="pn" closed="true">巴蘭</char>就題詩歌說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">巴勒</char>，你起來聽；  
+  <para style="q1" vid="NUM 23:18"><char style="pn" closed="true">巴勒</char>，你起來聽；  
 </para>
-  <para style="q1"><char style="pn" closed="true">西撥</char>的兒子，你聽我言。   
+  <para style="q1" vid="NUM 23:18"><char style="pn" closed="true">西撥</char>的兒子，你聽我言。   
 <verse eid="NUM 23:18"/></para>
   <para style="q1"><verse number="19" style="v" sid="NUM 23:19"/>上帝非人，必不致說謊，  
 </para>
-  <para style="q1">也非人子，必不致後悔。  
+  <para style="q1" vid="NUM 23:19">也非人子，必不致後悔。  
 </para>
-  <para style="q1">他說話豈不照着行呢？  
+  <para style="q1" vid="NUM 23:19">他說話豈不照着行呢？  
 </para>
-  <para style="q1">他發言豈不要成就呢？   
+  <para style="q1" vid="NUM 23:19">他發言豈不要成就呢？   
 <verse eid="NUM 23:19"/></para>
   <para style="q1"><verse number="20" style="v" sid="NUM 23:20"/>我奉<char style="add" closed="true">命</char>祝福；  
 </para>
-  <para style="q1">上帝也曾賜福，此事我不能翻轉。   
+  <para style="q1" vid="NUM 23:20">上帝也曾賜福，此事我不能翻轉。   
 <verse eid="NUM 23:20"/></para>
   <para style="q1"><verse number="21" style="v" sid="NUM 23:21"/>他未見<char style="pn" closed="true">雅各</char>中有罪孽，  
 </para>
-  <para style="q1">也未見<char style="pn" closed="true">以色列</char>中有奸惡。  
+  <para style="q1" vid="NUM 23:21">也未見<char style="pn" closed="true">以色列</char>中有奸惡。  
 </para>
-  <para style="q1">耶和華－他的上帝和他同在；  
+  <para style="q1" vid="NUM 23:21">耶和華－他的上帝和他同在；  
 </para>
-  <para style="q1">有歡呼王的聲音在他們中間。   
+  <para style="q1" vid="NUM 23:21">有歡呼王的聲音在他們中間。   
 <verse eid="NUM 23:21"/></para>
   <para style="q1"><verse number="22" style="v" sid="NUM 23:22"/>上帝領他們出<char style="pn" closed="true">埃及</char>；  
 </para>
-  <para style="q1">他們似乎有野牛之力。   
+  <para style="q1" vid="NUM 23:22">他們似乎有野牛之力。   
 <verse eid="NUM 23:22"/></para>
   <para style="q1"><verse number="23" style="v" sid="NUM 23:23"/>斷沒有法術可以害<char style="pn" closed="true">雅各</char>，  
 </para>
-  <para style="q1">也沒有占卜可以害<char style="pn" closed="true">以色列</char>。  
+  <para style="q1" vid="NUM 23:23">也沒有占卜可以害<char style="pn" closed="true">以色列</char>。  
 </para>
-  <para style="q1">現在必有人論及<char style="pn" closed="true">雅各</char>，就是論及<char style="pn" closed="true">以色列</char>說：  
+  <para style="q1" vid="NUM 23:23">現在必有人論及<char style="pn" closed="true">雅各</char>，就是論及<char style="pn" closed="true">以色列</char>說：  
 </para>
-  <para style="q1">上帝為他行了何等的大事！   
+  <para style="q1" vid="NUM 23:23">上帝為他行了何等的大事！   
 <verse eid="NUM 23:23"/></para>
   <para style="q1"><verse number="24" style="v" sid="NUM 23:24"/>這民起來，彷彿母獅，  
 </para>
-  <para style="q1">挺身，好像公獅，  
+  <para style="q1" vid="NUM 23:24">挺身，好像公獅，  
 </para>
-  <para style="q1">未曾吃野食，  
+  <para style="q1" vid="NUM 23:24">未曾吃野食，  
 </para>
-  <para style="q1">未曾喝被傷者之血，決不躺臥。   
+  <para style="q1" vid="NUM 23:24">未曾喝被傷者之血，決不躺臥。   
 <verse eid="NUM 23:24"/></para>
   <para style="p"><verse number="25" style="v" sid="NUM 23:25"/><char style="pn" closed="true">巴勒</char>對<char style="pn" closed="true">巴蘭</char>說：「你一點不要咒詛他們，也不要為他們祝福。」  
 <verse eid="NUM 23:25"/><verse number="26" style="v" sid="NUM 23:26"/><char style="pn" closed="true">巴蘭</char>回答<char style="pn" closed="true">巴勒</char>說：「我豈不是告訴你說『凡耶和華所說的，我必須遵行』嗎？」   
 <verse eid="NUM 23:26"/></para>
-  <para style="s1">巴蘭第三次預言  
+  <para style="s1" vid="NUM 23:26">巴蘭第三次預言  
 </para>
   <para style="p"><verse number="27" style="v" sid="NUM 23:27"/><char style="pn" closed="true">巴勒</char>對<char style="pn" closed="true">巴蘭</char>說：「來吧，我領你往別處去，或者上帝喜歡你在那裏為我咒詛他們。」  
 <verse eid="NUM 23:27"/><verse number="28" style="v" sid="NUM 23:28"/><char style="pn" closed="true">巴勒</char>就領<char style="pn" closed="true">巴蘭</char>到那下望曠野的<char style="pn" closed="true">毗珥</char><char style="add" closed="true"><char style="pn" closed="true">山</char></char>頂上。  
 <verse eid="NUM 23:28"/><verse number="29" style="v" sid="NUM 23:29"/><char style="pn" closed="true">巴蘭</char>對<char style="pn" closed="true">巴勒</char>說：「你在這裏為我築七座壇，又在這裏為我預備七隻公牛，七隻公羊。」  
 <verse eid="NUM 23:29"/><verse number="30" style="v" sid="NUM 23:30"/><char style="pn" closed="true">巴勒</char>就照<char style="pn" closed="true">巴蘭</char>的話行，在每座壇上獻一隻公牛，一隻公羊。   
-<verse eid="NUM 23:30"/><verse eid="NUM 23:30"/></para>
+<verse eid="NUM 23:30"/></para>
   <chapter eid="NUM 23"/>
   <chapter number="24" style="c" sid="NUM 24"/>
   <para style="p"><verse number="1" style="v" sid="NUM 24:1"/><char style="pn" closed="true">巴蘭</char>見耶和華喜歡賜福與<char style="pn" closed="true">以色列</char>，就不像前兩次去求法術，卻面向曠野。  
 <verse eid="NUM 24:1"/><verse number="2" style="v" sid="NUM 24:2"/><char style="pn" closed="true">巴蘭</char>舉目，看見<char style="pn" closed="true">以色列</char>人照着支派居住。上帝的靈就臨到他身上，  
 <verse eid="NUM 24:2"/><verse number="3" style="v" sid="NUM 24:3"/>他便題起詩歌說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">比珥</char>的兒子<char style="pn" closed="true">巴蘭</char>說，  
+  <para style="q1" vid="NUM 24:3"><char style="pn" closed="true">比珥</char>的兒子<char style="pn" closed="true">巴蘭</char>說，  
 </para>
-  <para style="q1">眼目閉住<note style="f" caller="-"> <char style="fr" closed="false">24:3 </char><char style="ft" closed="false">或譯：睜開</char></note>的人說，   
+  <para style="q1" vid="NUM 24:3">眼目閉住<note style="f" caller="-"> <char style="fr" closed="false">24:3 </char><char style="ft" closed="false">或譯：睜開</char></note>的人說，   
 <verse eid="NUM 24:3"/></para>
   <para style="q1"><verse number="4" style="v" sid="NUM 24:4"/>得聽上帝的言語，  
 </para>
-  <para style="q1">得見全能者的異象，  
+  <para style="q1" vid="NUM 24:4">得見全能者的異象，  
 </para>
-  <para style="q1">眼目睜開而仆倒的人說：   
+  <para style="q1" vid="NUM 24:4">眼目睜開而仆倒的人說：   
 <verse eid="NUM 24:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="NUM 24:5"/><char style="pn" closed="true">雅各</char>啊，你的帳棚何等華美！  
 </para>
-  <para style="q1"><char style="pn" closed="true">以色列</char>啊，你的帳幕何其華麗！   
+  <para style="q1" vid="NUM 24:5"><char style="pn" closed="true">以色列</char>啊，你的帳幕何其華麗！   
 <verse eid="NUM 24:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="NUM 24:6"/>如接連的山谷，  
 </para>
-  <para style="q1">如河旁的園子，  
+  <para style="q1" vid="NUM 24:6">如河旁的園子，  
 </para>
-  <para style="q1">如耶和華所栽的沉香樹，  
+  <para style="q1" vid="NUM 24:6">如耶和華所栽的沉香樹，  
 </para>
-  <para style="q1">如水邊的香柏木。   
+  <para style="q1" vid="NUM 24:6">如水邊的香柏木。   
 <verse eid="NUM 24:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="NUM 24:7"/>水要從他的桶裏流出；  
 </para>
-  <para style="q1">種子要撒在多水之處。  
+  <para style="q1" vid="NUM 24:7">種子要撒在多水之處。  
 </para>
-  <para style="q1">他的王必超過<char style="pn" closed="true">亞甲</char>；  
+  <para style="q1" vid="NUM 24:7">他的王必超過<char style="pn" closed="true">亞甲</char>；  
 </para>
-  <para style="q1">他的國必要振興。   
+  <para style="q1" vid="NUM 24:7">他的國必要振興。   
 <verse eid="NUM 24:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="NUM 24:8"/>上帝領他出<char style="pn" closed="true">埃及</char>；  
 </para>
-  <para style="q1">他似乎有野牛之力。  
+  <para style="q1" vid="NUM 24:8">他似乎有野牛之力。  
 </para>
-  <para style="q1">他要吞吃敵國，  
+  <para style="q1" vid="NUM 24:8">他要吞吃敵國，  
 </para>
-  <para style="q1">折斷他們的骨頭，  
+  <para style="q1" vid="NUM 24:8">折斷他們的骨頭，  
 </para>
-  <para style="q1">用箭射透他們。   
+  <para style="q1" vid="NUM 24:8">用箭射透他們。   
 <verse eid="NUM 24:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="NUM 24:9"/>他蹲如公獅，  
 </para>
-  <para style="q1">臥如母獅，誰敢惹他？  
+  <para style="q1" vid="NUM 24:9">臥如母獅，誰敢惹他？  
 </para>
-  <para style="q1">凡給你祝福的，願他蒙福；  
+  <para style="q1" vid="NUM 24:9">凡給你祝福的，願他蒙福；  
 </para>
-  <para style="q1">凡咒詛你的，願他受咒詛。   
+  <para style="q1" vid="NUM 24:9">凡咒詛你的，願他受咒詛。   
 <verse eid="NUM 24:9"/></para>
   <para style="p"><verse number="10" style="v" sid="NUM 24:10"/><char style="pn" closed="true">巴勒</char>向<char style="pn" closed="true">巴蘭</char>生氣，就拍起手來，對<char style="pn" closed="true">巴蘭</char>說：「我召你來為我咒詛仇敵，不料，你這三次竟為他們祝福。  
 <verse eid="NUM 24:10"/><verse number="11" style="v" sid="NUM 24:11"/>如今你快回本地去吧！我想使你得大尊榮，耶和華卻阻止你不得尊榮。」  
 <verse eid="NUM 24:11"/><verse number="12" style="v" sid="NUM 24:12"/><char style="pn" closed="true">巴蘭</char>對<char style="pn" closed="true">巴勒</char>說：「我豈不是對你所差遣到我那裏的使者說：  
 <verse eid="NUM 24:12"/><verse number="13" style="v" sid="NUM 24:13"/>『<char style="pn" closed="true">巴勒</char>就是將他滿屋的金銀給我，我也不得越過耶和華的命，憑自己的心意行好行歹。耶和華說甚麼，我就要說甚麼』？」   
 <verse eid="NUM 24:13"/></para>
-  <para style="s1">巴蘭末次預言  
+  <para style="s1" vid="NUM 24:13">巴蘭末次預言  
 </para>
   <para style="p"><verse number="14" style="v" sid="NUM 24:14"/>「現在我要回本族去。你來，我告訴你這民日後要怎樣待你的民。」  
 <verse eid="NUM 24:14"/><verse number="15" style="v" sid="NUM 24:15"/>他就題起詩歌說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">比珥</char>的兒子<char style="pn" closed="true">巴蘭</char>說：  
+  <para style="q1" vid="NUM 24:15"><char style="pn" closed="true">比珥</char>的兒子<char style="pn" closed="true">巴蘭</char>說：  
 </para>
-  <para style="q1">眼目閉住<note style="f" caller="-"> <char style="fr" closed="false">24:15 </char><char style="ft" closed="false">或譯：睜開</char></note>的人說，   
+  <para style="q1" vid="NUM 24:15">眼目閉住<note style="f" caller="-"> <char style="fr" closed="false">24:15 </char><char style="ft" closed="false">或譯：睜開</char></note>的人說，   
 <verse eid="NUM 24:15"/></para>
   <para style="q1"><verse number="16" style="v" sid="NUM 24:16"/>得聽上帝的言語，  
 </para>
-  <para style="q1">明白至高者的意旨，  
+  <para style="q1" vid="NUM 24:16">明白至高者的意旨，  
 </para>
-  <para style="q1">看見全能者的異象，  
+  <para style="q1" vid="NUM 24:16">看見全能者的異象，  
 </para>
-  <para style="q1">眼目睜開而仆倒的人說：   
+  <para style="q1" vid="NUM 24:16">眼目睜開而仆倒的人說：   
 <verse eid="NUM 24:16"/></para>
   <para style="q1"><verse number="17" style="v" sid="NUM 24:17"/>我看他卻不在現時；  
 </para>
-  <para style="q1">我望他卻不在近日。  
+  <para style="q1" vid="NUM 24:17">我望他卻不在近日。  
 </para>
-  <para style="q1">有星要出於<char style="pn" closed="true">雅各</char>，有杖要興於<char style="pn" closed="true">以色列</char>，  
+  <para style="q1" vid="NUM 24:17">有星要出於<char style="pn" closed="true">雅各</char>，有杖要興於<char style="pn" closed="true">以色列</char>，  
 </para>
-  <para style="q1">必打破<char style="pn" closed="true">摩押</char>的四角，毀壞擾亂之子。   
+  <para style="q1" vid="NUM 24:17">必打破<char style="pn" closed="true">摩押</char>的四角，毀壞擾亂之子。   
 <verse eid="NUM 24:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="NUM 24:18"/>他必得<char style="pn" closed="true">以東</char>為基業，  
 </para>
-  <para style="q1">又得仇敵之地<char style="pn" closed="true">西珥</char>為產業；  
+  <para style="q1" vid="NUM 24:18">又得仇敵之地<char style="pn" closed="true">西珥</char>為產業；  
 </para>
-  <para style="q1"><char style="pn" closed="true">以色列</char>必行事勇敢。   
+  <para style="q1" vid="NUM 24:18"><char style="pn" closed="true">以色列</char>必行事勇敢。   
 <verse eid="NUM 24:18"/></para>
   <para style="q1"><verse number="19" style="v" sid="NUM 24:19"/>有一位出於<char style="pn" closed="true">雅各</char>的，必掌大權；  
 </para>
-  <para style="q1">他要除滅城中的餘民。   
+  <para style="q1" vid="NUM 24:19">他要除滅城中的餘民。   
 <verse eid="NUM 24:19"/></para>
   <para style="q1"><verse number="20" style="v" sid="NUM 24:20"/><char style="pn" closed="true">巴蘭</char>觀看<char style="pn" closed="true">亞瑪力</char>，就題起詩歌說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">亞瑪力</char>原為諸國之首，  
+  <para style="q1" vid="NUM 24:20"><char style="pn" closed="true">亞瑪力</char>原為諸國之首，  
 </para>
-  <para style="q1">但他終必沉淪。   
+  <para style="q1" vid="NUM 24:20">但他終必沉淪。   
 <verse eid="NUM 24:20"/></para>
   <para style="q1"><verse number="21" style="v" sid="NUM 24:21"/><char style="pn" closed="true">巴蘭</char>觀看<char style="pn" closed="true">基尼</char>人，就題起詩歌說：  
 </para>
-  <para style="q1">你的住處本是堅固；  
+  <para style="q1" vid="NUM 24:21">你的住處本是堅固；  
 </para>
-  <para style="q1">你的窩巢做在巖穴中。   
+  <para style="q1" vid="NUM 24:21">你的窩巢做在巖穴中。   
 <verse eid="NUM 24:21"/></para>
   <para style="q1"><verse number="22" style="v" sid="NUM 24:22"/>然而<char style="pn" closed="true">基尼</char>必至衰微，  
 </para>
-  <para style="q1">直到<char style="pn" closed="true">亞述</char>把你擄去。   
+  <para style="q1" vid="NUM 24:22">直到<char style="pn" closed="true">亞述</char>把你擄去。   
 <verse eid="NUM 24:22"/></para>
   <para style="q1"><verse number="23" style="v" sid="NUM 24:23"/><char style="pn" closed="true">巴蘭</char>又題起詩歌說：  
 </para>
-  <para style="q1">哀哉！上帝行這事，誰能得活？   
+  <para style="q1" vid="NUM 24:23">哀哉！上帝行這事，誰能得活？   
 <verse eid="NUM 24:23"/></para>
   <para style="q1"><verse number="24" style="v" sid="NUM 24:24"/>必有人乘船從<char style="pn" closed="true">基提</char>界<char style="add" closed="true">而來</char>，  
 </para>
-  <para style="q1">苦害<char style="pn" closed="true">亞述</char>，苦害<char style="pn" closed="true">希伯</char>；  
+  <para style="q1" vid="NUM 24:24">苦害<char style="pn" closed="true">亞述</char>，苦害<char style="pn" closed="true">希伯</char>；  
 </para>
-  <para style="q1">他也必至沉淪。   
+  <para style="q1" vid="NUM 24:24">他也必至沉淪。   
 <verse eid="NUM 24:24"/></para>
   <para style="q1"><verse number="25" style="v" sid="NUM 24:25"/>於是<char style="pn" closed="true">巴蘭</char>起來，回他本地去；<char style="pn" closed="true">巴勒</char>也回去了。   
-<verse eid="NUM 24:25"/><verse eid="NUM 24:25"/></para>
+<verse eid="NUM 24:25"/></para>
   <chapter eid="NUM 24"/>
   <chapter number="25" style="c" sid="NUM 25"/>
   <para style="s1">以色列人在毗珥  
@@ -1404,7 +1404,7 @@
   <para style="p"><verse number="16" style="v" sid="NUM 25:16"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 25:16"/><verse number="17" style="v" sid="NUM 25:17"/>「你要擾害<char style="pn" closed="true">米甸</char>人，擊殺他們；  
 <verse eid="NUM 25:17"/><verse number="18" style="v" sid="NUM 25:18"/>因為他們用詭計擾害你們，在<char style="pn" closed="true">毗珥</char>的事上和他們的姊妹、<char style="pn" closed="true">米甸</char>首領的女兒<char style="pn" closed="true">哥斯比</char>的事上，用這詭計誘惑了你們；這<char style="pn" closed="true">哥斯比</char>，當瘟疫流行的日子，因<char style="pn" closed="true">毗珥</char>的事被殺了。」   
-<verse eid="NUM 25:18"/><verse eid="NUM 25:18"/></para>
+<verse eid="NUM 25:18"/></para>
   <chapter eid="NUM 25"/>
   <chapter number="26" style="c" sid="NUM 26"/>
   <para style="s1">第二次的人口普查  
@@ -1489,7 +1489,7 @@
   <para style="p"><verse number="63" style="v" sid="NUM 26:63"/>這些就是被<char style="pn" closed="true">摩西</char>和祭司<char style="pn" closed="true">以利亞撒</char>所數的；他們在<char style="pn" closed="true">摩押</char>平原與<char style="pn" closed="true">耶利哥</char>相對的<char style="pn" closed="true">約旦河</char>邊數點<char style="pn" closed="true">以色列</char>人。  
 <verse eid="NUM 26:63"/><verse number="64" style="v" sid="NUM 26:64"/>但被數的人中，沒有一個是<char style="pn" closed="true">摩西</char>和祭司<char style="pn" closed="true">亞倫</char>從前在<char style="pn" closed="true">西奈</char>的曠野所數的<char style="pn" closed="true">以色列</char>人，  
 <verse eid="NUM 26:64"/><verse number="65" style="v" sid="NUM 26:65"/>因為耶和華論到他們說：「他們必要死在曠野。」所以，除了<char style="pn" closed="true">耶孚尼</char>的兒子<char style="pn" closed="true">迦勒</char>和<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>以外，連一個人也沒有存留。   
-<verse eid="NUM 26:65"/><verse eid="NUM 26:65"/></para>
+<verse eid="NUM 26:65"/></para>
   <chapter eid="NUM 26"/>
   <chapter number="27" style="c" sid="NUM 27"/>
   <para style="s1">西羅非哈的女兒們  
@@ -1507,9 +1507,9 @@
 <verse eid="NUM 27:9"/><verse number="10" style="v" sid="NUM 27:10"/>他若沒有弟兄，就要把他的產業給他父親的弟兄。  
 <verse eid="NUM 27:10"/><verse number="11" style="v" sid="NUM 27:11"/>他父親若沒有弟兄，就要把他的產業給他族中最近的親屬，他便要得為業。』這要作<char style="pn" closed="true">以色列</char>人的律例典章，是照耶和華吩咐<char style="pn" closed="true">摩西</char>的。」   
 <verse eid="NUM 27:11"/></para>
-  <para style="s1">約書亞被選為摩西的繼承人  
+  <para style="s1" vid="NUM 27:11">約書亞被選為摩西的繼承人  
 </para>
-  <para style="r">（申31‧1－8）  
+  <para style="r" vid="NUM 27:11">（申31‧1－8）  
 </para>
   <para style="p"><verse number="12" style="v" sid="NUM 27:12"/>耶和華對<char style="pn" closed="true">摩西</char>說：「你上這<char style="pn" closed="true">亞巴琳山</char>，觀看我所賜給<char style="pn" closed="true">以色列</char>人的地。  
 <verse eid="NUM 27:12"/><verse number="13" style="v" sid="NUM 27:13"/>看了以後，你也必歸到你列祖<note style="f" caller="-"> <char style="fr" closed="false">27:13 </char><char style="ft" closed="false">原文是本民</char></note>那裏，像你哥哥<char style="pn" closed="true">亞倫</char>一樣。  
@@ -1523,7 +1523,7 @@
 <verse eid="NUM 27:20"/><verse number="21" style="v" sid="NUM 27:21"/>他要站在祭司<char style="pn" closed="true">以利亞撒</char>面前；<char style="pn" closed="true">以利亞撒</char>要憑烏陵的判斷，在耶和華面前為他求問。他和<char style="pn" closed="true">以色列</char>全會眾都要遵<char style="pn" closed="true">以利亞撒</char>的命出入。」  
 <verse eid="NUM 27:21"/><verse number="22" style="v" sid="NUM 27:22"/>於是<char style="pn" closed="true">摩西</char>照耶和華所吩咐的將<char style="pn" closed="true">約書亞</char>領來，使他站在祭司<char style="pn" closed="true">以利亞撒</char>和全會眾面前，  
 <verse eid="NUM 27:22"/><verse number="23" style="v" sid="NUM 27:23"/>按手在他<char style="add" closed="true">頭</char>上，囑咐他，是照耶和華藉<char style="pn" closed="true">摩西</char>所說的話。   
-<verse eid="NUM 27:23"/><verse eid="NUM 27:23"/></para>
+<verse eid="NUM 27:23"/></para>
   <chapter eid="NUM 27"/>
   <chapter number="28" style="c" sid="NUM 28"/>
   <para style="s1">每天例常的祭  
@@ -1539,12 +1539,12 @@
 <verse eid="NUM 28:6"/><verse number="7" style="v" sid="NUM 28:7"/>為這一隻羊羔，要同獻奠祭的酒一欣四分之一。在聖所中，你要將醇酒奉給耶和華為奠祭。  
 <verse eid="NUM 28:7"/><verse number="8" style="v" sid="NUM 28:8"/>晚上，你要獻那一隻羊羔，必照早晨的素祭和同獻的奠祭獻上，作為馨香的火祭，獻給耶和華。」   
 <verse eid="NUM 28:8"/></para>
-  <para style="s1">安息日獻的祭  
+  <para style="s1" vid="NUM 28:8">安息日獻的祭  
 </para>
   <para style="p"><verse number="9" style="v" sid="NUM 28:9"/>「當安息日，要獻兩隻沒有殘疾、一歲的公羊羔，並用調油的細麵<char style="add" closed="true">伊法</char>十分之二為素祭，又將同獻的奠祭獻上。  
 <verse eid="NUM 28:9"/><verse number="10" style="v" sid="NUM 28:10"/>這是每安息日獻的燔祭；那常獻的燔祭和同獻的奠祭在外。」   
 <verse eid="NUM 28:10"/></para>
-  <para style="s1">月初獻的祭  
+  <para style="s1" vid="NUM 28:10">月初獻的祭  
 </para>
   <para style="p"><verse number="11" style="v" sid="NUM 28:11"/>「每月朔，你們要將兩隻公牛犢，一隻公綿羊，七隻沒有殘疾、一歲的公羊羔，獻給耶和華為燔祭。  
 <verse eid="NUM 28:11"/><verse number="12" style="v" sid="NUM 28:12"/>每隻公牛要用調油的細麵<char style="add" closed="true">伊法</char>十分之三作為素祭；那隻公羊也用調油的細麵<char style="add" closed="true">伊法</char>十分之二作為素祭；  
@@ -1552,9 +1552,9 @@
 <verse eid="NUM 28:13"/><verse number="14" style="v" sid="NUM 28:14"/>一隻公牛要奠酒半欣，一隻公羊要奠酒一欣三分之一，一隻羊羔也奠酒一欣四分之一。這是每月的燔祭，一年之中要月月如此。  
 <verse eid="NUM 28:14"/><verse number="15" style="v" sid="NUM 28:15"/>又要將一隻公山羊為贖罪祭，獻給耶和華；要獻在常獻的燔祭和同獻的奠祭以外。」   
 <verse eid="NUM 28:15"/></para>
-  <para style="s1">除酵節獻的祭  
+  <para style="s1" vid="NUM 28:15">除酵節獻的祭  
 </para>
-  <para style="r">（利23‧5－14）  
+  <para style="r" vid="NUM 28:15">（利23‧5－14）  
 </para>
   <para style="p"><verse number="16" style="v" sid="NUM 28:16"/>「正月十四日是耶和華的逾越節。  
 <verse eid="NUM 28:16"/><verse number="17" style="v" sid="NUM 28:17"/>這月十五日是節期，要吃無酵餅七日。  
@@ -1567,9 +1567,9 @@
 <verse eid="NUM 28:23"/><verse number="24" style="v" sid="NUM 28:24"/>一連七日，每日要照這例把馨香火祭的食物獻給耶和華，是在常獻的燔祭和同獻的奠祭以外。  
 <verse eid="NUM 28:24"/><verse number="25" style="v" sid="NUM 28:25"/>第七日當有聖會，甚麼勞碌的工都不可做。」   
 <verse eid="NUM 28:25"/></para>
-  <para style="s1">七七收穫節獻的祭  
+  <para style="s1" vid="NUM 28:25">七七收穫節獻的祭  
 </para>
-  <para style="r">（利23‧15－22）  
+  <para style="r" vid="NUM 28:25">（利23‧15－22）  
 </para>
   <para style="p"><verse number="26" style="v" sid="NUM 28:26"/>「七七<char style="add" closed="true">節</char>莊稼初熟，你們獻新素祭給耶和華的日子，當有聖會；甚麼勞碌的工都不可做。  
 <verse eid="NUM 28:26"/><verse number="27" style="v" sid="NUM 28:27"/>只要將公牛犢兩隻，公綿羊一隻，一歲的公羊羔七隻，作為馨香的燔祭獻給耶和華。  
@@ -1577,7 +1577,7 @@
 <verse eid="NUM 28:28"/><verse number="29" style="v" sid="NUM 28:29"/>為那七隻羊羔，每隻要獻<char style="add" closed="true">伊法</char>十分之一。  
 <verse eid="NUM 28:29"/><verse number="30" style="v" sid="NUM 28:30"/>並獻一隻公山羊為你們贖罪。  
 <verse eid="NUM 28:30"/><verse number="31" style="v" sid="NUM 28:31"/>這些，你們要獻在常獻的燔祭和同獻的素祭並同獻的奠祭以外，都要沒有殘疾的。」   
-<verse eid="NUM 28:31"/><verse eid="NUM 28:31"/></para>
+<verse eid="NUM 28:31"/></para>
   <chapter eid="NUM 28"/>
   <chapter number="29" style="c" sid="NUM 29"/>
   <para style="s1">新年獻的祭  
@@ -1591,9 +1591,9 @@
 <verse eid="NUM 29:4"/><verse number="5" style="v" sid="NUM 29:5"/>又獻一隻公山羊作贖罪祭，為你們贖罪。  
 <verse eid="NUM 29:5"/><verse number="6" style="v" sid="NUM 29:6"/>這些是在月朔的燔祭和同獻的素祭，並常獻的燔祭與同獻的素祭，以及照例同獻的奠祭以外，都作為馨香的火祭獻給耶和華。」   
 <verse eid="NUM 29:6"/></para>
-  <para style="s1">贖罪日獻的祭  
+  <para style="s1" vid="NUM 29:6">贖罪日獻的祭  
 </para>
-  <para style="r">（利23‧26－32）  
+  <para style="r" vid="NUM 29:6">（利23‧26－32）  
 </para>
   <para style="p"><verse number="7" style="v" sid="NUM 29:7"/>「七月初十日，你們當有聖會；要刻苦己心，甚麼工都不可做。  
 <verse eid="NUM 29:7"/><verse number="8" style="v" sid="NUM 29:8"/>只要將公牛犢一隻，公綿羊一隻，一歲的公羊羔七隻，都要沒有殘疾的，作為馨香的燔祭獻給耶和華。  
@@ -1601,9 +1601,9 @@
 <verse eid="NUM 29:9"/><verse number="10" style="v" sid="NUM 29:10"/>為那七隻羊羔，每隻要獻<char style="add" closed="true">伊法</char>十分之一。  
 <verse eid="NUM 29:10"/><verse number="11" style="v" sid="NUM 29:11"/>又獻一隻公山羊為贖罪祭。這是在贖罪祭和常獻的燔祭，與同獻的素祭並同獻的奠祭以外。」   
 <verse eid="NUM 29:11"/></para>
-  <para style="s1">住棚節獻的祭  
+  <para style="s1" vid="NUM 29:11">住棚節獻的祭  
 </para>
-  <para style="r">（利23‧33－44）  
+  <para style="r" vid="NUM 29:11">（利23‧33－44）  
 </para>
   <para style="p"><verse number="12" style="v" sid="NUM 29:12"/>「七月十五日，你們當有聖會；甚麼勞碌的工都不可做，要向耶和華守節七日。  
 <verse eid="NUM 29:12"/><verse number="13" style="v" sid="NUM 29:13"/>又要將公牛犢十三隻，公綿羊兩隻，一歲的公羊羔十四隻，都要沒有殘疾的，用火獻給耶和華為馨香的燔祭。  
@@ -1643,7 +1643,7 @@
   <para style="p"><verse number="39" style="v" sid="NUM 29:39"/>「這些祭要在你們的節期獻給耶和華，都在所許的願並甘心所獻的以外，作為你們的燔祭、素祭、奠祭，和平安祭。」   
 <verse eid="NUM 29:39"/></para>
   <para style="p"><verse number="40" style="v" sid="NUM 29:40"/>於是，<char style="pn" closed="true">摩西</char>照耶和華所吩咐他的一切話告訴<char style="pn" closed="true">以色列</char>人。   
-<verse eid="NUM 29:40"/><verse eid="NUM 29:40"/></para>
+<verse eid="NUM 29:40"/></para>
   <chapter eid="NUM 29"/>
   <chapter number="30" style="c" sid="NUM 30"/>
   <para style="s1">許願的條例  
@@ -1665,7 +1665,7 @@
 <verse eid="NUM 30:14"/><verse number="15" style="v" sid="NUM 30:15"/>但她丈夫聽見以後，若使這兩樣全廢了，就要擔當婦人的罪孽。」   
 <verse eid="NUM 30:15"/></para>
   <para style="p"><verse number="16" style="v" sid="NUM 30:16"/>這是丈夫待妻子，父親待女兒，女兒年幼、還在父家，耶和華所吩咐<char style="pn" closed="true">摩西</char>的律例。   
-<verse eid="NUM 30:16"/><verse eid="NUM 30:16"/></para>
+<verse eid="NUM 30:16"/></para>
   <chapter eid="NUM 30"/>
   <chapter number="31" style="c" sid="NUM 31"/>
   <para style="s1">跟米甸人打仗  
@@ -1683,7 +1683,7 @@
 <verse eid="NUM 31:10"/><verse number="11" style="v" sid="NUM 31:11"/>把一切所奪的、所擄的，連人帶牲畜都帶了去，  
 <verse eid="NUM 31:11"/><verse number="12" style="v" sid="NUM 31:12"/>將所擄的人，所奪的牲畜、財物，都帶到<char style="pn" closed="true">摩押</char>平原，在<char style="pn" closed="true">約旦河</char>邊與<char style="pn" closed="true">耶利哥</char>相對的營盤，交給<char style="pn" closed="true">摩西</char>和祭司<char style="pn" closed="true">以利亞撒</char>，並<char style="pn" closed="true">以色列</char>的會眾。   
 <verse eid="NUM 31:12"/></para>
-  <para style="s1">打仗回來  
+  <para style="s1" vid="NUM 31:12">打仗回來  
 </para>
   <para style="p"><verse number="13" style="v" sid="NUM 31:13"/><char style="pn" closed="true">摩西</char>和祭司<char style="pn" closed="true">以利亞撒</char>，並會眾一切的首領，都出到營外迎接他們。  
 <verse eid="NUM 31:13"/><verse number="14" style="v" sid="NUM 31:14"/><char style="pn" closed="true">摩西</char>向打仗回來的軍長，就是千夫長、百夫長，發怒，  
@@ -1699,7 +1699,7 @@
 <verse eid="NUM 31:22"/><verse number="23" style="v" sid="NUM 31:23"/>凡能見火的，你們要叫它經火就為潔淨，然而還要用除污穢的水潔淨它；凡不能見火的，你們要叫它過水。  
 <verse eid="NUM 31:23"/><verse number="24" style="v" sid="NUM 31:24"/>第七日，你們要洗衣服，就為潔淨，然後可以進營。」   
 <verse eid="NUM 31:24"/></para>
-  <para style="s1">分戰利品  
+  <para style="s1" vid="NUM 31:24">分戰利品  
 </para>
   <para style="p"><verse number="25" style="v" sid="NUM 31:25"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 31:25"/><verse number="26" style="v" sid="NUM 31:26"/>「你和祭司<char style="pn" closed="true">以利亞撒</char>，並會眾的各族長，要計算所擄來的人口和牲畜的總數。  
@@ -1734,7 +1734,7 @@
 <verse eid="NUM 31:51"/><verse number="52" style="v" sid="NUM 31:52"/>千夫長、百夫長所獻給耶和華為舉祭的金子共有一萬六千七百五十舍客勒。  
 <verse eid="NUM 31:52"/><verse number="53" style="v" sid="NUM 31:53"/>各兵丁都為自己奪了財物。  
 <verse eid="NUM 31:53"/><verse number="54" style="v" sid="NUM 31:54"/><char style="pn" closed="true">摩西</char>和祭司<char style="pn" closed="true">以利亞撒</char>收了千夫長、百夫長的金子，就帶進會幕，在耶和華面前作為<char style="pn" closed="true">以色列</char>人的紀念。   
-<verse eid="NUM 31:54"/><verse eid="NUM 31:54"/></para>
+<verse eid="NUM 31:54"/></para>
   <chapter eid="NUM 31"/>
   <chapter number="32" style="c" sid="NUM 32"/>
   <para style="s1">約旦河東的兩支派  
@@ -1787,7 +1787,7 @@
 <verse eid="NUM 32:39"/><verse number="40" style="v" sid="NUM 32:40"/><char style="pn" closed="true">摩西</char>將<char style="pn" closed="true">基列</char>賜給<char style="pn" closed="true">瑪拿西</char>的兒子<char style="pn" closed="true">瑪吉</char>，他<char style="add" closed="true">子孫</char>就住在那裏。  
 <verse eid="NUM 32:40"/><verse number="41" style="v" sid="NUM 32:41"/><char style="pn" closed="true">瑪拿西</char>的子孫<char style="pn" closed="true">睚珥</char>去佔了<char style="pn" closed="true">基列</char>的村莊，就稱這些村莊為<char style="pn" closed="true">哈倭特‧睚珥</char>。  
 <verse eid="NUM 32:41"/><verse number="42" style="v" sid="NUM 32:42"/><char style="pn" closed="true">挪巴</char>去佔了<char style="pn" closed="true">基納</char>和<char style="pn" closed="true">基納</char>的鄉村，就按自己的名稱<char style="pn" closed="true">基納</char>為<char style="pn" closed="true">挪巴</char>。   
-<verse eid="NUM 32:42"/><verse eid="NUM 32:42"/></para>
+<verse eid="NUM 32:42"/></para>
   <chapter eid="NUM 32"/>
   <chapter number="33" style="c" sid="NUM 33"/>
   <para style="s1">從埃及到摩押  
@@ -1846,7 +1846,7 @@
 <verse eid="NUM 33:47"/><verse number="48" style="v" sid="NUM 33:48"/>從<char style="pn" closed="true">亞巴琳山</char>起行，安營在<char style="pn" closed="true">摩押</char>平原－<char style="pn" closed="true">約旦河</char>邊、<char style="pn" closed="true">耶利哥</char>對面。  
 <verse eid="NUM 33:48"/><verse number="49" style="v" sid="NUM 33:49"/>他們在<char style="pn" closed="true">摩押</char>平原沿<char style="pn" closed="true">約旦河</char>邊安營，從<char style="pn" closed="true">伯‧耶施末</char>直到<char style="pn" closed="true">亞伯‧什亭</char>。   
 <verse eid="NUM 33:49"/></para>
-  <para style="s1">過約旦河前的指示  
+  <para style="s1" vid="NUM 33:49">過約旦河前的指示  
 </para>
   <para style="p"><verse number="50" style="v" sid="NUM 33:50"/>耶和華在<char style="pn" closed="true">摩押</char>平原－<char style="pn" closed="true">約旦河</char>邊、<char style="pn" closed="true">耶利哥</char>對面曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 33:50"/><verse number="51" style="v" sid="NUM 33:51"/>「你吩咐<char style="pn" closed="true">以色列</char>人說：你們過<char style="pn" closed="true">約旦河</char>進<char style="pn" closed="true">迦南</char>地的時候，  
@@ -1855,7 +1855,7 @@
 <verse eid="NUM 33:53"/><verse number="54" style="v" sid="NUM 33:54"/>你們要按家室拈鬮，承受那地；人多的，要把產業多分給他們；人少的，要把產業少分給他們。拈出何地給何人，就要歸何人。你們要按宗族的支派承受。  
 <verse eid="NUM 33:54"/><verse number="55" style="v" sid="NUM 33:55"/>倘若你們不趕出那地的居民，所容留的居民就必作你們眼中的刺，肋下的荊棘，也必在你們所住的地上擾害你們。  
 <verse eid="NUM 33:55"/><verse number="56" style="v" sid="NUM 33:56"/>而且我素常有意怎樣待他們，也必照樣待你們。」   
-<verse eid="NUM 33:56"/><verse eid="NUM 33:56"/></para>
+<verse eid="NUM 33:56"/></para>
   <chapter eid="NUM 33"/>
   <chapter number="34" style="c" sid="NUM 34"/>
   <para style="s1">迦南地的境界  
@@ -1880,7 +1880,7 @@
 <verse eid="NUM 34:13"/><verse number="14" style="v" sid="NUM 34:14"/>因為<char style="pn" closed="true">呂便</char>支派和<char style="pn" closed="true">迦得</char>支派按着宗族受了產業，<char style="pn" closed="true">瑪拿西</char>半個支派也受了產業。  
 <verse eid="NUM 34:14"/><verse number="15" style="v" sid="NUM 34:15"/>這兩個半支派已經在<char style="pn" closed="true">耶利哥</char>對面、<char style="pn" closed="true">約旦河</char>東、向日出之地受了產業。」   
 <verse eid="NUM 34:15"/></para>
-  <para style="s1">各支派首領負責分地  
+  <para style="s1" vid="NUM 34:15">各支派首領負責分地  
 </para>
   <para style="p"><verse number="16" style="v" sid="NUM 34:16"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 34:16"/><verse number="17" style="v" sid="NUM 34:17"/>「要給你們分地為業之人的名字是祭司<char style="pn" closed="true">以利亞撒</char>和<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>。  
@@ -1897,7 +1897,7 @@
 <verse eid="NUM 34:27"/><verse number="28" style="v" sid="NUM 34:28"/><char style="pn" closed="true">拿弗他利</char>支派有一個首領，<char style="pn" closed="true">亞米忽</char>的兒子<char style="pn" closed="true">比大黑</char>。」   
 <verse eid="NUM 34:28"/></para>
   <para style="p"><verse number="29" style="v" sid="NUM 34:29"/>這些人就是耶和華所吩咐、在<char style="pn" closed="true">迦南</char>地把產業分給<char style="pn" closed="true">以色列</char>人的。   
-<verse eid="NUM 34:29"/><verse eid="NUM 34:29"/></para>
+<verse eid="NUM 34:29"/></para>
   <chapter eid="NUM 34"/>
   <chapter number="35" style="c" sid="NUM 35"/>
   <para style="s1">分給利未人的城邑  
@@ -1911,9 +1911,9 @@
 <verse eid="NUM 35:6"/><verse number="7" style="v" sid="NUM 35:7"/>你們要給<char style="pn" closed="true">利未</char>人的城，共有四十八座，連城帶郊野<char style="add" closed="true">都要給他們</char>。  
 <verse eid="NUM 35:7"/><verse number="8" style="v" sid="NUM 35:8"/><char style="pn" closed="true">以色列</char>人所得的地業從中要把些城邑給<char style="add" closed="true"><char style="pn" closed="true">利未</char> 人</char>；人多的就多給，人少的就少給；各<char style="add" closed="true">支派</char>要按所承受為業之地把城邑給<char style="pn" closed="true">利未</char>人。」   
 <verse eid="NUM 35:8"/></para>
-  <para style="s1">庇護城  
+  <para style="s1" vid="NUM 35:8">庇護城  
 </para>
-  <para style="r">（申19‧1－13；書20‧1－9）  
+  <para style="r" vid="NUM 35:8">（申19‧1－13；書20‧1－9）  
 </para>
   <para style="p"><verse number="9" style="v" sid="NUM 35:9"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="NUM 35:9"/><verse number="10" style="v" sid="NUM 35:10"/>「你吩咐<char style="pn" closed="true">以色列</char>人說：你們過<char style="pn" closed="true">約旦河</char>，進了<char style="pn" closed="true">迦南</char>地，  
@@ -1944,7 +1944,7 @@
 <verse eid="NUM 35:31"/><verse number="32" style="v" sid="NUM 35:32"/>那逃到逃城的人，你們不可為他收贖價，使他在大祭司未死以先再來住在本地。  
 <verse eid="NUM 35:32"/><verse number="33" style="v" sid="NUM 35:33"/>這樣，你們就不污穢所住之地，因為血是污穢地的；若有在地上流人血的，非流那殺人者的血，那地就不得潔淨<note style="f" caller="-"> <char style="fr" closed="false">35:33 </char><char style="ft" closed="false">原文是贖</char></note>。  
 <verse eid="NUM 35:33"/><verse number="34" style="v" sid="NUM 35:34"/>你們不可玷污所住之地，就是我住在其中之地，因為我－耶和華住在<char style="pn" closed="true">以色列</char>人中間。」   
-<verse eid="NUM 35:34"/><verse eid="NUM 35:34"/></para>
+<verse eid="NUM 35:34"/></para>
   <chapter eid="NUM 35"/>
   <chapter number="36" style="c" sid="NUM 36"/>
   <para style="s1">承業女子結婚的條例  

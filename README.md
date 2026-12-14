@@ -4,9 +4,9 @@ This repository (`ChineseUnionVersionTraditional`) contains an Aquifer Bible res
 
 ## License
 
-_Chinese Unified Version_ © None [Public Domain](None)
+_Chinese Union Version (Traditional)_ © None [Public Domain]()
 
-This resource is licensed under the [Public Domain CC0](https://creativecommons.org/public-domain/cc0/) license.
+This resource is licensed under the [Public Domain](https://creativecommons.org/public-domain/cc0/) license.
 
 ## Word-Level Alignments
 

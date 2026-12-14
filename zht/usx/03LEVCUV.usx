@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="LEV" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">利未記 
 </para>
@@ -31,7 +31,7 @@
 <verse eid="LEV 1:14"/><verse number="15" style="v" sid="LEV 1:15"/>祭司要把鳥拿到壇前，揪下頭來，把鳥燒在壇上；鳥的血要流在壇的旁邊；  
 <verse eid="LEV 1:15"/><verse number="16" style="v" sid="LEV 1:16"/>又要把鳥的嗉子和髒物<note style="f" caller="-"> <char style="fr" closed="false">1:16 </char><char style="ft" closed="false">髒物：或譯翎毛</char></note>除掉，丟在壇的東邊<char style="add" closed="true">倒</char>灰的地方。  
 <verse eid="LEV 1:16"/><verse number="17" style="v" sid="LEV 1:17"/>要拿着鳥的兩個翅膀，把鳥撕開，只是不可撕斷；祭司要在壇上、在火的柴上焚燒。這是燔祭，是獻與耶和華為馨香的火祭。」   
-<verse eid="LEV 1:17"/><verse eid="LEV 1:17"/></para>
+<verse eid="LEV 1:17"/></para>
   <chapter eid="LEV 1"/>
   <chapter number="2" style="c" sid="LEV 2"/>
   <para style="s1">素祭的條例  
@@ -54,7 +54,7 @@
 <verse eid="LEV 2:13"/><verse number="14" style="v" sid="LEV 2:14"/>若向耶和華獻初熟之物為素祭，要獻上烘了的禾穗子，就是軋了的新穗子，當作初熟之物的素祭。  
 <verse eid="LEV 2:14"/><verse number="15" style="v" sid="LEV 2:15"/>並要抹上油，加上乳香；這是素祭。  
 <verse eid="LEV 2:15"/><verse number="16" style="v" sid="LEV 2:16"/>祭司要把其中作為紀念的，就是一些軋了的禾穗子和一些油，並所有的乳香，都焚燒，是向耶和華獻的火祭。」   
-<verse eid="LEV 2:16"/><verse eid="LEV 2:16"/></para>
+<verse eid="LEV 2:16"/></para>
   <chapter eid="LEV 2"/>
   <chapter number="3" style="c" sid="LEV 3"/>
   <para style="s1">平安祭的條例  
@@ -77,7 +77,7 @@
 <verse eid="LEV 3:13"/><verse number="14-15" style="v" sid="LEV 3:14-15"/>又把蓋臟的脂油和臟上所有的脂油，兩個腰子和腰子上的脂油，就是靠腰兩旁的脂油，並肝上的網子和腰子，一概取下，獻給耶和華為火祭。  
 <verse eid="LEV 3:14-15"/><verse number="16" style="v" sid="LEV 3:16"/>祭司要在壇上焚燒，作為馨香火祭的食物。脂油都是耶和華的。  
 <verse eid="LEV 3:16"/><verse number="17" style="v" sid="LEV 3:17"/>在你們一切的住處，脂油和血都不可吃；這要成為你們世世代代永遠的定例。」   
-<verse eid="LEV 3:17"/><verse eid="LEV 3:17"/></para>
+<verse eid="LEV 3:17"/></para>
   <chapter eid="LEV 3"/>
   <chapter number="4" style="c" sid="LEV 4"/>
   <para style="s1">為誤犯的罪獻祭的條例  
@@ -121,7 +121,7 @@
 <verse eid="LEV 4:32"/><verse number="33" style="v" sid="LEV 4:33"/>按手在贖罪祭牲的頭上，在那宰燔祭牲的地方宰了作贖罪祭。  
 <verse eid="LEV 4:33"/><verse number="34" style="v" sid="LEV 4:34"/>祭司要用指頭蘸些贖罪祭牲的血，抹在燔祭壇的四角上，所有的血都要倒在壇的腳那裏，  
 <verse eid="LEV 4:34"/><verse number="35" style="v" sid="LEV 4:35"/>又要把所有的脂油都取下，正如取平安祭羊羔的脂油一樣。祭司要按獻給耶和華火祭的條例，燒在壇上。至於所犯的罪，祭司要為他贖了，他必蒙赦免。」   
-<verse eid="LEV 4:35"/><verse eid="LEV 4:35"/></para>
+<verse eid="LEV 4:35"/></para>
   <chapter eid="LEV 4"/>
   <chapter number="5" style="c" sid="LEV 5"/>
   <para style="s1">贖愆祭的條例  
@@ -149,7 +149,7 @@
   <para style="p"><verse number="17" style="v" sid="LEV 5:17"/>「若有人犯罪，行了耶和華所吩咐不可行的甚麼事，他雖然不知道，還是有了罪，就要擔當他的罪孽；  
 <verse eid="LEV 5:17"/><verse number="18" style="v" sid="LEV 5:18"/>也要照你所估定的價，從羊群中牽一隻沒有殘疾的公綿羊來，給祭司作贖愆祭。至於他誤行的那錯事，祭司要為他贖罪，他必蒙赦免。  
 <verse eid="LEV 5:18"/><verse number="19" style="v" sid="LEV 5:19"/>這是贖愆祭，因他在耶和華面前實在有了罪。」   
-<verse eid="LEV 5:19"/><verse eid="LEV 5:19"/></para>
+<verse eid="LEV 5:19"/></para>
   <chapter eid="LEV 5"/>
   <chapter number="6" style="c" sid="LEV 6"/>
   <para style="p"><verse number="1" style="v" sid="LEV 6:1"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
@@ -160,7 +160,7 @@
 <verse eid="LEV 6:5"/><verse number="6" style="v" sid="LEV 6:6"/>也要照你所估定的價，把贖愆祭牲－就是羊群中一隻沒有殘疾的公綿羊－牽到耶和華面前，給祭司為贖愆祭。  
 <verse eid="LEV 6:6"/><verse number="7" style="v" sid="LEV 6:7"/>祭司要在耶和華面前為他贖罪；他無論行了甚麼事，使他有了罪，都必蒙赦免。」   
 <verse eid="LEV 6:7"/></para>
-  <para style="s1">祭司獻燔祭的責任  
+  <para style="s1" vid="LEV 6:7">祭司獻燔祭的責任  
 </para>
   <para style="p"><verse number="8" style="v" sid="LEV 6:8"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="LEV 6:8"/><verse number="9" style="v" sid="LEV 6:9"/>「你要吩咐<char style="pn" closed="true">亞倫</char>和他的子孫說，燔祭的條例乃是這樣：燔祭要放在壇的柴上，從晚上到天亮，壇上的火要常常燒着。  
@@ -169,7 +169,7 @@
 <verse eid="LEV 6:11"/><verse number="12" style="v" sid="LEV 6:12"/>壇上的火要在其上常常燒着，不可熄滅。祭司要每日早晨在上面燒柴，並要把燔祭擺在壇上，在其上燒平安祭牲的脂油。  
 <verse eid="LEV 6:12"/><verse number="13" style="v" sid="LEV 6:13"/>在壇上必有常常燒着的火，不可熄滅。」   
 <verse eid="LEV 6:13"/></para>
-  <para style="s1">祭司獻素祭的責任  
+  <para style="s1" vid="LEV 6:13">祭司獻素祭的責任  
 </para>
   <para style="p"><verse number="14" style="v" sid="LEV 6:14"/>「素祭的條例乃是這樣：<char style="pn" closed="true">亞倫</char>的子孫要在壇前把這祭獻在耶和華面前。  
 <verse eid="LEV 6:14"/><verse number="15" style="v" sid="LEV 6:15"/>祭司要從其中－就是從素祭的細麵中－取出自己的一把，又要取些油和素祭上所有的乳香，燒在壇上，奉給耶和華為馨香素祭的紀念。  
@@ -183,7 +183,7 @@
 <verse eid="LEV 6:21"/><verse number="22" style="v" sid="LEV 6:22"/><char style="pn" closed="true">亞倫</char>的子孫中，接續他為受膏的祭司，要把這素祭獻上，要全燒給耶和華。這是永遠的定例。  
 <verse eid="LEV 6:22"/><verse number="23" style="v" sid="LEV 6:23"/>祭司的素祭都要燒了，卻不可吃。」   
 <verse eid="LEV 6:23"/></para>
-  <para style="s1">祭司獻贖罪祭的責任  
+  <para style="s1" vid="LEV 6:23">祭司獻贖罪祭的責任  
 </para>
   <para style="p"><verse number="24" style="v" sid="LEV 6:24"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="LEV 6:24"/><verse number="25" style="v" sid="LEV 6:25"/>「你對<char style="pn" closed="true">亞倫</char>和他的子孫說，贖罪祭的條例乃是這樣：要在耶和華面前、宰燔祭牲的地方宰贖罪祭牲；這是至聖的。  
@@ -192,7 +192,7 @@
 <verse eid="LEV 6:27"/><verse number="28" style="v" sid="LEV 6:28"/>惟有煮祭物的瓦器要打碎；若是煮在銅器裏，這銅器要擦磨，在水中涮淨。  
 <verse eid="LEV 6:28"/><verse number="29" style="v" sid="LEV 6:29"/>凡祭司中的男丁都可以吃；這是至聖的。  
 <verse eid="LEV 6:29"/><verse number="30" style="v" sid="LEV 6:30"/>凡贖罪祭，若將血帶進會幕在聖所贖罪，那肉都不可吃，必用火焚燒。」   
-<verse eid="LEV 6:30"/><verse eid="LEV 6:30"/></para>
+<verse eid="LEV 6:30"/></para>
   <chapter eid="LEV 6"/>
   <chapter number="7" style="c" sid="LEV 7"/>
   <para style="s1">祭司獻贖愆祭的責任  
@@ -208,7 +208,7 @@
 <verse eid="LEV 7:8"/><verse number="9" style="v" sid="LEV 7:9"/>凡在爐中烤的素祭和煎盤中做的，並鐵鏊上做的，都要歸那獻祭的祭司。  
 <verse eid="LEV 7:9"/><verse number="10" style="v" sid="LEV 7:10"/>凡素祭，無論是油調和的是乾的，都要歸<char style="pn" closed="true">亞倫</char>的子孫，大家均分。」   
 <verse eid="LEV 7:10"/></para>
-  <para style="s1">祭司獻平安祭的責任  
+  <para style="s1" vid="LEV 7:10">祭司獻平安祭的責任  
 </para>
   <para style="p"><verse number="11" style="v" sid="LEV 7:11"/>「人獻與耶和華平安祭的條例乃是這樣：  
 <verse eid="LEV 7:11"/><verse number="12" style="v" sid="LEV 7:12"/>他若為感謝獻上，就要用調油的無酵餅和抹油的無酵薄餅，並用油調勻細麵做的餅，與感謝祭一同獻上。  
@@ -242,7 +242,7 @@
 <verse eid="LEV 7:36"/></para>
   <para style="p"><verse number="37" style="v" sid="LEV 7:37"/>這就是燔祭、素祭、贖罪祭、贖愆祭，和平安祭的條例，並承接聖職的禮，  
 <verse eid="LEV 7:37"/><verse number="38" style="v" sid="LEV 7:38"/>都是耶和華在<char style="pn" closed="true">西奈山</char>所吩咐<char style="pn" closed="true">摩西</char>的，就是他在<char style="pn" closed="true">西奈</char>曠野吩咐<char style="pn" closed="true">以色列</char>人獻供物給耶和華之日所說的。   
-<verse eid="LEV 7:38"/><verse eid="LEV 7:38"/></para>
+<verse eid="LEV 7:38"/></para>
   <chapter eid="LEV 7"/>
   <chapter number="8" style="c" sid="LEV 8"/>
   <para style="s1">立亞倫和他的兒子們作祭司  
@@ -291,7 +291,7 @@
 <verse eid="LEV 8:33"/><verse number="34" style="v" sid="LEV 8:34"/>像今天所行的都是耶和華吩咐行的，為你們贖罪。  
 <verse eid="LEV 8:34"/><verse number="35" style="v" sid="LEV 8:35"/>七天你們要晝夜住在會幕門口，遵守耶和華的吩咐，免得你們死亡，因為所吩咐我的就是這樣。」  
 <verse eid="LEV 8:35"/><verse number="36" style="v" sid="LEV 8:36"/>於是<char style="pn" closed="true">亞倫</char>和他兒子行了耶和華藉着<char style="pn" closed="true">摩西</char>所吩咐的一切事。   
-<verse eid="LEV 8:36"/><verse eid="LEV 8:36"/></para>
+<verse eid="LEV 8:36"/></para>
   <chapter eid="LEV 8"/>
   <chapter number="9" style="c" sid="LEV 9"/>
   <para style="s1">亞倫獻祭  
@@ -324,7 +324,7 @@
   <para style="p"><verse number="22" style="v" sid="LEV 9:22"/><char style="pn" closed="true">亞倫</char>向百姓舉手，為他們祝福。他獻了贖罪祭、燔祭、平安祭就下來了。  
 <verse eid="LEV 9:22"/><verse number="23" style="v" sid="LEV 9:23"/><char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>進入會幕，又出來為百姓祝福，耶和華的榮光就向眾民顯現。  
 <verse eid="LEV 9:23"/><verse number="24" style="v" sid="LEV 9:24"/>有火從耶和華面前出來，在壇上燒盡燔祭和脂油；眾民一見，就都歡呼，俯伏在地。   
-<verse eid="LEV 9:24"/><verse eid="LEV 9:24"/></para>
+<verse eid="LEV 9:24"/></para>
   <chapter eid="LEV 9"/>
   <chapter number="10" style="c" sid="LEV 10"/>
   <para style="s1">拿答和亞比戶犯罪  
@@ -338,7 +338,7 @@
 <verse eid="LEV 10:5"/><verse number="6" style="v" sid="LEV 10:6"/><char style="pn" closed="true">摩西</char>對<char style="pn" closed="true">亞倫</char>和他兒子<char style="pn" closed="true">以利亞撒</char>、<char style="pn" closed="true">以他瑪</char>說：「不可蓬頭散髮，也不可撕裂衣裳，免得你們死亡，又免得耶和華向會眾發怒；只要你們的弟兄<char style="pn" closed="true">以色列</char>全家為耶和華所發的火哀哭。  
 <verse eid="LEV 10:6"/><verse number="7" style="v" sid="LEV 10:7"/>你們也不可出會幕的門，恐怕你們死亡，因為耶和華的膏油在你們的身上。」他們就照<char style="pn" closed="true">摩西</char>的話行了。   
 <verse eid="LEV 10:7"/></para>
-  <para style="s1">有關祭司的條例  
+  <para style="s1" vid="LEV 10:7">有關祭司的條例  
 </para>
   <para style="p"><verse number="8" style="v" sid="LEV 10:8"/>耶和華曉諭<char style="pn" closed="true">亞倫</char>說：  
 <verse eid="LEV 10:8"/><verse number="9" style="v" sid="LEV 10:9"/>「你和你兒子進會幕的時候，清酒、濃酒都不可喝，免得你們死亡；這要作你們世世代代永遠的定例。  
@@ -355,7 +355,7 @@
 <verse eid="LEV 10:17"/><verse number="18" style="v" sid="LEV 10:18"/>看哪，這祭牲的血並沒有拿到聖所裏去，你們本當照我所吩咐的，在聖所裏吃這祭肉。」  
 <verse eid="LEV 10:18"/><verse number="19" style="v" sid="LEV 10:19"/><char style="pn" closed="true">亞倫</char>對<char style="pn" closed="true">摩西</char>說：「今天他們在耶和華面前獻上贖罪祭和燔祭，我又遇見這樣的災，若今天吃了贖罪祭，耶和華豈能看為美呢？」  
 <verse eid="LEV 10:19"/><verse number="20" style="v" sid="LEV 10:20"/><char style="pn" closed="true">摩西</char>聽見<char style="add" closed="true">這話</char>，便以為美。   
-<verse eid="LEV 10:20"/><verse eid="LEV 10:20"/></para>
+<verse eid="LEV 10:20"/></para>
   <chapter eid="LEV 10"/>
   <chapter number="11" style="c" sid="LEV 11"/>
   <para style="s1">有關食物的條例  
@@ -417,7 +417,7 @@
 <verse eid="LEV 11:45"/></para>
   <para style="p"><verse number="46" style="v" sid="LEV 11:46"/>這是走獸、飛鳥，和水中游動的活物，並地上爬物的條例。  
 <verse eid="LEV 11:46"/><verse number="47" style="v" sid="LEV 11:47"/>要把潔淨的和不潔淨的，可吃的與不可吃的活物，都分別出來。   
-<verse eid="LEV 11:47"/><verse eid="LEV 11:47"/></para>
+<verse eid="LEV 11:47"/></para>
   <chapter eid="LEV 11"/>
   <chapter number="12" style="c" sid="LEV 12"/>
   <para style="s1">產婦潔淨禮的條例  
@@ -431,7 +431,7 @@
   <para style="p"><verse number="6" style="v" sid="LEV 12:6"/>「滿了潔淨的日子，無論是為男孩是為女孩，她要把一歲的羊羔為燔祭，一隻雛鴿或是一隻斑鳩為贖罪祭，帶到會幕門口交給祭司。  
 <verse eid="LEV 12:6"/><verse number="7" style="v" sid="LEV 12:7"/>祭司要獻在耶和華面前，為她贖罪，她的血源就潔淨了。這條例是為生育的婦人，無論是生男生女。  
 <verse eid="LEV 12:7"/><verse number="8" style="v" sid="LEV 12:8"/>她的力量若不夠獻一隻羊羔，她就要取兩隻斑鳩或是兩隻雛鴿，一隻為燔祭，一隻為贖罪祭。祭司要為她贖罪，她就潔淨了。」   
-<verse eid="LEV 12:8"/><verse eid="LEV 12:8"/></para>
+<verse eid="LEV 12:8"/></para>
   <chapter eid="LEV 12"/>
   <chapter number="13" style="c" sid="LEV 13"/>
   <para style="s1">有關皮膚病的條例  
@@ -490,7 +490,7 @@
   <para style="p"><verse number="45" style="v" sid="LEV 13:45"/>「身上有長大痲瘋災病的，他的衣服要撕裂，也要蓬頭散髮，蒙着上唇，喊叫說：『不潔淨了！不潔淨了！』  
 <verse eid="LEV 13:45"/><verse number="46" style="v" sid="LEV 13:46"/>災病在他身上的日子，他便是不潔淨；他既是不潔淨，就要獨居營外。」   
 <verse eid="LEV 13:46"/></para>
-  <para style="s1">衣物發霉的條例  
+  <para style="s1" vid="LEV 13:46">衣物發霉的條例  
 </para>
   <para style="p"><verse number="47" style="v" sid="LEV 13:47"/>「染了大痲瘋災病的衣服，無論是羊毛衣服、是麻布衣服，  
 <verse eid="LEV 13:47"/><verse number="48" style="v" sid="LEV 13:48"/>無論是在經上、在緯上，是麻布的、是羊毛的，是在皮子上，或在皮子做的甚麼物件上，  
@@ -507,7 +507,7 @@
 <verse eid="LEV 13:57"/><verse number="58" style="v" sid="LEV 13:58"/>所洗的衣服，或是經，或是緯，或是皮子做的甚麼物件，若災病離開了，要再洗，就潔淨了。」   
 <verse eid="LEV 13:58"/></para>
   <para style="p"><verse number="59" style="v" sid="LEV 13:59"/>這就是大痲瘋災病的條例，無論是在羊毛衣服上，麻布衣服上，經上、緯上，和皮子做的甚麼物件上，可以定為潔淨或是不潔淨。   
-<verse eid="LEV 13:59"/><verse eid="LEV 13:59"/></para>
+<verse eid="LEV 13:59"/></para>
   <chapter eid="LEV 13"/>
   <chapter number="14" style="c" sid="LEV 14"/>
   <para style="s1">皮膚病後潔淨的條例  
@@ -547,7 +547,7 @@
 <verse eid="LEV 14:30"/><verse number="31" style="v" sid="LEV 14:31"/>就是他所能辦的，一隻為贖罪祭，一隻為燔祭，與素祭一同獻上；祭司要在耶和華面前為他贖罪。  
 <verse eid="LEV 14:31"/><verse number="32" style="v" sid="LEV 14:32"/>這是那有大痲瘋災病的人、不能將<char style="add" closed="true">關乎</char>得潔淨之物預備夠數的條例。」   
 <verse eid="LEV 14:32"/></para>
-  <para style="s1">處理房屋發霉的條例  
+  <para style="s1" vid="LEV 14:32">處理房屋發霉的條例  
 </para>
   <para style="p"><verse number="33" style="v" sid="LEV 14:33"/>耶和華曉諭<char style="pn" closed="true">摩西</char>、<char style="pn" closed="true">亞倫</char>說：  
 <verse eid="LEV 14:33"/><verse number="34" style="v" sid="LEV 14:34"/>「你們到了我賜給你們為業的<char style="pn" closed="true">迦南</char>地，我若使你們所得為業之地的房屋中有大痲瘋的災病，  
@@ -577,7 +577,7 @@
 <verse eid="LEV 14:54"/><verse number="55" style="v" sid="LEV 14:55"/>並衣服與房子的大痲瘋，  
 <verse eid="LEV 14:55"/><verse number="56" style="v" sid="LEV 14:56"/>以及癤子、癬、火斑所立的條例，  
 <verse eid="LEV 14:56"/><verse number="57" style="v" sid="LEV 14:57"/>指明何時為潔淨，何時為不潔淨。這是大痲瘋的條例。   
-<verse eid="LEV 14:57"/><verse eid="LEV 14:57"/></para>
+<verse eid="LEV 14:57"/></para>
   <chapter eid="LEV 14"/>
   <chapter number="15" style="c" sid="LEV 15"/>
   <para style="s1">漏症患者潔淨的條例  
@@ -621,7 +621,7 @@
 <verse eid="LEV 15:31"/></para>
   <para style="p"><verse number="32" style="v" sid="LEV 15:32"/>這是患漏症和<char style="add" closed="true">夢</char>遺而不潔淨的，  
 <verse eid="LEV 15:32"/><verse number="33" style="v" sid="LEV 15:33"/>並有月經病的和患漏症的，無論男女，並人與不潔淨女人同房的條例。   
-<verse eid="LEV 15:33"/><verse eid="LEV 15:33"/></para>
+<verse eid="LEV 15:33"/></para>
   <chapter eid="LEV 15"/>
   <chapter number="16" style="c" sid="LEV 16"/>
   <para style="s1">贖罪日  
@@ -649,7 +649,7 @@
 <verse eid="LEV 16:17"/><verse number="18" style="v" sid="LEV 16:18"/>他出來，要到耶和華面前的壇那裏，在壇上行贖罪之禮，又要取些公牛的血和公山羊的血，抹在壇上四角的周圍；  
 <verse eid="LEV 16:18"/><verse number="19" style="v" sid="LEV 16:19"/>也要用指頭把血彈在壇上七次，潔淨了壇，從壇上除掉<char style="pn" closed="true">以色列</char>人諸般的污穢，使壇成聖。」   
 <verse eid="LEV 16:19"/></para>
-  <para style="s1">代罪羊  
+  <para style="s1" vid="LEV 16:19">代罪羊  
 </para>
   <para style="p"><verse number="20" style="v" sid="LEV 16:20"/>「<char style="pn" closed="true">亞倫</char>為聖所和會幕並壇獻完了贖罪祭，就要把那隻活着的公山羊奉上。  
 <verse eid="LEV 16:20"/><verse number="21" style="v" sid="LEV 16:21"/>兩手按在羊頭上，承認<char style="pn" closed="true">以色列</char>人諸般的罪孽過犯，就是他們一切的罪愆，把這罪都歸在羊的頭上，藉着所派之人的手，送到曠野去。  
@@ -662,7 +662,7 @@
 <verse eid="LEV 16:26"/><verse number="27" style="v" sid="LEV 16:27"/>作贖罪祭的公牛和公山羊的血既帶入聖所贖罪，這牛羊就要搬到營外，將皮、肉、糞用火焚燒。  
 <verse eid="LEV 16:27"/><verse number="28" style="v" sid="LEV 16:28"/>焚燒的人要洗衣服，用水洗身，然後進營。」   
 <verse eid="LEV 16:28"/></para>
-  <para style="s1">守贖罪日  
+  <para style="s1" vid="LEV 16:28">守贖罪日  
 </para>
   <para style="p"><verse number="29" style="v" sid="LEV 16:29"/>「每逢七月初十日，你們要刻苦己心，無論是本地人，是寄居在你們中間的外人，甚麼工都不可做；這要作你們永遠的定例。  
 <verse eid="LEV 16:29"/><verse number="30" style="v" sid="LEV 16:30"/>因在這日要為你們贖罪，使你們潔淨。你們要在耶和華面前得以潔淨，脫盡一切的罪愆。  
@@ -671,8 +671,8 @@
 <verse eid="LEV 16:32"/><verse number="33" style="v" sid="LEV 16:33"/>他要在至聖所和會幕與壇行贖罪之禮，並要為眾祭司和會眾的百姓贖罪。  
 <verse eid="LEV 16:33"/><verse number="34" style="v" sid="LEV 16:34"/>這要作你們永遠的定例－就是因<char style="pn" closed="true">以色列</char>人一切的罪，要一年一次為他們贖罪。」  
 </para>
-  <para style="p">於是，<char style="pn" closed="true">亞倫</char>照耶和華所吩咐<char style="pn" closed="true">摩西</char>的行了。   
-<verse eid="LEV 16:34"/><verse eid="LEV 16:34"/></para>
+  <para style="p" vid="LEV 16:34">於是，<char style="pn" closed="true">亞倫</char>照耶和華所吩咐<char style="pn" closed="true">摩西</char>的行了。   
+<verse eid="LEV 16:34"/></para>
   <chapter eid="LEV 16"/>
   <chapter number="17" style="c" sid="LEV 17"/>
   <para style="s1">血的神聖  
@@ -696,7 +696,7 @@
   <para style="p"><verse number="14" style="v" sid="LEV 17:14"/>「論到一切活物的生命，就在血中。所以我對<char style="pn" closed="true">以色列</char>人說：無論甚麼活物的血，你們都不可吃，因為一切活物的血就是他的生命。凡吃了血的，必被剪除。  
 <verse eid="LEV 17:14"/><verse number="15" style="v" sid="LEV 17:15"/>凡吃自死的，或是被野獸撕裂的，無論是本地人，是寄居的，必不潔淨到晚上，都要洗衣服，用水洗身，到了晚上才為潔淨。  
 <verse eid="LEV 17:15"/><verse number="16" style="v" sid="LEV 17:16"/>但他若不洗衣服，也不洗身，就必擔當他的罪孽。」   
-<verse eid="LEV 17:16"/><verse eid="LEV 17:16"/></para>
+<verse eid="LEV 17:16"/></para>
   <chapter eid="LEV 17"/>
   <chapter number="18" style="c" sid="LEV 18"/>
   <para style="s1">有關淫亂的禁令  
@@ -734,7 +734,7 @@
 <verse eid="LEV 18:27"/><verse number="28" style="v" sid="LEV 18:28"/>免得你們玷污那地的時候，地就把你們吐出，像吐出在你們以先的國民一樣。  
 <verse eid="LEV 18:28"/><verse number="29" style="v" sid="LEV 18:29"/>無論甚麼人，行了其中可憎的一件事，必從民中剪除。  
 <verse eid="LEV 18:29"/><verse number="30" style="v" sid="LEV 18:30"/>所以，你們要守我所吩咐的，免得你們隨從那些可憎的惡俗，就是在你們以先<char style="add" closed="true">的人</char>所常行的，以致玷污了自己。我是耶和華－你們的上帝。」   
-<verse eid="LEV 18:30"/><verse eid="LEV 18:30"/></para>
+<verse eid="LEV 18:30"/></para>
   <chapter eid="LEV 18"/>
   <chapter number="19" style="c" sid="LEV 19"/>
   <para style="s1">聖潔和公正的法例  
@@ -790,7 +790,7 @@
   <para style="p"><verse number="35" style="v" sid="LEV 19:35"/>「你們施行審判，不可行不義；在尺、秤、升、斗上也是如此。  
 <verse eid="LEV 19:35"/><verse number="36" style="v" sid="LEV 19:36"/>要用公道天平、公道法碼、公道升斗、公道秤。我是耶和華－你們的上帝，曾把你們從<char style="pn" closed="true">埃及</char>地領出來的。  
 <verse eid="LEV 19:36"/><verse number="37" style="v" sid="LEV 19:37"/>你們要謹守遵行我一切的律例典章。我是耶和華。」   
-<verse eid="LEV 19:37"/><verse eid="LEV 19:37"/></para>
+<verse eid="LEV 19:37"/></para>
   <chapter eid="LEV 19"/>
   <chapter number="20" style="c" sid="LEV 20"/>
   <para style="s1">處罰悖逆的人  
@@ -827,7 +827,7 @@
 <verse eid="LEV 20:25"/><verse number="26" style="v" sid="LEV 20:26"/>你們要歸我為聖，因為我－耶和華是聖的，並叫你們與萬民有分別，使你們作我的民。   
 <verse eid="LEV 20:26"/></para>
   <para style="p"><verse number="27" style="v" sid="LEV 20:27"/>「無論男女，是交鬼的或行巫術的，總要治死他們。人必用石頭把他們打死，罪要歸到他們身上。」   
-<verse eid="LEV 20:27"/><verse eid="LEV 20:27"/></para>
+<verse eid="LEV 20:27"/></para>
   <chapter eid="LEV 20"/>
   <chapter number="21" style="c" sid="LEV 21"/>
   <para style="s1">祭司聖潔的條例  
@@ -859,7 +859,7 @@
 <verse eid="LEV 21:22"/><verse number="23" style="v" sid="LEV 21:23"/>但不可進到幔子前，也不可就近壇前；因為他有殘疾，免得褻瀆我的聖所。我是叫他成聖的耶和華。」   
 <verse eid="LEV 21:23"/></para>
   <para style="p"><verse number="24" style="v" sid="LEV 21:24"/>於是，<char style="pn" closed="true">摩西</char>曉諭<char style="pn" closed="true">亞倫</char>和<char style="pn" closed="true">亞倫</char>的子孫，並<char style="pn" closed="true">以色列</char>眾人。   
-<verse eid="LEV 21:24"/><verse eid="LEV 21:24"/></para>
+<verse eid="LEV 21:24"/></para>
   <chapter eid="LEV 21"/>
   <chapter number="22" style="c" sid="LEV 22"/>
   <para style="s1">聖物的聖潔  
@@ -901,7 +901,7 @@
   <para style="p"><verse number="31" style="v" sid="LEV 22:31"/>「你們要謹守遵行我的誡命。我是耶和華。  
 <verse eid="LEV 22:31"/><verse number="32" style="v" sid="LEV 22:32"/>你們不可褻瀆我的聖名；我在<char style="pn" closed="true">以色列</char>人中，卻要被尊為聖。我是叫你們成聖的耶和華，  
 <verse eid="LEV 22:32"/><verse number="33" style="v" sid="LEV 22:33"/>把你們從<char style="pn" closed="true">埃及</char>地領出來，作你們的上帝。我是耶和華。」   
-<verse eid="LEV 22:33"/><verse eid="LEV 22:33"/></para>
+<verse eid="LEV 22:33"/></para>
   <chapter eid="LEV 22"/>
   <chapter number="23" style="c" sid="LEV 23"/>
   <para style="s1">節期  
@@ -911,9 +911,9 @@
 <verse eid="LEV 23:2"/><verse number="3" style="v" sid="LEV 23:3"/>六日要做工，第七日是聖安息日，當有聖會；你們甚麼工都不可做。這是在你們一切的住處向耶和華守的安息日。  
 <verse eid="LEV 23:3"/><verse number="4" style="v" sid="LEV 23:4"/>耶和華的節期，就是你們到了日期要宣告為聖會的，乃是這些。」   
 <verse eid="LEV 23:4"/></para>
-  <para style="s1">逾越節和除酵節  
+  <para style="s1" vid="LEV 23:4">逾越節和除酵節  
 </para>
-  <para style="r">（民28‧16－25）  
+  <para style="r" vid="LEV 23:4">（民28‧16－25）  
 </para>
   <para style="p"><verse number="5" style="v" sid="LEV 23:5"/>「正月十四日，黃昏的時候，是耶和華的逾越節。  
 <verse eid="LEV 23:5"/><verse number="6" style="v" sid="LEV 23:6"/>這月十五日是向耶和華守的無酵節；你們要吃無酵餅七日。  
@@ -927,9 +927,9 @@
 <verse eid="LEV 23:12"/><verse number="13" style="v" sid="LEV 23:13"/>同獻的素祭，就是調油的細麵<char style="add" closed="true">伊法</char>十分之二，作為馨香的火祭，獻給耶和華。同獻的奠祭，要酒一欣四分之一。  
 <verse eid="LEV 23:13"/><verse number="14" style="v" sid="LEV 23:14"/>無論是餅，是烘的子粒，是新穗子，你們都不可吃，直等到把你們獻給上帝的供物帶來的那一天才可以吃。這在你們一切的住處作為世世代代永遠的定例。」   
 <verse eid="LEV 23:14"/></para>
-  <para style="s1">五旬收穫節  
+  <para style="s1" vid="LEV 23:14">五旬收穫節  
 </para>
-  <para style="r">（民28‧26－31）  
+  <para style="r" vid="LEV 23:14">（民28‧26－31）  
 </para>
   <para style="p"><verse number="15" style="v" sid="LEV 23:15"/>「你們要從安息日的次日，獻禾捆為搖祭的那日算起，要滿了七個安息日。  
 <verse eid="LEV 23:15"/><verse number="16" style="v" sid="LEV 23:16"/>到第七個安息日的次日，共計五十天，又要將新素祭獻給耶和華。  
@@ -941,17 +941,17 @@
 <verse eid="LEV 23:21"/></para>
   <para style="p"><verse number="22" style="v" sid="LEV 23:22"/>「在你們的地收割莊稼，不可割盡田角，也不可拾取所遺落的；要留給窮人和寄居的。我是耶和華－你們的上帝。」   
 <verse eid="LEV 23:22"/></para>
-  <para style="s1">新年  
+  <para style="s1" vid="LEV 23:22">新年  
 </para>
-  <para style="r">（民29‧1－6）  
+  <para style="r" vid="LEV 23:22">（民29‧1－6）  
 </para>
   <para style="p"><verse number="23" style="v" sid="LEV 23:23"/>耶和華對<char style="pn" closed="true">摩西</char>說：  
 <verse eid="LEV 23:23"/><verse number="24" style="v" sid="LEV 23:24"/>「你曉諭<char style="pn" closed="true">以色列</char>人說：七月初一，你們要守為聖安息日，要吹角作紀念，當有聖會。  
 <verse eid="LEV 23:24"/><verse number="25" style="v" sid="LEV 23:25"/>甚麼勞碌的工都不可做；要將火祭獻給耶和華。」   
 <verse eid="LEV 23:25"/></para>
-  <para style="s1">贖罪日  
+  <para style="s1" vid="LEV 23:25">贖罪日  
 </para>
-  <para style="r">（民29‧7－11）  
+  <para style="r" vid="LEV 23:25">（民29‧7－11）  
 </para>
   <para style="p"><verse number="26" style="v" sid="LEV 23:26"/>耶和華曉諭<char style="pn" closed="true">摩西</char>說：  
 <verse eid="LEV 23:26"/><verse number="27" style="v" sid="LEV 23:27"/>「七月初十是贖罪日；你們要守為聖會，並要刻苦己心，也要將火祭獻給耶和華。  
@@ -961,9 +961,9 @@
 <verse eid="LEV 23:30"/><verse number="31" style="v" sid="LEV 23:31"/>你們甚麼工都不可做。這在你們一切的住處作為世世代代永遠的定例。  
 <verse eid="LEV 23:31"/><verse number="32" style="v" sid="LEV 23:32"/>你們要守這日為聖安息日，並要刻苦己心。從這月初九日晚上到<char style="add" closed="true">次日</char>晚上，要守為安息日。」   
 <verse eid="LEV 23:32"/></para>
-  <para style="s1">住棚節  
+  <para style="s1" vid="LEV 23:32">住棚節  
 </para>
-  <para style="r">（民29‧12－40）  
+  <para style="r" vid="LEV 23:32">（民29‧12－40）  
 </para>
   <para style="p"><verse number="33" style="v" sid="LEV 23:33"/>耶和華對<char style="pn" closed="true">摩西</char>說：  
 <verse eid="LEV 23:33"/><verse number="34" style="v" sid="LEV 23:34"/>「你曉諭<char style="pn" closed="true">以色列</char>人說：這七月十五日是住棚節，要在耶和華面前守這節七日。  
@@ -980,7 +980,7 @@
 <verse eid="LEV 23:42"/><verse number="43" style="v" sid="LEV 23:43"/>好叫你們世世代代知道，我領<char style="pn" closed="true">以色列</char>人出<char style="pn" closed="true">埃及</char>地的時候曾使他們住在棚裏。我是耶和華－你們的上帝。」   
 <verse eid="LEV 23:43"/></para>
   <para style="p"><verse number="44" style="v" sid="LEV 23:44"/>於是，<char style="pn" closed="true">摩西</char>將耶和華的節期傳給<char style="pn" closed="true">以色列</char>人。   
-<verse eid="LEV 23:44"/><verse eid="LEV 23:44"/></para>
+<verse eid="LEV 23:44"/></para>
   <chapter eid="LEV 23"/>
   <chapter number="24" style="c" sid="LEV 24"/>
   <para style="s1">燃燈的條例  
@@ -992,7 +992,7 @@
 <verse eid="LEV 24:2"/><verse number="3" style="v" sid="LEV 24:3"/>在會幕中法<char style="add" closed="true">櫃</char>的幔子外，<char style="pn" closed="true">亞倫</char>從晚上到早晨必在耶和華面前經理這燈。這要作你們世世代代永遠的定例。  
 <verse eid="LEV 24:3"/><verse number="4" style="v" sid="LEV 24:4"/>他要在耶和華面前常收拾精<char style="add" closed="true">金</char>燈臺上的燈。」   
 <verse eid="LEV 24:4"/></para>
-  <para style="s1">陳設餅  
+  <para style="s1" vid="LEV 24:4">陳設餅  
 </para>
   <para style="p"><verse number="5" style="v" sid="LEV 24:5"/>「你要取細麵，烤成十二個餅，每餅用麵<char style="add" closed="true">伊法</char>十分之二。  
 <verse eid="LEV 24:5"/><verse number="6" style="v" sid="LEV 24:6"/>要把餅擺列兩行<note style="f" caller="-"> <char style="fr" closed="false">24:6 </char><char style="ft" closed="false">或譯：摞；下同</char></note>，每行六個，在耶和華面前精<char style="add" closed="true">金</char>的桌子上；  
@@ -1000,7 +1000,7 @@
 <verse eid="LEV 24:7"/><verse number="8" style="v" sid="LEV 24:8"/>每安息日要常擺在耶和華面前；這為<char style="pn" closed="true">以色列</char>人作永遠的約。  
 <verse eid="LEV 24:8"/><verse number="9" style="v" sid="LEV 24:9"/>這餅是要給<char style="pn" closed="true">亞倫</char>和他子孫的；他們要在聖處吃，為永遠的定例，因為在獻給耶和華的火祭中是至聖的。」   
 <verse eid="LEV 24:9"/></para>
-  <para style="s1">公正的判例  
+  <para style="s1" vid="LEV 24:9">公正的判例  
 </para>
   <para style="p"><verse number="10" style="v" sid="LEV 24:10"/>有一個<char style="pn" closed="true">以色列</char>婦人的兒子，他父親是<char style="pn" closed="true">埃及</char>人，<char style="add" closed="true">一日</char>閒遊在<char style="pn" closed="true">以色列</char>人中。這<char style="pn" closed="true">以色列</char>婦人的兒子和一個<char style="pn" closed="true">以色列</char>人在營裏爭鬥。  
 <verse eid="LEV 24:10"/><verse number="11" style="v" sid="LEV 24:11"/>這<char style="pn" closed="true">以色列</char>婦人的兒子褻瀆了<char style="add" closed="true">聖</char>名，並且咒詛，就有人把他送到<char style="pn" closed="true">摩西</char>那裏。（他母親名叫<char style="pn" closed="true">示羅密</char>，是<char style="pn" closed="true">但</char>支派<char style="pn" closed="true">底伯利</char>的女兒。）  
@@ -1017,7 +1017,7 @@
 <verse eid="LEV 24:21"/><verse number="22" style="v" sid="LEV 24:22"/>不管是寄居的是本地人，同歸一例。我是耶和華－你們的上帝。」   
 <verse eid="LEV 24:22"/></para>
   <para style="p"><verse number="23" style="v" sid="LEV 24:23"/>於是，<char style="pn" closed="true">摩西</char>曉諭<char style="pn" closed="true">以色列</char>人，他們就把那咒詛<char style="add" closed="true">聖名</char>的人帶到營外，用石頭打死。<char style="pn" closed="true">以色列</char>人就照耶和華所吩咐<char style="pn" closed="true">摩西</char>的行了。   
-<verse eid="LEV 24:23"/><verse eid="LEV 24:23"/></para>
+<verse eid="LEV 24:23"/></para>
   <chapter eid="LEV 24"/>
   <chapter number="25" style="c" sid="LEV 25"/>
   <para style="s1">安息年  
@@ -1032,7 +1032,7 @@
 <verse eid="LEV 25:5"/><verse number="6" style="v" sid="LEV 25:6"/>地在安息年所出的，要給你和你的僕人、婢女、雇工人，並寄居的外人當食物。  
 <verse eid="LEV 25:6"/><verse number="7" style="v" sid="LEV 25:7"/>這年的土產也要給你的牲畜和你地上的走獸當食物。」   
 <verse eid="LEV 25:7"/></para>
-  <para style="s1">禧年  
+  <para style="s1" vid="LEV 25:7">禧年  
 </para>
   <para style="p"><verse number="8" style="v" sid="LEV 25:8"/>「你要計算七個安息年，就是七七年。這便為你成了七個安息年，共是四十九年。  
 <verse eid="LEV 25:8"/><verse number="9" style="v" sid="LEV 25:9"/>當年七月初十日，你要大發角聲；這日就是贖罪日，要在遍地發出角聲。  
@@ -1046,7 +1046,7 @@
 <verse eid="LEV 25:15"/><verse number="16" style="v" sid="LEV 25:16"/>年歲若多，要照數加添價值；年歲若少，要照數減去價值，因為他照收成的數目賣給你。  
 <verse eid="LEV 25:16"/><verse number="17" style="v" sid="LEV 25:17"/>你們彼此不可虧負，只要敬畏你們的上帝，因為我是耶和華－你們的上帝。」   
 <verse eid="LEV 25:17"/></para>
-  <para style="s1">安息年的問題  
+  <para style="s1" vid="LEV 25:17">安息年的問題  
 </para>
   <para style="p"><verse number="18" style="v" sid="LEV 25:18"/>「我的律例，你們要遵行，我的典章，你們要謹守，就可以在那地上安然居住。  
 <verse eid="LEV 25:18"/><verse number="19" style="v" sid="LEV 25:19"/>地必出土產，你們就要吃飽，在那地上安然居住。  
@@ -1054,7 +1054,7 @@
 <verse eid="LEV 25:20"/><verse number="21" style="v" sid="LEV 25:21"/>我必在第六年將我所命的福賜給你們，地便生三年的土產。  
 <verse eid="LEV 25:21"/><verse number="22" style="v" sid="LEV 25:22"/>第八年，你們要耕種，也要吃陳糧，等到第九年出產收來的時候，你們還吃陳糧。」   
 <verse eid="LEV 25:22"/></para>
-  <para style="s1">贖房地產的條例  
+  <para style="s1" vid="LEV 25:22">贖房地產的條例  
 </para>
   <para style="p"><verse number="23" style="v" sid="LEV 25:23"/>「地不可永賣，因為地是我的；你們在我面前是客旅，是寄居的。  
 <verse eid="LEV 25:23"/><verse number="24" style="v" sid="LEV 25:24"/>在你們所得為業的全地，也要准人將地贖回。  
@@ -1070,14 +1070,14 @@
 <verse eid="LEV 25:32"/><verse number="33" style="v" sid="LEV 25:33"/>若是一個<char style="pn" closed="true">利未</char>人不將所賣的房屋贖回，是在所得為業的城內，到了禧年就要出<char style="add" closed="true">買主的手</char>，因為<char style="pn" closed="true">利未</char>人城邑的房屋是他們在<char style="pn" closed="true">以色列</char>人中的產業。  
 <verse eid="LEV 25:33"/><verse number="34" style="v" sid="LEV 25:34"/>只是他們各城郊野之地不可賣，因為是他們永遠的產業。」   
 <verse eid="LEV 25:34"/></para>
-  <para style="s1">借貸給窮人的條例  
+  <para style="s1" vid="LEV 25:34">借貸給窮人的條例  
 </para>
   <para style="p"><verse number="35" style="v" sid="LEV 25:35"/>「你的弟兄在你那裏若漸漸貧窮，手中缺乏，你就要幫補他，使他與你同住，像外人和寄居的一樣。  
 <verse eid="LEV 25:35"/><verse number="36" style="v" sid="LEV 25:36"/>不可向他取利，也不可向他多要；只要敬畏你的上帝，使你的弟兄與你同住。  
 <verse eid="LEV 25:36"/><verse number="37" style="v" sid="LEV 25:37"/>你借錢給他，不可向他取利；借糧給他，也不可向他多要。  
 <verse eid="LEV 25:37"/><verse number="38" style="v" sid="LEV 25:38"/>我是耶和華－你們的上帝，曾領你們從<char style="pn" closed="true">埃及</char>地出來，為要把<char style="pn" closed="true">迦南</char>地賜給你們，要作你們的上帝。」   
 <verse eid="LEV 25:38"/></para>
-  <para style="s1">贖回奴僕的條例  
+  <para style="s1" vid="LEV 25:38">贖回奴僕的條例  
 </para>
   <para style="p"><verse number="39" style="v" sid="LEV 25:39"/>「你的弟兄若在你那裏漸漸窮乏，將自己賣給你，不可叫他像奴僕服事你。  
 <verse eid="LEV 25:39"/><verse number="40" style="v" sid="LEV 25:40"/>他要在你那裏像雇工人和寄居的一樣，要服事你直到禧年。  
@@ -1097,7 +1097,7 @@
 <verse eid="LEV 25:52"/><verse number="53" style="v" sid="LEV 25:53"/>他和買主同住，要像每年雇的工人，買主不可嚴嚴地轄管他。  
 <verse eid="LEV 25:53"/><verse number="54" style="v" sid="LEV 25:54"/>他若不這樣被贖，到了禧年，要和他的兒女一同出去。  
 <verse eid="LEV 25:54"/><verse number="55" style="v" sid="LEV 25:55"/>因為<char style="pn" closed="true">以色列</char>人都是我的僕人，是我從<char style="pn" closed="true">埃及</char>地領出來的。我是耶和華－你們的上帝。」   
-<verse eid="LEV 25:55"/><verse eid="LEV 25:55"/></para>
+<verse eid="LEV 25:55"/></para>
   <chapter eid="LEV 25"/>
   <chapter number="26" style="c" sid="LEV 26"/>
   <para style="s1">遵行誡命者的福祉  
@@ -1119,9 +1119,9 @@
 <verse eid="LEV 26:11"/><verse number="12" style="v" sid="LEV 26:12"/>我要在你們中間行走；我要作你們的上帝，你們要作我的子民。  
 <verse eid="LEV 26:12"/><verse number="13" style="v" sid="LEV 26:13"/>我是耶和華－你們的上帝，曾將你們從<char style="pn" closed="true">埃及</char>地領出來，使你們不作<char style="pn" closed="true">埃及</char>人的奴僕；我也折斷你們所負的軛，叫你們挺身而走。」   
 <verse eid="LEV 26:13"/></para>
-  <para style="s1">違反誡命者受懲罰  
+  <para style="s1" vid="LEV 26:13">違反誡命者受懲罰  
 </para>
-  <para style="r">（申28‧15－68）  
+  <para style="r" vid="LEV 26:13">（申28‧15－68）  
 </para>
   <para style="p"><verse number="14" style="v" sid="LEV 26:14"/>「你們若不聽從我，不遵行我的誡命，  
 <verse eid="LEV 26:14"/><verse number="15" style="v" sid="LEV 26:15"/>厭棄我的律例，厭惡我的典章，不遵行我一切的誡命，背棄我的約，  
@@ -1161,7 +1161,7 @@
 <verse eid="LEV 26:43"/><verse number="44" style="v" sid="LEV 26:44"/>雖是這樣，他們在仇敵之地，我卻不厭棄他們，也不厭惡他們，將他們盡行滅絕，也不背棄我與他們所立的約，因為我是耶和華－他們的上帝。  
 <verse eid="LEV 26:44"/><verse number="45" style="v" sid="LEV 26:45"/>我卻要為他們的緣故記念我與他們先祖所立的約。他們的先祖是我在列邦人眼前、從<char style="pn" closed="true">埃及</char>地領出來的，為要作他們的上帝。我是耶和華。」  
 <verse eid="LEV 26:45"/><verse number="46" style="v" sid="LEV 26:46"/>這些律例、典章，和法度是耶和華與<char style="pn" closed="true">以色列</char>人在<char style="pn" closed="true">西奈山</char>藉着<char style="pn" closed="true">摩西</char>立的。   
-<verse eid="LEV 26:46"/><verse eid="LEV 26:46"/></para>
+<verse eid="LEV 26:46"/></para>
   <chapter eid="LEV 26"/>
   <chapter number="27" style="c" sid="LEV 27"/>
   <para style="s1">許願的條例  

@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="HAG" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">哈該書 
 </para>
@@ -24,13 +24,13 @@
 <verse eid="HAG 1:9"/><verse number="10" style="v" sid="HAG 1:10"/>所以為你們的緣故，天就不降甘露，地也不出土產。  
 <verse eid="HAG 1:10"/><verse number="11" style="v" sid="HAG 1:11"/>我命乾旱臨到地土、山岡、五穀、新酒，和油，並地上的出產、人民、牲畜，以及人手一切勞碌得來的。」   
 <verse eid="HAG 1:11"/></para>
-  <para style="s1">百姓順從耶和華的命令  
+  <para style="s1" vid="HAG 1:11">百姓順從耶和華的命令  
 </para>
   <para style="p"><verse number="12" style="v" sid="HAG 1:12"/>那時，<char style="pn" closed="true">撒拉鐵</char>的兒子<char style="pn" closed="true">所羅巴伯</char>和<char style="pn" closed="true">約撒答</char>的兒子大祭司<char style="pn" closed="true">約書亞</char>，並剩下的百姓，都聽從耶和華－他們上帝的話和先知<char style="pn" closed="true">哈該</char>奉耶和華－他們上帝差來所說的話；百姓也在耶和華面前存敬畏的心。  
 <verse eid="HAG 1:12"/><verse number="13" style="v" sid="HAG 1:13"/>耶和華的使者<char style="pn" closed="true">哈該</char>奉耶和華差遣對百姓說：「耶和華說：我與你們同在。」  
 <verse eid="HAG 1:13"/><verse number="14" style="v" sid="HAG 1:14"/>耶和華激動<char style="pn" closed="true">猶大</char>省長<char style="pn" closed="true">撒拉鐵</char>的兒子<char style="pn" closed="true">所羅巴伯</char>和<char style="pn" closed="true">約撒答</char>的兒子大祭司<char style="pn" closed="true">約書亞</char>，並剩下之百姓的心，他們就來為萬軍之耶和華－他們上帝的殿做工。  
 <verse eid="HAG 1:14"/><verse number="15" style="v" sid="HAG 1:15"/>這是在<char style="pn" closed="true">大流士</char>王第二年六月二十四日。   
-<verse eid="HAG 1:15"/><verse eid="HAG 1:15"/></para>
+<verse eid="HAG 1:15"/></para>
   <chapter eid="HAG 1"/>
   <chapter number="2" style="c" sid="HAG 2"/>
   <para style="s1">新殿的榮耀  
@@ -45,7 +45,7 @@
 <verse eid="HAG 2:7"/><verse number="8" style="v" sid="HAG 2:8"/>萬軍之耶和華說：「銀子是我的，金子也是我的。  
 <verse eid="HAG 2:8"/><verse number="9" style="v" sid="HAG 2:9"/>這殿後來的榮耀必大過先前的榮耀；在這地方我必賜平安。這是萬軍之耶和華說的。」   
 <verse eid="HAG 2:9"/></para>
-  <para style="s1">先知向祭司請教  
+  <para style="s1" vid="HAG 2:9">先知向祭司請教  
 </para>
   <para style="p"><verse number="10" style="v" sid="HAG 2:10"/><char style="pn" closed="true">大流士</char>王第二年九<char style="add" closed="true">月</char>二十四<char style="add" closed="true">日</char>，耶和華的話臨到先知<char style="pn" closed="true">哈該</char>說：  
 <verse eid="HAG 2:10"/><verse number="11" style="v" sid="HAG 2:11"/>萬軍之耶和華如此說：「你要向祭司問律法，  
@@ -53,7 +53,7 @@
 <verse eid="HAG 2:12"/><verse number="13" style="v" sid="HAG 2:13"/><char style="pn" closed="true">哈該</char>又說：「若有人因摸死屍染了污穢，然後挨着這些物的哪一樣，這物算污穢嗎？」祭司說：「必算污穢。」  
 <verse eid="HAG 2:13"/><verse number="14" style="v" sid="HAG 2:14"/>於是<char style="pn" closed="true">哈該</char>說：「耶和華說：這民這國，在我面前也是如此；他們手下的各樣工作都是如此；他們在壇上所獻的也是如此。」   
 <verse eid="HAG 2:14"/></para>
-  <para style="s1">耶和華應許賜福  
+  <para style="s1" vid="HAG 2:14">耶和華應許賜福  
 </para>
   <para style="p"><verse number="15" style="v" sid="HAG 2:15"/>現在你們要追想，此日以前，耶和華的殿沒有一塊石頭壘在石頭上的光景。  
 <verse eid="HAG 2:15"/><verse number="16" style="v" sid="HAG 2:16"/>在那一切日子，有人來到<char style="add" closed="true">穀</char>堆，想得二十<char style="add" closed="true">斗</char>，只得了十<char style="add" closed="true">斗</char>。有人來到酒池，想得五十<char style="add" closed="true">桶</char>，只得了二十<char style="add" closed="true">桶</char>。  
@@ -61,7 +61,7 @@
 <verse eid="HAG 2:17"/><verse number="18" style="v" sid="HAG 2:18"/>你們要追想此日以前，就是從這九月二十四日起，追想到立耶和華殿根基的日子。  
 <verse eid="HAG 2:18"/><verse number="19" style="v" sid="HAG 2:19"/>倉裏有穀種嗎？葡萄樹、無花果樹、石榴樹、橄欖樹都沒有結果子。從今日起，我必賜福<char style="add" closed="true">與你們</char>。   
 <verse eid="HAG 2:19"/></para>
-  <para style="s1">耶和華給所羅巴伯的應許  
+  <para style="s1" vid="HAG 2:19">耶和華給所羅巴伯的應許  
 </para>
   <para style="p"><verse number="20" style="v" sid="HAG 2:20"/>這月二十四日，耶和華的話二次臨到<char style="pn" closed="true">哈該</char>說：  
 <verse eid="HAG 2:20"/><verse number="21" style="v" sid="HAG 2:21"/>「你要告訴<char style="pn" closed="true">猶大</char>省長<char style="pn" closed="true">所羅巴伯</char>說：我必震動天地。  

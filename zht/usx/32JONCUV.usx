@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="JON" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">約拿書 
 </para>
@@ -32,7 +32,7 @@
 <verse eid="JON 1:15"/><verse number="16" style="v" sid="JON 1:16"/>那些人便大大敬畏耶和華，向耶和華獻祭，並且許願。   
 <verse eid="JON 1:16"/></para>
   <para style="p"><verse number="17" style="v" sid="JON 1:17"/>耶和華安排一條大魚吞了<char style="pn" closed="true">約拿</char>，他在魚腹中三日三夜。   
-<verse eid="JON 1:17"/><verse eid="JON 1:17"/></para>
+<verse eid="JON 1:17"/></para>
   <chapter eid="JON 1"/>
   <chapter number="2" style="c" sid="JON 2"/>
   <para style="s1">約拿的禱告  
@@ -40,60 +40,60 @@
   <para style="p"><verse number="1" style="v" sid="JON 2:1"/><char style="pn" closed="true">約拿</char>在魚腹中禱告耶和華－他的上帝，  
 <verse eid="JON 2:1"/><verse number="2" style="v" sid="JON 2:2"/>說：  
 </para>
-  <para style="q1">我遭遇患難求告耶和華，  
+  <para style="q1" vid="JON 2:2">我遭遇患難求告耶和華，  
 </para>
-  <para style="q1">你就應允我；  
+  <para style="q1" vid="JON 2:2">你就應允我；  
 </para>
-  <para style="q1">從陰間的深處呼求，  
+  <para style="q1" vid="JON 2:2">從陰間的深處呼求，  
 </para>
-  <para style="q1">你就俯聽我的聲音。   
+  <para style="q1" vid="JON 2:2">你就俯聽我的聲音。   
 <verse eid="JON 2:2"/></para>
   <para style="q1"><verse number="3" style="v" sid="JON 2:3"/>你將我投下深淵，  
 </para>
-  <para style="q1">就是海的深處；  
+  <para style="q1" vid="JON 2:3">就是海的深處；  
 </para>
-  <para style="q1">大水環繞我，  
+  <para style="q1" vid="JON 2:3">大水環繞我，  
 </para>
-  <para style="q1">你的波浪洪濤都漫過我身。   
+  <para style="q1" vid="JON 2:3">你的波浪洪濤都漫過我身。   
 <verse eid="JON 2:3"/></para>
   <para style="q1"><verse number="4" style="v" sid="JON 2:4"/>我說：我從你眼前雖被驅逐，  
 </para>
-  <para style="q1">我仍要仰望你的聖殿。   
+  <para style="q1" vid="JON 2:4">我仍要仰望你的聖殿。   
 <verse eid="JON 2:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="JON 2:5"/>諸水環繞我，幾乎淹沒我；  
 </para>
-  <para style="q1">深淵圍住我；  
+  <para style="q1" vid="JON 2:5">深淵圍住我；  
 </para>
-  <para style="q1">海草纏繞我的頭。   
+  <para style="q1" vid="JON 2:5">海草纏繞我的頭。   
 <verse eid="JON 2:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="JON 2:6"/>我下到山根，  
 </para>
-  <para style="q1">地的門將我永遠<char style="add" closed="true">關住</char>。  
+  <para style="q1" vid="JON 2:6">地的門將我永遠<char style="add" closed="true">關住</char>。  
 </para>
-  <para style="q1">耶和華－我的上帝啊，  
+  <para style="q1" vid="JON 2:6">耶和華－我的上帝啊，  
 </para>
-  <para style="q1">你卻將我的性命從坑中救出來。   
+  <para style="q1" vid="JON 2:6">你卻將我的性命從坑中救出來。   
 <verse eid="JON 2:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="JON 2:7"/>我心在我裏面發昏的時候，  
 </para>
-  <para style="q1">我就想念耶和華。  
+  <para style="q1" vid="JON 2:7">我就想念耶和華。  
 </para>
-  <para style="q1">我的禱告進入你的聖殿，  
+  <para style="q1" vid="JON 2:7">我的禱告進入你的聖殿，  
 </para>
-  <para style="q1">達到你的面前。   
+  <para style="q1" vid="JON 2:7">達到你的面前。   
 <verse eid="JON 2:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="JON 2:8"/>那信奉虛無<char style="add" closed="true">之神</char>的人，  
 </para>
-  <para style="q1">離棄憐愛他們的主；   
+  <para style="q1" vid="JON 2:8">離棄憐愛他們的主；   
 <verse eid="JON 2:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="JON 2:9"/>但我必用感謝的聲音獻祭與你。  
 </para>
-  <para style="q1">我所許的願，我必償還。  
+  <para style="q1" vid="JON 2:9">我所許的願，我必償還。  
 </para>
-  <para style="q1">救恩出於耶和華。   
+  <para style="q1" vid="JON 2:9">救恩出於耶和華。   
 <verse eid="JON 2:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="JON 2:10"/>耶和華吩咐魚，魚就把<char style="pn" closed="true">約拿</char>吐在旱地上。   
-<verse eid="JON 2:10"/><verse eid="JON 2:10"/></para>
+<verse eid="JON 2:10"/></para>
   <chapter eid="JON 2"/>
   <chapter number="3" style="c" sid="JON 3"/>
   <para style="s1">約拿順服耶和華  
@@ -110,7 +110,7 @@
 <verse eid="JON 3:8"/><verse number="9" style="v" sid="JON 3:9"/>或者上帝轉意後悔，不發烈怒，使我們不致滅亡，也未可知。」   
 <verse eid="JON 3:9"/></para>
   <para style="p"><verse number="10" style="v" sid="JON 3:10"/>於是上帝察看他們的行為，見他們離開惡道，他就後悔，不把所說的災禍降與他們了。   
-<verse eid="JON 3:10"/><verse eid="JON 3:10"/></para>
+<verse eid="JON 3:10"/></para>
   <chapter eid="JON 3"/>
   <chapter number="4" style="c" sid="JON 4"/>
   <para style="s1">約拿的忿怒和上帝的憐憫  

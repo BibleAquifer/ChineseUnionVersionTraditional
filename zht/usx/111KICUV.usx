@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="1KI" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">列王紀上 
 </para>
@@ -16,7 +16,7 @@
 <verse eid="1KI 1:2"/><verse number="3" style="v" sid="1KI 1:3"/>於是在<char style="pn" closed="true">以色列</char>全境尋找美貌的童女，尋得<char style="pn" closed="true">書念</char>的一個童女<char style="pn" closed="true">亞比煞</char>，就帶到王那裏。  
 <verse eid="1KI 1:3"/><verse number="4" style="v" sid="1KI 1:4"/>這童女極其美貌，她奉養王，伺候王，王卻沒有與她親近。   
 <verse eid="1KI 1:4"/></para>
-  <para style="s1">亞多尼雅謀篡王位  
+  <para style="s1" vid="1KI 1:4">亞多尼雅謀篡王位  
 </para>
   <para style="p"><verse number="5" style="v" sid="1KI 1:5"/>那時，<char style="pn" closed="true">哈及</char>的兒子<char style="pn" closed="true">亞多尼雅</char>自尊，說：「我必作王」，就為自己預備車輛、馬兵，又派五十人在他前頭奔走。  
 <verse eid="1KI 1:5"/><verse number="6" style="v" sid="1KI 1:6"/>他父親素來沒有使他憂悶，說：「你是做甚麼呢？」他甚俊美，生在<char style="pn" closed="true">押沙龍</char>之後。  
@@ -25,7 +25,7 @@
 <verse eid="1KI 1:8"/><verse number="9" style="v" sid="1KI 1:9"/>一日，<char style="pn" closed="true">亞多尼雅</char>在<char style="pn" closed="true">隱‧羅結</char>旁、<char style="pn" closed="true">瑣希列</char>磐石那裏宰了牛羊、肥犢，請他的諸弟兄，就是王的眾子，並所有作王臣僕的<char style="pn" closed="true">猶大</char>人；  
 <verse eid="1KI 1:9"/><verse number="10" style="v" sid="1KI 1:10"/>惟獨先知<char style="pn" closed="true">拿單</char>和<char style="pn" closed="true">比拿雅</char>並勇士，與他的兄弟<char style="pn" closed="true">所羅門</char>，他都沒有請。   
 <verse eid="1KI 1:10"/></para>
-  <para style="s1">所羅門被立為王  
+  <para style="s1" vid="1KI 1:10">所羅門被立為王  
 </para>
   <para style="p"><verse number="11" style="v" sid="1KI 1:11"/><char style="pn" closed="true">拿單</char>對<char style="pn" closed="true">所羅門</char>的母親<char style="pn" closed="true">拔示巴</char>說：「<char style="pn" closed="true">哈及</char>的兒子<char style="pn" closed="true">亞多尼雅</char>作王了，你沒有聽見嗎？我們的主<char style="pn" closed="true">大衛</char>卻不知道。  
 <verse eid="1KI 1:11"/><verse number="12" style="v" sid="1KI 1:12"/>現在我可以給你出個主意，好保全你和你兒子<char style="pn" closed="true">所羅門</char>的性命。  
@@ -77,7 +77,7 @@
 <verse eid="1KI 1:50"/><verse number="51" style="v" sid="1KI 1:51"/>有人告訴<char style="pn" closed="true">所羅門</char>說：「<char style="pn" closed="true">亞多尼雅</char>懼怕<char style="pn" closed="true">所羅門</char>王，現在抓住祭壇的角，說：『願<char style="pn" closed="true">所羅門</char>王今日向我起誓，必不用刀殺僕人。』」  
 <verse eid="1KI 1:51"/><verse number="52" style="v" sid="1KI 1:52"/><char style="pn" closed="true">所羅門</char>說：「他若作忠義的人，連一根頭髮也不致落在地上；他若行惡，必要死亡。」  
 <verse eid="1KI 1:52"/><verse number="53" style="v" sid="1KI 1:53"/>於是<char style="pn" closed="true">所羅門</char>王差遣人，使<char style="pn" closed="true">亞多尼雅</char>從壇上下來，他就來，向<char style="pn" closed="true">所羅門</char>王下拜；<char style="pn" closed="true">所羅門</char>對他說：「你回家去吧！」   
-<verse eid="1KI 1:53"/><verse eid="1KI 1:53"/></para>
+<verse eid="1KI 1:53"/></para>
   <chapter eid="1KI 1"/>
   <chapter number="2" style="c" sid="1KI 2"/>
   <para style="s1">大衛給所羅門的遺訓  
@@ -92,13 +92,13 @@
 <verse eid="1KI 2:7"/><verse number="8" style="v" sid="1KI 2:8"/>在你這裏有<char style="pn" closed="true">巴戶琳</char>的<char style="pn" closed="true">便雅憫</char>人，<char style="pn" closed="true">基拉</char>的兒子<char style="pn" closed="true">示每</char>；我往<char style="pn" closed="true">瑪哈念</char>去的那日，他用狠毒的言語咒罵我，後來卻下<char style="pn" closed="true">約旦河</char>迎接我，我就指着耶和華向他起誓說：『我必不用刀殺你。』  
 <verse eid="1KI 2:8"/><verse number="9" style="v" sid="1KI 2:9"/>現在你不要以他為無罪。你是聰明人，必知道怎樣待他，使他白頭見殺，流血下到陰間。」   
 <verse eid="1KI 2:9"/></para>
-  <para style="s1">大衛壽終  
+  <para style="s1" vid="1KI 2:9">大衛壽終  
 </para>
   <para style="p"><verse number="10" style="v" sid="1KI 2:10"/><char style="pn" closed="true">大衛</char>與他列祖同睡，葬在<char style="pn" closed="true">大衛城</char>。  
 <verse eid="1KI 2:10"/><verse number="11" style="v" sid="1KI 2:11"/><char style="pn" closed="true">大衛</char>作<char style="pn" closed="true">以色列</char>王四十年：在<char style="pn" closed="true">希伯崙</char>作王七年，在<char style="pn" closed="true">耶路撒冷</char>作王三十三年。  
 <verse eid="1KI 2:11"/><verse number="12" style="v" sid="1KI 2:12"/><char style="pn" closed="true">所羅門</char>坐他父親<char style="pn" closed="true">大衛</char>的位，他的國甚是堅固。   
 <verse eid="1KI 2:12"/></para>
-  <para style="s1">亞多尼雅的死  
+  <para style="s1" vid="1KI 2:12">亞多尼雅的死  
 </para>
   <para style="p"><verse number="13" style="v" sid="1KI 2:13"/><char style="pn" closed="true">哈及</char>的兒子<char style="pn" closed="true">亞多尼雅</char>去見<char style="pn" closed="true">所羅門</char>的母親<char style="pn" closed="true">拔示巴</char>，<char style="pn" closed="true">拔示巴</char>問他說：「你來是為平安嗎？」回答說：「是為平安」；  
 <verse eid="1KI 2:13"/><verse number="14" style="v" sid="1KI 2:14"/>又說：「我有話對你說。」<char style="pn" closed="true">拔示巴</char>說：「你說吧。」  
@@ -115,7 +115,7 @@
 <verse eid="1KI 2:23"/><verse number="24" style="v" sid="1KI 2:24"/>耶和華堅立我，使我坐在父親<char style="pn" closed="true">大衛</char>的位上，照着所應許的話為我建立家室；現在我指着永生的耶和華起誓，<char style="pn" closed="true">亞多尼雅</char>今日必被治死。」  
 <verse eid="1KI 2:24"/><verse number="25" style="v" sid="1KI 2:25"/>於是<char style="pn" closed="true">所羅門</char>王差遣<char style="pn" closed="true">耶何耶大</char>的兒子<char style="pn" closed="true">比拿雅</char>，將<char style="pn" closed="true">亞多尼雅</char>殺死。   
 <verse eid="1KI 2:25"/></para>
-  <para style="s1">亞比亞他被廢和約押的死  
+  <para style="s1" vid="1KI 2:25">亞比亞他被廢和約押的死  
 </para>
   <para style="p"><verse number="26" style="v" sid="1KI 2:26"/>王對祭司<char style="pn" closed="true">亞比亞他</char>說：「你回<char style="pn" closed="true">亞拿突</char>歸自己的田地去吧！你本是該死的，但因你在我父親<char style="pn" closed="true">大衛</char>面前抬過主耶和華的<char style="add" closed="true">約</char>櫃，又與我父親同受一切苦難，所以我今日不將你殺死。」  
 <verse eid="1KI 2:26"/><verse number="27" style="v" sid="1KI 2:27"/><char style="pn" closed="true">所羅門</char>就革除<char style="pn" closed="true">亞比亞他</char>，不許他作耶和華的祭司。這樣，便應驗耶和華在<char style="pn" closed="true">示羅</char>論<char style="pn" closed="true">以利</char>家所說的話。   
@@ -129,7 +129,7 @@
 <verse eid="1KI 2:33"/><verse number="34" style="v" sid="1KI 2:34"/>於是<char style="pn" closed="true">耶何耶大</char>的兒子<char style="pn" closed="true">比拿雅</char>上去，將<char style="pn" closed="true">約押</char>殺死，葬在曠野<char style="pn" closed="true">約押</char>自己的墳墓<note style="f" caller="-"> <char style="fr" closed="false">2:34 </char><char style="ft" closed="false">原文是房屋</char></note>裏。  
 <verse eid="1KI 2:34"/><verse number="35" style="v" sid="1KI 2:35"/>王就立<char style="pn" closed="true">耶何耶大</char>的兒子<char style="pn" closed="true">比拿雅</char>作元帥，代替<char style="pn" closed="true">約押</char>，又使祭司<char style="pn" closed="true">撒督</char>代替<char style="pn" closed="true">亞比亞他</char>。   
 <verse eid="1KI 2:35"/></para>
-  <para style="s1">示每的死  
+  <para style="s1" vid="1KI 2:35">示每的死  
 </para>
   <para style="p"><verse number="36" style="v" sid="1KI 2:36"/>王差遣人將<char style="pn" closed="true">示每</char>召來，對他說：「你要在<char style="pn" closed="true">耶路撒冷</char>建造房屋居住，不可出來往別處去。  
 <verse eid="1KI 2:36"/><verse number="37" style="v" sid="1KI 2:37"/>你當確實地知道，你何日出來過<char style="pn" closed="true">汲淪溪</char>，何日必死！你的罪<note style="f" caller="-"> <char style="fr" closed="false">2:37 </char><char style="ft" closed="false">原文是血</char></note>必歸到自己的頭上。」  
@@ -143,7 +143,7 @@
 <verse eid="1KI 2:43"/><verse number="44" style="v" sid="1KI 2:44"/>王又對<char style="pn" closed="true">示每</char>說：「你向我父親<char style="pn" closed="true">大衛</char>所行的一切惡事，你自己心裏也知道，所以耶和華必使你的罪惡歸到自己的頭上；  
 <verse eid="1KI 2:44"/><verse number="45" style="v" sid="1KI 2:45"/>惟有<char style="pn" closed="true">所羅門</char>王必得福，並且<char style="pn" closed="true">大衛</char>的國位必在耶和華面前堅定，直到永遠。」  
 <verse eid="1KI 2:45"/><verse number="46" style="v" sid="1KI 2:46"/>於是王吩咐<char style="pn" closed="true">耶何耶大</char>的兒子<char style="pn" closed="true">比拿雅</char>，他就去殺死<char style="pn" closed="true">示每</char>。這樣，便堅定了<char style="pn" closed="true">所羅門</char>的國位。   
-<verse eid="1KI 2:46"/><verse eid="1KI 2:46"/></para>
+<verse eid="1KI 2:46"/></para>
   <chapter eid="1KI 2"/>
   <chapter number="3" style="c" sid="1KI 3"/>
   <para style="s1">所羅門祈禱求智慧  
@@ -169,7 +169,7 @@
 <verse eid="1KI 3:14"/></para>
   <para style="p"><verse number="15" style="v" sid="1KI 3:15"/><char style="pn" closed="true">所羅門</char>醒了，不料是個夢。他就回到<char style="pn" closed="true">耶路撒冷</char>，站在耶和華的約櫃前，獻燔祭和平安祭，又為他眾臣僕設擺筵席。   
 <verse eid="1KI 3:15"/></para>
-  <para style="s1">所羅門審斷一件疑難的案件  
+  <para style="s1" vid="1KI 3:15">所羅門審斷一件疑難的案件  
 </para>
   <para style="p"><verse number="16" style="v" sid="1KI 3:16"/>一日，有兩個妓女來，站在王面前。  
 <verse eid="1KI 3:16"/><verse number="17" style="v" sid="1KI 3:17"/>一個說：「我主啊，我和這婦人同住一房；她在房中的時候，我生了一個男孩。  
@@ -184,7 +184,7 @@
 <verse eid="1KI 3:25"/><verse number="26" style="v" sid="1KI 3:26"/>活孩子的母親為自己的孩子心裏急痛，就說：「求我主將活孩子給那婦人吧，萬不可殺他！」那婦人說：「這孩子也不歸我，也不歸你，把他劈了吧！」  
 <verse eid="1KI 3:26"/><verse number="27" style="v" sid="1KI 3:27"/>王說：「將活孩子給這婦人，萬不可殺他；這婦人實在是他的母親。」  
 <verse eid="1KI 3:27"/><verse number="28" style="v" sid="1KI 3:28"/><char style="pn" closed="true">以色列</char>眾人聽見王這樣判斷，就都敬畏他；因為見他心裏有上帝的智慧，能以斷案。   
-<verse eid="1KI 3:28"/><verse eid="1KI 3:28"/></para>
+<verse eid="1KI 3:28"/></para>
   <chapter eid="1KI 3"/>
   <chapter number="4" style="c" sid="1KI 4"/>
   <para style="s1">所羅門的臣僕  
@@ -210,7 +210,7 @@
 <verse eid="1KI 4:17"/><verse number="18" style="v" sid="1KI 4:18"/>在<char style="pn" closed="true">便雅憫</char>有<char style="pn" closed="true">以拉</char>的兒子<char style="pn" closed="true">示每</char>；  
 <verse eid="1KI 4:18"/><verse number="19" style="v" sid="1KI 4:19"/>在<char style="pn" closed="true">基列</char>地，就是<char style="add" closed="true">從前屬</char><char style="pn" closed="true">亞摩利</char>王<char style="pn" closed="true">西宏</char>和<char style="pn" closed="true">巴珊</char>王<char style="pn" closed="true">噩</char>之地，有<char style="pn" closed="true">烏利</char>的兒子<char style="pn" closed="true">基別</char>一人管理。   
 <verse eid="1KI 4:19"/></para>
-  <para style="s1">所羅門的富強  
+  <para style="s1" vid="1KI 4:19">所羅門的富強  
 </para>
   <para style="p"><verse number="20" style="v" sid="1KI 4:20"/><char style="pn" closed="true">猶大</char>人和<char style="pn" closed="true">以色列</char>人如同海邊的沙那樣多，都吃喝快樂。  
 <verse eid="1KI 4:20"/><verse number="21" style="v" sid="1KI 4:21"/><char style="pn" closed="true">所羅門</char>統管諸國，從大河到<char style="pn" closed="true">非利士</char>地，直到<char style="pn" closed="true">埃及</char>的邊界。<char style="pn" closed="true">所羅門</char>在世的日子，這些國都進貢服事他。   
@@ -223,7 +223,7 @@
 <verse eid="1KI 4:26"/><verse number="27" style="v" sid="1KI 4:27"/>那十二個官吏各按各月供給<char style="pn" closed="true">所羅門</char>王，並一切與他同席之人的食物，一無所缺。  
 <verse eid="1KI 4:27"/><verse number="28" style="v" sid="1KI 4:28"/>眾人各按各分，將養馬與快馬的大麥和乾草送到<char style="add" closed="true">官吏</char>那裏。   
 <verse eid="1KI 4:28"/></para>
-  <para style="s1">所羅門的智慧  
+  <para style="s1" vid="1KI 4:28">所羅門的智慧  
 </para>
   <para style="p"><verse number="29" style="v" sid="1KI 4:29"/>上帝賜給<char style="pn" closed="true">所羅門</char>極大的智慧聰明和廣大的心，如同海沙<char style="add" closed="true">不可測量</char>。  
 <verse eid="1KI 4:29"/><verse number="30" style="v" sid="1KI 4:30"/><char style="pn" closed="true">所羅門</char>的智慧超過東方人和<char style="pn" closed="true">埃及</char>人的一切智慧。  
@@ -231,7 +231,7 @@
 <verse eid="1KI 4:31"/><verse number="32" style="v" sid="1KI 4:32"/>他作箴言三千句，詩歌一千零五首。  
 <verse eid="1KI 4:32"/><verse number="33" style="v" sid="1KI 4:33"/>他講論草木，自<char style="pn" closed="true">黎巴嫩</char>的香柏樹直到牆上長的牛膝草，又講論飛禽走獸、昆蟲水族。  
 <verse eid="1KI 4:33"/><verse number="34" style="v" sid="1KI 4:34"/>天下列王聽見<char style="pn" closed="true">所羅門</char>的智慧，就都差人來聽他的智慧話。   
-<verse eid="1KI 4:34"/><verse eid="1KI 4:34"/></para>
+<verse eid="1KI 4:34"/></para>
   <chapter eid="1KI 4"/>
   <chapter number="5" style="c" sid="1KI 5"/>
   <para style="s1">所羅門準備建殿  
@@ -258,7 +258,7 @@
 <verse eid="1KI 5:15"/><verse number="16" style="v" sid="1KI 5:16"/>此外，<char style="pn" closed="true">所羅門</char>用三千三百督工的，監管工人。  
 <verse eid="1KI 5:16"/><verse number="17" style="v" sid="1KI 5:17"/>王下令，人就鑿出又大又寶貴的石頭來，用以立殿的根基。  
 <verse eid="1KI 5:17"/><verse number="18" style="v" sid="1KI 5:18"/><char style="pn" closed="true">所羅門</char>的匠人和<char style="pn" closed="true">希蘭</char>的匠人，並<char style="pn" closed="true">迦巴勒</char>人，都將石頭鑿好，預備木料和石頭建殿。   
-<verse eid="1KI 5:18"/><verse eid="1KI 5:18"/></para>
+<verse eid="1KI 5:18"/></para>
   <chapter eid="1KI 5"/>
   <chapter number="6" style="c" sid="1KI 6"/>
   <para style="s1">所羅門建造聖殿  
@@ -276,15 +276,15 @@
 <verse eid="1KI 6:8"/><verse number="9" style="v" sid="1KI 6:9"/><char style="pn" closed="true">所羅門</char>建殿，安置香柏木的棟樑，又用香柏木板遮蓋。  
 <verse eid="1KI 6:9"/><verse number="10" style="v" sid="1KI 6:10"/>靠着殿所造的旁屋，每層高五肘，香柏木的棟樑擱在殿牆<char style="add" closed="true">坎上</char>。   
 <verse eid="1KI 6:10"/></para>
-  <para style="s1">耶和華的約  
+  <para style="s1" vid="1KI 6:10">耶和華的約  
 </para>
   <para style="p"><verse number="11" style="v" sid="1KI 6:11"/>耶和華的話臨到<char style="pn" closed="true">所羅門</char>說：  
 <verse eid="1KI 6:11"/><verse number="12" style="v" sid="1KI 6:12"/>「論到你所建的這殿，你若遵行我的律例，謹守我的典章，遵從我的一切誡命，我必向你應驗我所應許你父親<char style="pn" closed="true">大衛</char>的話。  
 <verse eid="1KI 6:12"/><verse number="13" style="v" sid="1KI 6:13"/>我必住在<char style="pn" closed="true">以色列</char>人中間，並不丟棄我民<char style="pn" closed="true">以色列</char>。」   
 <verse eid="1KI 6:13"/></para>
-  <para style="s1">殿內的設備  
+  <para style="s1" vid="1KI 6:13">殿內的設備  
 </para>
-  <para style="r">（代下3‧8－14）  
+  <para style="r" vid="1KI 6:13">（代下3‧8－14）  
 </para>
   <para style="p"><verse number="14" style="v" sid="1KI 6:14"/><char style="pn" closed="true">所羅門</char>建造殿宇。  
 <verse eid="1KI 6:14"/><verse number="15" style="v" sid="1KI 6:15"/>殿裏面用香柏木板貼牆，從地到棚頂都用木板遮蔽，又用松木板鋪地。  
@@ -296,7 +296,7 @@
 <verse eid="1KI 6:20"/><verse number="21" style="v" sid="1KI 6:21"/><char style="pn" closed="true">所羅門</char>用精金貼了殿內的牆，又用金鍊子掛在內殿前<char style="add" closed="true">門扇</char>，用金包裹。  
 <verse eid="1KI 6:21"/><verse number="22" style="v" sid="1KI 6:22"/>全殿都貼上金子，直到貼完；內殿前的壇，也都用金包裹。   
 <verse eid="1KI 6:22"/></para>
-  <para style="s1">造二基路伯  
+  <para style="s1" vid="1KI 6:22">造二基路伯  
 </para>
   <para style="p"><verse number="23" style="v" sid="1KI 6:23"/>他用橄欖木做兩個基路伯，各高十肘，安在內殿。  
 <verse eid="1KI 6:23"/><verse number="24" style="v" sid="1KI 6:24"/>這一個基路伯有兩個翅膀，各長五肘，從這翅膀尖到那翅膀尖共有十肘；  
@@ -305,7 +305,7 @@
 <verse eid="1KI 6:26"/><verse number="27" style="v" sid="1KI 6:27"/>他將兩個基路伯安在內殿裏；基路伯的翅膀是張開的，這基路伯的一個翅膀挨着這邊的牆，那基路伯的一個翅膀挨着那邊的牆，裏邊的兩個翅膀在殿中間彼此相接；  
 <verse eid="1KI 6:27"/><verse number="28" style="v" sid="1KI 6:28"/>又用金子包裹二基路伯。   
 <verse eid="1KI 6:28"/></para>
-  <para style="s1">殿的裝飾  
+  <para style="s1" vid="1KI 6:28">殿的裝飾  
 </para>
   <para style="p"><verse number="29" style="v" sid="1KI 6:29"/>內殿、外殿周圍的牆上都刻着基路伯、棕樹，和初開的花。  
 <verse eid="1KI 6:29"/><verse number="30" style="v" sid="1KI 6:30"/>內殿、外殿的地板都貼上金子。   
@@ -320,7 +320,7 @@
 <verse eid="1KI 6:36"/></para>
   <para style="p"><verse number="37" style="v" sid="1KI 6:37"/><char style="add" closed="true"><char style="pn" closed="true">所羅門</char> 在位</char>第四年西弗月，立了耶和華殿的根基。  
 <verse eid="1KI 6:37"/><verse number="38" style="v" sid="1KI 6:38"/>到十一年布勒月，就是八月，殿和一切屬殿的都按着樣式造成。他建殿的工夫共有七年。   
-<verse eid="1KI 6:38"/><verse eid="1KI 6:38"/></para>
+<verse eid="1KI 6:38"/></para>
   <chapter eid="1KI 6"/>
   <chapter number="7" style="c" sid="1KI 7"/>
   <para style="s1">所羅門的王宮  
@@ -342,14 +342,14 @@
 <verse eid="1KI 7:10"/><verse number="11" style="v" sid="1KI 7:11"/>上面有香柏木和按着尺寸鑿成寶貴的石頭。  
 <verse eid="1KI 7:11"/><verse number="12" style="v" sid="1KI 7:12"/>大院周圍有鑿成的石頭三層、香柏木一層，都照耶和華殿的內院和殿廊的樣式。   
 <verse eid="1KI 7:12"/></para>
-  <para style="s1">戶蘭的工作  
+  <para style="s1" vid="1KI 7:12">戶蘭的工作  
 </para>
   <para style="p"><verse number="13" style="v" sid="1KI 7:13"/><char style="pn" closed="true">所羅門</char>王差遣人往<char style="pn" closed="true">泰爾</char>去，將<char style="pn" closed="true">戶蘭</char>召了來。  
 <verse eid="1KI 7:13"/><verse number="14" style="v" sid="1KI 7:14"/>他是<char style="pn" closed="true">拿弗他利</char>支派中一個寡婦的兒子，他父親是<char style="pn" closed="true">泰爾</char>人，作銅匠的。<char style="pn" closed="true">戶蘭</char>滿有智慧、聰明、技能，善於各樣銅作。他來到<char style="pn" closed="true">所羅門</char>王那裏，做王一切所要做的。   
 <verse eid="1KI 7:14"/></para>
-  <para style="s1">兩支銅柱  
+  <para style="s1" vid="1KI 7:14">兩支銅柱  
 </para>
-  <para style="r">（代下3‧15－17）  
+  <para style="r" vid="1KI 7:14">（代下3‧15－17）  
 </para>
   <para style="p"><verse number="15" style="v" sid="1KI 7:15"/>他製造兩根銅柱，每根高十八肘，圍十二肘；  
 <verse eid="1KI 7:15"/><verse number="16" style="v" sid="1KI 7:16"/>又用銅鑄了兩個柱頂安在柱上，各高五肘。  
@@ -360,16 +360,16 @@
 <verse eid="1KI 7:20"/><verse number="21" style="v" sid="1KI 7:21"/>他將兩根柱子立在殿廊前頭：右邊立一根，起名叫<char style="pn" closed="true">雅斤</char>；左邊立一根，起名叫<char style="pn" closed="true">波阿斯</char>。  
 <verse eid="1KI 7:21"/><verse number="22" style="v" sid="1KI 7:22"/>在柱頂上刻着百合花。這樣，造柱子的工就完畢了。   
 <verse eid="1KI 7:22"/></para>
-  <para style="s1">銅海  
+  <para style="s1" vid="1KI 7:22">銅海  
 </para>
-  <para style="r">（代下4‧2－5）  
+  <para style="r" vid="1KI 7:22">（代下4‧2－5）  
 </para>
   <para style="p"><verse number="23" style="v" sid="1KI 7:23"/>他又鑄一個銅海，樣式是圓的，高五肘，徑十肘，圍三十肘。  
 <verse eid="1KI 7:23"/><verse number="24" style="v" sid="1KI 7:24"/>在海邊之下，周圍有野瓜的樣式；每肘十瓜，共有兩行，是鑄海的時候鑄上的。  
 <verse eid="1KI 7:24"/><verse number="25" style="v" sid="1KI 7:25"/>有十二隻<char style="add" closed="true">銅</char>牛馱海：三隻向北，三隻向西，三隻向南，三隻向東；海在牛上，牛尾都向內。  
 <verse eid="1KI 7:25"/><verse number="26" style="v" sid="1KI 7:26"/>海厚一掌，邊如杯邊，又如百合花，可容二千罷特。   
 <verse eid="1KI 7:26"/></para>
-  <para style="s1">銅座  
+  <para style="s1" vid="1KI 7:26">銅座  
 </para>
   <para style="p"><verse number="27" style="v" sid="1KI 7:27"/>他用銅製造十個<char style="add" closed="true">盆</char>座，每座長四肘，寬四肘，高三肘。  
 <verse eid="1KI 7:27"/><verse number="28" style="v" sid="1KI 7:28"/>座的造法是這樣：四面都有心子，心子在邊子當中，  
@@ -386,9 +386,9 @@
   <para style="p"><verse number="38" style="v" sid="1KI 7:38"/>又用銅製造十個盆，每盆可容四十罷特。盆徑四肘，在那十座上，每座安設一盆。  
 <verse eid="1KI 7:38"/><verse number="39" style="v" sid="1KI 7:39"/>五個安在殿門的右邊，五個放在殿<char style="add" closed="true">門</char>的左邊；又將海放在殿<char style="add" closed="true">門</char>的右旁，就是南邊。   
 <verse eid="1KI 7:39"/></para>
-  <para style="s1">聖殿設備清單  
+  <para style="s1" vid="1KI 7:39">聖殿設備清單  
 </para>
-  <para style="r">（代下4‧11－5‧1）  
+  <para style="r" vid="1KI 7:39">（代下4‧11－5‧1）  
 </para>
   <para style="p"><verse number="40" style="v" sid="1KI 7:40"/><char style="pn" closed="true">戶蘭</char>又造了盆、鏟子，和盤子。這樣，他為<char style="pn" closed="true">所羅門</char>王做完了耶和華殿的一切工。  
 <verse eid="1KI 7:40"/><verse number="41" style="v" sid="1KI 7:41"/>所<char style="add" closed="true">造的</char>就是：兩根柱子和柱上兩個如球的頂；並兩個蓋柱頂的網子；  
@@ -403,10 +403,10 @@
 <verse eid="1KI 7:48"/><verse number="49" style="v" sid="1KI 7:49"/>內殿前的精金燈臺：右邊五個，左邊五個，並其上的金花、燈盞、蠟剪，  
 <verse eid="1KI 7:49"/><verse number="50" style="v" sid="1KI 7:50"/>與精金的杯、盤、鑷子、調羹、火鼎，以及至聖所、內殿的門樞，和外殿的門樞。   
 <verse eid="1KI 7:50"/></para>
-  <para style="s1">殿工告竣  
+  <para style="s1" vid="1KI 7:50">殿工告竣  
 </para>
   <para style="p"><verse number="51" style="v" sid="1KI 7:51"/><char style="pn" closed="true">所羅門</char>王做完了耶和華殿的一切工，就把他父<char style="pn" closed="true">大衛</char>分別為聖的金銀和器皿都帶來放在耶和華殿的府庫裏。   
-<verse eid="1KI 7:51"/><verse eid="1KI 7:51"/></para>
+<verse eid="1KI 7:51"/></para>
   <chapter eid="1KI 7"/>
   <chapter number="8" style="c" sid="1KI 8"/>
   <para style="s1">運約櫃入殿  
@@ -426,17 +426,17 @@
 <verse eid="1KI 8:10"/><verse number="11" style="v" sid="1KI 8:11"/>甚至祭司不能站立供職，因為耶和華的榮光充滿了殿。  
 <verse eid="1KI 8:11"/><verse number="12" style="v" sid="1KI 8:12"/>那時<char style="pn" closed="true">所羅門</char>說：  
 </para>
-  <para style="q1">耶和華曾說，  
+  <para style="q1" vid="1KI 8:12">耶和華曾說，  
 </para>
-  <para style="q1">他必住在幽暗之處。   
+  <para style="q1" vid="1KI 8:12">他必住在幽暗之處。   
 <verse eid="1KI 8:12"/></para>
   <para style="q1"><verse number="13" style="v" sid="1KI 8:13"/>我已經建造殿宇作你的居所，  
 </para>
-  <para style="q1">為你永遠的住處。   
+  <para style="q1" vid="1KI 8:13">為你永遠的住處。   
 <verse eid="1KI 8:13"/></para>
-  <para style="s1">所羅門向百姓講話  
+  <para style="s1" vid="1KI 8:13">所羅門向百姓講話  
 </para>
-  <para style="r">（代下6‧3－11）  
+  <para style="r" vid="1KI 8:13">（代下6‧3－11）  
 </para>
   <para style="p"><verse number="14" style="v" sid="1KI 8:14"/>王轉臉為<char style="pn" closed="true">以色列</char>會眾祝福，<char style="pn" closed="true">以色列</char>會眾就都站立。  
 <verse eid="1KI 8:14"/><verse number="15" style="v" sid="1KI 8:15"/><char style="pn" closed="true">所羅門</char>說：「耶和華－<char style="pn" closed="true">以色列</char>的上帝是應當稱頌的！因他親口向我父<char style="pn" closed="true">大衛</char>所應許的，也親手成就了。  
@@ -447,9 +447,9 @@
 <verse eid="1KI 8:19"/><verse number="20" style="v" sid="1KI 8:20"/>現在耶和華成就了他所應許的話，使我接續我父<char style="pn" closed="true">大衛</char>坐<char style="pn" closed="true">以色列</char>的國位，又為耶和華－<char style="pn" closed="true">以色列</char>上帝的名建造了殿。  
 <verse eid="1KI 8:20"/><verse number="21" style="v" sid="1KI 8:21"/>我也在其中為<char style="add" closed="true">約</char>櫃預備一處。<char style="add" closed="true">約</char>櫃內有耶和華的約，就是他領我們列祖出<char style="pn" closed="true">埃及</char>地的時候，與他們所立的約。」   
 <verse eid="1KI 8:21"/></para>
-  <para style="s1">所羅門的禱告  
+  <para style="s1" vid="1KI 8:21">所羅門的禱告  
 </para>
-  <para style="r">（代下6‧12－42）  
+  <para style="r" vid="1KI 8:21">（代下6‧12－42）  
 </para>
   <para style="p"><verse number="22" style="v" sid="1KI 8:22"/><char style="pn" closed="true">所羅門</char>當着<char style="pn" closed="true">以色列</char>會眾，站在耶和華的壇前，向天舉手說：  
 <verse eid="1KI 8:22"/><verse number="23" style="v" sid="1KI 8:23"/>「耶和華－<char style="pn" closed="true">以色列</char>的上帝啊，天上地下沒有神可比你的！你向那盡心行在你面前的僕人守約施慈愛；  
@@ -492,7 +492,7 @@
 <verse eid="1KI 8:51"/><verse number="52" style="v" sid="1KI 8:52"/>願你的眼目看顧僕人，聽你民<char style="pn" closed="true">以色列</char>的祈求，無論何時向你祈求，願你垂聽。  
 <verse eid="1KI 8:52"/><verse number="53" style="v" sid="1KI 8:53"/>主耶和華啊，你將他們從地上的萬民中分別出來作你的產業，是照你領我們列祖出<char style="pn" closed="true">埃及</char>的時候，藉你僕人<char style="pn" closed="true">摩西</char>所應許的話。」   
 <verse eid="1KI 8:53"/></para>
-  <para style="s1">為民祝福  
+  <para style="s1" vid="1KI 8:53">為民祝福  
 </para>
   <para style="p"><verse number="54" style="v" sid="1KI 8:54"/><char style="pn" closed="true">所羅門</char>在耶和華的壇前屈膝跪着，向天舉手，在耶和華面前禱告祈求已畢，就起來，  
 <verse eid="1KI 8:54"/><verse number="55" style="v" sid="1KI 8:55"/>站着，大聲為<char style="pn" closed="true">以色列</char>全會眾祝福，說：  
@@ -503,9 +503,9 @@
 <verse eid="1KI 8:59"/><verse number="60" style="v" sid="1KI 8:60"/>使地上的萬民都知道惟獨耶和華是上帝，並無別神。  
 <verse eid="1KI 8:60"/><verse number="61" style="v" sid="1KI 8:61"/>所以你們當向耶和華－我們的上帝存誠實的心，遵行他的律例，謹守他的誡命，<char style="add" closed="true">至終</char>如今日一樣。」   
 <verse eid="1KI 8:61"/></para>
-  <para style="s1">奉獻聖殿  
+  <para style="s1" vid="1KI 8:61">奉獻聖殿  
 </para>
-  <para style="r">（代下7‧4－10）  
+  <para style="r" vid="1KI 8:61">（代下7‧4－10）  
 </para>
   <para style="p"><verse number="62" style="v" sid="1KI 8:62"/>王和<char style="pn" closed="true">以色列</char>眾民一同在耶和華面前獻祭。  
 <verse eid="1KI 8:62"/><verse number="63" style="v" sid="1KI 8:63"/><char style="pn" closed="true">所羅門</char>向耶和華獻平安祭，用牛二萬二千，羊十二萬。這樣，王和<char style="pn" closed="true">以色列</char>眾民為耶和華的殿行奉獻之禮。  
@@ -513,7 +513,7 @@
 <verse eid="1KI 8:64"/></para>
   <para style="p"><verse number="65" style="v" sid="1KI 8:65"/>那時，<char style="pn" closed="true">所羅門</char>和<char style="pn" closed="true">以色列</char>眾人，就是從<char style="pn" closed="true">哈馬</char>口直到<char style="pn" closed="true">埃及</char>小河所有的<char style="pn" closed="true">以色列</char>人，都聚集成為大會，在耶和華－我們的上帝面前守節七日又七日，共十四日。  
 <verse eid="1KI 8:65"/><verse number="66" style="v" sid="1KI 8:66"/>第八日，王遣散眾民；他們都為王祝福。因見耶和華向他僕人<char style="pn" closed="true">大衛</char>和他民<char style="pn" closed="true">以色列</char>所施的一切恩惠，就都心中喜樂，各歸各家去了。   
-<verse eid="1KI 8:66"/><verse eid="1KI 8:66"/></para>
+<verse eid="1KI 8:66"/></para>
   <chapter eid="1KI 8"/>
   <chapter number="9" style="c" sid="1KI 9"/>
   <para style="s1">耶和華再向所羅門顯現  
@@ -530,9 +530,9 @@
 <verse eid="1KI 9:7"/><verse number="8" style="v" sid="1KI 9:8"/>這殿雖然甚高，將來經過的人必驚訝、嗤笑，說：『耶和華為何向這地和這殿如此行呢？』  
 <verse eid="1KI 9:8"/><verse number="9" style="v" sid="1KI 9:9"/>人必回答說：『是因此地的人離棄領他們列祖出<char style="pn" closed="true">埃及</char>地之耶和華－他們的上帝，去親近別神，事奉敬拜他，所以耶和華使這一切災禍臨到他們。』」   
 <verse eid="1KI 9:9"/></para>
-  <para style="s1">所羅門跟希蘭訂約  
+  <para style="s1" vid="1KI 9:9">所羅門跟希蘭訂約  
 </para>
-  <para style="r">（代下8‧1－2）  
+  <para style="r" vid="1KI 9:9">（代下8‧1－2）  
 </para>
   <para style="p"><verse number="10" style="v" sid="1KI 9:10"/><char style="pn" closed="true">所羅門</char>建造耶和華殿和王宮，這兩所二十年才完畢了。  
 <verse eid="1KI 9:10"/><verse number="11" style="v" sid="1KI 9:11"/><char style="pn" closed="true">泰爾</char>王<char style="pn" closed="true">希蘭</char>曾照<char style="pn" closed="true">所羅門</char>所要的，資助他香柏木、松木，和金子；<char style="pn" closed="true">所羅門</char>王就把<char style="pn" closed="true">加利利</char>地的二十座城給了<char style="pn" closed="true">希蘭</char>。  
@@ -540,9 +540,9 @@
 <verse eid="1KI 9:12"/><verse number="13" style="v" sid="1KI 9:13"/>說：「我兄啊，你給我的是甚麼城邑呢？」他就給這城邑之地起名叫<char style="pn" closed="true">迦步勒</char>，直到今日。  
 <verse eid="1KI 9:13"/><verse number="14" style="v" sid="1KI 9:14"/><char style="pn" closed="true">希蘭</char>給<char style="pn" closed="true">所羅門</char>一百二十他連得金子。   
 <verse eid="1KI 9:14"/></para>
-  <para style="s1">所羅門其他政績  
+  <para style="s1" vid="1KI 9:14">所羅門其他政績  
 </para>
-  <para style="r">（代下8‧3－18）  
+  <para style="r" vid="1KI 9:14">（代下8‧3－18）  
 </para>
   <para style="p"><verse number="15" style="v" sid="1KI 9:15"/><char style="pn" closed="true">所羅門</char>王挑取服苦的人，是為建造耶和華的殿、自己的宮、<char style="pn" closed="true">米羅</char>、<char style="pn" closed="true">耶路撒冷</char>的城牆、<char style="pn" closed="true">夏瑣</char>、<char style="pn" closed="true">米吉多</char>，並<char style="pn" closed="true">基色</char>。  
 <verse eid="1KI 9:15"/><verse number="16" style="v" sid="1KI 9:16"/>先前<char style="pn" closed="true">埃及</char>王法老上來攻取<char style="pn" closed="true">基色</char>，用火焚燒，殺了城內居住的<char style="pn" closed="true">迦南</char>人，將城賜給他女兒<char style="pn" closed="true">所羅門</char>的妻作妝奩。  
@@ -562,7 +562,7 @@
   <para style="p"><verse number="26" style="v" sid="1KI 9:26"/><char style="pn" closed="true">所羅門</char>王在<char style="pn" closed="true">以東</char>地<char style="pn" closed="true">紅海</char>邊，靠近<char style="pn" closed="true">以祿</char>的<char style="pn" closed="true">以旬‧迦別</char>製造船隻。  
 <verse eid="1KI 9:26"/><verse number="27" style="v" sid="1KI 9:27"/><char style="pn" closed="true">希蘭</char>差遣他的僕人，就是熟悉泛海的船家，與<char style="pn" closed="true">所羅門</char>的僕人一同坐船航海。  
 <verse eid="1KI 9:27"/><verse number="28" style="v" sid="1KI 9:28"/>他們到了<char style="pn" closed="true">俄斐</char>，從那裏得了四百二十他連得金子，運到<char style="pn" closed="true">所羅門</char>王那裏。   
-<verse eid="1KI 9:28"/><verse eid="1KI 9:28"/></para>
+<verse eid="1KI 9:28"/></para>
   <chapter eid="1KI 9"/>
   <chapter number="10" style="c" sid="1KI 10"/>
   <para style="s1">示巴女王拜訪所羅門  
@@ -580,15 +580,15 @@
 <verse eid="1KI 10:8"/><verse number="9" style="v" sid="1KI 10:9"/>耶和華－你的上帝是應當稱頌的！他喜悅你，使你坐<char style="pn" closed="true">以色列</char>的國位；因為他永遠愛<char style="pn" closed="true">以色列</char>，所以立你作王，使你秉公行義。」  
 <verse eid="1KI 10:9"/><verse number="10" style="v" sid="1KI 10:10"/>於是，<char style="pn" closed="true">示巴</char>女王將一百二十他連得金子和寶石，與極多的香料，送給<char style="pn" closed="true">所羅門</char>王。她送給王的香料，以後奉來的不再有這樣多。  
 </para>
-  <para style="p">（  
+  <para style="p" vid="1KI 10:10">（  
 <verse eid="1KI 10:10"/><verse number="11" style="v" sid="1KI 10:11"/><char style="pn" closed="true">希蘭</char>的船隻從<char style="pn" closed="true">俄斐</char>運了金子來，又從<char style="pn" closed="true">俄斐</char>運了許多檀香木<note style="f" caller="-"> <char style="fr" closed="false">10:11 </char><char style="ft" closed="false">或譯：烏木；下同</char></note>和寶石來。  
 <verse eid="1KI 10:11"/><verse number="12" style="v" sid="1KI 10:12"/>王用檀香木為耶和華殿和王宮做欄杆，又為歌唱的人做琴瑟。以後再沒有這樣的檀香木進國來，也沒有人看見過，直到如今。）   
 <verse eid="1KI 10:12"/></para>
   <para style="p"><verse number="13" style="v" sid="1KI 10:13"/><char style="pn" closed="true">示巴</char>女王一切所要所求的，<char style="pn" closed="true">所羅門</char>王都送給她，另外照自己的厚意餽送她。於是女王和她臣僕轉回本國去了。   
 <verse eid="1KI 10:13"/></para>
-  <para style="s1">所羅門的財富  
+  <para style="s1" vid="1KI 10:13">所羅門的財富  
 </para>
-  <para style="r">（代下9‧13－28）  
+  <para style="r" vid="1KI 10:13">（代下9‧13－28）  
 </para>
   <para style="p"><verse number="14" style="v" sid="1KI 10:14"/><char style="pn" closed="true">所羅門</char>每年所得的金子共有六百六十六他連得。  
 <verse eid="1KI 10:14"/><verse number="15" style="v" sid="1KI 10:15"/>另外還有商人和雜族<note style="f" caller="-"> <char style="fr" closed="false">10:15 </char><char style="ft" closed="false">雜族在歷代下九章十四節是阿拉伯</char></note>的諸王，與國中的省長<char style="add" closed="true">所進的金子</char>。  
@@ -604,13 +604,13 @@
 <verse eid="1KI 10:23"/><verse number="24" style="v" sid="1KI 10:24"/>普天下的王都求見<char style="pn" closed="true">所羅門</char>，要聽上帝賜給他智慧的話。  
 <verse eid="1KI 10:24"/><verse number="25" style="v" sid="1KI 10:25"/>他們各帶貢物，就是金器、銀器、衣服、軍械、香料、騾馬，每年有一定之例。   
 <verse eid="1KI 10:25"/></para>
-  <para style="s1">所羅門的車騎  
+  <para style="s1" vid="1KI 10:25">所羅門的車騎  
 </para>
   <para style="p"><verse number="26" style="v" sid="1KI 10:26"/><char style="pn" closed="true">所羅門</char>聚集戰車馬兵，有戰車一千四百輛，馬兵一萬二千名，安置在屯車的城邑和<char style="pn" closed="true">耶路撒冷</char>，就是王那裏。  
 <verse eid="1KI 10:26"/><verse number="27" style="v" sid="1KI 10:27"/>王在<char style="pn" closed="true">耶路撒冷</char>使銀子多如石頭，香柏木多如高原的桑樹。  
 <verse eid="1KI 10:27"/><verse number="28" style="v" sid="1KI 10:28"/><char style="pn" closed="true">所羅門</char>的馬是從<char style="pn" closed="true">埃及</char>帶來的，是王的商人一群一群按着定價買來的。  
 <verse eid="1KI 10:28"/><verse number="29" style="v" sid="1KI 10:29"/>從<char style="pn" closed="true">埃及</char>買來的車，每輛價銀六百<char style="add" closed="true">舍客勒</char>，馬每匹一百五十<char style="add" closed="true">舍客勒</char>。<char style="pn" closed="true">赫</char>人諸王和<char style="pn" closed="true">亞蘭</char>諸王所買的車馬，也是按這價值經他們手買來的。   
-<verse eid="1KI 10:29"/><verse eid="1KI 10:29"/></para>
+<verse eid="1KI 10:29"/></para>
   <chapter eid="1KI 10"/>
   <chapter number="11" style="c" sid="1KI 11"/>
   <para style="s1">所羅門離棄上帝  
@@ -630,7 +630,7 @@
 <verse eid="1KI 11:11"/><verse number="12" style="v" sid="1KI 11:12"/>然而，因你父親<char style="pn" closed="true">大衛</char>的緣故，我不在你活着的日子行這事，必從你兒子的手中將國奪回。  
 <verse eid="1KI 11:12"/><verse number="13" style="v" sid="1KI 11:13"/>只是我不將全國奪回，要因我僕人<char style="pn" closed="true">大衛</char>和我所選擇的<char style="pn" closed="true">耶路撒冷</char>，還留一支派給你的兒子。」   
 <verse eid="1KI 11:13"/></para>
-  <para style="s1">所羅門的敵人  
+  <para style="s1" vid="1KI 11:13">所羅門的敵人  
 </para>
   <para style="p"><verse number="14" style="v" sid="1KI 11:14"/>耶和華使<char style="pn" closed="true">以東</char>人<char style="pn" closed="true">哈達</char>興起，作<char style="pn" closed="true">所羅門</char>的敵人；他是<char style="pn" closed="true">以東</char>王的後裔。  
 <verse eid="1KI 11:14"/><verse number="15" style="v" sid="1KI 11:15"/>先前<char style="pn" closed="true">大衛</char>攻擊<char style="pn" closed="true">以東</char>，元帥<char style="pn" closed="true">約押</char>上去葬埋陣亡的人，將<char style="pn" closed="true">以東</char>的男丁都殺了。  
@@ -646,7 +646,7 @@
 <verse eid="1KI 11:23"/><verse number="24" style="v" sid="1KI 11:24"/><char style="pn" closed="true">大衛</char>擊殺 <char style="pn" closed="true">瑣巴</char>人的時候，<char style="pn" closed="true">利遜</char>招聚了一群人，自己作他們的頭目，往<char style="pn" closed="true">大馬士革</char>居住，在那裏作王。  
 <verse eid="1KI 11:24"/><verse number="25" style="v" sid="1KI 11:25"/><char style="pn" closed="true">所羅門</char>活着的時候，<char style="pn" closed="true">哈達</char>為患之外，<char style="pn" closed="true">利遜</char>也作<char style="pn" closed="true">以色列</char>的敵人。他恨惡<char style="pn" closed="true">以色列</char>人，且作了<char style="pn" closed="true">亞蘭</char>人的王。   
 <verse eid="1KI 11:25"/></para>
-  <para style="s1">上帝給耶羅波安的應許  
+  <para style="s1" vid="1KI 11:25">上帝給耶羅波安的應許  
 </para>
   <para style="p"><verse number="26" style="v" sid="1KI 11:26"/><char style="pn" closed="true">所羅門</char>的臣僕、<char style="pn" closed="true">尼八</char>的兒子<char style="pn" closed="true">耶羅波安</char>也舉手攻擊王。他是<char style="pn" closed="true">以法蓮</char>支派的<char style="pn" closed="true">洗利達</char>人，他母親是寡婦，名叫<char style="pn" closed="true">洗魯阿</char>。  
 <verse eid="1KI 11:26"/><verse number="27" style="v" sid="1KI 11:27"/>他舉手攻擊王的緣故，乃由先前<char style="pn" closed="true">所羅門</char>建造<char style="pn" closed="true">米羅</char>，修補他父親<char style="pn" closed="true">大衛城</char>的破口。  
@@ -664,14 +664,14 @@
 <verse eid="1KI 11:38"/><verse number="39" style="v" sid="1KI 11:39"/>我必因<char style="pn" closed="true">所羅門</char>所行的使<char style="pn" closed="true">大衛</char>後裔受患難，但不至於永遠。』」  
 <verse eid="1KI 11:39"/><verse number="40" style="v" sid="1KI 11:40"/><char style="pn" closed="true">所羅門</char>因此想要殺<char style="pn" closed="true">耶羅波安</char>。<char style="pn" closed="true">耶羅波安</char>卻起身逃往<char style="pn" closed="true">埃及</char>；到了<char style="pn" closed="true">埃及</char>王<char style="pn" closed="true">示撒</char>那裏，就住在<char style="pn" closed="true">埃及</char>，直到<char style="pn" closed="true">所羅門</char>死了。   
 <verse eid="1KI 11:40"/></para>
-  <para style="s1">所羅門去世  
+  <para style="s1" vid="1KI 11:40">所羅門去世  
 </para>
-  <para style="r">（代下9‧29－31）  
+  <para style="r" vid="1KI 11:40">（代下9‧29－31）  
 </para>
   <para style="p"><verse number="41" style="v" sid="1KI 11:41"/><char style="pn" closed="true">所羅門</char>其餘的事，凡他所行的和他的智慧都寫在<char style="pn" closed="true">所羅門</char>記上。  
 <verse eid="1KI 11:41"/><verse number="42" style="v" sid="1KI 11:42"/><char style="pn" closed="true">所羅門</char>在<char style="pn" closed="true">耶路撒冷</char>作<char style="pn" closed="true">以色列</char>眾人的王共四十年。  
 <verse eid="1KI 11:42"/><verse number="43" style="v" sid="1KI 11:43"/><char style="pn" closed="true">所羅門</char>與他列祖同睡，葬在他父親<char style="pn" closed="true">大衛</char>的城裏。他兒子<char style="pn" closed="true">羅波安</char>接續他作王。   
-<verse eid="1KI 11:43"/><verse eid="1KI 11:43"/></para>
+<verse eid="1KI 11:43"/></para>
   <chapter eid="1KI 11"/>
   <chapter number="12" style="c" sid="1KI 12"/>
   <para style="s1">北方的支派反叛  
@@ -699,30 +699,30 @@
 <verse eid="1KI 12:15"/></para>
   <para style="p"><verse number="16" style="v" sid="1KI 12:16"/><char style="pn" closed="true">以色列</char>眾民見王不依從他們，就對王說：  
 </para>
-  <para style="q1">我們與<char style="pn" closed="true">大衛</char>有甚麼分兒呢？  
+  <para style="q1" vid="1KI 12:16">我們與<char style="pn" closed="true">大衛</char>有甚麼分兒呢？  
 </para>
-  <para style="q1">與<char style="pn" closed="true">耶西</char>的兒子並沒有關涉。  
+  <para style="q1" vid="1KI 12:16">與<char style="pn" closed="true">耶西</char>的兒子並沒有關涉。  
 </para>
-  <para style="q1"><char style="pn" closed="true">以色列</char>人哪，各回各家去吧！  
+  <para style="q1" vid="1KI 12:16"><char style="pn" closed="true">以色列</char>人哪，各回各家去吧！  
 </para>
-  <para style="q1"><char style="pn" closed="true">大衛</char>家啊，自己顧自己吧！  
+  <para style="q1" vid="1KI 12:16"><char style="pn" closed="true">大衛</char>家啊，自己顧自己吧！  
 </para>
-  <para style="p">於是，<char style="pn" closed="true">以色列</char>人都回自己家裏去了，  
+  <para style="p" vid="1KI 12:16">於是，<char style="pn" closed="true">以色列</char>人都回自己家裏去了，  
 <verse eid="1KI 12:16"/><verse number="17" style="v" sid="1KI 12:17"/>惟獨住<char style="pn" closed="true">猶大</char>城邑的<char style="pn" closed="true">以色列</char>人，<char style="pn" closed="true">羅波安</char>仍作他們的王。  
 <verse eid="1KI 12:17"/><verse number="18" style="v" sid="1KI 12:18"/><char style="pn" closed="true">羅波安</char>王差遣掌管服苦之人的<char style="pn" closed="true">亞多蘭</char>往<char style="pn" closed="true">以色列</char>人那裏去，<char style="pn" closed="true">以色列</char>人就用石頭打死他。<char style="pn" closed="true">羅波安</char>王急忙上車，逃回<char style="pn" closed="true">耶路撒冷</char>去了。  
 <verse eid="1KI 12:18"/><verse number="19" style="v" sid="1KI 12:19"/>這樣，<char style="pn" closed="true">以色列</char>人背叛<char style="pn" closed="true">大衛</char>家，直到今日。  
 <verse eid="1KI 12:19"/><verse number="20" style="v" sid="1KI 12:20"/><char style="pn" closed="true">以色列</char>眾人聽見<char style="pn" closed="true">耶羅波安</char>回來了，就打發人去請他到會眾面前，立他作<char style="pn" closed="true">以色列</char>眾人的王。除了<char style="pn" closed="true">猶大</char>支派以外，沒有順從<char style="pn" closed="true">大衛</char>家的。   
 <verse eid="1KI 12:20"/></para>
-  <para style="s1">示瑪雅的預言  
+  <para style="s1" vid="1KI 12:20">示瑪雅的預言  
 </para>
-  <para style="r">（代下11‧1－4）  
+  <para style="r" vid="1KI 12:20">（代下11‧1－4）  
 </para>
   <para style="p"><verse number="21" style="v" sid="1KI 12:21"/><char style="pn" closed="true">羅波安</char>來到<char style="pn" closed="true">耶路撒冷</char>，招聚<char style="pn" closed="true">猶大</char>全家和<char style="pn" closed="true">便雅憫</char>支派的人共十八萬，都是挑選的戰士，要與<char style="pn" closed="true">以色列</char>家爭戰，好將國奪回，再歸<char style="pn" closed="true">所羅門</char>的兒子<char style="pn" closed="true">羅波安</char>。  
 <verse eid="1KI 12:21"/><verse number="22" style="v" sid="1KI 12:22"/>但上帝的話臨到神人<char style="pn" closed="true">示瑪雅</char>，說：  
 <verse eid="1KI 12:22"/><verse number="23" style="v" sid="1KI 12:23"/>「你去告訴<char style="pn" closed="true">所羅門</char>的兒子<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">羅波安</char>和<char style="pn" closed="true">猶大</char>、<char style="pn" closed="true">便雅憫</char>全家，並其餘的民說：  
 <verse eid="1KI 12:23"/><verse number="24" style="v" sid="1KI 12:24"/>『耶和華如此說：你們不可上去與你們的弟兄<char style="pn" closed="true">以色列</char>人爭戰。各歸各家去吧！因為這事出於我。』」眾人就聽從耶和華的話，遵着耶和華的命回去了。   
 <verse eid="1KI 12:24"/></para>
-  <para style="s1">耶羅波安離棄上帝  
+  <para style="s1" vid="1KI 12:24">耶羅波安離棄上帝  
 </para>
   <para style="p"><verse number="25" style="v" sid="1KI 12:25"/><char style="pn" closed="true">耶羅波安</char>在<char style="pn" closed="true">以法蓮</char>山地建築<char style="pn" closed="true">示劍</char>，就住在其中；又從<char style="pn" closed="true">示劍</char>出去，建築<char style="pn" closed="true">毗努伊勒</char>。  
 <verse eid="1KI 12:25"/><verse number="26" style="v" sid="1KI 12:26"/><char style="pn" closed="true">耶羅波安</char>心裏說：「恐怕這國仍歸<char style="pn" closed="true">大衛</char>家；  
@@ -732,11 +732,11 @@
 <verse eid="1KI 12:29"/><verse number="30" style="v" sid="1KI 12:30"/>這事叫百姓陷在罪裏，因為他們往<char style="pn" closed="true">但</char>去<char style="add" closed="true">拜那牛犢</char>。  
 <verse eid="1KI 12:30"/><verse number="31" style="v" sid="1KI 12:31"/><char style="pn" closed="true">耶羅波安</char>在邱壇那裏建殿，將那不屬<char style="pn" closed="true">利未</char>人的凡民立為祭司。   
 <verse eid="1KI 12:31"/></para>
-  <para style="s1">在伯特利拜牛犢被定罪  
+  <para style="s1" vid="1KI 12:31">在伯特利拜牛犢被定罪  
 </para>
   <para style="p"><verse number="32" style="v" sid="1KI 12:32"/><char style="pn" closed="true">耶羅波安</char>定八月十五日為節期，像在<char style="pn" closed="true">猶大</char>的節期一樣，自己上壇<char style="add" closed="true">獻祭</char>。他在<char style="pn" closed="true">伯特利</char>也這樣向他所鑄的牛犢獻祭，又將立為邱壇的祭司安置在<char style="pn" closed="true">伯特利</char>。  
 <verse eid="1KI 12:32"/><verse number="33" style="v" sid="1KI 12:33"/>他在八月十五日，就是他私自所定的月日，為<char style="pn" closed="true">以色列</char>人立作節期的日子，在<char style="pn" closed="true">伯特利</char>上壇燒香。   
-<verse eid="1KI 12:33"/><verse eid="1KI 12:33"/></para>
+<verse eid="1KI 12:33"/></para>
   <chapter eid="1KI 12"/>
   <chapter number="13" style="c" sid="1KI 13"/>
   <para style="p"><verse number="1" style="v" sid="1KI 13:1"/>那時，有一個神人奉耶和華的命從<char style="pn" closed="true">猶大</char>來到<char style="pn" closed="true">伯特利</char>。<char style="pn" closed="true">耶羅波安</char>正站在壇旁要燒香；  
@@ -750,7 +750,7 @@
 <verse eid="1KI 13:8"/><verse number="9" style="v" sid="1KI 13:9"/>因為有耶和華的話囑咐我，說不可在<char style="pn" closed="true">伯特利</char>吃飯喝水，也不可從你去的原路回來。」  
 <verse eid="1KI 13:9"/><verse number="10" style="v" sid="1KI 13:10"/>於是神人從別的路回去，不從<char style="pn" closed="true">伯特利</char>來的原路回去。   
 <verse eid="1KI 13:10"/></para>
-  <para style="s1">伯特利的老先知  
+  <para style="s1" vid="1KI 13:10">伯特利的老先知  
 </para>
   <para style="p"><verse number="11" style="v" sid="1KI 13:11"/>有一個老先知住在<char style="pn" closed="true">伯特利</char>，他兒子們來，將神人當日在<char style="pn" closed="true">伯特利</char>所行的一切事和向王所說的話都告訴了父親。  
 <verse eid="1KI 13:11"/><verse number="12" style="v" sid="1KI 13:12"/>父親問他們說：「神人從哪條路去了呢？」兒子們<char style="add" closed="true">就告訴他</char>；原來他們看見那從<char style="pn" closed="true">猶大</char>來的神人所去的路。  
@@ -777,11 +777,11 @@
 <verse eid="1KI 13:30"/><verse number="31" style="v" sid="1KI 13:31"/>安葬之後，老先知對他兒子們說：「我死了，你們要葬我在神人的墳墓裏，使我的屍骨靠近他的屍骨，  
 <verse eid="1KI 13:31"/><verse number="32" style="v" sid="1KI 13:32"/>因為他奉耶和華的命指着<char style="pn" closed="true">伯特利</char>的壇和<char style="pn" closed="true">撒馬利亞</char>各城有邱壇之殿所說的話必定應驗。」   
 <verse eid="1KI 13:32"/></para>
-  <para style="s1">耶羅波安的嚴重罪行  
+  <para style="s1" vid="1KI 13:32">耶羅波安的嚴重罪行  
 </para>
   <para style="p"><verse number="33" style="v" sid="1KI 13:33"/>這事以後，<char style="pn" closed="true">耶羅波安</char>仍不離開他的惡道，將凡民立為邱壇的祭司；凡願意的，他都分別為聖，立為邱壇的祭司。  
 <verse eid="1KI 13:33"/><verse number="34" style="v" sid="1KI 13:34"/>這事叫<char style="pn" closed="true">耶羅波安</char>的家陷在罪裏，甚至他的家從地上除滅了。   
-<verse eid="1KI 13:34"/><verse eid="1KI 13:34"/></para>
+<verse eid="1KI 13:34"/></para>
   <chapter eid="1KI 13"/>
   <chapter number="14" style="c" sid="1KI 14"/>
   <para style="s1">耶羅波安的兒子去世  
@@ -808,14 +808,14 @@
   <para style="p"><verse number="17" style="v" sid="1KI 14:17"/><char style="pn" closed="true">耶羅波安</char>的妻起身回去，到了<char style="pn" closed="true">得撒</char>，剛到門檻，兒子就死了。  
 <verse eid="1KI 14:17"/><verse number="18" style="v" sid="1KI 14:18"/><char style="pn" closed="true">以色列</char>眾人將他葬埋，為他哀哭，正如耶和華藉他僕人先知<char style="pn" closed="true">亞希雅</char>所說的話。   
 <verse eid="1KI 14:18"/></para>
-  <para style="s1">耶羅波安去世  
+  <para style="s1" vid="1KI 14:18">耶羅波安去世  
 </para>
   <para style="p"><verse number="19" style="v" sid="1KI 14:19"/><char style="pn" closed="true">耶羅波安</char>其餘的事，他怎樣爭戰，怎樣作王，都寫在<char style="pn" closed="true">以色列</char>諸王記上。  
 <verse eid="1KI 14:19"/><verse number="20" style="v" sid="1KI 14:20"/><char style="pn" closed="true">耶羅波安</char>作王二十二年，就與他列祖同睡。他兒子<char style="pn" closed="true">拿答</char>接續他作王。   
 <verse eid="1KI 14:20"/></para>
-  <para style="s1">猶大王羅波安  
+  <para style="s1" vid="1KI 14:20">猶大王羅波安  
 </para>
-  <para style="r">（代下11‧5－12‧15）  
+  <para style="r" vid="1KI 14:20">（代下11‧5－12‧15）  
 </para>
   <para style="p"><verse number="21" style="v" sid="1KI 14:21"/><char style="pn" closed="true">所羅門</char>的兒子<char style="pn" closed="true">羅波安</char>作<char style="pn" closed="true">猶大</char>王。他登基的時候年四十一歲，在<char style="pn" closed="true">耶路撒冷</char>，就是耶和華從<char style="pn" closed="true">以色列</char>眾支派中所選擇立他名的城，作王十七年。<char style="pn" closed="true">羅波安</char>的母親名叫<char style="pn" closed="true">拿瑪</char>，是<char style="pn" closed="true">亞捫</char>人。  
 <verse eid="1KI 14:21"/><verse number="22" style="v" sid="1KI 14:22"/><char style="pn" closed="true">猶大</char>人行耶和華眼中看為惡的事，犯罪觸動他的憤恨，比他們列祖更甚。  
@@ -830,7 +830,7 @@
   <para style="p"><verse number="29" style="v" sid="1KI 14:29"/><char style="pn" closed="true">羅波安</char>其餘的事，凡他所行的，都寫在<char style="pn" closed="true">猶大</char>列王記上。  
 <verse eid="1KI 14:29"/><verse number="30" style="v" sid="1KI 14:30"/><char style="pn" closed="true">羅波安</char>與<char style="pn" closed="true">耶羅波安</char>時常爭戰。  
 <verse eid="1KI 14:30"/><verse number="31" style="v" sid="1KI 14:31"/><char style="pn" closed="true">羅波安</char>與他列祖同睡，葬在<char style="pn" closed="true">大衛城</char>他列祖的墳地裏。他母親名叫<char style="pn" closed="true">拿瑪</char>，是<char style="pn" closed="true">亞捫</char>人。他兒子<char style="pn" closed="true">亞比央</char><note style="f" caller="-"> <char style="fr" closed="false">14:31 </char><char style="ft" closed="false">又名<char style="pn" closed="true">亞比雅</char></char></note>接續他作王。   
-<verse eid="1KI 14:31"/><verse eid="1KI 14:31"/></para>
+<verse eid="1KI 14:31"/></para>
   <chapter eid="1KI 14"/>
   <chapter number="15" style="c" sid="1KI 15"/>
   <para style="s1">猶大王亞比央  
@@ -846,9 +846,9 @@
 <verse eid="1KI 15:6"/><verse number="7" style="v" sid="1KI 15:7"/><char style="pn" closed="true">亞比央</char>其餘的事，凡他所行的，都寫在<char style="pn" closed="true">猶大</char>列王記上。<char style="pn" closed="true">亞比央</char>常與<char style="pn" closed="true">耶羅波安</char>爭戰。  
 <verse eid="1KI 15:7"/><verse number="8" style="v" sid="1KI 15:8"/><char style="pn" closed="true">亞比央</char>與他列祖同睡，葬在<char style="pn" closed="true">大衛</char>的城裏。他兒子<char style="pn" closed="true">亞撒</char>接續他作王。   
 <verse eid="1KI 15:8"/></para>
-  <para style="s1">猶大王亞撒  
+  <para style="s1" vid="1KI 15:8">猶大王亞撒  
 </para>
-  <para style="r">（代下15‧16－16‧6）  
+  <para style="r" vid="1KI 15:8">（代下15‧16－16‧6）  
 </para>
   <para style="p"><verse number="9" style="v" sid="1KI 15:9"/><char style="pn" closed="true">以色列</char>王<char style="pn" closed="true">耶羅波安</char>二十年，<char style="pn" closed="true">亞撒</char>登基作<char style="pn" closed="true">猶大</char>王，  
 <verse eid="1KI 15:9"/><verse number="10" style="v" sid="1KI 15:10"/>在<char style="pn" closed="true">耶路撒冷</char>作王四十一年。他祖母名叫<char style="pn" closed="true">瑪迦</char>，是<char style="pn" closed="true">押沙龍</char>的女兒。  
@@ -868,7 +868,7 @@
 <verse eid="1KI 15:22"/><verse number="23" style="v" sid="1KI 15:23"/><char style="pn" closed="true">亞撒</char>其餘的事，凡他所行的，並他的勇力與他所建築的城邑，都寫在<char style="pn" closed="true">猶大</char>列王記上。<char style="pn" closed="true">亞撒</char>年老的時候，腳上有病。  
 <verse eid="1KI 15:23"/><verse number="24" style="v" sid="1KI 15:24"/><char style="pn" closed="true">亞撒</char>與他列祖同睡，葬在他祖<char style="pn" closed="true">大衛城</char>他列祖的墳地裏。他兒子<char style="pn" closed="true">約沙法</char>接續他作王。   
 <verse eid="1KI 15:24"/></para>
-  <para style="s1">以色列王拿答  
+  <para style="s1" vid="1KI 15:24">以色列王拿答  
 </para>
   <para style="p"><verse number="25" style="v" sid="1KI 15:25"/><char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">亞撒</char>第二年，<char style="pn" closed="true">耶羅波安</char>的兒子<char style="pn" closed="true">拿答</char>登基作<char style="pn" closed="true">以色列</char>王共二年，  
 <verse eid="1KI 15:25"/><verse number="26" style="v" sid="1KI 15:26"/><char style="pn" closed="true">拿答</char>行耶和華眼中看為惡的事，行他父親所行的，犯他父親使<char style="pn" closed="true">以色列</char>人陷在罪裏的那罪。   
@@ -881,11 +881,11 @@
   <para style="p"><verse number="31" style="v" sid="1KI 15:31"/><char style="pn" closed="true">拿答</char>其餘的事，凡他所行的，都寫在<char style="pn" closed="true">以色列</char>諸王記上。  
 <verse eid="1KI 15:31"/><verse number="32" style="v" sid="1KI 15:32"/><char style="pn" closed="true">亞撒</char>和<char style="pn" closed="true">以色列</char>王<char style="pn" closed="true">巴沙</char>在世的日子常常爭戰。   
 <verse eid="1KI 15:32"/></para>
-  <para style="s1">以色列王巴沙  
+  <para style="s1" vid="1KI 15:32">以色列王巴沙  
 </para>
   <para style="p"><verse number="33" style="v" sid="1KI 15:33"/><char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">亞撒</char>第三年，<char style="pn" closed="true">亞希雅</char>的兒子<char style="pn" closed="true">巴沙</char>在<char style="pn" closed="true">得撒</char>登基作<char style="pn" closed="true">以色列</char>眾人的王共二十四年。  
 <verse eid="1KI 15:33"/><verse number="34" style="v" sid="1KI 15:34"/>他行耶和華眼中看為惡的事，行<char style="pn" closed="true">耶羅波安</char>所行的道，犯他使<char style="pn" closed="true">以色列</char>人陷在罪裏的那罪。   
-<verse eid="1KI 15:34"/><verse eid="1KI 15:34"/></para>
+<verse eid="1KI 15:34"/></para>
   <chapter eid="1KI 15"/>
   <chapter number="16" style="c" sid="1KI 16"/>
   <para style="p"><verse number="1" style="v" sid="1KI 16:1"/>耶和華的話臨到<char style="pn" closed="true">哈拿尼</char>的兒子<char style="pn" closed="true">耶戶</char>，責備<char style="pn" closed="true">巴沙</char>說：  
@@ -897,7 +897,7 @@
 <verse eid="1KI 16:5"/><verse number="6" style="v" sid="1KI 16:6"/><char style="pn" closed="true">巴沙</char>與他列祖同睡，葬在<char style="pn" closed="true">得撒</char>。他兒子<char style="pn" closed="true">以拉</char>接續他作王。  
 <verse eid="1KI 16:6"/><verse number="7" style="v" sid="1KI 16:7"/>耶和華的話臨到<char style="pn" closed="true">哈拿尼</char>的兒子先知<char style="pn" closed="true">耶戶</char>，責備<char style="pn" closed="true">巴沙</char>和他的家，因他行耶和華眼中看為惡的一切事，以他手所做的惹耶和華發怒，像<char style="pn" closed="true">耶羅波安</char>的家一樣，又因他殺了<char style="pn" closed="true">耶羅波安</char>的全家。   
 <verse eid="1KI 16:7"/></para>
-  <para style="s1">以色列王以拉  
+  <para style="s1" vid="1KI 16:7">以色列王以拉  
 </para>
   <para style="p"><verse number="8" style="v" sid="1KI 16:8"/><char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">亞撒</char>二十六年，<char style="pn" closed="true">巴沙</char>的兒子<char style="pn" closed="true">以拉</char>在<char style="pn" closed="true">得撒</char>登基作<char style="pn" closed="true">以色列</char>王共二年。  
 <verse eid="1KI 16:8"/><verse number="9" style="v" sid="1KI 16:9"/>有管理他一半戰車的臣子<char style="pn" closed="true">心利</char>背叛他。當他在<char style="pn" closed="true">得撒</char>家宰<char style="pn" closed="true">亞雜</char>家裏喝醉的時候，  
@@ -907,7 +907,7 @@
 <verse eid="1KI 16:12"/><verse number="13" style="v" sid="1KI 16:13"/>這是因<char style="pn" closed="true">巴沙</char>和他兒子<char style="pn" closed="true">以拉</char>的一切罪，就是他們使<char style="pn" closed="true">以色列</char>人陷在罪裏的那罪，以虛無<char style="add" closed="true">的神</char>惹耶和華－<char style="pn" closed="true">以色列</char>上帝的怒氣。  
 <verse eid="1KI 16:13"/><verse number="14" style="v" sid="1KI 16:14"/><char style="pn" closed="true">以拉</char>其餘的事，凡他所行的，都寫在<char style="pn" closed="true">以色列</char>諸王記上。   
 <verse eid="1KI 16:14"/></para>
-  <para style="s1">以色列王心利  
+  <para style="s1" vid="1KI 16:14">以色列王心利  
 </para>
   <para style="p"><verse number="15" style="v" sid="1KI 16:15"/><char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">亞撒</char>二十七年，<char style="pn" closed="true">心利</char>在<char style="pn" closed="true">得撒</char>作王七日。那時民正安營圍攻<char style="pn" closed="true">非利士</char>的<char style="pn" closed="true">基比頓</char>。  
 <verse eid="1KI 16:15"/><verse number="16" style="v" sid="1KI 16:16"/>民在營中聽說<char style="pn" closed="true">心利</char>背叛，又殺了王，故此<char style="pn" closed="true">以色列</char>眾人當日在營中立元帥<char style="pn" closed="true">暗利</char>作<char style="pn" closed="true">以色列</char>王。  
@@ -916,7 +916,7 @@
 <verse eid="1KI 16:18"/><verse number="19" style="v" sid="1KI 16:19"/>這是因他犯罪，行耶和華眼中看為惡的事，行<char style="pn" closed="true">耶羅波安</char>所行的，犯他使<char style="pn" closed="true">以色列</char>人陷在罪裏的那罪。  
 <verse eid="1KI 16:19"/><verse number="20" style="v" sid="1KI 16:20"/><char style="pn" closed="true">心利</char>其餘的事和他背叛的情形都寫在<char style="pn" closed="true">以色列</char>諸王記上。   
 <verse eid="1KI 16:20"/></para>
-  <para style="s1">以色列王暗利  
+  <para style="s1" vid="1KI 16:20">以色列王暗利  
 </para>
   <para style="p"><verse number="21" style="v" sid="1KI 16:21"/>那時，<char style="pn" closed="true">以色列</char>民分為兩半：一半隨從<char style="pn" closed="true">基納</char>的兒子<char style="pn" closed="true">提比尼</char>，要立他作王；一半隨從<char style="pn" closed="true">暗利</char>。  
 <verse eid="1KI 16:21"/><verse number="22" style="v" sid="1KI 16:22"/>但隨從<char style="pn" closed="true">暗利</char>的民勝過隨從<char style="pn" closed="true">基納</char>的兒子<char style="pn" closed="true">提比尼</char>的民。<char style="pn" closed="true">提比尼</char>死了，<char style="pn" closed="true">暗利</char>就作了王。  
@@ -928,7 +928,7 @@
 <verse eid="1KI 16:26"/><verse number="27" style="v" sid="1KI 16:27"/><char style="pn" closed="true">暗利</char>其餘的事和他所顯出的勇力都寫在<char style="pn" closed="true">以色列</char>諸王記上。  
 <verse eid="1KI 16:27"/><verse number="28" style="v" sid="1KI 16:28"/><char style="pn" closed="true">暗利</char>與他列祖同睡，葬在<char style="pn" closed="true">撒馬利亞</char>。他兒子<char style="pn" closed="true">亞哈</char>接續他作王。   
 <verse eid="1KI 16:28"/></para>
-  <para style="s1">以色列王亞哈  
+  <para style="s1" vid="1KI 16:28">以色列王亞哈  
 </para>
   <para style="p"><verse number="29" style="v" sid="1KI 16:29"/><char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">亞撒</char>三十八年，<char style="pn" closed="true">暗利</char>的兒子<char style="pn" closed="true">亞哈</char>登基作了<char style="pn" closed="true">以色列</char>王。<char style="pn" closed="true">暗利</char>的兒子<char style="pn" closed="true">亞哈</char>在<char style="pn" closed="true">撒馬利亞</char>作<char style="pn" closed="true">以色列</char>王二十二年。  
 <verse eid="1KI 16:29"/><verse number="30" style="v" sid="1KI 16:30"/><char style="pn" closed="true">暗利</char>的兒子<char style="pn" closed="true">亞哈</char>行耶和華眼中看為惡的事，比他以前的列王更甚，  
@@ -936,7 +936,7 @@
 <verse eid="1KI 16:31"/><verse number="32" style="v" sid="1KI 16:32"/>在<char style="pn" closed="true">撒馬利亞</char>建造<char style="pn" closed="true">巴力</char>的廟，在廟裏為<char style="pn" closed="true">巴力</char>築壇。  
 <verse eid="1KI 16:32"/><verse number="33" style="v" sid="1KI 16:33"/><char style="pn" closed="true">亞哈</char>又做<char style="pn" closed="true">亞舍拉</char>，他所行的惹耶和華－<char style="pn" closed="true">以色列</char>上帝的怒氣，比他以前的<char style="pn" closed="true">以色列</char>諸王更甚。  
 <verse eid="1KI 16:33"/><verse number="34" style="v" sid="1KI 16:34"/><char style="pn" closed="true">亞哈</char><char style="add" closed="true">在位</char>的時候，有<char style="pn" closed="true">伯特利</char>人<char style="pn" closed="true">希伊勒</char>重修<char style="pn" closed="true">耶利哥</char><char style="add" closed="true">城</char>；立根基的時候，喪了長子<char style="pn" closed="true">亞比蘭</char>；安門的時候，喪了幼子<char style="pn" closed="true">西割</char>，正如耶和華藉<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>所說的話。   
-<verse eid="1KI 16:34"/><verse eid="1KI 16:34"/></para>
+<verse eid="1KI 16:34"/></para>
   <chapter eid="1KI 16"/>
   <chapter number="17" style="c" sid="1KI 17"/>
   <para style="s1">以利亞和旱災  
@@ -949,7 +949,7 @@
 <verse eid="1KI 17:5"/><verse number="6" style="v" sid="1KI 17:6"/>烏鴉早晚給他叼餅和肉來，他也喝那溪裏的水。  
 <verse eid="1KI 17:6"/><verse number="7" style="v" sid="1KI 17:7"/>過了些日子，溪水就乾了，因為雨沒有下在地上。   
 <verse eid="1KI 17:7"/></para>
-  <para style="s1">以利亞和撒勒法的寡婦  
+  <para style="s1" vid="1KI 17:7">以利亞和撒勒法的寡婦  
 </para>
   <para style="p"><verse number="8" style="v" sid="1KI 17:8"/>耶和華的話臨到他說：  
 <verse eid="1KI 17:8"/><verse number="9" style="v" sid="1KI 17:9"/>「你起身往<char style="pn" closed="true">西頓</char>的<char style="pn" closed="true">撒勒法</char><note style="f" caller="-"> <char style="fr" closed="false">17:9 </char><char style="ft" closed="false">撒勒法與路加福音四章二十六節同</char></note>去，住在那裏；我已吩咐那裏的一個寡婦供養你。」  
@@ -969,7 +969,7 @@
 <verse eid="1KI 17:21"/><verse number="22" style="v" sid="1KI 17:22"/>耶和華應允<char style="pn" closed="true">以利亞</char>的話，孩子的靈魂仍入他的身體，他就活了。  
 <verse eid="1KI 17:22"/><verse number="23" style="v" sid="1KI 17:23"/><char style="pn" closed="true">以利亞</char>將孩子從樓上抱下來，進屋子交給他母親，說：「看哪，你的兒子活了！」  
 <verse eid="1KI 17:23"/><verse number="24" style="v" sid="1KI 17:24"/>婦人對<char style="pn" closed="true">以利亞</char>說：「現在我知道你是神人，耶和華藉你口所說的話是真的。」   
-<verse eid="1KI 17:24"/><verse eid="1KI 17:24"/></para>
+<verse eid="1KI 17:24"/></para>
   <chapter eid="1KI 17"/>
   <chapter number="18" style="c" sid="1KI 18"/>
   <para style="s1">以利亞和巴力的先知們  
@@ -1020,7 +1020,7 @@
 <verse eid="1KI 18:38"/><verse number="39" style="v" sid="1KI 18:39"/>眾民看見了，就俯伏在地，說：「耶和華是上帝！耶和華是上帝！」  
 <verse eid="1KI 18:39"/><verse number="40" style="v" sid="1KI 18:40"/><char style="pn" closed="true">以利亞</char>對他們說：「拿住<char style="pn" closed="true">巴力</char>的先知，不容一人逃脫！」眾人就拿住他們。<char style="pn" closed="true">以利亞</char>帶他們到<char style="pn" closed="true">基順河</char>邊，在那裏殺了他們。   
 <verse eid="1KI 18:40"/></para>
-  <para style="s1">旱災停止  
+  <para style="s1" vid="1KI 18:40">旱災停止  
 </para>
   <para style="p"><verse number="41" style="v" sid="1KI 18:41"/><char style="pn" closed="true">以利亞</char>對<char style="pn" closed="true">亞哈</char>說：「你現在可以上去吃喝，因為有多雨的響聲了。」  
 <verse eid="1KI 18:41"/><verse number="42" style="v" sid="1KI 18:42"/><char style="pn" closed="true">亞哈</char>就上去吃喝。<char style="pn" closed="true">以利亞</char>上了<char style="pn" closed="true">迦密山</char>頂，屈身在地，將臉伏在兩膝之中；  
@@ -1028,7 +1028,7 @@
 <verse eid="1KI 18:43"/><verse number="44" style="v" sid="1KI 18:44"/>第七次僕人說：「我看見有一小片雲從海裏上來，不過如人手那樣大。」<char style="pn" closed="true">以利亞</char>說：「你上去告訴<char style="pn" closed="true">亞哈</char>，當套車下去，免得被雨阻擋。」  
 <verse eid="1KI 18:44"/><verse number="45" style="v" sid="1KI 18:45"/>霎時間，天因風雲黑暗，降下大雨。<char style="pn" closed="true">亞哈</char>就坐車往<char style="pn" closed="true">耶斯列</char>去了。  
 <verse eid="1KI 18:45"/><verse number="46" style="v" sid="1KI 18:46"/>耶和華的靈<note style="f" caller="-"> <char style="fr" closed="false">18:46 </char><char style="ft" closed="false">原文是手</char></note>降在<char style="pn" closed="true">以利亞</char>身上，他就束上腰，奔在<char style="pn" closed="true">亞哈</char>前頭，直到<char style="pn" closed="true">耶斯列</char>的城門。   
-<verse eid="1KI 18:46"/><verse eid="1KI 18:46"/></para>
+<verse eid="1KI 18:46"/></para>
   <chapter eid="1KI 18"/>
   <chapter number="19" style="c" sid="1KI 19"/>
   <para style="s1">以利亞在何烈山上  
@@ -1053,12 +1053,12 @@
 <verse eid="1KI 19:16"/><verse number="17" style="v" sid="1KI 19:17"/>將來躲避<char style="pn" closed="true">哈薛</char>之刀的，必被<char style="pn" closed="true">耶戶</char>所殺；躲避<char style="pn" closed="true">耶戶</char>之刀的，必被<char style="pn" closed="true">以利沙</char>所殺。  
 <verse eid="1KI 19:17"/><verse number="18" style="v" sid="1KI 19:18"/>但我在<char style="pn" closed="true">以色列</char>人中<char style="add" closed="true">為自己</char>留下七千人，是未曾向<char style="pn" closed="true">巴力</char>屈膝的，未曾與<char style="pn" closed="true">巴力</char>親嘴的。」   
 <verse eid="1KI 19:18"/></para>
-  <para style="s1">以利沙蒙選召  
+  <para style="s1" vid="1KI 19:18">以利沙蒙選召  
 </para>
   <para style="p"><verse number="19" style="v" sid="1KI 19:19"/>於是，<char style="pn" closed="true">以利亞</char>離開那裏走了，遇見<char style="pn" closed="true">沙法</char>的兒子<char style="pn" closed="true">以利沙</char>耕地；在他前頭有十二對<char style="add" closed="true">牛</char>，自己趕着第十二對。<char style="pn" closed="true">以利亞</char>到他那裏去，將自己的外衣搭在他身上。  
 <verse eid="1KI 19:19"/><verse number="20" style="v" sid="1KI 19:20"/><char style="pn" closed="true">以利沙</char>就離開牛，跑到<char style="pn" closed="true">以利亞</char>那裏，說：「求你容我先與父母親嘴，然後我便跟隨你。」<char style="pn" closed="true">以利亞</char>對他說：「你回去吧，我向你做了甚麼呢？」  
 <verse eid="1KI 19:20"/><verse number="21" style="v" sid="1KI 19:21"/><char style="pn" closed="true">以利沙</char>就離開他回去，宰了一對牛，用套牛的器具煮肉給民吃，隨後就起身跟隨<char style="pn" closed="true">以利亞</char>，服事他。   
-<verse eid="1KI 19:21"/><verse eid="1KI 19:21"/></para>
+<verse eid="1KI 19:21"/></para>
   <chapter eid="1KI 19"/>
   <chapter number="20" style="c" sid="1KI 20"/>
   <para style="s1">與亞蘭人爭戰  
@@ -1091,7 +1091,7 @@
 <verse eid="1KI 20:21"/></para>
   <para style="p"><verse number="22" style="v" sid="1KI 20:22"/>那先知來見<char style="pn" closed="true">以色列</char>王，對他說：「你當自強，留心怎樣防備；因為到明年這時候，<char style="pn" closed="true">亞蘭</char>王必上來攻擊你。」   
 <verse eid="1KI 20:22"/></para>
-  <para style="s1">亞蘭人第二次來犯  
+  <para style="s1" vid="1KI 20:22">亞蘭人第二次來犯  
 </para>
   <para style="p"><verse number="23" style="v" sid="1KI 20:23"/><char style="pn" closed="true">亞蘭</char>王的臣僕對<char style="pn" closed="true">亞蘭</char>王說：「<char style="pn" closed="true">以色列</char>人的神是山神，所以他們勝過我們；但在平原與他們打仗，我們必定得勝。  
 <verse eid="1KI 20:23"/><verse number="24" style="v" sid="1KI 20:24"/>王當這樣行：把諸王革去，派軍長代替他們，  
@@ -1103,13 +1103,13 @@
 <verse eid="1KI 20:28"/><verse number="29" style="v" sid="1KI 20:29"/><char style="pn" closed="true">以色列</char>人與<char style="pn" closed="true">亞蘭</char>人相對安營七日，到第七日兩軍交戰；那一日<char style="pn" closed="true">以色列</char>人殺了<char style="pn" closed="true">亞蘭</char>人步兵十萬，  
 <verse eid="1KI 20:29"/><verse number="30" style="v" sid="1KI 20:30"/>其餘的逃入<char style="pn" closed="true">亞弗</char>城；城牆塌倒，壓死剩下的二萬七千人。  
 </para>
-  <para style="p"><char style="pn" closed="true">便‧哈達</char>也逃入城，藏在嚴密的屋子裏。  
+  <para style="p" vid="1KI 20:30"><char style="pn" closed="true">便‧哈達</char>也逃入城，藏在嚴密的屋子裏。  
 <verse eid="1KI 20:30"/><verse number="31" style="v" sid="1KI 20:31"/>他的臣僕對他說：「我們聽說<char style="pn" closed="true">以色列</char>王都是仁慈的王，現在我們不如腰束麻布，頭套繩索，出去投降<char style="pn" closed="true">以色列</char>王，或者他存留王的性命。」  
 <verse eid="1KI 20:31"/><verse number="32" style="v" sid="1KI 20:32"/>於是他們腰束麻布，頭套繩索，去見<char style="pn" closed="true">以色列</char>王，說：「王的僕人<char style="pn" closed="true">便‧哈達</char>說，求王存留我的性命。」<char style="pn" closed="true">亞哈</char>說：「他還活着嗎？他是我的兄弟。」  
 <verse eid="1KI 20:32"/><verse number="33" style="v" sid="1KI 20:33"/>這些人留心探出他的口氣來，便急忙就着他的話說：「<char style="pn" closed="true">便‧哈達</char>是王的兄弟！」王說：「你們去請他來。」<char style="pn" closed="true">便‧哈達</char>出來見王，王就請他上車。  
 <verse eid="1KI 20:33"/><verse number="34" style="v" sid="1KI 20:34"/><char style="pn" closed="true">便‧哈達</char>對王說：「我父從你父那裏所奪的城邑，我必歸還。你可以在<char style="pn" closed="true">大馬士革</char>立街市，像我父在<char style="pn" closed="true">撒馬利亞</char>所立的一樣。」<char style="pn" closed="true">亞哈</char>說：「我照此立約，放你回去」，就與他立約，放他去了。   
 <verse eid="1KI 20:34"/></para>
-  <para style="s1">先知責亞哈縱敵  
+  <para style="s1" vid="1KI 20:34">先知責亞哈縱敵  
 </para>
   <para style="p"><verse number="35" style="v" sid="1KI 20:35"/>有先知的一個門徒奉耶和華的命對他的同伴說：「你打我吧！」那人不肯打他。  
 <verse eid="1KI 20:35"/><verse number="36" style="v" sid="1KI 20:36"/>他就對那人說：「你既不聽從耶和華的話，你一離開我，必有獅子咬死你。」那人一離開他，果然遇見獅子，把他咬死了。  
@@ -1120,7 +1120,7 @@
 <verse eid="1KI 20:40"/><verse number="41" style="v" sid="1KI 20:41"/>他急忙除掉蒙眼的頭巾，<char style="pn" closed="true">以色列</char>王就認出他是一個先知。  
 <verse eid="1KI 20:41"/><verse number="42" style="v" sid="1KI 20:42"/>他對王說：「耶和華如此說：『因你將我定要滅絕的人放去，你的命就必代替他的命，你的民也必代替他的民。』」  
 <verse eid="1KI 20:42"/><verse number="43" style="v" sid="1KI 20:43"/>於是<char style="pn" closed="true">以色列</char>王悶悶不樂地回到<char style="pn" closed="true">撒馬利亞</char>，進了他的宮。   
-<verse eid="1KI 20:43"/><verse eid="1KI 20:43"/></para>
+<verse eid="1KI 20:43"/></para>
   <chapter eid="1KI 20"/>
   <chapter number="21" style="c" sid="1KI 21"/>
   <para style="s1">拿伯的葡萄園  
@@ -1155,14 +1155,14 @@
 <verse eid="1KI 21:22"/><verse number="23" style="v" sid="1KI 21:23"/>論到<char style="pn" closed="true">耶洗別</char>，耶和華也說：『狗在<char style="pn" closed="true">耶斯列</char>的外郭必吃<char style="pn" closed="true">耶洗別</char>的肉。  
 <verse eid="1KI 21:23"/><verse number="24" style="v" sid="1KI 21:24"/>凡屬<char style="pn" closed="true">亞哈</char>的人，死在城中的必被狗吃，死在田野的必被空中的鳥吃。』」  
 </para>
-  <para style="p">（  
+  <para style="p" vid="1KI 21:24">（  
 <verse eid="1KI 21:24"/><verse number="25" style="v" sid="1KI 21:25"/>從來沒有像<char style="pn" closed="true">亞哈</char>的，因他自賣，行耶和華眼中看為惡的事，受了王后<char style="pn" closed="true">耶洗別</char>的聳動；  
 <verse eid="1KI 21:25"/><verse number="26" style="v" sid="1KI 21:26"/>就照耶和華在<char style="pn" closed="true">以色列</char>人面前所趕出的<char style="pn" closed="true">亞摩利</char>人，行了最可憎惡的事，信從偶像。）   
 <verse eid="1KI 21:26"/></para>
   <para style="p"><verse number="27" style="v" sid="1KI 21:27"/><char style="pn" closed="true">亞哈</char>聽見這話，就撕裂衣服，禁食，身穿麻布，睡臥也穿着麻布，並且緩緩而行。  
 <verse eid="1KI 21:27"/><verse number="28" style="v" sid="1KI 21:28"/>耶和華的話臨到<char style="pn" closed="true">提斯比</char>人<char style="pn" closed="true">以利亞</char>說：  
 <verse eid="1KI 21:28"/><verse number="29" style="v" sid="1KI 21:29"/>「<char style="pn" closed="true">亞哈</char>在我面前這樣自卑，你看見了嗎？因他在我面前自卑，他還在世的時候，我不降這禍；到他兒子的時候，我必降這禍與他的家。」   
-<verse eid="1KI 21:29"/><verse eid="1KI 21:29"/></para>
+<verse eid="1KI 21:29"/></para>
   <chapter eid="1KI 21"/>
   <chapter number="22" style="c" sid="1KI 22"/>
   <para style="s1">先知米該雅警告亞哈  
@@ -1201,9 +1201,9 @@
 <verse eid="1KI 22:26"/><verse number="27" style="v" sid="1KI 22:27"/>王如此說，把這個人下在監裏，使他受苦，吃不飽喝不足，等候我平平安安地回來。」  
 <verse eid="1KI 22:27"/><verse number="28" style="v" sid="1KI 22:28"/><char style="pn" closed="true">米該雅</char>說：「你若能平平安安地回來，那就是耶和華沒有藉我說這話了」；又說：「眾民哪，你們都要聽！」   
 <verse eid="1KI 22:28"/></para>
-  <para style="s1">亞哈陣亡  
+  <para style="s1" vid="1KI 22:28">亞哈陣亡  
 </para>
-  <para style="r">（代下18‧28－34）  
+  <para style="r" vid="1KI 22:28">（代下18‧28－34）  
 </para>
   <para style="p"><verse number="29" style="v" sid="1KI 22:29"/><char style="pn" closed="true">以色列</char>王和<char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">約沙法</char>上<char style="pn" closed="true">基列</char>的<char style="pn" closed="true">拉末</char>去了。  
 <verse eid="1KI 22:29"/><verse number="30" style="v" sid="1KI 22:30"/><char style="pn" closed="true">以色列</char>王對<char style="pn" closed="true">約沙法</char>說：「我要改裝上陣，你可以仍穿王服。」<char style="pn" closed="true">以色列</char>王就改裝上陣。  
@@ -1219,9 +1219,9 @@
 <verse eid="1KI 22:38"/><verse number="39" style="v" sid="1KI 22:39"/><char style="pn" closed="true">亞哈</char>其餘的事，凡他所行的和他所修造的象牙宮，並所建築的一切城邑，都寫在<char style="pn" closed="true">以色列</char>諸王記上。  
 <verse eid="1KI 22:39"/><verse number="40" style="v" sid="1KI 22:40"/><char style="pn" closed="true">亞哈</char>與他列祖同睡。他兒子<char style="pn" closed="true">亞哈謝</char>接續他作王。   
 <verse eid="1KI 22:40"/></para>
-  <para style="s1">猶大王約沙法  
+  <para style="s1" vid="1KI 22:40">猶大王約沙法  
 </para>
-  <para style="r">（代下20‧31－21‧1）  
+  <para style="r" vid="1KI 22:40">（代下20‧31－21‧1）  
 </para>
   <para style="p"><verse number="41" style="v" sid="1KI 22:41"/><char style="pn" closed="true">以色列</char>王<char style="pn" closed="true">亞哈</char>第四年，<char style="pn" closed="true">亞撒</char>的兒子<char style="pn" closed="true">約沙法</char>登基作了<char style="pn" closed="true">猶大</char>王。  
 <verse eid="1KI 22:41"/><verse number="42" style="v" sid="1KI 22:42"/><char style="pn" closed="true">約沙法</char>登基的時候年三十五歲，在<char style="pn" closed="true">耶路撒冷</char>作王二十五年。他母親名叫<char style="pn" closed="true">阿蘇巴</char>，乃<char style="pn" closed="true">示利希</char>的女兒。  
@@ -1236,7 +1236,7 @@
 <verse eid="1KI 22:48"/><verse number="49" style="v" sid="1KI 22:49"/><char style="pn" closed="true">亞哈</char>的兒子<char style="pn" closed="true">亞哈謝</char>對<char style="pn" closed="true">約沙法</char>說：「容我的僕人和你的僕人坐船同去吧！」<char style="pn" closed="true">約沙法</char>卻不肯。  
 <verse eid="1KI 22:49"/><verse number="50" style="v" sid="1KI 22:50"/><char style="pn" closed="true">約沙法</char>與列祖同睡。葬在<char style="pn" closed="true">大衛城</char>他列祖的墳地裏。他兒子<char style="pn" closed="true">約蘭</char>接續他作王。   
 <verse eid="1KI 22:50"/></para>
-  <para style="s1">以色列王亞哈謝  
+  <para style="s1" vid="1KI 22:50">以色列王亞哈謝  
 </para>
   <para style="p"><verse number="51" style="v" sid="1KI 22:51"/><char style="pn" closed="true">猶大</char>王<char style="pn" closed="true">約沙法</char>十七年，<char style="pn" closed="true">亞哈</char>的兒子<char style="pn" closed="true">亞哈謝</char>在<char style="pn" closed="true">撒馬利亞</char>登基，作<char style="pn" closed="true">以色列</char>王共二年。  
 <verse eid="1KI 22:51"/><verse number="52" style="v" sid="1KI 22:52"/>他行耶和華眼中看為惡的事，效法他的父母，又行<char style="pn" closed="true">尼八</char>的兒子<char style="pn" closed="true">耶羅波安</char>使<char style="pn" closed="true">以色列</char>人陷在罪裏的事。  

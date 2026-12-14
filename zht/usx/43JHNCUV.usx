@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="JHN" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">約翰福音 
 </para>
@@ -32,9 +32,9 @@
 <verse eid="JHN 1:16"/><verse number="17" style="v" sid="JHN 1:17"/>律法本是藉着<char style="pn" closed="true">摩西</char>傳的；恩典和真理都是由耶穌基督來的。  
 <verse eid="JHN 1:17"/><verse number="18" style="v" sid="JHN 1:18"/>從來沒有人看見上帝，只有在父懷裏的獨生子將他表明出來。   
 <verse eid="JHN 1:18"/></para>
-  <para style="s1">施洗約翰的見證  
+  <para style="s1" vid="JHN 1:18">施洗約翰的見證  
 </para>
-  <para style="r">（太3‧1－12；可1‧1－8；路3‧1－18）  
+  <para style="r" vid="JHN 1:18">（太3‧1－12；可1‧1－8；路3‧1－18）  
 </para>
   <para style="p"><verse number="19" style="v" sid="JHN 1:19"/><char style="pn" closed="true">約翰</char>所作的見證記在下面：<char style="pn" closed="true">猶太</char>人從<char style="pn" closed="true">耶路撒冷</char>差祭司和<char style="pn" closed="true">利未</char>人到<char style="pn" closed="true">約翰</char>那裏，問他說：「你是誰？」  
 <verse eid="JHN 1:19"/><verse number="20" style="v" sid="JHN 1:20"/>他就明說，並不隱瞞，明說：「我不是基督。」  
@@ -47,7 +47,7 @@
 <verse eid="JHN 1:26"/><verse number="27" style="v" sid="JHN 1:27"/>就是那在我以後來的，我給他解鞋帶也不配。」  
 <verse eid="JHN 1:27"/><verse number="28" style="v" sid="JHN 1:28"/>這是在<char style="pn" closed="true">約旦河</char>外<char style="pn" closed="true">伯大尼</char><note style="f" caller="-"> <char style="fr" closed="false">1:28 </char><char style="ft" closed="false">有古卷：伯大巴喇</char></note>，<char style="pn" closed="true">約翰</char>施洗的地方作的見證。   
 <verse eid="JHN 1:28"/></para>
-  <para style="s1">上帝的羔羊  
+  <para style="s1" vid="JHN 1:28">上帝的羔羊  
 </para>
   <para style="p"><verse number="29" style="v" sid="JHN 1:29"/>次日，<char style="pn" closed="true">約翰</char>看見耶穌來到他那裏，就說：「看哪，上帝的羔羊，除去<note style="f" caller="-"> <char style="fr" closed="false">1:29 </char><char style="ft" closed="false">或譯：背負</char></note>世人罪孽的！  
 <verse eid="JHN 1:29"/><verse number="30" style="v" sid="JHN 1:30"/>這就是我曾說：『有一位在我以後來、反成了在我以前的，因他本來在我以前。』  
@@ -56,7 +56,7 @@
 <verse eid="JHN 1:32"/><verse number="33" style="v" sid="JHN 1:33"/>我先前不認識他，只是那差我來用水施洗的、對我說：『你看見聖靈降下來，住在誰的身上，誰就是用聖靈施洗的。』  
 <verse eid="JHN 1:33"/><verse number="34" style="v" sid="JHN 1:34"/>我看見了，就證明這是上帝的兒子。」   
 <verse eid="JHN 1:34"/></para>
-  <para style="s1">初次選召門徒  
+  <para style="s1" vid="JHN 1:34">初次選召門徒  
 </para>
   <para style="p"><verse number="35" style="v" sid="JHN 1:35"/>再次日，<char style="pn" closed="true">約翰</char>同兩個門徒站在那裏。  
 <verse eid="JHN 1:35"/><verse number="36" style="v" sid="JHN 1:36"/>他見耶穌行走，就說：「看哪，這是上帝的羔羊！」  
@@ -67,7 +67,7 @@
 <verse eid="JHN 1:40"/><verse number="41" style="v" sid="JHN 1:41"/>他先找着自己的哥哥<char style="pn" closed="true">西門</char>，對他說：「我們遇見彌賽亞了。」（彌賽亞翻出來就是基督。）  
 <verse eid="JHN 1:41"/><verse number="42" style="v" sid="JHN 1:42"/>於是領他去見耶穌。耶穌看着他，說：「你是<char style="pn" closed="true">約翰</char>的兒子<char style="pn" closed="true">西門</char><note style="f" caller="-"> <char style="fr" closed="false">1:42 </char><char style="ft" closed="false">約翰在馬太十六章十七節稱約拿</char></note>，你要稱為<char style="pn" closed="true">磯法</char>。」（<char style="pn" closed="true">磯法</char>翻出來就是<char style="pn" closed="true">彼得</char>。）   
 <verse eid="JHN 1:42"/></para>
-  <para style="s1">呼召腓力和拿但業  
+  <para style="s1" vid="JHN 1:42">呼召腓力和拿但業  
 </para>
   <para style="p"><verse number="43" style="v" sid="JHN 1:43"/>又次日，耶穌想要往<char style="pn" closed="true">加利利</char>去，遇見<char style="pn" closed="true">腓力</char>，就對他說：「來跟從我吧。」  
 <verse eid="JHN 1:43"/><verse number="44" style="v" sid="JHN 1:44"/>這<char style="pn" closed="true">腓力</char>是<char style="pn" closed="true">伯賽大</char>人，和<char style="pn" closed="true">安得烈</char>、<char style="pn" closed="true">彼得</char>同城。  
@@ -78,7 +78,7 @@
 <verse eid="JHN 1:48"/><verse number="49" style="v" sid="JHN 1:49"/><char style="pn" closed="true">拿但業</char>說：「拉比，你是上帝的兒子，你是<char style="pn" closed="true">以色列</char>的王！」  
 <verse eid="JHN 1:49"/><verse number="50" style="v" sid="JHN 1:50"/>耶穌對他說：「因為我說『在無花果樹底下看見你』，你就信嗎？你將要看見比這更大的事」；  
 <verse eid="JHN 1:50"/><verse number="51" style="v" sid="JHN 1:51"/>又說：「我實實在在地告訴你們，你們將要看見天開了，上帝的使者上去下來在人子身上。」   
-<verse eid="JHN 1:51"/><verse eid="JHN 1:51"/></para>
+<verse eid="JHN 1:51"/></para>
   <chapter eid="JHN 1"/>
   <chapter number="2" style="c" sid="JHN 2"/>
   <para style="s1">迦拿的婚禮  
@@ -97,9 +97,9 @@
 <verse eid="JHN 2:11"/></para>
   <para style="p"><verse number="12" style="v" sid="JHN 2:12"/>這事以後，耶穌與他的母親、弟兄，和門徒都下<char style="pn" closed="true">迦百農</char>去，在那裏住了不多幾日。   
 <verse eid="JHN 2:12"/></para>
-  <para style="s1">潔淨聖殿  
+  <para style="s1" vid="JHN 2:12">潔淨聖殿  
 </para>
-  <para style="r">（太21‧12－13；可11‧15－17；路19‧45－46）  
+  <para style="r" vid="JHN 2:12">（太21‧12－13；可11‧15－17；路19‧45－46）  
 </para>
   <para style="p"><verse number="13" style="v" sid="JHN 2:13"/><char style="pn" closed="true">猶太</char>人的逾越節近了，耶穌就上<char style="pn" closed="true">耶路撒冷</char>去。  
 <verse eid="JHN 2:13"/><verse number="14" style="v" sid="JHN 2:14"/>看見殿裏有賣牛、羊、鴿子的，並有兌換銀錢的人坐在那裏，  
@@ -112,12 +112,12 @@
 <verse eid="JHN 2:20"/><verse number="21" style="v" sid="JHN 2:21"/>但耶穌這話是以他的身體為殿。  
 <verse eid="JHN 2:21"/><verse number="22" style="v" sid="JHN 2:22"/>所以到他從死裏復活以後，門徒就想起他說過這話，便信了聖經和耶穌所說的。   
 <verse eid="JHN 2:22"/></para>
-  <para style="s1">耶穌洞悉人心  
+  <para style="s1" vid="JHN 2:22">耶穌洞悉人心  
 </para>
   <para style="p"><verse number="23" style="v" sid="JHN 2:23"/>當耶穌在<char style="pn" closed="true">耶路撒冷</char>過逾越節的時候，有許多人看見他所行的神蹟，就信了他的名。  
 <verse eid="JHN 2:23"/><verse number="24" style="v" sid="JHN 2:24"/>耶穌卻不將自己交託他們；因為他知道萬人，  
 <verse eid="JHN 2:24"/><verse number="25" style="v" sid="JHN 2:25"/>也用不着誰見證人怎樣，因他知道人心裏所存的。   
-<verse eid="JHN 2:25"/><verse eid="JHN 2:25"/></para>
+<verse eid="JHN 2:25"/></para>
   <chapter eid="JHN 2"/>
   <chapter number="3" style="c" sid="JHN 3"/>
   <para style="s1">耶穌與尼哥德慕  
@@ -145,7 +145,7 @@
 <verse eid="JHN 3:19"/><verse number="20" style="v" sid="JHN 3:20"/>凡作惡的便恨光，並不來就光，恐怕他的行為受責備。  
 <verse eid="JHN 3:20"/><verse number="21" style="v" sid="JHN 3:21"/>但行真理的必來就光，要顯明他所行的是靠上帝而行。」   
 <verse eid="JHN 3:21"/></para>
-  <para style="s1">耶穌和施洗約翰  
+  <para style="s1" vid="JHN 3:21">耶穌和施洗約翰  
 </para>
   <para style="p"><verse number="22" style="v" sid="JHN 3:22"/>這事以後，耶穌和門徒到了<char style="pn" closed="true">猶太</char>地，在那裏居住，施洗。  
 <verse eid="JHN 3:22"/><verse number="23" style="v" sid="JHN 3:23"/><char style="pn" closed="true">約翰</char>在靠近<char style="pn" closed="true">撒冷</char>的<char style="pn" closed="true">哀嫩</char>也施洗；因為那裏水多，眾人都去受洗。（  
@@ -157,7 +157,7 @@
 <verse eid="JHN 3:28"/><verse number="29" style="v" sid="JHN 3:29"/>娶新婦的就是新郎；新郎的朋友站着，聽見新郎的聲音就甚喜樂。故此，我這喜樂滿足了。  
 <verse eid="JHN 3:29"/><verse number="30" style="v" sid="JHN 3:30"/>他必興旺，我必衰微。」   
 <verse eid="JHN 3:30"/></para>
-  <para style="s1">從天上來的那一位  
+  <para style="s1" vid="JHN 3:30">從天上來的那一位  
 </para>
   <para style="p"><verse number="31" style="v" sid="JHN 3:31"/>「從天上來的是在萬有之上；從地上來的是屬乎地，他所說的也是屬乎地。從天上來的是在萬有之上。  
 <verse eid="JHN 3:31"/><verse number="32" style="v" sid="JHN 3:32"/>他將所見所聞的見證出來，只是沒有人領受他的見證。  
@@ -165,7 +165,7 @@
 <verse eid="JHN 3:33"/><verse number="34" style="v" sid="JHN 3:34"/>上帝所差來的就說上帝的話，因為上帝賜<char style="add" closed="true">聖</char>靈<char style="add" closed="true">給他</char>是沒有限量的。  
 <verse eid="JHN 3:34"/><verse number="35" style="v" sid="JHN 3:35"/>父愛子，已將萬有交在他手裏。  
 <verse eid="JHN 3:35"/><verse number="36" style="v" sid="JHN 3:36"/>信子的人有永生；不信子的人得不着<char style="add" closed="true">永</char>生<note style="f" caller="-"> <char style="fr" closed="false">3:36 </char><char style="ft" closed="false">原文是不得見永生</char></note>，上帝的震怒常在他身上。」   
-<verse eid="JHN 3:36"/><verse eid="JHN 3:36"/></para>
+<verse eid="JHN 3:36"/></para>
   <chapter eid="JHN 3"/>
   <chapter number="4" style="c" sid="JHN 4"/>
   <para style="s1">耶穌和撒馬利亞婦人  
@@ -217,7 +217,7 @@
 <verse eid="JHN 4:40"/><verse number="41" style="v" sid="JHN 4:41"/>因耶穌的話，信的人就更多了，  
 <verse eid="JHN 4:41"/><verse number="42" style="v" sid="JHN 4:42"/>便對婦人說：「現在我們信，不是因為你的話，是我們親自聽見了，知道這真是救世主。」   
 <verse eid="JHN 4:42"/></para>
-  <para style="s1">耶穌治好大臣的兒子  
+  <para style="s1" vid="JHN 4:42">耶穌治好大臣的兒子  
 </para>
   <para style="p"><verse number="43" style="v" sid="JHN 4:43"/>過了那兩天，耶穌離了那地方，往<char style="pn" closed="true">加利利</char>去。  
 <verse eid="JHN 4:43"/><verse number="44" style="v" sid="JHN 4:44"/>因為耶穌自己作過見證說：「先知在本地是沒有人尊敬的。」  
@@ -232,7 +232,7 @@
 <verse eid="JHN 4:51"/><verse number="52" style="v" sid="JHN 4:52"/>他就問甚麼時候見好的。他們說：「昨日未時熱就退了。」  
 <verse eid="JHN 4:52"/><verse number="53" style="v" sid="JHN 4:53"/>他便知道這正是耶穌對他說「你兒子活了」的時候；他自己和全家就都信了。  
 <verse eid="JHN 4:53"/><verse number="54" style="v" sid="JHN 4:54"/>這是耶穌在<char style="pn" closed="true">加利利</char>行的第二件神蹟，是他從<char style="pn" closed="true">猶太</char>回去以後行的。   
-<verse eid="JHN 4:54"/><verse eid="JHN 4:54"/></para>
+<verse eid="JHN 4:54"/></para>
   <chapter eid="JHN 4"/>
   <chapter number="5" style="c" sid="JHN 5"/>
   <para style="s1">在畢士大池邊治病  
@@ -256,7 +256,7 @@
 <verse eid="JHN 5:16"/><verse number="17" style="v" sid="JHN 5:17"/>耶穌就對他們說：「我父做事直到如今，我也做事。」  
 <verse eid="JHN 5:17"/><verse number="18" style="v" sid="JHN 5:18"/>所以<char style="pn" closed="true">猶太</char>人越發想要殺他；因他不但犯了安息日，並且稱上帝為他的父，將自己和上帝當作平等。   
 <verse eid="JHN 5:18"/></para>
-  <para style="s1">子的權柄  
+  <para style="s1" vid="JHN 5:18">子的權柄  
 </para>
   <para style="p"><verse number="19" style="v" sid="JHN 5:19"/>耶穌對他們說：「我實實在在地告訴你們，子憑着自己不能做甚麼，惟有看見父所做的，子才能做；父所做的事，子也照樣做。  
 <verse eid="JHN 5:19"/><verse number="20" style="v" sid="JHN 5:20"/>父愛子，將自己所做的一切事指給他看，還要將比這更大的事指給他看，叫你們希奇。  
@@ -272,7 +272,7 @@
 <verse eid="JHN 5:29"/></para>
   <para style="p"><verse number="30" style="v" sid="JHN 5:30"/>「我憑着自己不能做甚麼，我怎麼聽見就怎麼審判。我的審判也是公平的；因為我不求自己的意思，只求那差我來者的意思。」   
 <verse eid="JHN 5:30"/></para>
-  <para style="s1">為耶穌作證  
+  <para style="s1" vid="JHN 5:30">為耶穌作證  
 </para>
   <para style="p"><verse number="31" style="v" sid="JHN 5:31"/>「我若為自己作見證，我的見證就不真。  
 <verse eid="JHN 5:31"/><verse number="32" style="v" sid="JHN 5:32"/>另有一位給我作見證，我也知道他給我作的見證是真的。  
@@ -292,7 +292,7 @@
 <verse eid="JHN 5:44"/><verse number="45" style="v" sid="JHN 5:45"/>不要想我在父面前要告你們；有一位告你們的，就是你們所仰賴的<char style="pn" closed="true">摩西</char>。  
 <verse eid="JHN 5:45"/><verse number="46" style="v" sid="JHN 5:46"/>你們如果信<char style="pn" closed="true">摩西</char>，也必信我，因為他<char style="add" closed="true">書上</char>有指着我寫的話。  
 <verse eid="JHN 5:46"/><verse number="47" style="v" sid="JHN 5:47"/>你們若不信他的書，怎能信我的話呢？」   
-<verse eid="JHN 5:47"/><verse eid="JHN 5:47"/></para>
+<verse eid="JHN 5:47"/></para>
   <chapter eid="JHN 5"/>
   <chapter number="6" style="c" sid="JHN 6"/>
   <para style="s1">耶穌給五千人吃飽  
@@ -315,9 +315,9 @@
 <verse eid="JHN 6:13"/><verse number="14" style="v" sid="JHN 6:14"/>眾人看見耶穌所行的神蹟，就說：「這真是那要到世間來的先知！」  
 <verse eid="JHN 6:14"/><verse number="15" style="v" sid="JHN 6:15"/>耶穌既知道眾人要來強逼他作王，就獨自又退到山上去了。   
 <verse eid="JHN 6:15"/></para>
-  <para style="s1">耶穌在海面上行走  
+  <para style="s1" vid="JHN 6:15">耶穌在海面上行走  
 </para>
-  <para style="r">（太14‧22－33；可6‧45－52）  
+  <para style="r" vid="JHN 6:15">（太14‧22－33；可6‧45－52）  
 </para>
   <para style="p"><verse number="16" style="v" sid="JHN 6:16"/>到了晚上，他的門徒下海邊去，  
 <verse eid="JHN 6:16"/><verse number="17" style="v" sid="JHN 6:17"/>上了船，要過海往<char style="pn" closed="true">迦百農</char>去。天已經黑了，耶穌還沒有來到他們那裏。  
@@ -326,7 +326,7 @@
 <verse eid="JHN 6:19"/><verse number="20" style="v" sid="JHN 6:20"/>耶穌對他們說：「是我，不要怕！」  
 <verse eid="JHN 6:20"/><verse number="21" style="v" sid="JHN 6:21"/>門徒就喜歡接他上船，船立時到了他們所要去的地方。   
 <verse eid="JHN 6:21"/></para>
-  <para style="s1">耶穌是生命的糧  
+  <para style="s1" vid="JHN 6:21">耶穌是生命的糧  
 </para>
   <para style="p"><verse number="22" style="v" sid="JHN 6:22"/>第二日，站在海那邊的眾人知道那裏沒有別的船，只有一隻小船，又知道耶穌沒有同他的門徒上船，乃是門徒自己去的。  
 <verse eid="JHN 6:22"/><verse number="23" style="v" sid="JHN 6:23"/>然而，有幾隻小船從<char style="pn" closed="true">提比哩亞</char>來，靠近主祝謝後<char style="add" closed="true">分餅給人</char>吃的地方。  
@@ -370,7 +370,7 @@
 <verse eid="JHN 6:57"/><verse number="58" style="v" sid="JHN 6:58"/>這就是從天上降下來的糧。吃這糧的人就永遠活着，不像<char style="add" closed="true">你們的</char>祖宗吃過<char style="add" closed="true">嗎哪</char>還是死了。」  
 <verse eid="JHN 6:58"/><verse number="59" style="v" sid="JHN 6:59"/>這些話是耶穌在<char style="pn" closed="true">迦百農</char>會堂裏教訓人說的。   
 <verse eid="JHN 6:59"/></para>
-  <para style="s1">永生的話語  
+  <para style="s1" vid="JHN 6:59">永生的話語  
 </para>
   <para style="p"><verse number="60" style="v" sid="JHN 6:60"/>他的門徒中有好些人聽見了，就說：「這話甚難，誰能聽呢？」  
 <verse eid="JHN 6:60"/><verse number="61" style="v" sid="JHN 6:61"/>耶穌心裏知道門徒為這話議論，就對他們說：「這話是叫你們厭棄<note style="f" caller="-"> <char style="fr" closed="false">6:61 </char><char style="ft" closed="false">原文是跌倒</char></note>嗎？  
@@ -385,7 +385,7 @@
 <verse eid="JHN 6:68"/><verse number="69" style="v" sid="JHN 6:69"/>我們已經信了，又知道你是上帝的聖者。」  
 <verse eid="JHN 6:69"/><verse number="70" style="v" sid="JHN 6:70"/>耶穌說：「我不是揀選了你們十二個門徒嗎？但你們中間有一個是魔鬼。」  
 <verse eid="JHN 6:70"/><verse number="71" style="v" sid="JHN 6:71"/>耶穌這話是指着<char style="pn" closed="true">加略</char>人<char style="pn" closed="true">西門</char>的兒子<char style="pn" closed="true">猶大</char>說的；他本是十二個門徒裏的一個，後來要賣耶穌的。   
-<verse eid="JHN 6:71"/><verse eid="JHN 6:71"/></para>
+<verse eid="JHN 6:71"/></para>
   <chapter eid="JHN 6"/>
   <chapter number="7" style="c" sid="JHN 7"/>
   <para style="s1">耶穌的兄弟不信  
@@ -400,7 +400,7 @@
 <verse eid="JHN 7:7"/><verse number="8" style="v" sid="JHN 7:8"/>你們上去過節吧，我現在不上去過這節，因為我的時候還沒有滿。」  
 <verse eid="JHN 7:8"/><verse number="9" style="v" sid="JHN 7:9"/>耶穌說了這話，仍舊住在<char style="pn" closed="true">加利利</char>。   
 <verse eid="JHN 7:9"/></para>
-  <para style="s1">耶穌過住棚節  
+  <para style="s1" vid="JHN 7:9">耶穌過住棚節  
 </para>
   <para style="p"><verse number="10" style="v" sid="JHN 7:10"/>但他弟兄上去以後，他也上去過節，不是明去，似乎是暗去的。  
 <verse eid="JHN 7:10"/><verse number="11" style="v" sid="JHN 7:11"/>正在節期，<char style="pn" closed="true">猶太</char>人尋找耶穌，說：「他在哪裏？」  
@@ -419,7 +419,7 @@
 <verse eid="JHN 7:22"/><verse number="23" style="v" sid="JHN 7:23"/>人若在安息日受割禮，免得違背<char style="pn" closed="true">摩西</char>的律法，我在安息日叫一個人全然好了，你們就向我生氣嗎？  
 <verse eid="JHN 7:23"/><verse number="24" style="v" sid="JHN 7:24"/>不可按外貌斷定是非，總要按公平斷定是非。」   
 <verse eid="JHN 7:24"/></para>
-  <para style="s1">這是基督嗎？  
+  <para style="s1" vid="JHN 7:24">這是基督嗎？  
 </para>
   <para style="p"><verse number="25" style="v" sid="JHN 7:25"/><char style="pn" closed="true">耶路撒冷</char>人中有的說：「這不是他們想要殺的人嗎？  
 <verse eid="JHN 7:25"/><verse number="26" style="v" sid="JHN 7:26"/>你看他還明明地講道，他們也不向他說甚麼，難道官長真知道這是基督嗎？  
@@ -429,7 +429,7 @@
 <verse eid="JHN 7:29"/><verse number="30" style="v" sid="JHN 7:30"/>他們就想要捉拿耶穌；只是沒有人下手，因為他的時候還沒有到。  
 <verse eid="JHN 7:30"/><verse number="31" style="v" sid="JHN 7:31"/>但眾人中間有好些信他的，說：「基督來的時候，他所行的神蹟豈能比這人所行的更多嗎？」   
 <verse eid="JHN 7:31"/></para>
-  <para style="s1">差役捉拿耶穌  
+  <para style="s1" vid="JHN 7:31">差役捉拿耶穌  
 </para>
   <para style="p"><verse number="32" style="v" sid="JHN 7:32"/>法利賽人聽見眾人為耶穌這樣紛紛議論，祭司長和法利賽人就打發差役去捉拿他。  
 <verse eid="JHN 7:32"/><verse number="33" style="v" sid="JHN 7:33"/>於是耶穌說：「我還有不多的時候和你們同在，以後就回到差我來的那裏去。  
@@ -437,13 +437,13 @@
 <verse eid="JHN 7:34"/><verse number="35" style="v" sid="JHN 7:35"/><char style="pn" closed="true">猶太</char>人就彼此對問說：「這人要往哪裏去，叫我們找不着呢？難道他要往散住<char style="pn" closed="true">希臘</char>中的<char style="pn" closed="true">猶太</char>人那裏去教訓<char style="pn" closed="true">希臘</char>人嗎？  
 <verse eid="JHN 7:35"/><verse number="36" style="v" sid="JHN 7:36"/>他說：『你們要找我，卻找不着；我所在的地方，你們不能到』，這話是甚麼意思呢？」   
 <verse eid="JHN 7:36"/></para>
-  <para style="s1">活水的江河  
+  <para style="s1" vid="JHN 7:36">活水的江河  
 </para>
   <para style="p"><verse number="37" style="v" sid="JHN 7:37"/>節期的末日，就是最大之日，耶穌站着高聲說：「人若渴了，可以到我這裏來喝。  
 <verse eid="JHN 7:37"/><verse number="38" style="v" sid="JHN 7:38"/>信我的人就如經上所說：『從他腹中要流出活水的江河來。』」  
 <verse eid="JHN 7:38"/><verse number="39" style="v" sid="JHN 7:39"/>耶穌這話是指着信他之人要受<char style="add" closed="true">聖</char>靈說的。那時還沒有<char style="add" closed="true">賜下聖</char>靈<char style="add" closed="true">來</char>，因為耶穌尚未得着榮耀。   
 <verse eid="JHN 7:39"/></para>
-  <para style="s1">群眾因耶穌而紛爭  
+  <para style="s1" vid="JHN 7:39">群眾因耶穌而紛爭  
 </para>
   <para style="p"><verse number="40" style="v" sid="JHN 7:40"/>眾人聽見這話，有的說：「這真是那先知。」  
 <verse eid="JHN 7:40"/><verse number="41" style="v" sid="JHN 7:41"/>有的說：「這是基督。」但也有的說：「基督豈是從<char style="pn" closed="true">加利利</char>出來的嗎？  
@@ -451,7 +451,7 @@
 <verse eid="JHN 7:42"/><verse number="43" style="v" sid="JHN 7:43"/>於是眾人因着耶穌起了紛爭。  
 <verse eid="JHN 7:43"/><verse number="44" style="v" sid="JHN 7:44"/>其中有人要捉拿他，只是無人下手。   
 <verse eid="JHN 7:44"/></para>
-  <para style="s1">猶太領袖的不信  
+  <para style="s1" vid="JHN 7:44">猶太領袖的不信  
 </para>
   <para style="p"><verse number="45" style="v" sid="JHN 7:45"/>差役回到祭司長和法利賽人那裏。他們對差役說：「你們為甚麼沒有帶他來呢？」  
 <verse eid="JHN 7:45"/><verse number="46" style="v" sid="JHN 7:46"/>差役回答說：「從來沒有像他這樣說話的！」  
@@ -461,7 +461,7 @@
 <verse eid="JHN 7:49"/><verse number="50" style="v" sid="JHN 7:50"/>內中有<char style="pn" closed="true">尼哥德慕</char>，就是從前去見耶穌的，對他們說：  
 <verse eid="JHN 7:50"/><verse number="51" style="v" sid="JHN 7:51"/>「不先聽本人的口供，不知道他所做的事，難道我們的律法還定他的罪嗎？」  
 <verse eid="JHN 7:51"/><verse number="52" style="v" sid="JHN 7:52"/>他們回答說：「你也是出於<char style="pn" closed="true">加利利</char>嗎？你且去查考，就可知道<char style="pn" closed="true">加利利</char>沒有出過先知。」   
-<verse eid="JHN 7:52"/><verse eid="JHN 7:52"/></para>
+<verse eid="JHN 7:52"/></para>
   <chapter eid="JHN 7"/>
   <chapter number="8" style="c" sid="JHN 8"/>
   <para style="s1">行淫時被捉的女人  
@@ -478,7 +478,7 @@
 <verse eid="JHN 8:9"/><verse number="10" style="v" sid="JHN 8:10"/>耶穌就直起腰來，對她說：「婦人，那些人在哪裏呢？沒有人定你的罪嗎？」  
 <verse eid="JHN 8:10"/><verse number="11" style="v" sid="JHN 8:11"/>她說：「主啊，沒有。」耶穌說：「我也不定你的罪。去吧，從此不要再犯罪了！」   
 <verse eid="JHN 8:11"/></para>
-  <para style="s1">耶穌是世界的光  
+  <para style="s1" vid="JHN 8:11">耶穌是世界的光  
 </para>
   <para style="p"><verse number="12" style="v" sid="JHN 8:12"/>耶穌又對眾人說：「我是世界的光。跟從我的，就不在黑暗裏走，必要得着生命的光。」  
 <verse eid="JHN 8:12"/><verse number="13" style="v" sid="JHN 8:13"/>法利賽人對他說：「你是為自己作見證，你的見證不真。」  
@@ -490,7 +490,7 @@
 <verse eid="JHN 8:18"/><verse number="19" style="v" sid="JHN 8:19"/>他們就問他說：「你的父在哪裏？」耶穌回答說：「你們不認識我，也不認識我的父；若是認識我，也就認識我的父。」  
 <verse eid="JHN 8:19"/><verse number="20" style="v" sid="JHN 8:20"/>這些話是耶穌在殿裏的庫房、教訓人時所說的，也沒有人拿他，因為他的時候還沒有到。   
 <verse eid="JHN 8:20"/></para>
-  <para style="s1">我所去的地方你們不能到  
+  <para style="s1" vid="JHN 8:20">我所去的地方你們不能到  
 </para>
   <para style="p"><verse number="21" style="v" sid="JHN 8:21"/>耶穌又對他們說：「我要去了，你們要找我，並且你們要死在罪中。我所去的地方，你們不能到。」  
 <verse eid="JHN 8:21"/><verse number="22" style="v" sid="JHN 8:22"/><char style="pn" closed="true">猶太</char>人說：「他說『我所去的地方，你們不能到』，難道他要自盡嗎？」  
@@ -503,7 +503,7 @@
 <verse eid="JHN 8:28"/><verse number="29" style="v" sid="JHN 8:29"/>那差我來的是與我同在；他沒有撇下我獨自在這裏，因為我常做他所喜悅的事。」  
 <verse eid="JHN 8:29"/><verse number="30" style="v" sid="JHN 8:30"/>耶穌說這話的時候，就有許多人信他。   
 <verse eid="JHN 8:30"/></para>
-  <para style="s1">真理必使你們得自由  
+  <para style="s1" vid="JHN 8:30">真理必使你們得自由  
 </para>
   <para style="p"><verse number="31" style="v" sid="JHN 8:31"/>耶穌對信他的<char style="pn" closed="true">猶太</char>人說：「你們若常常遵守我的道，就真是我的門徒；  
 <verse eid="JHN 8:31"/><verse number="32" style="v" sid="JHN 8:32"/>你們必曉得真理，真理必叫你們得以自由。」  
@@ -514,7 +514,7 @@
 <verse eid="JHN 8:36"/><verse number="37" style="v" sid="JHN 8:37"/>我知道你們是<char style="pn" closed="true">亞伯拉罕</char>的子孫，你們卻想要殺我，因為你們心裏容不下我的道。  
 <verse eid="JHN 8:37"/><verse number="38" style="v" sid="JHN 8:38"/>我所說的是在我父那裏看見的；你們所行的是在你們的父那裏聽見的。」   
 <verse eid="JHN 8:38"/></para>
-  <para style="s1">你們的父是魔鬼  
+  <para style="s1" vid="JHN 8:38">你們的父是魔鬼  
 </para>
   <para style="p"><verse number="39" style="v" sid="JHN 8:39"/>他們說：「我們的父就是<char style="pn" closed="true">亞伯拉罕</char>。」耶穌說：「你們若是<char style="pn" closed="true">亞伯拉罕</char>的兒子，就必行<char style="pn" closed="true">亞伯拉罕</char>所行的事。  
 <verse eid="JHN 8:39"/><verse number="40" style="v" sid="JHN 8:40"/>我將在上帝那裏所聽見的真理告訴了你們，現在你們卻想要殺我，這不是<char style="pn" closed="true">亞伯拉罕</char>所行的事。  
@@ -526,7 +526,7 @@
 <verse eid="JHN 8:45"/><verse number="46" style="v" sid="JHN 8:46"/>你們中間誰能指證我有罪呢？我既然將真理告訴你們，為甚麼不信我呢？  
 <verse eid="JHN 8:46"/><verse number="47" style="v" sid="JHN 8:47"/>出於上帝的，必聽上帝的話；你們不聽，因為你們不是出於上帝。」   
 <verse eid="JHN 8:47"/></para>
-  <para style="s1">還沒有亞伯拉罕就有了我  
+  <para style="s1" vid="JHN 8:47">還沒有亞伯拉罕就有了我  
 </para>
   <para style="p"><verse number="48" style="v" sid="JHN 8:48"/><char style="pn" closed="true">猶太</char>人回答說：「我們說你是<char style="pn" closed="true">撒馬利亞</char>人，並且是鬼附着的，這話豈不正對嗎？」  
 <verse eid="JHN 8:48"/><verse number="49" style="v" sid="JHN 8:49"/>耶穌說：「我不是鬼附着的；我尊敬我的父，你們倒輕慢我。  
@@ -540,7 +540,7 @@
 <verse eid="JHN 8:56"/><verse number="57" style="v" sid="JHN 8:57"/><char style="pn" closed="true">猶太</char>人說：「你還沒有五十歲，豈見過<char style="pn" closed="true">亞伯拉罕</char>呢？」  
 <verse eid="JHN 8:57"/><verse number="58" style="v" sid="JHN 8:58"/>耶穌說：「我實實在在地告訴你們，還沒有<char style="pn" closed="true">亞伯拉罕</char>就有了我。」  
 <verse eid="JHN 8:58"/><verse number="59" style="v" sid="JHN 8:59"/>於是他們拿石頭要打他；耶穌卻躲藏，從殿裏出去了。   
-<verse eid="JHN 8:59"/><verse eid="JHN 8:59"/></para>
+<verse eid="JHN 8:59"/></para>
   <chapter eid="JHN 8"/>
   <chapter number="9" style="c" sid="JHN 9"/>
   <para style="s1">治好生來瞎眼的  
@@ -558,7 +558,7 @@
 <verse eid="JHN 9:10"/><verse number="11" style="v" sid="JHN 9:11"/>他回答說：「有一個人，名叫耶穌，他和泥抹我的眼睛，對我說：『你往<char style="pn" closed="true">西羅亞</char><char style="add" closed="true">池子</char>去洗。』我去一洗，就看見了。」  
 <verse eid="JHN 9:11"/><verse number="12" style="v" sid="JHN 9:12"/>他們說：「那個人在哪裏？」他說：「我不知道。」   
 <verse eid="JHN 9:12"/></para>
-  <para style="s1">法利賽人盤問醫治的事  
+  <para style="s1" vid="JHN 9:12">法利賽人盤問醫治的事  
 </para>
   <para style="p"><verse number="13" style="v" sid="JHN 9:13"/>他們把從前瞎眼的人帶到法利賽人那裏。  
 <verse eid="JHN 9:13"/><verse number="14" style="v" sid="JHN 9:14"/>耶穌和泥開他眼睛的日子是安息日。  
@@ -583,7 +583,7 @@
 <verse eid="JHN 9:32"/><verse number="33" style="v" sid="JHN 9:33"/>這人若不是從上帝來的，甚麼也不能做。」  
 <verse eid="JHN 9:33"/><verse number="34" style="v" sid="JHN 9:34"/>他們回答說：「你全然生在罪孽中，還要教訓我們嗎？」於是把他趕出去了。   
 <verse eid="JHN 9:34"/></para>
-  <para style="s1">靈性的盲目  
+  <para style="s1" vid="JHN 9:34">靈性的盲目  
 </para>
   <para style="p"><verse number="35" style="v" sid="JHN 9:35"/>耶穌聽說他們把他趕出去，後來遇見他，就說：「你信上帝的兒子嗎？」  
 <verse eid="JHN 9:35"/><verse number="36" style="v" sid="JHN 9:36"/>他回答說：「主啊，誰是上帝的兒子，叫我信他呢？」  
@@ -592,7 +592,7 @@
 <verse eid="JHN 9:38"/><verse number="39" style="v" sid="JHN 9:39"/>耶穌說：「我為審判到這世上來，叫不能看見的，可以看見；能看見的，反瞎了眼。」  
 <verse eid="JHN 9:39"/><verse number="40" style="v" sid="JHN 9:40"/>同他在那裏的法利賽人聽見這話，就說：「難道我們也瞎了眼嗎？」  
 <verse eid="JHN 9:40"/><verse number="41" style="v" sid="JHN 9:41"/>耶穌對他們說：「你們若瞎了眼，就沒有罪了；但如今你們說『我們能看見』，<char style="add" closed="true">所以</char>你們的罪還在。」   
-<verse eid="JHN 9:41"/><verse eid="JHN 9:41"/></para>
+<verse eid="JHN 9:41"/></para>
   <chapter eid="JHN 9"/>
   <chapter number="10" style="c" sid="JHN 10"/>
   <para style="s1">羊圈的比喻  
@@ -604,7 +604,7 @@
 <verse eid="JHN 10:4"/><verse number="5" style="v" sid="JHN 10:5"/>羊不跟着生人；因為不認得他的聲音， 必要逃跑。」  
 <verse eid="JHN 10:5"/><verse number="6" style="v" sid="JHN 10:6"/>耶穌將這比喻告訴他們，但他們不明白所說的是甚麼意思。   
 <verse eid="JHN 10:6"/></para>
-  <para style="s1">好牧人耶穌  
+  <para style="s1" vid="JHN 10:6">好牧人耶穌  
 </para>
   <para style="p"><verse number="7" style="v" sid="JHN 10:7"/>所以，耶穌又對他們說：「我實實在在地告訴你們，我就是羊的門。  
 <verse eid="JHN 10:7"/><verse number="8" style="v" sid="JHN 10:8"/>凡在我以先來的都是賊，是強盜；羊卻不聽他們。  
@@ -623,7 +623,7 @@
 <verse eid="JHN 10:19"/><verse number="20" style="v" sid="JHN 10:20"/>內中有好些人說：「他是被鬼附着，而且瘋了，為甚麼聽他呢？」  
 <verse eid="JHN 10:20"/><verse number="21" style="v" sid="JHN 10:21"/>又有人說：「這不是鬼附之人所說的話。鬼豈能叫瞎子的眼睛開了呢？」   
 <verse eid="JHN 10:21"/></para>
-  <para style="s1">被猶太人棄絕  
+  <para style="s1" vid="JHN 10:21">被猶太人棄絕  
 </para>
   <para style="p"><verse number="22" style="v" sid="JHN 10:22"/>在<char style="pn" closed="true">耶路撒冷</char>有修殿節，是冬天的時候。  
 <verse eid="JHN 10:22"/><verse number="23" style="v" sid="JHN 10:23"/>耶穌在殿裏<char style="pn" closed="true">所羅門</char>的廊下行走。  
@@ -648,7 +648,7 @@
   <para style="p"><verse number="40" style="v" sid="JHN 10:40"/>耶穌又往<char style="pn" closed="true">約旦河</char>外去，到了<char style="pn" closed="true">約翰</char>起初施洗的地方，就住在那裏。  
 <verse eid="JHN 10:40"/><verse number="41" style="v" sid="JHN 10:41"/>有許多人來到他那裏。他們說：「<char style="pn" closed="true">約翰</char>一件神蹟沒有行過，但<char style="pn" closed="true">約翰</char>指着這人所說的一切話都是真的。」  
 <verse eid="JHN 10:41"/><verse number="42" style="v" sid="JHN 10:42"/>在那裏，信耶穌的人就多了。   
-<verse eid="JHN 10:42"/><verse eid="JHN 10:42"/></para>
+<verse eid="JHN 10:42"/></para>
   <chapter eid="JHN 10"/>
   <chapter number="11" style="c" sid="JHN 11"/>
   <para style="s1">拉撒路的死  
@@ -670,7 +670,7 @@
 <verse eid="JHN 11:14"/><verse number="15" style="v" sid="JHN 11:15"/>我沒有在那裏就歡喜，這是為你們的緣故，好叫你們相信。<char style="add" closed="true">如今</char>我們可以往他那裏去吧。」  
 <verse eid="JHN 11:15"/><verse number="16" style="v" sid="JHN 11:16"/><char style="pn" closed="true">多馬</char>，又稱為<char style="pn" closed="true">低土馬</char>，就對那同作門徒的說：「我們也去和他同死吧。」   
 <verse eid="JHN 11:16"/></para>
-  <para style="s1">復活在我，生命在我  
+  <para style="s1" vid="JHN 11:16">復活在我，生命在我  
 </para>
   <para style="p"><verse number="17" style="v" sid="JHN 11:17"/>耶穌到了，就知道<char style="pn" closed="true">拉撒路</char>在墳墓裏已經四天了。  
 <verse eid="JHN 11:17"/><verse number="18" style="v" sid="JHN 11:18"/><char style="pn" closed="true">伯大尼</char>離<char style="pn" closed="true">耶路撒冷</char>不遠，約有六里路。  
@@ -684,7 +684,7 @@
 <verse eid="JHN 11:25"/><verse number="26" style="v" sid="JHN 11:26"/>凡活着信我的人必永遠不死。你信這話嗎？」  
 <verse eid="JHN 11:26"/><verse number="27" style="v" sid="JHN 11:27"/><char style="pn" closed="true">馬大</char>說：「主啊，是的，我信你是基督，是上帝的兒子，就是那要臨到世界的。」   
 <verse eid="JHN 11:27"/></para>
-  <para style="s1">耶穌哭了  
+  <para style="s1" vid="JHN 11:27">耶穌哭了  
 </para>
   <para style="p"><verse number="28" style="v" sid="JHN 11:28"/><char style="pn" closed="true">馬大</char>說了這話，就回去暗暗地叫她妹子<char style="pn" closed="true">馬利亞</char>，說：「夫子來了，叫你。」  
 <verse eid="JHN 11:28"/><verse number="29" style="v" sid="JHN 11:29"/><char style="pn" closed="true">馬利亞</char>聽見了，就急忙起來，到耶穌那裏去。  
@@ -697,7 +697,7 @@
 <verse eid="JHN 11:35"/><verse number="36" style="v" sid="JHN 11:36"/><char style="pn" closed="true">猶太</char>人就說：「你看他愛這人是何等懇切。」  
 <verse eid="JHN 11:36"/><verse number="37" style="v" sid="JHN 11:37"/>其中有人說：「他既然開了瞎子的眼睛，豈不能叫這人不死嗎？」   
 <verse eid="JHN 11:37"/></para>
-  <para style="s1">拉撒路復活  
+  <para style="s1" vid="JHN 11:37">拉撒路復活  
 </para>
   <para style="p"><verse number="38" style="v" sid="JHN 11:38"/>耶穌又心裏悲歎，來到墳墓前；那墳墓是個洞，有一塊石頭擋着。  
 <verse eid="JHN 11:38"/><verse number="39" style="v" sid="JHN 11:39"/>耶穌說：「你們把石頭挪開。」那死人的姊姊<char style="pn" closed="true">馬大</char>對他說：「主啊，他現在必是臭了，因為他<char style="add" closed="true">死了</char>已經四天了。」  
@@ -707,9 +707,9 @@
 <verse eid="JHN 11:42"/><verse number="43" style="v" sid="JHN 11:43"/>說了這話，就大聲呼叫說：「<char style="pn" closed="true">拉撒路</char>出來！」  
 <verse eid="JHN 11:43"/><verse number="44" style="v" sid="JHN 11:44"/>那死人就出來了，手腳裹着布，臉上包着手巾。耶穌對他們說：「解開，叫他走！」   
 <verse eid="JHN 11:44"/></para>
-  <para style="s1">殺害耶穌的陰謀  
+  <para style="s1" vid="JHN 11:44">殺害耶穌的陰謀  
 </para>
-  <para style="r">（太26‧1－5；可14‧1－2；路22‧1－2）  
+  <para style="r" vid="JHN 11:44">（太26‧1－5；可14‧1－2；路22‧1－2）  
 </para>
   <para style="p"><verse number="45" style="v" sid="JHN 11:45"/>那些來看<char style="pn" closed="true">馬利亞</char>的<char style="pn" closed="true">猶太</char>人見了耶穌所做的事，就多有信他的；  
 <verse eid="JHN 11:45"/><verse number="46" style="v" sid="JHN 11:46"/>但其中也有去見法利賽人的，將耶穌所做的事告訴他們。  
@@ -726,7 +726,7 @@
   <para style="p"><verse number="55" style="v" sid="JHN 11:55"/><char style="pn" closed="true">猶太</char>人的逾越<char style="add" closed="true">節</char>近了，有許多人從鄉下上<char style="pn" closed="true">耶路撒冷</char>去，要在節前潔淨自己。  
 <verse eid="JHN 11:55"/><verse number="56" style="v" sid="JHN 11:56"/>他們就尋找耶穌，站在殿裏彼此說：「你們的意思如何，他不來過節嗎？」  
 <verse eid="JHN 11:56"/><verse number="57" style="v" sid="JHN 11:57"/>那時，祭司長和法利賽人早已吩咐說，若有人知道耶穌在哪裏，就要報明，好去拿他。   
-<verse eid="JHN 11:57"/><verse eid="JHN 11:57"/></para>
+<verse eid="JHN 11:57"/></para>
   <chapter eid="JHN 11"/>
   <chapter number="12" style="c" sid="JHN 12"/>
   <para style="s1">在伯大尼受膏  
@@ -742,35 +742,35 @@
 <verse eid="JHN 12:6"/><verse number="7" style="v" sid="JHN 12:7"/>耶穌說：「由她吧！她是為我安葬之日存留的。  
 <verse eid="JHN 12:7"/><verse number="8" style="v" sid="JHN 12:8"/>因為常有窮人和你們同在，只是你們不常有我。」   
 <verse eid="JHN 12:8"/></para>
-  <para style="s1">殺害拉撒路的陰謀  
+  <para style="s1" vid="JHN 12:8">殺害拉撒路的陰謀  
 </para>
   <para style="p"><verse number="9" style="v" sid="JHN 12:9"/>有許多<char style="pn" closed="true">猶太</char>人知道耶穌在那裏，就來了，不但是為耶穌的緣故，也是要看他從死裏所復活的<char style="pn" closed="true">拉撒路</char>。  
 <verse eid="JHN 12:9"/><verse number="10" style="v" sid="JHN 12:10"/>但祭司長商議連<char style="pn" closed="true">拉撒路</char>也要殺了；  
 <verse eid="JHN 12:10"/><verse number="11" style="v" sid="JHN 12:11"/>因有好些<char style="pn" closed="true">猶太</char>人為<char style="pn" closed="true">拉撒路</char>的緣故，回去信了耶穌。   
 <verse eid="JHN 12:11"/></para>
-  <para style="s1">光榮地進耶路撒冷  
+  <para style="s1" vid="JHN 12:11">光榮地進耶路撒冷  
 </para>
-  <para style="r">（太21‧1－11；可11‧1－11；路19‧28－40）  
+  <para style="r" vid="JHN 12:11">（太21‧1－11；可11‧1－11；路19‧28－40）  
 </para>
   <para style="p"><verse number="12" style="v" sid="JHN 12:12"/>第二天，有許多上來過節的人聽見耶穌將到<char style="pn" closed="true">耶路撒冷</char>，  
 <verse eid="JHN 12:12"/><verse number="13" style="v" sid="JHN 12:13"/>就拿着棕樹枝出去迎接他，喊着說：  
 </para>
-  <para style="q1">和散那！  
+  <para style="q1" vid="JHN 12:13">和散那！  
 </para>
-  <para style="q1">奉主名來的<char style="pn" closed="true">以色列</char>王是應當稱頌的！   
+  <para style="q1" vid="JHN 12:13">奉主名來的<char style="pn" closed="true">以色列</char>王是應當稱頌的！   
 <verse eid="JHN 12:13"/></para>
   <para style="m"><verse number="14" style="v" sid="JHN 12:14"/>耶穌得了一個驢駒，就騎上，如<char style="add" closed="true">經</char>上所記的說：   
 <verse eid="JHN 12:14"/></para>
   <para style="q1"><verse number="15" style="v" sid="JHN 12:15"/><char style="pn" closed="true">錫安</char>的民<note style="f" caller="-"> <char style="fr" closed="false">12:15 </char><char style="ft" closed="false">原文是女子</char></note>哪，不要懼怕！  
 </para>
-  <para style="q1">你的王騎着驢駒來了。   
+  <para style="q1" vid="JHN 12:15">你的王騎着驢駒來了。   
 <verse eid="JHN 12:15"/></para>
   <para style="p"><verse number="16" style="v" sid="JHN 12:16"/>這些事門徒起先不明白，等到耶穌得了榮耀以後才想起這話是指着他寫的，並且眾人果然向他這樣行了。  
 <verse eid="JHN 12:16"/><verse number="17" style="v" sid="JHN 12:17"/>當耶穌呼喚<char style="pn" closed="true">拉撒路</char>，叫他從死復活出墳墓的時候，同耶穌在那裏的眾人就作見證。  
 <verse eid="JHN 12:17"/><verse number="18" style="v" sid="JHN 12:18"/>眾人因聽見耶穌行了這神蹟，就去迎接他。  
 <verse eid="JHN 12:18"/><verse number="19" style="v" sid="JHN 12:19"/>法利賽人彼此說：「看哪，你們是徒勞無益，世人都隨從他去了。」   
 <verse eid="JHN 12:19"/></para>
-  <para style="s1">希臘人求見耶穌  
+  <para style="s1" vid="JHN 12:19">希臘人求見耶穌  
 </para>
   <para style="p"><verse number="20" style="v" sid="JHN 12:20"/>那時，上來過節禮拜的人中，有幾個<char style="pn" closed="true">希臘</char>人。  
 <verse eid="JHN 12:20"/><verse number="21" style="v" sid="JHN 12:21"/>他們來見<char style="pn" closed="true">加利利</char>、<char style="pn" closed="true">伯賽大</char>的<char style="pn" closed="true">腓力</char>，求他說：「先生，我們願意見耶穌。」  
@@ -780,7 +780,7 @@
 <verse eid="JHN 12:24"/><verse number="25" style="v" sid="JHN 12:25"/>愛惜自己生命的，就失喪生命；在這世上恨惡自己生命的，就要保守生命到永生。  
 <verse eid="JHN 12:25"/><verse number="26" style="v" sid="JHN 12:26"/>若有人服事我，就當跟從我；我在哪裏，服事我的人也要在那裏；若有人服事我，我父必尊重他。」   
 <verse eid="JHN 12:26"/></para>
-  <para style="s1">人子必須被舉起來  
+  <para style="s1" vid="JHN 12:26">人子必須被舉起來  
 </para>
   <para style="p"><verse number="27" style="v" sid="JHN 12:27"/>「我現在心裏憂愁，我說甚麼才好呢？父啊，救我脫離這時候；但我原是為這時候來的。  
 <verse eid="JHN 12:27"/><verse number="28" style="v" sid="JHN 12:28"/>父啊，願你榮耀你的名！」當時就有聲音從天上來，說：「我已經榮耀了我的名，還要再榮耀。」  
@@ -793,33 +793,33 @@
 <verse eid="JHN 12:34"/><verse number="35" style="v" sid="JHN 12:35"/>耶穌對他們說：「光在你們中間還有不多的時候，應當趁着有光行走，免得黑暗臨到你們；那在黑暗裏行走的，不知道往何處去。  
 <verse eid="JHN 12:35"/><verse number="36" style="v" sid="JHN 12:36"/>你們應當趁着有光，信從這光，使你們成為光明之子。」  
 </para>
-  <para style="s1">猶太人的不信  
+  <para style="s1" vid="JHN 12:36">猶太人的不信  
 </para>
-  <para style="p">耶穌說了這話，就離開他們隱藏了。  
+  <para style="p" vid="JHN 12:36">耶穌說了這話，就離開他們隱藏了。  
 <verse eid="JHN 12:36"/><verse number="37" style="v" sid="JHN 12:37"/>他雖然在他們面前行了許多神蹟，他們還是不信他。  
 <verse eid="JHN 12:37"/><verse number="38" style="v" sid="JHN 12:38"/>這是要應驗先知<char style="pn" closed="true">以賽亞</char>的話，說：  
 </para>
-  <para style="q1">主啊，我們所傳的有誰信呢？  
+  <para style="q1" vid="JHN 12:38">主啊，我們所傳的有誰信呢？  
 </para>
-  <para style="q1">主的膀臂向誰顯露呢？   
+  <para style="q1" vid="JHN 12:38">主的膀臂向誰顯露呢？   
 <verse eid="JHN 12:38"/></para>
   <para style="m"><verse number="39" style="v" sid="JHN 12:39"/>他們所以不能信，因為<char style="pn" closed="true">以賽亞</char>又說：   
 <verse eid="JHN 12:39"/></para>
   <para style="q1"><verse number="40" style="v" sid="JHN 12:40"/>主叫他們瞎了眼，  
 </para>
-  <para style="q1">硬了心，  
+  <para style="q1" vid="JHN 12:40">硬了心，  
 </para>
-  <para style="q1">免得他們眼睛看見，  
+  <para style="q1" vid="JHN 12:40">免得他們眼睛看見，  
 </para>
-  <para style="q1">心裏明白，回轉過來，  
+  <para style="q1" vid="JHN 12:40">心裏明白，回轉過來，  
 </para>
-  <para style="q1">我就醫治他們。   
+  <para style="q1" vid="JHN 12:40">我就醫治他們。   
 <verse eid="JHN 12:40"/></para>
   <para style="p"><verse number="41" style="v" sid="JHN 12:41"/><char style="pn" closed="true">以賽亞</char>因為看見他的榮耀，就指着他說這話。  
 <verse eid="JHN 12:41"/><verse number="42" style="v" sid="JHN 12:42"/>雖然如此，官長中卻有好些信他的，只因法利賽人的緣故，就不承認，恐怕被趕出會堂。  
 <verse eid="JHN 12:42"/><verse number="43" style="v" sid="JHN 12:43"/>這是因他們愛人的榮耀過於愛上帝的榮耀。   
 <verse eid="JHN 12:43"/></para>
-  <para style="s1">耶穌的話要審判人  
+  <para style="s1" vid="JHN 12:43">耶穌的話要審判人  
 </para>
   <para style="p"><verse number="44" style="v" sid="JHN 12:44"/>耶穌大聲說：「信我的，不是信我，乃是信那差我來的。  
 <verse eid="JHN 12:44"/><verse number="45" style="v" sid="JHN 12:45"/>人看見我，就是看見那差我來的。  
@@ -828,7 +828,7 @@
 <verse eid="JHN 12:47"/><verse number="48" style="v" sid="JHN 12:48"/>棄絕我、不領受我話的人，有審判他的－就是我所講的道在末日要審判他。  
 <verse eid="JHN 12:48"/><verse number="49" style="v" sid="JHN 12:49"/>因為我沒有憑着自己講，惟有差我來的父已經給我命令，叫我說甚麼，講甚麼。  
 <verse eid="JHN 12:49"/><verse number="50" style="v" sid="JHN 12:50"/>我也知道他的命令就是永生。故此，我所講的話正是照着父對我所說的。」   
-<verse eid="JHN 12:50"/><verse eid="JHN 12:50"/></para>
+<verse eid="JHN 12:50"/></para>
   <chapter eid="JHN 12"/>
   <chapter number="13" style="c" sid="JHN 13"/>
   <para style="s1">耶穌為門徒洗腳  
@@ -855,9 +855,9 @@
 <verse eid="JHN 13:18"/><verse number="19" style="v" sid="JHN 13:19"/>如今事情還沒有成就，我要先告訴你們，叫你們到事情成就的時候可以信我是<char style="add" closed="true">基督</char>。  
 <verse eid="JHN 13:19"/><verse number="20" style="v" sid="JHN 13:20"/>我實實在在地告訴你們，有人接待我所差遣的，就是接待我；接待我，就是接待那差遣我的。」   
 <verse eid="JHN 13:20"/></para>
-  <para style="s1">預言自己將被出賣  
+  <para style="s1" vid="JHN 13:20">預言自己將被出賣  
 </para>
-  <para style="r">（太26‧20－25；可14‧17－21；路22‧21－23）  
+  <para style="r" vid="JHN 13:20">（太26‧20－25；可14‧17－21；路22‧21－23）  
 </para>
   <para style="p"><verse number="21" style="v" sid="JHN 13:21"/>耶穌說了這話，心裏憂愁，就明說：「我實實在在地告訴你們，你們中間有一個人要賣我了。」  
 <verse eid="JHN 13:21"/><verse number="22" style="v" sid="JHN 13:22"/>門徒彼此對看，猜不透所說的是誰。  
@@ -870,7 +870,7 @@
 <verse eid="JHN 13:28"/><verse number="29" style="v" sid="JHN 13:29"/>有人因<char style="pn" closed="true">猶大</char>帶着錢囊，以為耶穌是對他說：「你去買我們過節所應用的東西」，或是叫他拿甚麼賙濟窮人。  
 <verse eid="JHN 13:29"/><verse number="30" style="v" sid="JHN 13:30"/><char style="pn" closed="true">猶大</char>受了那點餅，立刻就出去。那時候是夜間了。   
 <verse eid="JHN 13:30"/></para>
-  <para style="s1">新的命令  
+  <para style="s1" vid="JHN 13:30">新的命令  
 </para>
   <para style="p"><verse number="31" style="v" sid="JHN 13:31"/>他既出去，耶穌就說：「如今人子得了榮耀，上帝在人子身上也得了榮耀。  
 <verse eid="JHN 13:31"/><verse number="32" style="v" sid="JHN 13:32"/>上帝要因自己榮耀人子，並且要快快地榮耀他。  
@@ -878,14 +878,14 @@
 <verse eid="JHN 13:33"/><verse number="34" style="v" sid="JHN 13:34"/>我賜給你們一條新命令，乃是叫你們彼此相愛；我怎樣愛你們，你們也要怎樣相愛。  
 <verse eid="JHN 13:34"/><verse number="35" style="v" sid="JHN 13:35"/>你們若有彼此相愛的心，眾人因此就認出你們是我的門徒了。」   
 <verse eid="JHN 13:35"/></para>
-  <para style="s1">預言彼得不認主  
+  <para style="s1" vid="JHN 13:35">預言彼得不認主  
 </para>
-  <para style="r">（太26‧ 31 －35；可14‧27 －31；路22‧31－34）  
+  <para style="r" vid="JHN 13:35">（太26‧ 31 －35；可14‧27 －31；路22‧31－34）  
 </para>
   <para style="p"><verse number="36" style="v" sid="JHN 13:36"/><char style="pn" closed="true">西門‧彼得</char>問耶穌說：「主往哪裏去？」耶穌回答說：「我所去的地方，你現在不能跟我去，後來卻要跟我去。」  
 <verse eid="JHN 13:36"/><verse number="37" style="v" sid="JHN 13:37"/><char style="pn" closed="true">彼得</char>說：「主啊，我為甚麼現在不能跟你去？我願意為你捨命！」  
 <verse eid="JHN 13:37"/><verse number="38" style="v" sid="JHN 13:38"/>耶穌說：「你願意為我捨命嗎？我實實在在地告訴你，雞叫以先，你要三次不認我。」   
-<verse eid="JHN 13:38"/><verse eid="JHN 13:38"/></para>
+<verse eid="JHN 13:38"/></para>
   <chapter eid="JHN 13"/>
   <chapter number="14" style="c" sid="JHN 14"/>
   <para style="s1">耶穌是道路、真理、生命  
@@ -905,7 +905,7 @@
 <verse eid="JHN 14:12"/><verse number="13" style="v" sid="JHN 14:13"/>你們奉我的名無論求甚麼，我必成就，叫父因兒子得榮耀。  
 <verse eid="JHN 14:13"/><verse number="14" style="v" sid="JHN 14:14"/>你們若奉我的名求甚麼，我必成就。」   
 <verse eid="JHN 14:14"/></para>
-  <para style="s1">應許賜聖靈  
+  <para style="s1" vid="JHN 14:14">應許賜聖靈  
 </para>
   <para style="p"><verse number="15" style="v" sid="JHN 14:15"/>「你們若愛我，就必遵守我的命令。  
 <verse eid="JHN 14:15"/><verse number="16" style="v" sid="JHN 14:16"/>我要求父，父就另外賜給你們一位保惠師<note style="f" caller="-"> <char style="fr" closed="false">14:16 </char><char style="ft" closed="false">或譯：訓慰師；下同</char></note>，叫他永遠與你們同在，  
@@ -925,7 +925,7 @@
 <verse eid="JHN 14:28"/><verse number="29" style="v" sid="JHN 14:29"/>現在事情還沒有成就，我預先告訴你們，叫你們到事情成就的時候就可以信。  
 <verse eid="JHN 14:29"/><verse number="30" style="v" sid="JHN 14:30"/>以後我不再和你們多說話，因為這世界的王將到。他在我裏面是毫無所有；  
 <verse eid="JHN 14:30"/><verse number="31" style="v" sid="JHN 14:31"/>但要叫世人知道我愛父，並且父怎樣吩咐我，我就怎樣行。起來，我們走吧！」   
-<verse eid="JHN 14:31"/><verse eid="JHN 14:31"/></para>
+<verse eid="JHN 14:31"/></para>
   <chapter eid="JHN 14"/>
   <chapter number="15" style="c" sid="JHN 15"/>
   <para style="s1">耶穌是真葡萄樹  
@@ -949,7 +949,7 @@
 <verse eid="JHN 15:15"/><verse number="16" style="v" sid="JHN 15:16"/>不是你們揀選了我，是我揀選了你們，並且分派你們去結果子，叫你們的果子常存，使你們奉我的名，無論向父求甚麼，他就賜給你們。  
 <verse eid="JHN 15:16"/><verse number="17" style="v" sid="JHN 15:17"/>我這樣吩咐你們，是要叫你們彼此相愛。」   
 <verse eid="JHN 15:17"/></para>
-  <para style="s1">世人的憎恨  
+  <para style="s1" vid="JHN 15:17">世人的憎恨  
 </para>
   <para style="p"><verse number="18" style="v" sid="JHN 15:18"/>「世人若恨你們，你們知道<note style="f" caller="-"> <char style="fr" closed="false">15:18 </char><char style="ft" closed="false">或譯：該知道</char></note>，恨你們以先已經恨我了。  
 <verse eid="JHN 15:18"/><verse number="19" style="v" sid="JHN 15:19"/>你們若屬世界，世界必愛屬自己的；只因你們不屬世界，乃是我從世界中揀選了你們，所以世界就恨你們。  
@@ -961,7 +961,7 @@
 <verse eid="JHN 15:24"/><verse number="25" style="v" sid="JHN 15:25"/>這要應驗他們律法上所寫的話，說：『他們無故地恨我。』  
 <verse eid="JHN 15:25"/><verse number="26" style="v" sid="JHN 15:26"/>但我要從父那裏差保惠師來，就是從父出來真理的聖靈；他來了，就要為我作見證。  
 <verse eid="JHN 15:26"/><verse number="27" style="v" sid="JHN 15:27"/>你們也要作見證，因為你們從起頭就與我同在。」   
-<verse eid="JHN 15:27"/><verse eid="JHN 15:27"/></para>
+<verse eid="JHN 15:27"/></para>
   <chapter eid="JHN 15"/>
   <chapter number="16" style="c" sid="JHN 16"/>
   <para style="p"><verse number="1" style="v" sid="JHN 16:1"/>「我已將這些事告訴你們，使你們不至於跌倒。  
@@ -969,9 +969,9 @@
 <verse eid="JHN 16:2"/><verse number="3" style="v" sid="JHN 16:3"/>他們這樣行，是因未曾認識父，也未曾認識我。  
 <verse eid="JHN 16:3"/><verse number="4" style="v" sid="JHN 16:4"/>我將這事告訴你們，是叫你們到了時候可以想起我對你們說過了。」  
 </para>
-  <para style="s1">聖靈的工作  
+  <para style="s1" vid="JHN 16:4">聖靈的工作  
 </para>
-  <para style="p">「我起先沒有將這事告訴你們，因為我與你們同在。  
+  <para style="p" vid="JHN 16:4">「我起先沒有將這事告訴你們，因為我與你們同在。  
 <verse eid="JHN 16:4"/><verse number="5" style="v" sid="JHN 16:5"/>現今我往差我來的<char style="add" closed="true">父</char>那裏去，你們中間並沒有人問我：『你往哪裏去？』  
 <verse eid="JHN 16:5"/><verse number="6" style="v" sid="JHN 16:6"/>只因我將這事告訴你們，你們就滿心憂愁。  
 <verse eid="JHN 16:6"/><verse number="7" style="v" sid="JHN 16:7"/>然而，我將真情告訴你們，我去是與你們有益的；我若不去，保惠師就不到你們這裏來；我若去，就差他來。  
@@ -985,7 +985,7 @@
 <verse eid="JHN 16:13"/><verse number="14" style="v" sid="JHN 16:14"/>他要榮耀我，因為他要將受於我的告訴你們。  
 <verse eid="JHN 16:14"/><verse number="15" style="v" sid="JHN 16:15"/>凡父所有的，都是我的；所以我說，他要將受於我的告訴你們。」   
 <verse eid="JHN 16:15"/></para>
-  <para style="s1">憂愁變為喜樂  
+  <para style="s1" vid="JHN 16:15">憂愁變為喜樂  
 </para>
   <para style="p"><verse number="16" style="v" sid="JHN 16:16"/>「等不多時，你們就不得見我；再等不多時，你們還要見我。」  
 <verse eid="JHN 16:16"/><verse number="17" style="v" sid="JHN 16:17"/>有幾個門徒就彼此說：「他對我們說：『等不多時，你們就不得見我；再等不多時，你們還要見我』；又<char style="add" closed="true">說</char>：『因我往父那裏去。』這是甚麼意思呢？」  
@@ -997,7 +997,7 @@
 <verse eid="JHN 16:22"/><verse number="23" style="v" sid="JHN 16:23"/>到那日，你們甚麼也就不問我了。我實實在在地告訴你們，你們若向父求甚麼，他必因我的名賜給你們。  
 <verse eid="JHN 16:23"/><verse number="24" style="v" sid="JHN 16:24"/>向來你們沒有奉我的名求甚麼，如今你們求，就必得着，叫你們的喜樂可以滿足。」   
 <verse eid="JHN 16:24"/></para>
-  <para style="s1">我已經勝過世界  
+  <para style="s1" vid="JHN 16:24">我已經勝過世界  
 </para>
   <para style="p"><verse number="25" style="v" sid="JHN 16:25"/>「這些事，我是用比喻對你們說的；時候將到，我不再用比喻對你們說，乃要將父明明地告訴你們。  
 <verse eid="JHN 16:25"/><verse number="26" style="v" sid="JHN 16:26"/>到那日，你們要奉我的名祈求；我並不對你們說，我要為你們求父。  
@@ -1008,7 +1008,7 @@
 <verse eid="JHN 16:30"/><verse number="31" style="v" sid="JHN 16:31"/>耶穌說：「現在你們信嗎？  
 <verse eid="JHN 16:31"/><verse number="32" style="v" sid="JHN 16:32"/>看哪，時候將到，且是已經到了，你們要分散，各歸自己的地方去，留下我獨自一人；其實我不是獨自一人，因為有父與我同在。  
 <verse eid="JHN 16:32"/><verse number="33" style="v" sid="JHN 16:33"/>我將這些事告訴你們，是要叫你們在我裏面有平安。在世上，你們有苦難；但你們可以放心，我已經勝了世界。」   
-<verse eid="JHN 16:33"/><verse eid="JHN 16:33"/></para>
+<verse eid="JHN 16:33"/></para>
   <chapter eid="JHN 16"/>
   <chapter number="17" style="c" sid="JHN 17"/>
   <para style="s1">耶穌的禱告  
@@ -1041,7 +1041,7 @@
 <verse eid="JHN 17:23"/><verse number="24" style="v" sid="JHN 17:24"/>父啊，我在哪裏，願你所賜給我的人也同我在那裏，叫他們看見你所賜給我的榮耀；因為創立世界以前，你已經愛我了。  
 <verse eid="JHN 17:24"/><verse number="25" style="v" sid="JHN 17:25"/>公義的父啊，世人未曾認識你，我卻認識你；這些人也知道你差了我來。  
 <verse eid="JHN 17:25"/><verse number="26" style="v" sid="JHN 17:26"/>我已將你的名指示他們，還要指示他們，使你所愛我的愛在他們裏面，我也在他們裏面。」   
-<verse eid="JHN 17:26"/><verse eid="JHN 17:26"/></para>
+<verse eid="JHN 17:26"/></para>
   <chapter eid="JHN 17"/>
   <chapter number="18" style="c" sid="JHN 18"/>
   <para style="s1">耶穌被捕  
@@ -1060,24 +1060,24 @@
 <verse eid="JHN 18:9"/><verse number="10" style="v" sid="JHN 18:10"/><char style="pn" closed="true">西門‧彼得</char>帶着一把刀，就拔出來，將大祭司的僕人砍了一刀，削掉他的右耳；那僕人名叫<char style="pn" closed="true">馬勒古</char>。  
 <verse eid="JHN 18:10"/><verse number="11" style="v" sid="JHN 18:11"/>耶穌就對<char style="pn" closed="true">彼得</char>說：「收刀入鞘吧，我父所給我的那杯，我豈可不喝呢？」   
 <verse eid="JHN 18:11"/></para>
-  <para style="s1">耶穌被帶到亞那面前  
+  <para style="s1" vid="JHN 18:11">耶穌被帶到亞那面前  
 </para>
   <para style="p"><verse number="12" style="v" sid="JHN 18:12"/>那隊兵和千夫長，並<char style="pn" closed="true">猶太</char>人的差役就拿住耶穌，把他捆綁了，  
 <verse eid="JHN 18:12"/><verse number="13" style="v" sid="JHN 18:13"/>先帶到<char style="pn" closed="true">亞那</char>面前，因為<char style="pn" closed="true">亞那</char>是本年作大祭司<char style="pn" closed="true">該亞法</char>的岳父。  
 <verse eid="JHN 18:13"/><verse number="14" style="v" sid="JHN 18:14"/>這<char style="pn" closed="true">該亞法</char>就是從前向<char style="pn" closed="true">猶太</char>人發議論說「一個人替百姓死是有益的」那位。   
 <verse eid="JHN 18:14"/></para>
-  <para style="s1">彼得不認耶穌  
+  <para style="s1" vid="JHN 18:14">彼得不認耶穌  
 </para>
-  <para style="r">（太26‧69－70；可14‧66－68；路22‧55－57)  
+  <para style="r" vid="JHN 18:14">（太26‧69－70；可14‧66－68；路22‧55－57)  
 </para>
   <para style="p"><verse number="15" style="v" sid="JHN 18:15"/><char style="pn" closed="true">西門‧彼得</char>跟着耶穌，還有一個門徒跟着。那門徒是大祭司所認識的，他就同耶穌進了大祭司的院子。  
 <verse eid="JHN 18:15"/><verse number="16" style="v" sid="JHN 18:16"/><char style="pn" closed="true">彼得</char>卻站在門外。大祭司所認識的那個門徒出來，和看門的使女說了一聲，就領<char style="pn" closed="true">彼得</char>進去。  
 <verse eid="JHN 18:16"/><verse number="17" style="v" sid="JHN 18:17"/>那看門的使女對<char style="pn" closed="true">彼得</char>說：「你不也是這人的門徒嗎？」他說：「我不是。」  
 <verse eid="JHN 18:17"/><verse number="18" style="v" sid="JHN 18:18"/>僕人和差役因為天冷，就生了炭火，站在那裏烤火；<char style="pn" closed="true">彼得</char>也同他們站着烤火。   
 <verse eid="JHN 18:18"/></para>
-  <para style="s1">大祭司盤問耶穌  
+  <para style="s1" vid="JHN 18:18">大祭司盤問耶穌  
 </para>
-  <para style="r">（太26‧59－66；可14‧55－64；路22‧66－71）  
+  <para style="r" vid="JHN 18:18">（太26‧59－66；可14‧55－64；路22‧66－71）  
 </para>
   <para style="p"><verse number="19" style="v" sid="JHN 18:19"/>大祭司就以耶穌的門徒和他的教訓盤問他。  
 <verse eid="JHN 18:19"/><verse number="20" style="v" sid="JHN 18:20"/>耶穌回答說：「我從來是明明地對世人說話。我常在會堂和殿裏，就是<char style="pn" closed="true">猶太</char>人聚集的地方教訓人；我在暗地裏並沒有說甚麼。  
@@ -1086,17 +1086,17 @@
 <verse eid="JHN 18:22"/><verse number="23" style="v" sid="JHN 18:23"/>耶穌說：「我若說的不是，你可以指證那不是；我若說的是，你為甚麼打我呢？」  
 <verse eid="JHN 18:23"/><verse number="24" style="v" sid="JHN 18:24"/><char style="pn" closed="true">亞那</char>就把耶穌解到大祭司<char style="pn" closed="true">該亞法</char>那裏，仍是捆着解去的。   
 <verse eid="JHN 18:24"/></para>
-  <para style="s1">彼得再次不認耶穌  
+  <para style="s1" vid="JHN 18:24">彼得再次不認耶穌  
 </para>
-  <para style="r">（太26‧71－75；可14‧69－72；路22‧58－62）  
+  <para style="r" vid="JHN 18:24">（太26‧71－75；可14‧69－72；路22‧58－62）  
 </para>
   <para style="p"><verse number="25" style="v" sid="JHN 18:25"/><char style="pn" closed="true">西門‧彼得</char>正站着烤火，有人對他說：「你不也是他的門徒嗎？」<char style="pn" closed="true">彼得</char>不承認，說：「我不是。」  
 <verse eid="JHN 18:25"/><verse number="26" style="v" sid="JHN 18:26"/>有大祭司的一個僕人，是<char style="pn" closed="true">彼得</char>削掉耳朵那人的親屬，說：「我不是看見你同他在園子裏嗎？」  
 <verse eid="JHN 18:26"/><verse number="27" style="v" sid="JHN 18:27"/><char style="pn" closed="true">彼得</char>又不承認。立時雞就叫了。   
 <verse eid="JHN 18:27"/></para>
-  <para style="s1">耶穌在彼拉多面前受審  
+  <para style="s1" vid="JHN 18:27">耶穌在彼拉多面前受審  
 </para>
-  <para style="r">（太27‧1－2，11－14；可15‧1－5；路23‧1－5）  
+  <para style="r" vid="JHN 18:27">（太27‧1－2，11－14；可15‧1－5；路23‧1－5）  
 </para>
   <para style="p"><verse number="28" style="v" sid="JHN 18:28"/>眾人將耶穌從<char style="pn" closed="true">該亞法</char>那裏往衙門內解去，那時天還早。他們自己卻不進衙門，恐怕染了污穢，不能吃逾越<char style="add" closed="true">節的筵席</char>。  
 <verse eid="JHN 18:28"/><verse number="29" style="v" sid="JHN 18:29"/><char style="pn" closed="true">彼拉多</char>就出來，到他們那裏，說：「你們告這人是為甚麼事呢？」  
@@ -1110,14 +1110,14 @@
 <verse eid="JHN 18:36"/><verse number="37" style="v" sid="JHN 18:37"/><char style="pn" closed="true">彼拉多</char>就對他說：「這樣，你是王嗎？」耶穌回答說：「你說我是王。我為此而生，也為此來到世間，特為給真理作見證。凡屬真理的人就聽我的話。」  
 <verse eid="JHN 18:37"/><verse number="38" style="v" sid="JHN 18:38"/><char style="pn" closed="true">彼拉多</char>說：「真理是甚麼呢？」  
 </para>
-  <para style="s1">耶穌被判死刑  
+  <para style="s1" vid="JHN 18:38">耶穌被判死刑  
 </para>
-  <para style="r">（太27‧15－31；可15‧6－20；路23‧13－25）  
+  <para style="r" vid="JHN 18:38">（太27‧15－31；可15‧6－20；路23‧13－25）  
 </para>
-  <para style="p">說了這話，又出來到<char style="pn" closed="true">猶太</char>人那裏，對他們說：「我查不出他有甚麼罪來。  
+  <para style="p" vid="JHN 18:38">說了這話，又出來到<char style="pn" closed="true">猶太</char>人那裏，對他們說：「我查不出他有甚麼罪來。  
 <verse eid="JHN 18:38"/><verse number="39" style="v" sid="JHN 18:39"/>但你們有個規矩，在逾越節要我給你們釋放一個人，你們要我給你們釋放<char style="pn" closed="true">猶太</char>人的王嗎？」  
 <verse eid="JHN 18:39"/><verse number="40" style="v" sid="JHN 18:40"/>他們又喊着說：「不要這人，要<char style="pn" closed="true">巴拉巴</char>！」這<char style="pn" closed="true">巴拉巴</char>是個強盜。   
-<verse eid="JHN 18:40"/><verse eid="JHN 18:40"/></para>
+<verse eid="JHN 18:40"/></para>
   <chapter eid="JHN 18"/>
   <chapter number="19" style="c" sid="JHN 19"/>
   <para style="p"><verse number="1" style="v" sid="JHN 19:1"/>當下<char style="pn" closed="true">彼拉多</char>將耶穌鞭打了。  
@@ -1139,9 +1139,9 @@
 <verse eid="JHN 19:14"/><verse number="15" style="v" sid="JHN 19:15"/>他們喊着說：「除掉他！除掉他！釘他在十字架上！」<char style="pn" closed="true">彼拉多</char>說：「我可以把你們的王釘十字架嗎？」祭司長回答說：「除了凱撒，我們沒有王。」  
 <verse eid="JHN 19:15"/><verse number="16" style="v" sid="JHN 19:16"/>於是<char style="pn" closed="true">彼拉多</char>將耶穌交給他們去釘十字架。   
 <verse eid="JHN 19:16"/></para>
-  <para style="s1">耶穌被釘十字架  
+  <para style="s1" vid="JHN 19:16">耶穌被釘十字架  
 </para>
-  <para style="r">（太27‧32－44；可15‧21－32；路23‧26－43）  
+  <para style="r" vid="JHN 19:16">（太27‧32－44；可15‧21－32；路23‧26－43）  
 </para>
   <para style="p"><verse number="17" style="v" sid="JHN 19:17"/>他們就把耶穌帶了去。耶穌背着自己的十字架出來，到了一個地方，名叫「髑髏地」，希伯來話叫<char style="pn" closed="true">各各他</char>。  
 <verse eid="JHN 19:17"/><verse number="18" style="v" sid="JHN 19:18"/>他們就在那裏釘他在十字架上，還有兩個人和他一同釘着，一邊一個，耶穌在中間。  
@@ -1153,24 +1153,24 @@
   <para style="p"><verse number="23" style="v" sid="JHN 19:23"/>兵丁既然將耶穌釘在十字架上，就拿他的衣服分為四分，每兵一分；又拿他的裏衣，這件裏衣原來沒有縫兒，是上下一片織成的。  
 <verse eid="JHN 19:23"/><verse number="24" style="v" sid="JHN 19:24"/>他們就彼此說：「我們不要撕開，只要拈鬮，看誰得着。」這要應驗經上的話說：  
 </para>
-  <para style="q1">他們分了我的外衣，  
+  <para style="q1" vid="JHN 19:24">他們分了我的外衣，  
 </para>
-  <para style="q1">為我的裏衣拈鬮。  
+  <para style="q1" vid="JHN 19:24">為我的裏衣拈鬮。  
 </para>
-  <para style="m">兵丁果然做了這事。  
+  <para style="m" vid="JHN 19:24">兵丁果然做了這事。  
 <verse eid="JHN 19:24"/><verse number="25" style="v" sid="JHN 19:25"/>站在耶穌十字架旁邊的，有他母親與他母親的姊妹，並<char style="pn" closed="true">革羅罷</char>的妻子<char style="pn" closed="true">馬利亞</char>，和<char style="pn" closed="true">抹大拉</char>的<char style="pn" closed="true">馬利亞</char>。  
 <verse eid="JHN 19:25"/><verse number="26" style="v" sid="JHN 19:26"/>耶穌見母親和他所愛的那門徒站在旁邊，就對他母親說：「母親<note style="f" caller="-"> <char style="fr" closed="false">19:26 </char><char style="ft" closed="false">原文是婦人</char></note>，看，你的兒子！」  
 <verse eid="JHN 19:26"/><verse number="27" style="v" sid="JHN 19:27"/>又對那門徒說：「看，你的母親！」從此，那門徒就接她到自己家裏去了。   
 <verse eid="JHN 19:27"/></para>
-  <para style="s1">耶穌的死  
+  <para style="s1" vid="JHN 19:27">耶穌的死  
 </para>
-  <para style="r">（太27‧45－56；可15‧33－41；路23‧44－49）  
+  <para style="r" vid="JHN 19:27">（太27‧45－56；可15‧33－41；路23‧44－49）  
 </para>
   <para style="p"><verse number="28" style="v" sid="JHN 19:28"/>這事以後，耶穌知道各樣的事已經成了，為要使經上的話應驗，就說：「我渴了。」  
 <verse eid="JHN 19:28"/><verse number="29" style="v" sid="JHN 19:29"/>有一個器皿盛滿了醋，放在那裏；他們就拿海絨蘸滿了醋，綁在牛膝草上，送到他口。  
 <verse eid="JHN 19:29"/><verse number="30" style="v" sid="JHN 19:30"/>耶穌嘗<note style="f" caller="-"> <char style="fr" closed="false">19:30 </char><char style="ft" closed="false">原文是受</char></note>了那醋，就說：「成了！」便低下頭，將靈魂交付<char style="add" closed="true">上帝</char>了。   
 <verse eid="JHN 19:30"/></para>
-  <para style="s1">肋旁被扎  
+  <para style="s1" vid="JHN 19:30">肋旁被扎  
 </para>
   <para style="p"><verse number="31" style="v" sid="JHN 19:31"/><char style="pn" closed="true">猶太</char>人因這日是預備日，又因那安息日是個大日，就求<char style="pn" closed="true">彼拉多</char>叫人打斷他們的腿，把他們拿去，免得屍首當安息日留在十字架上。  
 <verse eid="JHN 19:31"/><verse number="32" style="v" sid="JHN 19:32"/>於是兵丁來，把頭一個人的腿，並與耶穌同釘第二個人的腿，都打斷了。  
@@ -1180,16 +1180,16 @@
 <verse eid="JHN 19:35"/><verse number="36" style="v" sid="JHN 19:36"/>這些事成了，為要應驗經上的話說：「他的骨頭一根也不可折斷。」  
 <verse eid="JHN 19:36"/><verse number="37" style="v" sid="JHN 19:37"/>經上又有一句說：「他們要仰望自己所扎的人。」   
 <verse eid="JHN 19:37"/></para>
-  <para style="s1">耶穌的安葬  
+  <para style="s1" vid="JHN 19:37">耶穌的安葬  
 </para>
-  <para style="r">（太27‧57－61；可15‧42－47；路23‧50－56）  
+  <para style="r" vid="JHN 19:37">（太27‧57－61；可15‧42－47；路23‧50－56）  
 </para>
   <para style="p"><verse number="38" style="v" sid="JHN 19:38"/>這些事以後，有<char style="pn" closed="true">亞利馬太</char>人<char style="pn" closed="true">約瑟</char>，是耶穌的門徒，只因怕<char style="pn" closed="true">猶太</char>人，就暗暗地作門徒。他來求<char style="pn" closed="true">彼拉多</char>，要把耶穌的身體領去。<char style="pn" closed="true">彼拉多</char>允准，他就把耶穌的身體領去了。  
 <verse eid="JHN 19:38"/><verse number="39" style="v" sid="JHN 19:39"/>又有<char style="pn" closed="true">尼哥德慕</char>，就是先前夜裏去見耶穌的，帶着沒藥和沉香約有一百斤前來。  
 <verse eid="JHN 19:39"/><verse number="40" style="v" sid="JHN 19:40"/>他們就照<char style="pn" closed="true">猶太</char>人殯葬的規矩，把耶穌的身體用細麻布加上香料裹好了。  
 <verse eid="JHN 19:40"/><verse number="41" style="v" sid="JHN 19:41"/>在耶穌釘十字架的地方有一個園子，園子裏有一座新墳墓，是從來沒有葬過人的。  
 <verse eid="JHN 19:41"/><verse number="42" style="v" sid="JHN 19:42"/>只因是<char style="pn" closed="true">猶太</char>人的預備日，又因那墳墓近，他們就把耶穌安放在那裏。   
-<verse eid="JHN 19:42"/><verse eid="JHN 19:42"/></para>
+<verse eid="JHN 19:42"/></para>
   <chapter eid="JHN 19"/>
   <chapter number="20" style="c" sid="JHN 20"/>
   <para style="s1">耶穌復活  
@@ -1207,9 +1207,9 @@
 <verse eid="JHN 20:8"/><verse number="9" style="v" sid="JHN 20:9"/>因為他們還不明白聖經的<char style="add" closed="true">意思</char>，就是耶穌必要從死裏復活。）  
 <verse eid="JHN 20:9"/><verse number="10" style="v" sid="JHN 20:10"/>於是兩個門徒回自己的住處去了。   
 <verse eid="JHN 20:10"/></para>
-  <para style="s1">向抹大拉的馬利亞顯現  
+  <para style="s1" vid="JHN 20:10">向抹大拉的馬利亞顯現  
 </para>
-  <para style="r">（太28‧9－10；可16‧9－11）  
+  <para style="r" vid="JHN 20:10">（太28‧9－10；可16‧9－11）  
 </para>
   <para style="p"><verse number="11" style="v" sid="JHN 20:11"/><char style="pn" closed="true">馬利亞</char>卻站在墳墓外面哭。哭的時候，低頭往墳墓裏看，  
 <verse eid="JHN 20:11"/><verse number="12" style="v" sid="JHN 20:12"/>就見兩個天使，穿着白衣，在安放耶穌身體的地方坐着，一個在頭，一個在腳。  
@@ -1220,9 +1220,9 @@
 <verse eid="JHN 20:16"/><verse number="17" style="v" sid="JHN 20:17"/>耶穌說：「不要摸我，因我還沒有升上去見我的父。你往我弟兄那裏去，告訴他們說，我要升上去見我的父，也是你們的父，見我的上帝，也是你們的上帝。」  
 <verse eid="JHN 20:17"/><verse number="18" style="v" sid="JHN 20:18"/><char style="pn" closed="true">抹大拉</char>的<char style="pn" closed="true">馬利亞</char>就去告訴門徒說：「我已經看見了主。」她又將主對她說的這話告訴他們。   
 <verse eid="JHN 20:18"/></para>
-  <para style="s1">向門徒顯現  
+  <para style="s1" vid="JHN 20:18">向門徒顯現  
 </para>
-  <para style="r">（太28‧16－20；可16‧14－18；路24‧36－49）  
+  <para style="r" vid="JHN 20:18">（太28‧16－20；可16‧14－18；路24‧36－49）  
 </para>
   <para style="p"><verse number="19" style="v" sid="JHN 20:19"/>那日（就是七日的第一日）晚上，門徒所在的地方，因怕<char style="pn" closed="true">猶太</char>人，門都關了。耶穌來，站在當中，對他們說：「願你們平安！」  
 <verse eid="JHN 20:19"/><verse number="20" style="v" sid="JHN 20:20"/>說了這話，就把手和肋旁指給他們看。門徒看見主，就喜樂了。  
@@ -1230,7 +1230,7 @@
 <verse eid="JHN 20:21"/><verse number="22" style="v" sid="JHN 20:22"/>說了這話，就向他們吹一口氣，說：「你們受聖靈！  
 <verse eid="JHN 20:22"/><verse number="23" style="v" sid="JHN 20:23"/>你們赦免誰的罪，誰的罪就赦免了；你們留下誰的罪，誰的罪就留下了。」   
 <verse eid="JHN 20:23"/></para>
-  <para style="s1">耶穌和多馬  
+  <para style="s1" vid="JHN 20:23">耶穌和多馬  
 </para>
   <para style="p"><verse number="24" style="v" sid="JHN 20:24"/>那十二個門徒中，有稱為<char style="pn" closed="true">低土馬</char>的<char style="pn" closed="true">多馬</char>；耶穌來的時候，他沒有和他們同在。  
 <verse eid="JHN 20:24"/><verse number="25" style="v" sid="JHN 20:25"/>那些門徒就對他說：「我們已經看見主了。」<char style="pn" closed="true">多馬</char>卻說：「我非看見他手上的釘痕，用指頭探入那釘痕，又用手探入他的肋旁，我總不信。」  
@@ -1239,11 +1239,11 @@
 <verse eid="JHN 20:27"/><verse number="28" style="v" sid="JHN 20:28"/><char style="pn" closed="true">多馬</char>說：「我的主！我的上帝！」  
 <verse eid="JHN 20:28"/><verse number="29" style="v" sid="JHN 20:29"/>耶穌對他說：「你因看見了我才信；那沒有看見就信的有福了。」   
 <verse eid="JHN 20:29"/></para>
-  <para style="s1">本書的目的  
+  <para style="s1" vid="JHN 20:29">本書的目的  
 </para>
   <para style="p"><verse number="30" style="v" sid="JHN 20:30"/>耶穌在門徒面前另外行了許多神蹟，沒有記在這書上。  
 <verse eid="JHN 20:30"/><verse number="31" style="v" sid="JHN 20:31"/>但記這些事要叫你們信耶穌是基督，是上帝的兒子，並且叫你們信了他，就可以因他的名得生命。   
-<verse eid="JHN 20:31"/><verse eid="JHN 20:31"/></para>
+<verse eid="JHN 20:31"/></para>
   <chapter eid="JHN 20"/>
   <chapter number="21" style="c" sid="JHN 21"/>
   <para style="s1">耶穌向七個門徒顯現  
@@ -1263,7 +1263,7 @@
 <verse eid="JHN 21:12"/><verse number="13" style="v" sid="JHN 21:13"/>耶穌就來拿餅和魚給他們。  
 <verse eid="JHN 21:13"/><verse number="14" style="v" sid="JHN 21:14"/>耶穌從死裏復活以後，向門徒顯現，這是第三次。   
 <verse eid="JHN 21:14"/></para>
-  <para style="s1">耶穌和彼得  
+  <para style="s1" vid="JHN 21:14">耶穌和彼得  
 </para>
   <para style="p"><verse number="15" style="v" sid="JHN 21:15"/>他們吃完了早飯，耶穌對<char style="pn" closed="true">西門‧彼得</char>說：「<char style="pn" closed="true">約翰</char><note style="f" caller="-"> <char style="fr" closed="false">21:15 </char><char style="ft" closed="false">在馬太十六章十七節稱約拿</char></note>的兒子<char style="pn" closed="true">西門</char>，你愛我比這些更深嗎？」<char style="pn" closed="true">彼得</char>說：「主啊，是的，你知道我愛你。」耶穌對他說：「你餵養我的小羊。」  
 <verse eid="JHN 21:15"/><verse number="16" style="v" sid="JHN 21:16"/>耶穌第二次又對他說：「<char style="pn" closed="true">約翰</char>的兒子<char style="pn" closed="true">西門</char>，你愛我嗎？」<char style="pn" closed="true">彼得</char>說：「主啊，是的，你知道我愛你。」耶穌說：「你牧養我的羊。」  
@@ -1271,7 +1271,7 @@
 <verse eid="JHN 21:17"/><verse number="18" style="v" sid="JHN 21:18"/>我實實在在地告訴你，你年少的時候，自己束上<char style="add" closed="true">帶子</char>，隨意往來；但年老的時候，你要伸出手來，別人要把你束上，帶你到不願意去的地方。」  
 <verse eid="JHN 21:18"/><verse number="19" style="v" sid="JHN 21:19"/>（耶穌說這話是指着<char style="pn" closed="true">彼得</char>要怎樣死，榮耀上帝。）說了這話，就對他說：「你跟從我吧！」   
 <verse eid="JHN 21:19"/></para>
-  <para style="s1">耶穌和他所愛的那門徒  
+  <para style="s1" vid="JHN 21:19">耶穌和他所愛的那門徒  
 </para>
   <para style="p"><verse number="20" style="v" sid="JHN 21:20"/><char style="pn" closed="true">彼得</char>轉過來，看見耶穌所愛的那門徒跟着，（就是在晚飯的時候，靠着耶穌胸膛說：「主啊，賣你的是誰？」的那門徒。）  
 <verse eid="JHN 21:20"/><verse number="21" style="v" sid="JHN 21:21"/><char style="pn" closed="true">彼得</char>看見他，就問耶穌說：「主啊，這人將來如何？」  

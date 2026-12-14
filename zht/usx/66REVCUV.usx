@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="REV" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">啟示錄 
 </para>
@@ -18,22 +18,22 @@
   <para style="p"><verse number="4" style="v" sid="REV 1:4"/><char style="pn" closed="true">約翰</char>寫信給<char style="pn" closed="true">亞細亞</char>的七個教會。但願從那昔在、今在、以後永在的<char style="add" closed="true">上帝</char>，和他寶座前的七靈，  
 <verse eid="REV 1:4"/><verse number="5" style="v" sid="REV 1:5"/>並那誠實作見證的、從死裏首先復活、為世上君王元首的耶穌基督，有恩惠、平安歸與你們！  
 </para>
-  <para style="p">他愛我們，用自己的血使我們脫離<note style="f" caller="-"> <char style="fr" closed="false">1:5 </char><char style="ft" closed="false">有古卷：洗去</char></note>罪惡，  
+  <para style="p" vid="REV 1:5">他愛我們，用自己的血使我們脫離<note style="f" caller="-"> <char style="fr" closed="false">1:5 </char><char style="ft" closed="false">有古卷：洗去</char></note>罪惡，  
 <verse eid="REV 1:5"/><verse number="6" style="v" sid="REV 1:6"/>又使我們成為國民，作他父上帝的祭司。但願榮耀、權能歸給他，直到永永遠遠。阿們！   
 <verse eid="REV 1:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="REV 1:7"/>看哪，他駕雲降臨！  
 </para>
-  <para style="q1">眾目要看見他，  
+  <para style="q1" vid="REV 1:7">眾目要看見他，  
 </para>
-  <para style="q1">連刺他的人也要看見他；  
+  <para style="q1" vid="REV 1:7">連刺他的人也要看見他；  
 </para>
-  <para style="q1">地上的萬族都要因他哀哭。  
+  <para style="q1" vid="REV 1:7">地上的萬族都要因他哀哭。  
 </para>
-  <para style="q1">這話是真實的。阿們！   
+  <para style="q1" vid="REV 1:7">這話是真實的。阿們！   
 <verse eid="REV 1:7"/></para>
   <para style="p"><verse number="8" style="v" sid="REV 1:8"/>主上帝說：「我是阿拉法，我是俄梅戛<note style="f" caller="-"> <char style="fr" closed="false">1:8 </char><char style="ft" closed="false">阿拉法，俄梅戛：是希臘字母首末二字</char></note>，是昔在、今在、以後<char style="add" closed="true">永</char>在的全能者。」   
 <verse eid="REV 1:8"/></para>
-  <para style="s1">基督的異象  
+  <para style="s1" vid="REV 1:8">基督的異象  
 </para>
   <para style="p"><verse number="9" style="v" sid="REV 1:9"/>我－<char style="pn" closed="true">約翰</char>就是你們的弟兄，和你們在耶穌的患難、國度、忍耐裏一同有分，為上帝的道，並為給耶穌作的見證，曾在那名叫<char style="pn" closed="true">拔摩</char>的海島上。  
 <verse eid="REV 1:9"/><verse number="10" style="v" sid="REV 1:10"/>當主日，我被<char style="add" closed="true">聖</char>靈感動，聽見在我後面有大聲音如吹號，說：  
@@ -49,7 +49,7 @@
 <verse eid="REV 1:17"/><verse number="18" style="v" sid="REV 1:18"/>又是那存活的；我曾死過，現在又活了，直活到永永遠遠；並且拿着死亡和陰間的鑰匙。  
 <verse eid="REV 1:18"/><verse number="19" style="v" sid="REV 1:19"/>所以你要把所看見的，和現在的事，並將來必成的事，都寫出來。  
 <verse eid="REV 1:19"/><verse number="20" style="v" sid="REV 1:20"/>論到你所看見、在我右手中的七星和七個金燈臺的奧祕，那七星就是七個教會的使者，七燈臺就是七個教會。」   
-<verse eid="REV 1:20"/><verse eid="REV 1:20"/></para>
+<verse eid="REV 1:20"/></para>
   <chapter eid="REV 1"/>
   <chapter number="2" style="c" sid="REV 2"/>
   <para style="s1">給以弗所教會的信  
@@ -62,14 +62,14 @@
 <verse eid="REV 2:5"/><verse number="6" style="v" sid="REV 2:6"/>然而你還有一件可取的事，就是你恨惡<char style="pn" closed="true">尼哥拉</char>一黨人的行為，這也是我所恨惡的。  
 <verse eid="REV 2:6"/><verse number="7" style="v" sid="REV 2:7"/><char style="add" closed="true">聖</char>靈向眾教會所說的話，凡有耳的，就應當聽！得勝的，我必將上帝樂園中生命樹的果子賜給他吃。』」   
 <verse eid="REV 2:7"/></para>
-  <para style="s1">給士每拿教會的信  
+  <para style="s1" vid="REV 2:7">給士每拿教會的信  
 </para>
   <para style="p"><verse number="8" style="v" sid="REV 2:8"/>「你要寫信給<char style="pn" closed="true">士每拿</char>教會的使者，說：『那首先的、末後的、死過又活的，說：  
 <verse eid="REV 2:8"/><verse number="9" style="v" sid="REV 2:9"/>我知道你的患難，你的貧窮（你卻是富足的），也知道那自稱是<char style="pn" closed="true">猶太</char>人所說的毀謗話，其實他們不是<char style="pn" closed="true">猶太</char>人，乃是撒但一會的人。  
 <verse eid="REV 2:9"/><verse number="10" style="v" sid="REV 2:10"/>你將要受的苦你不用怕。魔鬼要把你們中間幾個人下在監裏，叫你們被試煉，你們必受患難十日。你務要至死忠心，我就賜給你那生命的冠冕。  
 <verse eid="REV 2:10"/><verse number="11" style="v" sid="REV 2:11"/><char style="add" closed="true">聖</char>靈向眾教會所說的話，凡有耳的，就應當聽！得勝的，必不受第二次死的害。』」   
 <verse eid="REV 2:11"/></para>
-  <para style="s1">給別迦摩教會的信  
+  <para style="s1" vid="REV 2:11">給別迦摩教會的信  
 </para>
   <para style="p"><verse number="12" style="v" sid="REV 2:12"/>「你要寫信給<char style="pn" closed="true">別迦摩</char>教會的使者，說：『那有兩刃利劍的，說：  
 <verse eid="REV 2:12"/><verse number="13" style="v" sid="REV 2:13"/>我知道你的居所，就是有撒但座位之處；當我忠心的見證人<char style="pn" closed="true">安提帕</char>在你們中間、撒但所住的地方被殺之時，你還堅守我的名，沒有棄絕我的道。  
@@ -78,7 +78,7 @@
 <verse eid="REV 2:15"/><verse number="16" style="v" sid="REV 2:16"/>所以，你當悔改；若不悔改，我就快臨到你那裏，用我口中的劍攻擊他們。  
 <verse eid="REV 2:16"/><verse number="17" style="v" sid="REV 2:17"/><char style="add" closed="true">聖</char>靈向眾教會所說的話，凡有耳的，就應當聽！得勝的，我必將那隱藏的嗎哪賜給他，並賜他一塊白石，石上寫着新名；除了那領受的以外，沒有人能認識。』」   
 <verse eid="REV 2:17"/></para>
-  <para style="s1">給推雅推喇教會的信  
+  <para style="s1" vid="REV 2:17">給推雅推喇教會的信  
 </para>
   <para style="p"><verse number="18" style="v" sid="REV 2:18"/>「你要寫信給<char style="pn" closed="true">推雅推喇</char>教會的使者，說：『那眼目如火焰、腳像光明銅的上帝之子說：  
 <verse eid="REV 2:18"/><verse number="19" style="v" sid="REV 2:19"/>我知道你的行為、愛心、信心、勤勞、忍耐，又知道你末後所行的<char style="add" closed="true">善</char>事，比起初所行的更多。  
@@ -92,7 +92,7 @@
 <verse eid="REV 2:26"/><verse number="27" style="v" sid="REV 2:27"/>他必用鐵杖轄管<note style="f" caller="-"> <char style="fr" closed="false">2:27 </char><char style="ft" closed="false">轄管：原文是牧</char></note>他們，將他們如同窯戶的瓦器打得粉碎，像我從我父領受的權柄一樣。  
 <verse eid="REV 2:27"/><verse number="28" style="v" sid="REV 2:28"/>我又要把晨星賜給他。  
 <verse eid="REV 2:28"/><verse number="29" style="v" sid="REV 2:29"/><char style="add" closed="true">聖</char>靈向眾教會所說的話，凡有耳的，就應當聽！』」   
-<verse eid="REV 2:29"/><verse eid="REV 2:29"/></para>
+<verse eid="REV 2:29"/></para>
   <chapter eid="REV 2"/>
   <chapter number="3" style="c" sid="REV 3"/>
   <para style="s1">給撒狄教會的信  
@@ -104,7 +104,7 @@
 <verse eid="REV 3:4"/><verse number="5" style="v" sid="REV 3:5"/>凡得勝的必這樣穿白衣，我也必不從生命冊上塗抹他的名；且要在我父面前，和我父眾使者面前，認他的名。  
 <verse eid="REV 3:5"/><verse number="6" style="v" sid="REV 3:6"/><char style="add" closed="true">聖</char>靈向眾教會所說的話，凡有耳的，就應當聽！』」   
 <verse eid="REV 3:6"/></para>
-  <para style="s1">給非拉鐵非教會的信  
+  <para style="s1" vid="REV 3:6">給非拉鐵非教會的信  
 </para>
   <para style="p"><verse number="7" style="v" sid="REV 3:7"/>「你要寫信給<char style="pn" closed="true">非拉鐵非</char>教會的使者，說：『那聖潔、真實、拿着<char style="pn" closed="true">大衛</char>的鑰匙、開了就沒有人能關、關了就沒有人能開的，說：  
 <verse eid="REV 3:7"/><verse number="8" style="v" sid="REV 3:8"/>我知道你的行為，你略有一點力量，也曾遵守我的道，沒有棄絕我的名。看哪，我在你面前給你一個敞開的門，是無人能關的。  
@@ -114,7 +114,7 @@
 <verse eid="REV 3:11"/><verse number="12" style="v" sid="REV 3:12"/>得勝的，我要叫他在我上帝殿中作柱子，他也必不再從那裏出去。我又要將我上帝的名和我上帝城的名（這城就是從天上、從我上帝那裏降下來的新<char style="pn" closed="true">耶路撒冷</char>），並我的新名，都寫在他上面。  
 <verse eid="REV 3:12"/><verse number="13" style="v" sid="REV 3:13"/><char style="add" closed="true">聖</char>靈向眾教會所說的話，凡有耳的，就應當聽！』」   
 <verse eid="REV 3:13"/></para>
-  <para style="s1">給老底嘉教會的信  
+  <para style="s1" vid="REV 3:13">給老底嘉教會的信  
 </para>
   <para style="p"><verse number="14" style="v" sid="REV 3:14"/>「你要寫信給<char style="pn" closed="true">老底嘉</char>教會的使者，說：『那為阿們的，為誠信真實見證的，在上帝創造萬物之上為元首的，說：  
 <verse eid="REV 3:14"/><verse number="15" style="v" sid="REV 3:15"/>我知道你的行為，你也不冷也不熱；我巴不得你或冷或熱。  
@@ -125,7 +125,7 @@
 <verse eid="REV 3:19"/><verse number="20" style="v" sid="REV 3:20"/>看哪，我站在門外叩門，若有聽見我聲音就開門的，我要進到他那裏去，我與他，他與我一同坐席。  
 <verse eid="REV 3:20"/><verse number="21" style="v" sid="REV 3:21"/>得勝的，我要賜他在我寶座上與我同坐，就如我得了勝，在我父的寶座上與他同坐一般。  
 <verse eid="REV 3:21"/><verse number="22" style="v" sid="REV 3:22"/><char style="add" closed="true">聖</char>靈向眾教會所說的話，凡有耳的，就應當聽！』」   
-<verse eid="REV 3:22"/><verse eid="REV 3:22"/></para>
+<verse eid="REV 3:22"/></para>
   <chapter eid="REV 3"/>
   <chapter number="4" style="c" sid="REV 4"/>
   <para style="s1">天上的敬拜  
@@ -137,27 +137,27 @@
 <verse eid="REV 4:4"/><verse number="5" style="v" sid="REV 4:5"/>有閃電、聲音、雷轟從寶座中發出；又有七盞火燈在寶座前點着；這七燈就是上帝的七靈。  
 <verse eid="REV 4:5"/><verse number="6" style="v" sid="REV 4:6"/>寶座前好像一個玻璃海，如同水晶。  
 </para>
-  <para style="p">寶座中和寶座周圍有四個活物，前後遍體都滿了眼睛。  
+  <para style="p" vid="REV 4:6">寶座中和寶座周圍有四個活物，前後遍體都滿了眼睛。  
 <verse eid="REV 4:6"/><verse number="7" style="v" sid="REV 4:7"/>第一個活物像獅子，第二個像牛犢，第三個臉面像人，第四個像飛鷹。  
 <verse eid="REV 4:7"/><verse number="8" style="v" sid="REV 4:8"/>四活物各有六個翅膀，遍體內外都滿了眼睛。他們晝夜不住地說：  
 </para>
-  <para style="q1">聖哉！聖哉！聖哉！  
+  <para style="q1" vid="REV 4:8">聖哉！聖哉！聖哉！  
 </para>
-  <para style="q1">主上帝是昔在、今在、  
+  <para style="q1" vid="REV 4:8">主上帝是昔在、今在、  
 </para>
-  <para style="q1">以後<char style="add" closed="true">永</char>在的全能者。   
+  <para style="q1" vid="REV 4:8">以後<char style="add" closed="true">永</char>在的全能者。   
 <verse eid="REV 4:8"/></para>
   <para style="m"><verse number="9" style="v" sid="REV 4:9"/>每逢四活物將榮耀、尊貴、感謝歸給那坐在寶座上、活到永永遠遠者的時候，  
 <verse eid="REV 4:9"/><verse number="10" style="v" sid="REV 4:10"/>那二十四位長老就俯伏在坐寶座的面前敬拜那活到永永遠遠的，又把他們的冠冕放在寶座前，說：   
 <verse eid="REV 4:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="REV 4:11"/>我們的主，我們的上帝，  
 </para>
-  <para style="q1">你是配得榮耀、尊貴、權柄的；  
+  <para style="q1" vid="REV 4:11">你是配得榮耀、尊貴、權柄的；  
 </para>
-  <para style="q1">因為你創造了萬物，  
+  <para style="q1" vid="REV 4:11">因為你創造了萬物，  
 </para>
-  <para style="q1">並且萬物是因你的旨意被創造而有的。   
-<verse eid="REV 4:11"/><verse eid="REV 4:11"/></para>
+  <para style="q1" vid="REV 4:11">並且萬物是因你的旨意被創造而有的。   
+<verse eid="REV 4:11"/></para>
   <chapter eid="REV 4"/>
   <chapter number="5" style="c" sid="REV 5"/>
   <para style="s1">書卷和羔羊  
@@ -173,43 +173,43 @@
 <verse eid="REV 5:7"/><verse number="8" style="v" sid="REV 5:8"/>他既拿了書卷，四活物和二十四位長老就俯伏在羔羊面前，各拿着琴和盛滿了香的金爐；這香就是眾聖徒的祈禱。  
 <verse eid="REV 5:8"/><verse number="9" style="v" sid="REV 5:9"/>他們唱新歌，說：  
 </para>
-  <para style="q1">你配拿書卷，  
+  <para style="q1" vid="REV 5:9">你配拿書卷，  
 </para>
-  <para style="q1">配揭開七印；  
+  <para style="q1" vid="REV 5:9">配揭開七印；  
 </para>
-  <para style="q1">因為你曾被殺，  
+  <para style="q1" vid="REV 5:9">因為你曾被殺，  
 </para>
-  <para style="q1">用自己的血  
+  <para style="q1" vid="REV 5:9">用自己的血  
 </para>
-  <para style="q1">從各族、各方、各民、各國中買了人來，  
+  <para style="q1" vid="REV 5:9">從各族、各方、各民、各國中買了人來，  
 </para>
-  <para style="q1">叫他們歸於上帝，   
+  <para style="q1" vid="REV 5:9">叫他們歸於上帝，   
 <verse eid="REV 5:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="REV 5:10"/>又叫他們成為國民，  
 </para>
-  <para style="q1">作祭司歸於上帝，  
+  <para style="q1" vid="REV 5:10">作祭司歸於上帝，  
 </para>
-  <para style="q1">在地上執掌王權。   
+  <para style="q1" vid="REV 5:10">在地上執掌王權。   
 <verse eid="REV 5:10"/></para>
   <para style="p"><verse number="11" style="v" sid="REV 5:11"/>我又看見且聽見，寶座與活物並長老的周圍有許多天使的聲音；他們的數目有千千萬萬，  
 <verse eid="REV 5:11"/><verse number="12" style="v" sid="REV 5:12"/>大聲說：  
 </para>
-  <para style="q1">曾被殺的羔羊是配得  
+  <para style="q1" vid="REV 5:12">曾被殺的羔羊是配得  
 </para>
-  <para style="q1">權柄、豐富、智慧、能力、  
+  <para style="q1" vid="REV 5:12">權柄、豐富、智慧、能力、  
 </para>
-  <para style="q1">尊貴、榮耀、頌讚的。   
+  <para style="q1" vid="REV 5:12">尊貴、榮耀、頌讚的。   
 <verse eid="REV 5:12"/></para>
   <para style="p"><verse number="13" style="v" sid="REV 5:13"/>我又聽見在天上、地上、地底下、滄海裏，和天地間一切所有被造之物，都說：  
 </para>
-  <para style="q1">但願頌讚、尊貴、榮耀、權勢  
+  <para style="q1" vid="REV 5:13">但願頌讚、尊貴、榮耀、權勢  
 </para>
-  <para style="q1">都歸給坐寶座的和羔羊，  
+  <para style="q1" vid="REV 5:13">都歸給坐寶座的和羔羊，  
 </para>
-  <para style="q1">直到永永遠遠！   
+  <para style="q1" vid="REV 5:13">直到永永遠遠！   
 <verse eid="REV 5:13"/></para>
   <para style="p"><verse number="14" style="v" sid="REV 5:14"/>四活物就說：「阿們！」眾長老也俯伏敬拜。   
-<verse eid="REV 5:14"/><verse eid="REV 5:14"/></para>
+<verse eid="REV 5:14"/></para>
   <chapter eid="REV 5"/>
   <chapter number="6" style="c" sid="REV 6"/>
   <para style="s1">揭開封嚴的印  
@@ -236,7 +236,7 @@
 <verse eid="REV 6:14"/><verse number="15" style="v" sid="REV 6:15"/>地上的君王、臣宰、將軍、富戶、壯士，和一切為奴的、自主的，都藏在山洞和巖石穴裏，  
 <verse eid="REV 6:15"/><verse number="16" style="v" sid="REV 6:16"/>向山和巖石說：「倒在我們身上吧！把我們藏起來，躲避坐寶座者的面目和羔羊的忿怒；  
 <verse eid="REV 6:16"/><verse number="17" style="v" sid="REV 6:17"/>因為他們忿怒的大日到了，誰能站得住呢？」   
-<verse eid="REV 6:17"/><verse eid="REV 6:17"/></para>
+<verse eid="REV 6:17"/></para>
   <chapter eid="REV 6"/>
   <chapter number="7" style="c" sid="REV 7"/>
   <para style="s1">以色列人十四萬四千被印  
@@ -250,27 +250,27 @@
 <verse eid="REV 7:6"/><verse number="7" style="v" sid="REV 7:7"/><char style="pn" closed="true">西緬</char>支派中有一萬二千；<char style="pn" closed="true">利未</char>支派中有一萬二千；<char style="pn" closed="true">以薩迦</char>支派中有一萬二千；  
 <verse eid="REV 7:7"/><verse number="8" style="v" sid="REV 7:8"/><char style="pn" closed="true">西布倫</char>支派中有一萬二千；<char style="pn" closed="true">約瑟</char>支派中有一萬二千；<char style="pn" closed="true">便雅憫</char>支派中受印的有一萬二千。   
 <verse eid="REV 7:8"/></para>
-  <para style="s1">無數的人從各國各族而來  
+  <para style="s1" vid="REV 7:8">無數的人從各國各族而來  
 </para>
   <para style="p"><verse number="9" style="v" sid="REV 7:9"/>此後，我觀看，見有許多的人，沒有人能數過來，是從各國、各族、各民、各方來的，站在寶座和羔羊面前，身穿白衣，手拿棕樹枝，  
 <verse eid="REV 7:9"/><verse number="10" style="v" sid="REV 7:10"/>大聲喊着說：「願救恩歸與坐在寶座上我們的上帝，也歸與羔羊！」  
 <verse eid="REV 7:10"/><verse number="11" style="v" sid="REV 7:11"/>眾天使都站在寶座和眾長老並四活物的周圍，在寶座前，面伏於地，敬拜上帝，  
 <verse eid="REV 7:11"/><verse number="12" style="v" sid="REV 7:12"/>說：  
 </para>
-  <para style="q1">阿們！頌讚、榮耀、智慧、  
+  <para style="q1" vid="REV 7:12">阿們！頌讚、榮耀、智慧、  
 </para>
-  <para style="q1">感謝、尊貴、權柄、大力  
+  <para style="q1" vid="REV 7:12">感謝、尊貴、權柄、大力  
 </para>
-  <para style="q1">都歸與我們的上帝，  
+  <para style="q1" vid="REV 7:12">都歸與我們的上帝，  
 </para>
-  <para style="q1">直到永永遠遠。阿們！   
+  <para style="q1" vid="REV 7:12">直到永永遠遠。阿們！   
 <verse eid="REV 7:12"/></para>
   <para style="p"><verse number="13" style="v" sid="REV 7:13"/>長老中有一位問我說：「這些穿白衣的是誰？是從哪裏來的？」  
 <verse eid="REV 7:13"/><verse number="14" style="v" sid="REV 7:14"/>我對他說：「我主，你知道。」他向我說：「這些人是從大患難中出來的，曾用羔羊的血把衣裳洗白淨了。  
 <verse eid="REV 7:14"/><verse number="15" style="v" sid="REV 7:15"/>所以，他們在上帝寶座前，晝夜在他殿中事奉他。坐寶座的要用帳幕覆庇他們。  
 <verse eid="REV 7:15"/><verse number="16" style="v" sid="REV 7:16"/>他們不再飢，不再渴；日頭和炎熱也必不傷害他們。  
 <verse eid="REV 7:16"/><verse number="17" style="v" sid="REV 7:17"/>因為寶座中的羔羊必牧養他們，領他們到生命水的泉源；上帝也必擦去他們一切的眼淚。」   
-<verse eid="REV 7:17"/><verse eid="REV 7:17"/></para>
+<verse eid="REV 7:17"/></para>
   <chapter eid="REV 7"/>
   <chapter number="8" style="c" sid="REV 8"/>
   <para style="s1">第七印和香爐  
@@ -282,7 +282,7 @@
 <verse eid="REV 8:3"/><verse number="4" style="v" sid="REV 8:4"/>那香的煙和眾聖徒的祈禱從天使的手中一同升到上帝面前。  
 <verse eid="REV 8:4"/><verse number="5" style="v" sid="REV 8:5"/>天使拿着香爐，盛滿了壇上的火，倒在地上；隨有雷轟、大聲、閃電、地震。   
 <verse eid="REV 8:5"/></para>
-  <para style="s1">七號  
+  <para style="s1" vid="REV 8:5">七號  
 </para>
   <para style="p"><verse number="6" style="v" sid="REV 8:6"/>拿着七枝號的七位天使就預備要吹。   
 <verse eid="REV 8:6"/></para>
@@ -298,7 +298,7 @@
   <para style="p"><verse number="12" style="v" sid="REV 8:12"/>第四位天使吹號，日頭的三分之一、月亮的三分之一、星辰的三分之一都被擊打，以致日月星的三分之一黑暗了，白晝的三分之一沒有光，黑夜也是這樣。   
 <verse eid="REV 8:12"/></para>
   <para style="p"><verse number="13" style="v" sid="REV 8:13"/>我又看見一個鷹飛在空中，並聽見牠大聲說：「三位天使要吹那其餘的號。你們住在地上的民，禍哉！禍哉！禍哉！」   
-<verse eid="REV 8:13"/><verse eid="REV 8:13"/></para>
+<verse eid="REV 8:13"/></para>
   <chapter eid="REV 8"/>
   <chapter number="9" style="c" sid="REV 9"/>
   <para style="p"><verse number="1" style="v" sid="REV 9:1"/>第五位天使吹號，我就看見一個星從天落到地上，有無底坑的鑰匙賜給它。  
@@ -326,7 +326,7 @@
 <verse eid="REV 9:19"/></para>
   <para style="p"><verse number="20" style="v" sid="REV 9:20"/>其餘未曾被這些災所殺的人仍舊不悔改自己手所做的，還是去拜鬼魔和那些不能看、不能聽、不能走，金、銀、銅、木、石的偶像，  
 <verse eid="REV 9:20"/><verse number="21" style="v" sid="REV 9:21"/>又不悔改他們那些凶殺、邪術、姦淫、偷竊的事。   
-<verse eid="REV 9:21"/><verse eid="REV 9:21"/></para>
+<verse eid="REV 9:21"/></para>
   <chapter eid="REV 9"/>
   <chapter number="10" style="c" sid="REV 10"/>
   <para style="s1">天使和小書卷  
@@ -343,7 +343,7 @@
 <verse eid="REV 10:8"/><verse number="9" style="v" sid="REV 10:9"/>我就走到天使那裏，對他說：「請你把小書卷給我。」他對我說：「你拿着吃盡了，便叫你肚子發苦，然而在你口中要甜如蜜。」  
 <verse eid="REV 10:9"/><verse number="10" style="v" sid="REV 10:10"/>我從天使手中把小書卷接過來，吃盡了，在我口中果然甜如蜜，吃了以後，肚子覺得發苦了。  
 <verse eid="REV 10:10"/><verse number="11" style="v" sid="REV 10:11"/>天使<note style="f" caller="-"> <char style="fr" closed="false">10:11 </char><char style="ft" closed="false">原文是他們</char></note>對我說：「你必指着多民、多國、多方、多王再說預言。」   
-<verse eid="REV 10:11"/><verse eid="REV 10:11"/></para>
+<verse eid="REV 10:11"/></para>
   <chapter eid="REV 10"/>
   <chapter number="11" style="c" sid="REV 11"/>
   <para style="s1">兩個見證人  
@@ -364,37 +364,37 @@
 <verse eid="REV 11:13"/></para>
   <para style="p"><verse number="14" style="v" sid="REV 11:14"/>第二樣災禍過去，第三樣災禍快到了。   
 <verse eid="REV 11:14"/></para>
-  <para style="s1">第七號  
+  <para style="s1" vid="REV 11:14">第七號  
 </para>
   <para style="p"><verse number="15" style="v" sid="REV 11:15"/>第七位天使吹號，天上就有大聲音說：  
 </para>
-  <para style="q1">世上的國成了我主和主基督的國；  
+  <para style="q1" vid="REV 11:15">世上的國成了我主和主基督的國；  
 </para>
-  <para style="q1">他要作王，直到永永遠遠。   
+  <para style="q1" vid="REV 11:15">他要作王，直到永永遠遠。   
 <verse eid="REV 11:15"/></para>
   <para style="m"><verse number="16" style="v" sid="REV 11:16"/>在上帝面前，坐在自己位上的二十四位長老，就面伏於地，敬拜上帝，  
 <verse eid="REV 11:16"/><verse number="17" style="v" sid="REV 11:17"/>說：  
 </para>
-  <para style="q1">昔在、今在的主上帝－  
+  <para style="q1" vid="REV 11:17">昔在、今在的主上帝－  
 </para>
-  <para style="q1">全能者啊，我們感謝你！  
+  <para style="q1" vid="REV 11:17">全能者啊，我們感謝你！  
 </para>
-  <para style="q1">因你執掌大權作王了。   
+  <para style="q1" vid="REV 11:17">因你執掌大權作王了。   
 <verse eid="REV 11:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="REV 11:18"/>外邦發怒，你的忿怒也臨到了；  
 </para>
-  <para style="q1">審判死人的時候也到了。  
+  <para style="q1" vid="REV 11:18">審判死人的時候也到了。  
 </para>
-  <para style="q1">你的僕人眾先知和眾聖徒，  
+  <para style="q1" vid="REV 11:18">你的僕人眾先知和眾聖徒，  
 </para>
-  <para style="q1">凡敬畏你名的人，  
+  <para style="q1" vid="REV 11:18">凡敬畏你名的人，  
 </para>
-  <para style="q1">連大帶小得賞賜的時候也到了。  
+  <para style="q1" vid="REV 11:18">連大帶小得賞賜的時候也到了。  
 </para>
-  <para style="q1">你敗壞那些敗壞世界之人的時候也就到了。   
+  <para style="q1" vid="REV 11:18">你敗壞那些敗壞世界之人的時候也就到了。   
 <verse eid="REV 11:18"/></para>
   <para style="p"><verse number="19" style="v" sid="REV 11:19"/>當時，上帝天上的殿開了，在他殿中現出他的約櫃。隨後有閃電、聲音、雷轟、地震、大雹。   
-<verse eid="REV 11:19"/><verse eid="REV 11:19"/></para>
+<verse eid="REV 11:19"/></para>
   <chapter eid="REV 11"/>
   <chapter number="12" style="c" sid="REV 12"/>
   <para style="s1">婦人和龍  
@@ -419,7 +419,7 @@
 <verse eid="REV 12:15"/><verse number="16" style="v" sid="REV 12:16"/>地卻幫助婦人，開口吞了從龍口吐出來的水<note style="f" caller="-"> <char style="fr" closed="false">12:16 </char><char style="ft" closed="false">原文是河</char></note>。  
 <verse eid="REV 12:16"/><verse number="17" style="v" sid="REV 12:17"/>龍向婦人發怒，去與她其餘的兒女爭戰，這兒女就是那守上帝誡命、為耶穌作見證的。  
 <verse eid="REV 12:17"/><verse number="18" style="v" sid="REV 12:18"/>那時龍就站在海邊的沙上。   
-<verse eid="REV 12:18"/><verse eid="REV 12:18"/></para>
+<verse eid="REV 12:18"/></para>
   <chapter eid="REV 12"/>
   <chapter number="13" style="c" sid="REV 13"/>
   <para style="s1">兩個獸  
@@ -438,9 +438,9 @@
 <verse eid="REV 13:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="REV 13:10"/>擄掠人的，必被擄掠；  
 </para>
-  <para style="q1">用刀殺人的，必被刀殺。  
+  <para style="q1" vid="REV 13:10">用刀殺人的，必被刀殺。  
 </para>
-  <para style="q1">聖徒的忍耐和信心就是在此。   
+  <para style="q1" vid="REV 13:10">聖徒的忍耐和信心就是在此。   
 <verse eid="REV 13:10"/></para>
   <para style="p"><verse number="11" style="v" sid="REV 13:11"/>我又看見另有一個獸從地中上來，有兩角如同羊羔，說話好像龍。  
 <verse eid="REV 13:11"/><verse number="12" style="v" sid="REV 13:12"/>牠在頭一個獸面前，施行頭一個獸所有的權柄，並且叫地和住在地上的人拜那死傷醫好的頭一個獸。  
@@ -451,7 +451,7 @@
   <para style="p"><verse number="16" style="v" sid="REV 13:16"/>牠又叫眾人，無論大小、貧富、自主的、為奴的，都在右手上或是在額上受一個印記。  
 <verse eid="REV 13:16"/><verse number="17" style="v" sid="REV 13:17"/>除了那受印記、有了獸名或有獸名數目的，都不得做買賣。  
 <verse eid="REV 13:17"/><verse number="18" style="v" sid="REV 13:18"/>在這裏有智慧：凡有聰明的，可以算計獸的數目；因為這是人的數目，它的數目是六百六十六。   
-<verse eid="REV 13:18"/><verse eid="REV 13:18"/></para>
+<verse eid="REV 13:18"/></para>
   <chapter eid="REV 13"/>
   <chapter number="14" style="c" sid="REV 14"/>
   <para style="s1">十四萬四千人的歌  
@@ -462,7 +462,7 @@
 <verse eid="REV 14:3"/><verse number="4" style="v" sid="REV 14:4"/>這些人未曾沾染婦女，他們原是童身。羔羊無論往哪裏去，他們都跟隨他。他們是從人間買來的，作初熟的果子歸與上帝和羔羊。  
 <verse eid="REV 14:4"/><verse number="5" style="v" sid="REV 14:5"/>在他們口中察不出謊言來；他們是沒有瑕疵的。   
 <verse eid="REV 14:5"/></para>
-  <para style="s1">三位天使的信息  
+  <para style="s1" vid="REV 14:5">三位天使的信息  
 </para>
   <para style="p"><verse number="6" style="v" sid="REV 14:6"/>我又看見另有一位天使飛在空中，有永遠的福音要傳給住在地上的人，就是各國、各族、各方、各民。  
 <verse eid="REV 14:6"/><verse number="7" style="v" sid="REV 14:7"/>他大聲說：「應當敬畏上帝，將榮耀歸給他！因他施行審判的時候已經到了。應當敬拜那創造天地海和眾水泉源的。」   
@@ -476,7 +476,7 @@
 <verse eid="REV 14:12"/></para>
   <para style="p"><verse number="13" style="v" sid="REV 14:13"/>我聽見從天上有聲音說：「你要寫下：從今以後，在主裏面而死的人有福了！」<char style="add" closed="true">聖</char>靈說：「是的，他們息了自己的勞苦，做工的果效也隨着他們。」   
 <verse eid="REV 14:13"/></para>
-  <para style="s1">地上的收割  
+  <para style="s1" vid="REV 14:13">地上的收割  
 </para>
   <para style="p"><verse number="14" style="v" sid="REV 14:14"/>我又觀看，見有一片白雲，雲上坐着一位好像人子，頭上戴着金冠冕，手裏拿着快鐮刀。  
 <verse eid="REV 14:14"/><verse number="15" style="v" sid="REV 14:15"/>又有一位天使從殿中出來，向那坐在雲上的大聲喊着說：「伸出你的鐮刀來收割；因為收割的時候已經到了，地上的莊稼已經熟透了。」  
@@ -486,7 +486,7 @@
 <verse eid="REV 14:17"/><verse number="18" style="v" sid="REV 14:18"/>又有一位天使從祭壇中出來，是有權柄管火的，向拿着快鐮刀的大聲喊着說：「伸出快鐮刀來，收取地上葡萄樹的果子，因為葡萄熟透了！」  
 <verse eid="REV 14:18"/><verse number="19" style="v" sid="REV 14:19"/>那天使就把鐮刀扔在地上，收取了地上的葡萄，丟在上帝忿怒的大酒醡中。  
 <verse eid="REV 14:19"/><verse number="20" style="v" sid="REV 14:20"/>那酒醡踹在城外，就有血從酒醡裏流出來，高到馬的嚼環，遠有六百里。   
-<verse eid="REV 14:20"/><verse eid="REV 14:20"/></para>
+<verse eid="REV 14:20"/></para>
   <chapter eid="REV 14"/>
   <chapter number="15" style="c" sid="REV 15"/>
   <para style="s1">七位天使掌管最後的災  
@@ -496,29 +496,29 @@
   <para style="p"><verse number="2" style="v" sid="REV 15:2"/>我看見彷彿有玻璃海，其中有火攙雜。又看見那些勝了獸和獸的像並牠名字數目的人，都站在玻璃海上，拿着上帝的琴，  
 <verse eid="REV 15:2"/><verse number="3" style="v" sid="REV 15:3"/>唱上帝僕人<char style="pn" closed="true">摩西</char>的歌和羔羊的歌，說：  
 </para>
-  <para style="q1">主上帝－全能者啊，  
+  <para style="q1" vid="REV 15:3">主上帝－全能者啊，  
 </para>
-  <para style="q1">你的作為大哉！奇哉！  
+  <para style="q1" vid="REV 15:3">你的作為大哉！奇哉！  
 </para>
-  <para style="q1">萬世<note style="f" caller="-"> <char style="fr" closed="false">15:3 </char><char style="ft" closed="false">或譯：國</char></note>之王啊，  
+  <para style="q1" vid="REV 15:3">萬世<note style="f" caller="-"> <char style="fr" closed="false">15:3 </char><char style="ft" closed="false">或譯：國</char></note>之王啊，  
 </para>
-  <para style="q1">你的道途義哉！誠哉！   
+  <para style="q1" vid="REV 15:3">你的道途義哉！誠哉！   
 <verse eid="REV 15:3"/></para>
   <para style="q1"><verse number="4" style="v" sid="REV 15:4"/>主啊，誰敢不敬畏你，  
 </para>
-  <para style="q1">不將榮耀歸與你的名呢？  
+  <para style="q1" vid="REV 15:4">不將榮耀歸與你的名呢？  
 </para>
-  <para style="q1">因為獨有你是聖的。  
+  <para style="q1" vid="REV 15:4">因為獨有你是聖的。  
 </para>
-  <para style="q1">萬民都要來在你面前敬拜，  
+  <para style="q1" vid="REV 15:4">萬民都要來在你面前敬拜，  
 </para>
-  <para style="q1">因你公義的作為已經顯出來了。   
+  <para style="q1" vid="REV 15:4">因你公義的作為已經顯出來了。   
 <verse eid="REV 15:4"/></para>
   <para style="p"><verse number="5" style="v" sid="REV 15:5"/>此後，我看見在天上那存法櫃的殿開了。  
 <verse eid="REV 15:5"/><verse number="6" style="v" sid="REV 15:6"/>那掌管七災的七位天使從殿中出來，穿着潔白光明的細麻衣<note style="f" caller="-"> <char style="fr" closed="false">15:6 </char><char style="ft" closed="false">細麻衣：有古卷是寶石</char></note>，胸間束着金帶。  
 <verse eid="REV 15:6"/><verse number="7" style="v" sid="REV 15:7"/>四活物中有一個把盛滿了活到永永遠遠之上帝大怒的七個金碗給了那七位天使。  
 <verse eid="REV 15:7"/><verse number="8" style="v" sid="REV 15:8"/>因上帝的榮耀和能力，殿中充滿了煙。於是沒有人能以進殿，直等到那七位天使<char style="add" closed="true">所降</char>的七災完畢了。   
-<verse eid="REV 15:8"/><verse eid="REV 15:8"/></para>
+<verse eid="REV 15:8"/></para>
   <chapter eid="REV 15"/>
   <chapter number="16" style="c" sid="REV 16"/>
   <para style="s1">上帝大怒的碗  
@@ -532,21 +532,21 @@
   <para style="p"><verse number="4" style="v" sid="REV 16:4"/>第三位天使把碗倒在江河與眾水的泉源裏，水就變成血了。  
 <verse eid="REV 16:4"/><verse number="5" style="v" sid="REV 16:5"/>我聽見掌管眾水的天使說：  
 </para>
-  <para style="q1">昔在、今在的聖者啊，  
+  <para style="q1" vid="REV 16:5">昔在、今在的聖者啊，  
 </para>
-  <para style="q1">你這樣判斷是公義的；   
+  <para style="q1" vid="REV 16:5">你這樣判斷是公義的；   
 <verse eid="REV 16:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="REV 16:6"/>他們曾流聖徒與先知的血，  
 </para>
-  <para style="q1">現在你給他們血喝；  
+  <para style="q1" vid="REV 16:6">現在你給他們血喝；  
 </para>
-  <para style="q1">這是他們所該受的。   
+  <para style="q1" vid="REV 16:6">這是他們所該受的。   
 <verse eid="REV 16:6"/></para>
   <para style="m"><verse number="7" style="v" sid="REV 16:7"/>我又聽見祭壇<char style="add" closed="true">中有聲音</char>說：  
 </para>
-  <para style="q1">是的，主上帝－全能者啊，  
+  <para style="q1" vid="REV 16:7">是的，主上帝－全能者啊，  
 </para>
-  <para style="q1">你的判斷義哉！誠哉！   
+  <para style="q1" vid="REV 16:7">你的判斷義哉！誠哉！   
 <verse eid="REV 16:7"/></para>
   <para style="p"><verse number="8" style="v" sid="REV 16:8"/>第四位天使把碗倒在日頭上，叫日頭能用火烤人。  
 <verse eid="REV 16:8"/><verse number="9" style="v" sid="REV 16:9"/>人被大熱所烤，就褻瀆那有權掌管這些災的上帝之名，並不悔改將榮耀歸給上帝。   
@@ -565,7 +565,7 @@
 <verse eid="REV 16:18"/><verse number="19" style="v" sid="REV 16:19"/>那大城裂為三段，列國的城也都倒塌了；上帝也想起<char style="pn" closed="true">巴比倫</char>大城來，要把那盛自己烈怒的酒杯遞給他。  
 <verse eid="REV 16:19"/><verse number="20" style="v" sid="REV 16:20"/>各海島都逃避了，眾山也不見了。  
 <verse eid="REV 16:20"/><verse number="21" style="v" sid="REV 16:21"/>又有大雹子從天落在人身上，每一個約重一他連得<note style="f" caller="-"> <char style="fr" closed="false">16:21 </char><char style="ft" closed="false">一他連得約有九十斤</char></note>。為這雹子的災極大，人就褻瀆上帝。   
-<verse eid="REV 16:21"/><verse eid="REV 16:21"/></para>
+<verse eid="REV 16:21"/></para>
   <chapter eid="REV 16"/>
   <chapter number="17" style="c" sid="REV 17"/>
   <para style="s1">大淫婦和獸  
@@ -577,7 +577,7 @@
 <verse eid="REV 17:4"/><verse number="5" style="v" sid="REV 17:5"/>在她額上有名寫着說：「奧祕哉！大<char style="pn" closed="true">巴比倫</char>，作世上的淫婦和一切可憎之物的母。」  
 <verse eid="REV 17:5"/><verse number="6" style="v" sid="REV 17:6"/>我又看見那女人喝醉了聖徒的血和為耶穌作見證之人的血。  
 </para>
-  <para style="p">我看見她，就大大地希奇。  
+  <para style="p" vid="REV 17:6">我看見她，就大大地希奇。  
 <verse eid="REV 17:6"/><verse number="7" style="v" sid="REV 17:7"/>天使對我說：「你為甚麼希奇呢？我要將這女人和馱着她的那七頭十角獸的奧祕告訴你。  
 <verse eid="REV 17:7"/><verse number="8" style="v" sid="REV 17:8"/>你所看見的獸，先前有，如今沒有，將要從無底坑裏上來，又要歸於沉淪。凡住在地上、名字從創世以來沒有記在生命冊上的，見先前有、如今沒有、以後再有的獸，就必希奇。  
 <verse eid="REV 17:8"/><verse number="9" style="v" sid="REV 17:9"/>智慧的心在此<char style="add" closed="true">可以思想</char>。那七頭就是女人所坐的七座山，  
@@ -591,7 +591,7 @@
 <verse eid="REV 17:15"/><verse number="16" style="v" sid="REV 17:16"/>你所看見的那十角與獸必恨這淫婦，使她冷落赤身，又要吃她的肉，用火將她燒盡。  
 <verse eid="REV 17:16"/><verse number="17" style="v" sid="REV 17:17"/>因為上帝使諸王同心合意，遵行他的旨意，把自己的國給那獸，直等到上帝的話都應驗了。  
 <verse eid="REV 17:17"/><verse number="18" style="v" sid="REV 17:18"/>你所看見的那女人就是管轄地上眾王的大城。」   
-<verse eid="REV 17:18"/><verse eid="REV 17:18"/></para>
+<verse eid="REV 17:18"/></para>
   <chapter eid="REV 17"/>
   <chapter number="18" style="c" sid="REV 18"/>
   <para style="s1">巴比倫傾倒  
@@ -599,64 +599,64 @@
   <para style="p"><verse number="1" style="v" sid="REV 18:1"/>此後，我看見另有一位有大權柄的天使從天降下，地就因他的榮耀發光。  
 <verse eid="REV 18:1"/><verse number="2" style="v" sid="REV 18:2"/>他大聲喊着說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">巴比倫</char>大城傾倒了！傾倒了！  
+  <para style="q1" vid="REV 18:2"><char style="pn" closed="true">巴比倫</char>大城傾倒了！傾倒了！  
 </para>
-  <para style="q1">成了鬼魔的住處  
+  <para style="q1" vid="REV 18:2">成了鬼魔的住處  
 </para>
-  <para style="q1">和各樣污穢之靈的巢穴<note style="f" caller="-"> <char style="fr" closed="false">18:2 </char><char style="ft" closed="false">或譯：牢獄；下同</char></note>，  
+  <para style="q1" vid="REV 18:2">和各樣污穢之靈的巢穴<note style="f" caller="-"> <char style="fr" closed="false">18:2 </char><char style="ft" closed="false">或譯：牢獄；下同</char></note>，  
 </para>
-  <para style="q1">並各樣污穢可憎之雀鳥的巢穴。   
+  <para style="q1" vid="REV 18:2">並各樣污穢可憎之雀鳥的巢穴。   
 <verse eid="REV 18:2"/></para>
   <para style="q1"><verse number="3" style="v" sid="REV 18:3"/>因為列國都被她邪淫大怒的酒傾倒了。  
 </para>
-  <para style="q1">地上的君王與她行淫；  
+  <para style="q1" vid="REV 18:3">地上的君王與她行淫；  
 </para>
-  <para style="q1">地上的客商因她奢華太過就發了財。   
+  <para style="q1" vid="REV 18:3">地上的客商因她奢華太過就發了財。   
 <verse eid="REV 18:3"/></para>
   <para style="q1"><verse number="4" style="v" sid="REV 18:4"/>我又聽見從天上有聲音說：  
 </para>
-  <para style="q1">我的民哪，你們要從那城出來，  
+  <para style="q1" vid="REV 18:4">我的民哪，你們要從那城出來，  
 </para>
-  <para style="q1">免得與她一同有罪，受她所受的災殃；   
+  <para style="q1" vid="REV 18:4">免得與她一同有罪，受她所受的災殃；   
 <verse eid="REV 18:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="REV 18:5"/>因她的罪惡滔天；  
 </para>
-  <para style="q1">她的不義，上帝已經想起來了。   
+  <para style="q1" vid="REV 18:5">她的不義，上帝已經想起來了。   
 <verse eid="REV 18:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="REV 18:6"/>她怎樣待人，也要怎樣待她，  
 </para>
-  <para style="q1">按她所行的加倍地報應她；  
+  <para style="q1" vid="REV 18:6">按她所行的加倍地報應她；  
 </para>
-  <para style="q1">用她調酒的杯加倍地調給她<char style="add" closed="true">喝</char>。   
+  <para style="q1" vid="REV 18:6">用她調酒的杯加倍地調給她<char style="add" closed="true">喝</char>。   
 <verse eid="REV 18:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="REV 18:7"/>她怎樣榮耀自己，怎樣奢華，  
 </para>
-  <para style="q1">也當叫她照樣痛苦悲哀，  
+  <para style="q1" vid="REV 18:7">也當叫她照樣痛苦悲哀，  
 </para>
-  <para style="q1">因她心裏說：  
+  <para style="q1" vid="REV 18:7">因她心裏說：  
 </para>
-  <para style="q1">我坐了皇后的位，  
+  <para style="q1" vid="REV 18:7">我坐了皇后的位，  
 </para>
-  <para style="q1">並不是寡婦，  
+  <para style="q1" vid="REV 18:7">並不是寡婦，  
 </para>
-  <para style="q1">決不至於悲哀。   
+  <para style="q1" vid="REV 18:7">決不至於悲哀。   
 <verse eid="REV 18:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="REV 18:8"/>所以在一天之內，  
 </para>
-  <para style="q1">她的災殃要一齊來到，  
+  <para style="q1" vid="REV 18:8">她的災殃要一齊來到，  
 </para>
-  <para style="q1">就是死亡、悲哀、饑荒。  
+  <para style="q1" vid="REV 18:8">就是死亡、悲哀、饑荒。  
 </para>
-  <para style="q1">她又要被火燒盡了，  
+  <para style="q1" vid="REV 18:8">她又要被火燒盡了，  
 </para>
-  <para style="q1">因為審判她的主上帝大有能力。   
+  <para style="q1" vid="REV 18:8">因為審判她的主上帝大有能力。   
 <verse eid="REV 18:8"/></para>
   <para style="p"><verse number="9" style="v" sid="REV 18:9"/>地上的君王，素來與她行淫、一同奢華的，看見燒她的煙，就必為她哭泣哀號。  
 <verse eid="REV 18:9"/><verse number="10" style="v" sid="REV 18:10"/>因怕她的痛苦，就遠遠地站着說：哀哉！哀哉！  
 </para>
-  <para style="q1"><char style="pn" closed="true">巴比倫</char>大城，堅固的城啊，  
+  <para style="q1" vid="REV 18:10"><char style="pn" closed="true">巴比倫</char>大城，堅固的城啊，  
 </para>
-  <para style="q1">一時之間你的刑罰就來到了。   
+  <para style="q1" vid="REV 18:10">一時之間你的刑罰就來到了。   
 <verse eid="REV 18:10"/></para>
   <para style="p"><verse number="11" style="v" sid="REV 18:11"/>地上的客商也都為她哭泣悲哀，因為沒有人再買他們的貨物了；  
 <verse eid="REV 18:11"/><verse number="12" style="v" sid="REV 18:12"/>這貨物就是金、銀、寶石、珍珠、細麻布、紫色料、綢子、朱紅色料、各樣香木、各樣象牙的器皿、各樣極寶貴的木頭，和銅、鐵、漢白玉的器皿，  
@@ -664,126 +664,126 @@
 <verse eid="REV 18:13"/></para>
   <para style="q1"><verse number="14" style="v" sid="REV 18:14"/><char style="add" closed="true"><char style="pn" closed="true">巴比倫</char></char>哪，你所貪愛的果子離開了你；  
 </para>
-  <para style="q1">你一切的珍饈美味  
+  <para style="q1" vid="REV 18:14">你一切的珍饈美味  
 </para>
-  <para style="q1">和華美的物件也從你中間毀滅，  
+  <para style="q1" vid="REV 18:14">和華美的物件也從你中間毀滅，  
 </para>
-  <para style="q1">決不能再見了。   
+  <para style="q1" vid="REV 18:14">決不能再見了。   
 <verse eid="REV 18:14"/></para>
   <para style="p"><verse number="15" style="v" sid="REV 18:15"/>販賣這些貨物、藉着她發了財的客商，因怕她的痛苦，就遠遠地站着哭泣悲哀，說：   
 <verse eid="REV 18:15"/></para>
   <para style="q1"><verse number="16" style="v" sid="REV 18:16"/>哀哉！哀哉！這大城啊，  
 </para>
-  <para style="q1">素常穿着細麻、  
+  <para style="q1" vid="REV 18:16">素常穿着細麻、  
 </para>
-  <para style="q1">紫色、朱紅色的衣服，  
+  <para style="q1" vid="REV 18:16">紫色、朱紅色的衣服，  
 </para>
-  <para style="q1">又用金子、寶石，和珍珠為妝飾。   
+  <para style="q1" vid="REV 18:16">又用金子、寶石，和珍珠為妝飾。   
 <verse eid="REV 18:16"/></para>
   <para style="q1"><verse number="17" style="v" sid="REV 18:17"/>一時之間，這麼大的富厚就歸於無有了。  
 </para>
-  <para style="p">凡船主和坐船往各處去的，並眾水手，連所有靠海為業的，都遠遠地站着，  
+  <para style="p" vid="REV 18:17">凡船主和坐船往各處去的，並眾水手，連所有靠海為業的，都遠遠地站着，  
 <verse eid="REV 18:17"/><verse number="18" style="v" sid="REV 18:18"/>看見燒她的煙，就喊着說：「有何城能比這大城呢？」  
 <verse eid="REV 18:18"/><verse number="19" style="v" sid="REV 18:19"/>他們又把塵土撒在頭上，哭泣悲哀，喊着說：  
 </para>
-  <para style="q1">哀哉！哀哉！這大城啊。  
+  <para style="q1" vid="REV 18:19">哀哉！哀哉！這大城啊。  
 </para>
-  <para style="q1">凡有船在海中的，都因她的珍寶成了富足！  
+  <para style="q1" vid="REV 18:19">凡有船在海中的，都因她的珍寶成了富足！  
 </para>
-  <para style="q1">她在一時之間就成了荒場！   
+  <para style="q1" vid="REV 18:19">她在一時之間就成了荒場！   
 <verse eid="REV 18:19"/></para>
   <para style="q1"><verse number="20" style="v" sid="REV 18:20"/>天哪，眾聖徒、眾使徒、眾先知啊，  
 </para>
-  <para style="q1">你們都要因她歡喜，  
+  <para style="q1" vid="REV 18:20">你們都要因她歡喜，  
 </para>
-  <para style="q1">因為上帝已經在她身上伸了你們的冤。   
+  <para style="q1" vid="REV 18:20">因為上帝已經在她身上伸了你們的冤。   
 <verse eid="REV 18:20"/></para>
   <para style="p"><verse number="21" style="v" sid="REV 18:21"/>有一位大力的天使舉起一塊石頭，好像大磨石，扔在海裏，說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">巴比倫</char>大城也必這樣猛力地被扔下去，  
+  <para style="q1" vid="REV 18:21"><char style="pn" closed="true">巴比倫</char>大城也必這樣猛力地被扔下去，  
 </para>
-  <para style="q1">決不能再見了。   
+  <para style="q1" vid="REV 18:21">決不能再見了。   
 <verse eid="REV 18:21"/></para>
   <para style="q1"><verse number="22" style="v" sid="REV 18:22"/>彈琴、作樂、吹笛、吹號的聲音，  
 </para>
-  <para style="q1">在你中間決不能再聽見；  
+  <para style="q1" vid="REV 18:22">在你中間決不能再聽見；  
 </para>
-  <para style="q1">各行手藝人在你中間決不能再遇見；  
+  <para style="q1" vid="REV 18:22">各行手藝人在你中間決不能再遇見；  
 </para>
-  <para style="q1">推磨的聲音在你中間決不能再聽見；   
+  <para style="q1" vid="REV 18:22">推磨的聲音在你中間決不能再聽見；   
 <verse eid="REV 18:22"/></para>
   <para style="q1"><verse number="23" style="v" sid="REV 18:23"/>燈光在你中間決不能再照耀；  
 </para>
-  <para style="q1">新郎和新婦的聲音，在你中間決不能再聽見。  
+  <para style="q1" vid="REV 18:23">新郎和新婦的聲音，在你中間決不能再聽見。  
 </para>
-  <para style="q1">你的客商原來是地上的尊貴人；  
+  <para style="q1" vid="REV 18:23">你的客商原來是地上的尊貴人；  
 </para>
-  <para style="q1">萬國也被你的邪術迷惑了。   
+  <para style="q1" vid="REV 18:23">萬國也被你的邪術迷惑了。   
 <verse eid="REV 18:23"/></para>
   <para style="p"><verse number="24" style="v" sid="REV 18:24"/>先知和聖徒，並地上一切被殺之人的血，都在這城裏看見了。   
-<verse eid="REV 18:24"/><verse eid="REV 18:24"/></para>
+<verse eid="REV 18:24"/></para>
   <chapter eid="REV 18"/>
   <chapter number="19" style="c" sid="REV 19"/>
   <para style="p"><verse number="1" style="v" sid="REV 19:1"/>此後，我聽見好像群眾在天上大聲說：  
 </para>
-  <para style="q1">哈利路亞<note style="f" caller="-"> <char style="fr" closed="false">19:1 </char><char style="ft" closed="false">就是要讚美耶和華的意思</char></note>！  
+  <para style="q1" vid="REV 19:1">哈利路亞<note style="f" caller="-"> <char style="fr" closed="false">19:1 </char><char style="ft" closed="false">就是要讚美耶和華的意思</char></note>！  
 </para>
-  <para style="q1">救恩、榮耀、權能都屬乎我們的上帝！   
+  <para style="q1" vid="REV 19:1">救恩、榮耀、權能都屬乎我們的上帝！   
 <verse eid="REV 19:1"/></para>
   <para style="q1"><verse number="2" style="v" sid="REV 19:2"/>他的判斷是真實公義的；  
 </para>
-  <para style="q1">因他判斷了那用淫行敗壞世界的大淫婦，  
+  <para style="q1" vid="REV 19:2">因他判斷了那用淫行敗壞世界的大淫婦，  
 </para>
-  <para style="q1">並且向淫婦討流僕人血的罪，  
+  <para style="q1" vid="REV 19:2">並且向淫婦討流僕人血的罪，  
 </para>
-  <para style="q1">給他們伸冤。   
+  <para style="q1" vid="REV 19:2">給他們伸冤。   
 <verse eid="REV 19:2"/></para>
   <para style="m"><verse number="3" style="v" sid="REV 19:3"/>又說：  
 </para>
-  <para style="q1">哈利路亞！  
+  <para style="q1" vid="REV 19:3">哈利路亞！  
 </para>
-  <para style="q1">燒淫婦的煙往上冒，  
+  <para style="q1" vid="REV 19:3">燒淫婦的煙往上冒，  
 </para>
-  <para style="q1">直到永永遠遠。   
+  <para style="q1" vid="REV 19:3">直到永永遠遠。   
 <verse eid="REV 19:3"/></para>
   <para style="m"><verse number="4" style="v" sid="REV 19:4"/>那二十四位長老與四活物就俯伏敬拜坐寶座的上帝，說：  
 </para>
-  <para style="q1">阿們！哈利路亞！   
+  <para style="q1" vid="REV 19:4">阿們！哈利路亞！   
 <verse eid="REV 19:4"/></para>
-  <para style="s1">羔羊的婚筵  
+  <para style="s1" vid="REV 19:4">羔羊的婚筵  
 </para>
   <para style="q1"><verse number="5" style="v" sid="REV 19:5"/>有聲音從寶座出來說：  
 </para>
-  <para style="q1">上帝的眾僕人哪，  
+  <para style="q1" vid="REV 19:5">上帝的眾僕人哪，  
 </para>
-  <para style="q1">凡敬畏他的，無論大小，  
+  <para style="q1" vid="REV 19:5">凡敬畏他的，無論大小，  
 </para>
-  <para style="q1">都要讚美我們的上帝！   
+  <para style="q1" vid="REV 19:5">都要讚美我們的上帝！   
 <verse eid="REV 19:5"/></para>
   <para style="m"><verse number="6" style="v" sid="REV 19:6"/>我聽見好像群眾的聲音，眾水的聲音，大雷的聲音，說：  
 </para>
-  <para style="q1">哈利路亞！  
+  <para style="q1" vid="REV 19:6">哈利路亞！  
 </para>
-  <para style="q1">因為主－我們的上帝、  
+  <para style="q1" vid="REV 19:6">因為主－我們的上帝、  
 </para>
-  <para style="q1">全能者作王了。   
+  <para style="q1" vid="REV 19:6">全能者作王了。   
 <verse eid="REV 19:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="REV 19:7"/>我們要歡喜快樂，  
 </para>
-  <para style="q1">將榮耀歸給他。  
+  <para style="q1" vid="REV 19:7">將榮耀歸給他。  
 </para>
-  <para style="q1">因為，羔羊婚娶的時候到了；  
+  <para style="q1" vid="REV 19:7">因為，羔羊婚娶的時候到了；  
 </para>
-  <para style="q1">新婦也自己預備好了，   
+  <para style="q1" vid="REV 19:7">新婦也自己預備好了，   
 <verse eid="REV 19:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="REV 19:8"/>就蒙恩得穿光明潔白的細麻衣。  
 </para>
-  <para style="q1">（這細麻衣就是聖徒所行的義。）   
+  <para style="q1" vid="REV 19:8">（這細麻衣就是聖徒所行的義。）   
 <verse eid="REV 19:8"/></para>
   <para style="p"><verse number="9" style="v" sid="REV 19:9"/>天使吩咐我說：「你要寫上：凡被請赴羔羊之婚筵的有福了！」又對我說：「這是上帝真實的話。」  
 <verse eid="REV 19:9"/><verse number="10" style="v" sid="REV 19:10"/>我就俯伏在他腳前要拜他。他說：「千萬不可！我和你，並你那些為耶穌作見證的弟兄同是作僕人的，你要敬拜上帝。」因為預言中的靈意乃是為耶穌作見證。   
 <verse eid="REV 19:10"/></para>
-  <para style="s1">騎白馬者  
+  <para style="s1" vid="REV 19:10">騎白馬者  
 </para>
   <para style="p"><verse number="11" style="v" sid="REV 19:11"/>我觀看，見天開了。有一匹白馬，騎在馬上的稱為誠信真實，他審判，爭戰，都按着公義。  
 <verse eid="REV 19:11"/><verse number="12" style="v" sid="REV 19:12"/>他的眼睛如火焰，他頭上戴着許多冠冕；又有寫着的名字，除了他自己沒有人知道。  
@@ -797,7 +797,7 @@
 <verse eid="REV 19:18"/><verse number="19" style="v" sid="REV 19:19"/>我看見那獸和地上的君王，並他們的眾軍都聚集，要與騎<char style="add" closed="true">白</char>馬的並他的軍兵爭戰。  
 <verse eid="REV 19:19"/><verse number="20" style="v" sid="REV 19:20"/>那獸被擒拿；那在獸面前曾行奇事、迷惑受獸印記和拜獸像之人的假先知，也與獸同被擒拿。他們兩個就活活地被扔在燒着硫磺的火湖裏；  
 <verse eid="REV 19:20"/><verse number="21" style="v" sid="REV 19:21"/>其餘的被騎<char style="add" closed="true">白</char>馬者口中出來的劍殺了；飛鳥都吃飽了他們的肉。   
-<verse eid="REV 19:21"/><verse eid="REV 19:21"/></para>
+<verse eid="REV 19:21"/></para>
   <chapter eid="REV 19"/>
   <chapter number="20" style="c" sid="REV 20"/>
   <para style="s1">一千年  
@@ -810,21 +810,21 @@
 <verse eid="REV 20:4"/><verse number="5" style="v" sid="REV 20:5"/>這是頭一次的復活。（其餘的死人還沒有復活，直等那一千年完了。）  
 <verse eid="REV 20:5"/><verse number="6" style="v" sid="REV 20:6"/>在頭一次復活有分的有福了，聖潔了！第二次的死在他們身上沒有權柄。他們必作上帝和基督的祭司，並要與基督一同作王一千年。   
 <verse eid="REV 20:6"/></para>
-  <para style="s1">擊敗撒但  
+  <para style="s1" vid="REV 20:6">擊敗撒但  
 </para>
   <para style="p"><verse number="7" style="v" sid="REV 20:7"/>那一千年完了，撒但必從監牢裏被釋放，  
 <verse eid="REV 20:7"/><verse number="8" style="v" sid="REV 20:8"/>出來要迷惑地上四方<note style="f" caller="-"> <char style="fr" closed="false">20:8 </char><char style="ft" closed="false">原文是角</char></note>的列國，就是<char style="pn" closed="true">歌革</char>和<char style="pn" closed="true">瑪各</char>，叫他們聚集爭戰。他們的人數多如海沙。  
 <verse eid="REV 20:8"/><verse number="9" style="v" sid="REV 20:9"/>他們上來遍滿了全地，圍住聖徒的營與蒙愛的城，就有火從天降下，燒滅了他們。  
 <verse eid="REV 20:9"/><verse number="10" style="v" sid="REV 20:10"/>那迷惑他們的魔鬼被扔在硫磺的火湖裏，就是獸和假先知所在的地方。他們必晝夜受痛苦，直到永永遠遠。   
 <verse eid="REV 20:10"/></para>
-  <para style="s1">末日的審判  
+  <para style="s1" vid="REV 20:10">末日的審判  
 </para>
   <para style="p"><verse number="11" style="v" sid="REV 20:11"/>我又看見一個白色的大寶座與坐在上面的；從他面前天地都逃避，再無可見之處了。  
 <verse eid="REV 20:11"/><verse number="12" style="v" sid="REV 20:12"/>我又看見死了的人，無論大小，都站在寶座前。案卷展開了，並且另有一卷展開，就是生命冊。死了的人都憑着這些案卷所記載的，照他們所行的受審判。  
 <verse eid="REV 20:12"/><verse number="13" style="v" sid="REV 20:13"/>於是海交出其中的死人；死亡和陰間也交出其中的死人；他們都照各人所行的受審判。  
 <verse eid="REV 20:13"/><verse number="14" style="v" sid="REV 20:14"/>死亡和陰間也被扔在火湖裏；這火湖就是第二次的死。  
 <verse eid="REV 20:14"/><verse number="15" style="v" sid="REV 20:15"/>若有人名字沒記在生命冊上，他就被扔在火湖裏。   
-<verse eid="REV 20:15"/><verse eid="REV 20:15"/></para>
+<verse eid="REV 20:15"/></para>
   <chapter eid="REV 20"/>
   <chapter number="21" style="c" sid="REV 21"/>
   <para style="s1">新天新地  
@@ -839,7 +839,7 @@
 <verse eid="REV 21:6"/><verse number="7" style="v" sid="REV 21:7"/>得勝的，必承受這些為業：我要作他的上帝，他要作我的兒子。  
 <verse eid="REV 21:7"/><verse number="8" style="v" sid="REV 21:8"/>惟有膽怯的、不信的、可憎的、殺人的、淫亂的、行邪術的、拜偶像的，和一切說謊話的，他們的分就在燒着硫磺的火湖裏；這是第二次的死。」   
 <verse eid="REV 21:8"/></para>
-  <para style="s1">新耶路撒冷  
+  <para style="s1" vid="REV 21:8">新耶路撒冷  
 </para>
   <para style="p"><verse number="9" style="v" sid="REV 21:9"/>拿着七個金碗、盛滿末後七災的七位天使中，有一位來對我說：「你到這裏來，我要將新婦，就是羔羊的妻，指給你看。」  
 <verse eid="REV 21:9"/><verse number="10" style="v" sid="REV 21:10"/>我被<char style="add" closed="true">聖</char>靈感動，天使就帶我到一座高大的山，將那由上帝那裏、從天而降的聖城<char style="pn" closed="true">耶路撒冷</char>指示我。  
@@ -862,7 +862,7 @@
 <verse eid="REV 21:24"/><verse number="25" style="v" sid="REV 21:25"/>城門白晝總不關閉，在那裏原沒有黑夜。  
 <verse eid="REV 21:25"/><verse number="26" style="v" sid="REV 21:26"/>人必將列國的榮耀、尊貴歸與那城。  
 <verse eid="REV 21:26"/><verse number="27" style="v" sid="REV 21:27"/>凡不潔淨的，並那行可憎與虛謊之事的，總不得進那城；只有名字寫在羔羊生命冊上的<char style="add" closed="true">才得進去</char>。   
-<verse eid="REV 21:27"/><verse eid="REV 21:27"/></para>
+<verse eid="REV 21:27"/></para>
   <chapter eid="REV 21"/>
   <chapter number="22" style="c" sid="REV 22"/>
   <para style="p"><verse number="1" style="v" sid="REV 22:1"/>天使又指示我在城內街道當中一道生命水的河，明亮如水晶，從上帝和羔羊的寶座流出來。  
@@ -871,7 +871,7 @@
 <verse eid="REV 22:3"/><verse number="4" style="v" sid="REV 22:4"/>也要見他的面。他的名字必寫在他們的額上。  
 <verse eid="REV 22:4"/><verse number="5" style="v" sid="REV 22:5"/>不再有黑夜；他們也不用燈光、日光，因為主上帝要光照他們。他們要作王，直到永永遠遠。   
 <verse eid="REV 22:5"/></para>
-  <para style="s1">基督再臨  
+  <para style="s1" vid="REV 22:5">基督再臨  
 </para>
   <para style="p"><verse number="6" style="v" sid="REV 22:6"/>天使又對我說：「這些話是真實可信的。主就是眾先知被感之靈的上帝，差遣他的使者，將那必要快成的事指示他僕人。」  
 <verse eid="REV 22:6"/><verse number="7" style="v" sid="REV 22:7"/>「看哪，我必快來！凡遵守這書上預言的有福了！」   
@@ -890,7 +890,7 @@
   <para style="p"><verse number="16" style="v" sid="REV 22:16"/>「我－耶穌差遣我的使者為眾教會將這些事向你們證明。我是<char style="pn" closed="true">大衛</char>的根，又是他的後裔。我是明亮的晨星。」  
 <verse eid="REV 22:16"/><verse number="17" style="v" sid="REV 22:17"/><char style="add" closed="true">聖</char>靈和新婦都說：「來！」聽見的人也該說：「來！」口渴的人也當來；願意的，都可以白白取生命的水<char style="add" closed="true">喝</char>。   
 <verse eid="REV 22:17"/></para>
-  <para style="s1">警戒增減這書上的預言  
+  <para style="s1" vid="REV 22:17">警戒增減這書上的預言  
 </para>
   <para style="p"><verse number="18" style="v" sid="REV 22:18"/>我向一切聽見這書上預言的作見證，若有人在這預言上加添甚麼，上帝必將寫在這書上的災禍加在他身上；  
 <verse eid="REV 22:18"/><verse number="19" style="v" sid="REV 22:19"/>這書上的預言，若有人刪去甚麼，上帝必從這書上所寫的生命樹和聖城刪去他的分。   

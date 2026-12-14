@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="GAL" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">加拉太書 
 </para>
@@ -17,7 +17,7 @@
 <verse eid="GAL 1:3"/><verse number="4" style="v" sid="GAL 1:4"/>基督照我們父上帝的旨意，為我們的罪捨己，要救我們脫離這罪惡的世代。  
 <verse eid="GAL 1:4"/><verse number="5" style="v" sid="GAL 1:5"/>但願榮耀歸於上帝，直到永永遠遠。阿們！   
 <verse eid="GAL 1:5"/></para>
-  <para style="s1">沒有別的福音  
+  <para style="s1" vid="GAL 1:5">沒有別的福音  
 </para>
   <para style="p"><verse number="6" style="v" sid="GAL 1:6"/>我希奇你們這麼快離開那藉着基督之恩召你們的，去從別的福音。  
 <verse eid="GAL 1:6"/><verse number="7" style="v" sid="GAL 1:7"/>那並不是<char style="add" closed="true">福音</char>，不過有些人攪擾你們，要把基督的福音更改了。  
@@ -26,7 +26,7 @@
 <verse eid="GAL 1:9"/></para>
   <para style="p"><verse number="10" style="v" sid="GAL 1:10"/>我現在是要得人的心呢？還是要得上帝的心呢？我豈是討人的喜歡嗎？若仍舊討人的喜歡，我就不是基督的僕人了。   
 <verse eid="GAL 1:10"/></para>
-  <para style="s1">保羅怎樣成為使徒  
+  <para style="s1" vid="GAL 1:10">保羅怎樣成為使徒  
 </para>
   <para style="p"><verse number="11" style="v" sid="GAL 1:11"/>弟兄們，我告訴你們，我素來所傳的福音不是出於人的意思。  
 <verse eid="GAL 1:11"/><verse number="12" style="v" sid="GAL 1:12"/>因為我不是從人領受的，也不是人教導我的，乃是從耶穌基督啟示來的。   
@@ -44,7 +44,7 @@
 <verse eid="GAL 1:21"/><verse number="22" style="v" sid="GAL 1:22"/>那時，<char style="pn" closed="true">猶太</char>信基督的各教會都沒有見過我的面。  
 <verse eid="GAL 1:22"/><verse number="23" style="v" sid="GAL 1:23"/>不過聽說那從前逼迫我們的，現在傳揚他原先所殘害的真道。  
 <verse eid="GAL 1:23"/><verse number="24" style="v" sid="GAL 1:24"/>他們就為我的緣故，歸榮耀給上帝。   
-<verse eid="GAL 1:24"/><verse eid="GAL 1:24"/></para>
+<verse eid="GAL 1:24"/></para>
   <chapter eid="GAL 1"/>
   <chapter number="2" style="c" sid="GAL 2"/>
   <para style="s1">保羅被其他的使徒接納  
@@ -60,14 +60,14 @@
 <verse eid="GAL 2:8"/><verse number="9" style="v" sid="GAL 2:9"/>又知道所賜給我的恩典，那稱為<char style="add" closed="true">教會</char>柱石的<char style="pn" closed="true">雅各</char>、<char style="pn" closed="true">磯法</char>、<char style="pn" closed="true">約翰</char>，就向我和<char style="pn" closed="true">巴拿巴</char>用右手行相交之禮，叫我們往外邦人那裏去，他們往受割禮的人那裏去。  
 <verse eid="GAL 2:9"/><verse number="10" style="v" sid="GAL 2:10"/>只是願意我們記念窮人；這也是我本來熱心去行的。   
 <verse eid="GAL 2:10"/></para>
-  <para style="s1">保羅在安提阿責備彼得  
+  <para style="s1" vid="GAL 2:10">保羅在安提阿責備彼得  
 </para>
   <para style="p"><verse number="11" style="v" sid="GAL 2:11"/>後來，<char style="pn" closed="true">磯法</char>到了<char style="pn" closed="true">安提阿</char>；因他有可責之處，我就當面抵擋他。  
 <verse eid="GAL 2:11"/><verse number="12" style="v" sid="GAL 2:12"/>從<char style="pn" closed="true">雅各</char>那裏來的人未到以先，他和外邦人一同吃飯，及至他們來到，他因怕奉割禮的人，就退去與外邦人隔開了。  
 <verse eid="GAL 2:12"/><verse number="13" style="v" sid="GAL 2:13"/>其餘的<char style="pn" closed="true">猶太</char>人也都隨着他裝假，甚至連<char style="pn" closed="true">巴拿巴</char>也隨夥裝假。  
 <verse eid="GAL 2:13"/><verse number="14" style="v" sid="GAL 2:14"/>但我一看見他們行的不正，與福音的真理不合，就在眾人面前對<char style="pn" closed="true">磯法</char>說：「你既是<char style="pn" closed="true">猶太</char>人，若隨外邦人行事，不隨<char style="pn" closed="true">猶太</char>人行事，怎麼還勉強外邦人隨<char style="pn" closed="true">猶太</char>人呢？」   
 <verse eid="GAL 2:14"/></para>
-  <para style="s1">猶太人和外邦人都因信得救  
+  <para style="s1" vid="GAL 2:14">猶太人和外邦人都因信得救  
 </para>
   <para style="p"><verse number="15" style="v" sid="GAL 2:15"/>我們這生來的<char style="pn" closed="true">猶太</char>人，不是外邦的罪人；  
 <verse eid="GAL 2:15"/><verse number="16" style="v" sid="GAL 2:16"/>既知道人稱義不是因行律法，乃是因信耶穌基督，連我們也信了基督耶穌，使我們因信基督稱義，不因行律法稱義；因為凡有血氣的，沒有一人因行律法稱義。  
@@ -76,7 +76,7 @@
 <verse eid="GAL 2:18"/><verse number="19" style="v" sid="GAL 2:19"/>我因律法，就向律法死了，叫我可以向上帝活着。  
 <verse eid="GAL 2:19"/><verse number="20" style="v" sid="GAL 2:20"/>我已經與基督同釘十字架，現在活着的不再是我，乃是基督在我裏面活着；並且我如今在肉身活着，是因信上帝的兒子而活；他是愛我，為我捨己。  
 <verse eid="GAL 2:20"/><verse number="21" style="v" sid="GAL 2:21"/>我不廢掉上帝的恩；義若是藉着律法得的，基督就是徒然死了。   
-<verse eid="GAL 2:21"/><verse eid="GAL 2:21"/></para>
+<verse eid="GAL 2:21"/></para>
   <chapter eid="GAL 2"/>
   <chapter number="3" style="c" sid="GAL 3"/>
   <para style="s1">律法和信心  
@@ -97,7 +97,7 @@
 <verse eid="GAL 3:12"/><verse number="13" style="v" sid="GAL 3:13"/>基督既為我們受<note style="f" caller="-"> <char style="fr" closed="false">3:13 </char><char style="ft" closed="false">原文是成</char></note>了咒詛，就贖出我們脫離律法的咒詛；因為<char style="add" closed="true">經上</char>記着：「凡掛在木頭上都是被咒詛的。」  
 <verse eid="GAL 3:13"/><verse number="14" style="v" sid="GAL 3:14"/>這便叫<char style="pn" closed="true">亞伯拉罕</char>的福，因基督耶穌可以臨到外邦人，使我們因信得着所應許的<char style="add" closed="true">聖</char>靈。   
 <verse eid="GAL 3:14"/></para>
-  <para style="s1">律法和應許  
+  <para style="s1" vid="GAL 3:14">律法和應許  
 </para>
   <para style="p"><verse number="15" style="v" sid="GAL 3:15"/>弟兄們，我且照着人的常話說：雖然是人的文約，若已經立定了，就沒有能廢棄或加增的。  
 <verse eid="GAL 3:15"/><verse number="16" style="v" sid="GAL 3:16"/>所應許的原是向<char style="pn" closed="true">亞伯拉罕</char>和他子孫說的。上帝並不是說「眾子孫」，指着許多人，乃是說「你那一個子孫」，指着一個人，就是基督。  
@@ -106,7 +106,7 @@
 <verse eid="GAL 3:18"/><verse number="19" style="v" sid="GAL 3:19"/>這樣說來，律法是為甚麼有的呢？原是為過犯添上的，等候那蒙應許的子孫來到，並且是藉天使經中保之手設立的。  
 <verse eid="GAL 3:19"/><verse number="20" style="v" sid="GAL 3:20"/>但中保本不是為一面作的；上帝卻是一位。   
 <verse eid="GAL 3:20"/></para>
-  <para style="s1">奴僕和兒子  
+  <para style="s1" vid="GAL 3:20">奴僕和兒子  
 </para>
   <para style="p"><verse number="21" style="v" sid="GAL 3:21"/>這樣，律法是與上帝的應許反對嗎？斷乎不是！若曾傳一個能叫人得生的律法，義就誠然本乎律法了。  
 <verse eid="GAL 3:21"/><verse number="22" style="v" sid="GAL 3:22"/>但聖經把眾人都圈在罪裏，使所應許的<char style="add" closed="true">福</char>因信耶穌基督，歸給那信的人。   
@@ -119,7 +119,7 @@
 <verse eid="GAL 3:26"/><verse number="27" style="v" sid="GAL 3:27"/>你們受洗歸入基督的都是披戴基督了。  
 <verse eid="GAL 3:27"/><verse number="28" style="v" sid="GAL 3:28"/>並不分<char style="pn" closed="true">猶太</char>人、<char style="pn" closed="true">希臘</char>人，自主的、為奴的，或男或女，因為你們在基督耶穌裏都成為一了。  
 <verse eid="GAL 3:28"/><verse number="29" style="v" sid="GAL 3:29"/>你們既屬乎基督，就是<char style="pn" closed="true">亞伯拉罕</char>的後裔，是照着應許承受產業的了。   
-<verse eid="GAL 3:29"/><verse eid="GAL 3:29"/></para>
+<verse eid="GAL 3:29"/></para>
   <chapter eid="GAL 3"/>
   <chapter number="4" style="c" sid="GAL 4"/>
   <para style="p"><verse number="1" style="v" sid="GAL 4:1"/>我說那承受產業的，雖然是全業的主人，但為孩童的時候卻與奴僕毫無分別，  
@@ -130,7 +130,7 @@
 <verse eid="GAL 4:5"/><verse number="6" style="v" sid="GAL 4:6"/>你們既為兒子，上帝就差他兒子的靈進入你們<note style="f" caller="-"> <char style="fr" closed="false">4:6 </char><char style="ft" closed="false">原文是我們</char></note>的心，呼叫：「阿爸！父！」  
 <verse eid="GAL 4:6"/><verse number="7" style="v" sid="GAL 4:7"/>可見，從此以後，你不是奴僕，乃是兒子了；既是兒子，就靠着上帝為後嗣。   
 <verse eid="GAL 4:7"/></para>
-  <para style="s1">保羅關懷加拉太人  
+  <para style="s1" vid="GAL 4:7">保羅關懷加拉太人  
 </para>
   <para style="p"><verse number="8" style="v" sid="GAL 4:8"/>但從前你們不認識上帝的時候，是給那些本來不是神的作奴僕；  
 <verse eid="GAL 4:8"/><verse number="9" style="v" sid="GAL 4:9"/>現在你們既然認識上帝，更可說是被上帝所認識的，怎麼還要歸回那懦弱無用的小學，情願再給他作奴僕呢？  
@@ -147,7 +147,7 @@
 <verse eid="GAL 4:18"/><verse number="19" style="v" sid="GAL 4:19"/>我小子啊，我為你們再受生產之苦，直等到基督成形在你們心裏。  
 <verse eid="GAL 4:19"/><verse number="20" style="v" sid="GAL 4:20"/>我巴不得現今在你們那裏，改換口氣，因我為你們心裏作難。   
 <verse eid="GAL 4:20"/></para>
-  <para style="s1">夏甲和撒拉的例子  
+  <para style="s1" vid="GAL 4:20">夏甲和撒拉的例子  
 </para>
   <para style="p"><verse number="21" style="v" sid="GAL 4:21"/>你們這願意在律法以下的人，請告訴我，你們豈沒有聽見律法嗎？  
 <verse eid="GAL 4:21"/><verse number="22" style="v" sid="GAL 4:22"/>因為<char style="add" closed="true">律法上</char>記着，<char style="pn" closed="true">亞伯拉罕</char>有兩個兒子，一個是使女生的，一個是自主之婦人生的。  
@@ -157,22 +157,22 @@
 <verse eid="GAL 4:25"/><verse number="26" style="v" sid="GAL 4:26"/>但那在上的<char style="pn" closed="true">耶路撒冷</char>是自主的，她是我們的母。  
 <verse eid="GAL 4:26"/><verse number="27" style="v" sid="GAL 4:27"/>因為<char style="add" closed="true">經上</char>記着：  
 </para>
-  <para style="q1">不懷孕、不生養的，你要歡樂；  
+  <para style="q1" vid="GAL 4:27">不懷孕、不生養的，你要歡樂；  
 </para>
-  <para style="q1">未曾經過產難的，你要高聲歡呼；  
+  <para style="q1" vid="GAL 4:27">未曾經過產難的，你要高聲歡呼；  
 </para>
-  <para style="q1">因為沒有丈夫的，比有丈夫的兒女更多。   
+  <para style="q1" vid="GAL 4:27">因為沒有丈夫的，比有丈夫的兒女更多。   
 <verse eid="GAL 4:27"/></para>
   <para style="m"><verse number="28" style="v" sid="GAL 4:28"/>弟兄們，我們是憑着應許作兒女，如同<char style="pn" closed="true">以撒</char>一樣。  
 <verse eid="GAL 4:28"/><verse number="29" style="v" sid="GAL 4:29"/>當時，那按着血氣生的逼迫了那按着<char style="add" closed="true">聖</char>靈生的，現在也是這樣。  
 <verse eid="GAL 4:29"/><verse number="30" style="v" sid="GAL 4:30"/>然而經上是怎麼說的呢？<char style="add" closed="true">是說</char>：「把使女和她兒子趕出去！因為使女的兒子不可與自主婦人的兒子一同承受產業。」  
 <verse eid="GAL 4:30"/><verse number="31" style="v" sid="GAL 4:31"/>弟兄們，這樣看來，我們不是使女的兒女，乃是自主婦人的兒女了。   
-<verse eid="GAL 4:31"/><verse eid="GAL 4:31"/></para>
+<verse eid="GAL 4:31"/></para>
   <chapter eid="GAL 4"/>
   <chapter number="5" style="c" sid="GAL 5"/>
   <para style="p"><verse number="1" style="v" sid="GAL 5:1"/>基督釋放了我們，叫我們得以自由。所以要站立得穩，不要再被奴僕的軛挾制。   
 <verse eid="GAL 5:1"/></para>
-  <para style="s1">基督徒的自由  
+  <para style="s1" vid="GAL 5:1">基督徒的自由  
 </para>
   <para style="p"><verse number="2" style="v" sid="GAL 5:2"/>我－<char style="pn" closed="true">保羅</char>告訴你們，若受割禮，基督就與你們無益了。  
 <verse eid="GAL 5:2"/><verse number="3" style="v" sid="GAL 5:3"/>我再指着凡受割禮的人確實地說，他是欠着行全律法的債。  
@@ -191,7 +191,7 @@
 <verse eid="GAL 5:13"/><verse number="14" style="v" sid="GAL 5:14"/>因為全律法都包在「愛人如己」這一句話之內了。  
 <verse eid="GAL 5:14"/><verse number="15" style="v" sid="GAL 5:15"/>你們要謹慎，若相咬相吞，只怕要彼此消滅了。   
 <verse eid="GAL 5:15"/></para>
-  <para style="s1">聖靈的果子和肉體的惡行  
+  <para style="s1" vid="GAL 5:15">聖靈的果子和肉體的惡行  
 </para>
   <para style="p"><verse number="16" style="v" sid="GAL 5:16"/>我說，你們當順着<char style="add" closed="true">聖</char>靈而行，就不放縱肉體的情慾了。  
 <verse eid="GAL 5:16"/><verse number="17" style="v" sid="GAL 5:17"/>因為情慾和<char style="add" closed="true">聖</char>靈相爭，<char style="add" closed="true">聖</char>靈和情慾相爭，這兩個是彼此相敵，使你們不能做所願意做的。  
@@ -205,7 +205,7 @@
 <verse eid="GAL 5:23"/><verse number="24" style="v" sid="GAL 5:24"/>凡屬基督耶穌的人，是已經把肉體連肉體的邪情私慾同釘在十字架上了。  
 <verse eid="GAL 5:24"/><verse number="25" style="v" sid="GAL 5:25"/>我們若是靠<char style="add" closed="true">聖</char>靈得生，就當靠<char style="add" closed="true">聖</char>靈行事。  
 <verse eid="GAL 5:25"/><verse number="26" style="v" sid="GAL 5:26"/>不要貪圖虛名，彼此惹氣，互相嫉妒。   
-<verse eid="GAL 5:26"/><verse eid="GAL 5:26"/></para>
+<verse eid="GAL 5:26"/></para>
   <chapter eid="GAL 5"/>
   <chapter number="6" style="c" sid="GAL 6"/>
   <para style="s1">各人的重擔要互相擔當  
@@ -221,7 +221,7 @@
 <verse eid="GAL 6:8"/><verse number="9" style="v" sid="GAL 6:9"/>我們行善，不可喪志；若不灰心，到了時候就要收成。  
 <verse eid="GAL 6:9"/><verse number="10" style="v" sid="GAL 6:10"/>所以，有了機會就當向眾人行善，向信徒一家的人更當這樣。   
 <verse eid="GAL 6:10"/></para>
-  <para style="s1">警告和祝福  
+  <para style="s1" vid="GAL 6:10">警告和祝福  
 </para>
   <para style="p"><verse number="11" style="v" sid="GAL 6:11"/>請看我親手寫給你們的字是何等的大呢！  
 <verse eid="GAL 6:11"/><verse number="12" style="v" sid="GAL 6:12"/>凡希圖外貌體面的人都勉強你們受割禮，無非是怕自己為基督的十字架受逼迫。  

@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="DEU" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">申命記 
 </para>
@@ -20,9 +20,9 @@
 <verse eid="DEU 1:6"/><verse number="7" style="v" sid="DEU 1:7"/>要起行轉到<char style="pn" closed="true">亞摩利</char>人的山地和靠近這山地的各處，就是<char style="pn" closed="true">亞拉巴</char>、山地、高原、南地，沿海一帶<char style="pn" closed="true">迦南</char>人的地，並<char style="pn" closed="true">黎巴嫩山</char>又到<char style="pn" closed="true">幼發拉底</char>大河。  
 <verse eid="DEU 1:7"/><verse number="8" style="v" sid="DEU 1:8"/>如今我將這地擺在你們面前；你們要進去得這地，就是耶和華向你們列祖<char style="pn" closed="true">亞伯拉罕</char>、<char style="pn" closed="true">以撒</char>、<char style="pn" closed="true">雅各</char>起誓應許賜給他們和他們後裔為業之地。」   
 <verse eid="DEU 1:8"/></para>
-  <para style="s1">摩西指派審判官  
+  <para style="s1" vid="DEU 1:8">摩西指派審判官  
 </para>
-  <para style="r">（出18‧13－27）  
+  <para style="r" vid="DEU 1:8">（出18‧13－27）  
 </para>
   <para style="p"><verse number="9" style="v" sid="DEU 1:9"/>「那時，我對你們說：『管理你們的重任，我獨自擔當不起。  
 <verse eid="DEU 1:9"/><verse number="10" style="v" sid="DEU 1:10"/>耶和華－你們的上帝使你們多起來。看哪，你們今日像天上的星那樣多。  
@@ -36,9 +36,9 @@
 <verse eid="DEU 1:16"/><verse number="17" style="v" sid="DEU 1:17"/>審判的時候，不可看人的外貌；聽訟不可分貴賤，不可懼怕人，因為審判是屬乎上帝的。若有難斷的案件，可以呈到我這裏，我就判斷。』  
 <verse eid="DEU 1:17"/><verse number="18" style="v" sid="DEU 1:18"/>那時，我將你們所當行的事都吩咐你們了。」   
 <verse eid="DEU 1:18"/></para>
-  <para style="s1">從加低斯‧巴尼亞派探子偵察  
+  <para style="s1" vid="DEU 1:18">從加低斯‧巴尼亞派探子偵察  
 </para>
-  <para style="r">（民13‧1－33）  
+  <para style="r" vid="DEU 1:18">（民13‧1－33）  
 </para>
   <para style="p"><verse number="19" style="v" sid="DEU 1:19"/>「我們照着耶和華－我們上帝所吩咐的從<char style="pn" closed="true">何烈山</char>起行，經過你們所看見那大而可怕的曠野，往<char style="pn" closed="true">亞摩利</char>人的山地去，到了<char style="pn" closed="true">加低斯‧巴尼亞</char>。  
 <verse eid="DEU 1:19"/><verse number="20" style="v" sid="DEU 1:20"/>我對你們說：『你們已經到了耶和華－我們上帝所賜給我們的<char style="pn" closed="true">亞摩利</char>人之山地。  
@@ -57,9 +57,9 @@
 <verse eid="DEU 1:31"/><verse number="32" style="v" sid="DEU 1:32"/>你們在這事上卻不信耶和華－你們的上帝。  
 <verse eid="DEU 1:32"/><verse number="33" style="v" sid="DEU 1:33"/>他在路上，在你們前面行，為你們找安營的地方；夜間在火<char style="add" closed="true">柱</char>裏，日間在雲<char style="add" closed="true">柱</char>裏，指示你們所當行的路。」   
 <verse eid="DEU 1:33"/></para>
-  <para style="s1">耶和華刑罰以色列人  
+  <para style="s1" vid="DEU 1:33">耶和華刑罰以色列人  
 </para>
-  <para style="r">（民14‧20－45）  
+  <para style="r" vid="DEU 1:33">（民14‧20－45）  
 </para>
   <para style="p"><verse number="34" style="v" sid="DEU 1:34"/>「耶和華聽見你們這話，就發怒，起誓說：  
 <verse eid="DEU 1:34"/><verse number="35" style="v" sid="DEU 1:35"/>『這惡世代的人，連一個也不得見我起誓應許賜給你們列祖的美地；  
@@ -75,7 +75,7 @@
 <verse eid="DEU 1:43"/><verse number="44" style="v" sid="DEU 1:44"/>住那山地的<char style="pn" closed="true">亞摩利</char>人就出來攻擊你們，追趕你們，如蜂擁一般，在<char style="pn" closed="true">西珥</char>殺退你們，直到<char style="pn" closed="true">何珥瑪</char>。  
 <verse eid="DEU 1:44"/><verse number="45" style="v" sid="DEU 1:45"/>你們便回來，在耶和華面前哭號；耶和華卻不聽你們的聲音，也不向你們側耳。  
 <verse eid="DEU 1:45"/><verse number="46" style="v" sid="DEU 1:46"/>於是你們在<char style="pn" closed="true">加低斯</char>住了許多日子。」   
-<verse eid="DEU 1:46"/><verse eid="DEU 1:46"/></para>
+<verse eid="DEU 1:46"/></para>
   <chapter eid="DEU 1"/>
   <chapter number="2" style="c" sid="DEU 2"/>
   <para style="s1">多年在曠野  
@@ -108,9 +108,9 @@
 <verse eid="DEU 2:23"/><verse number="24" style="v" sid="DEU 2:24"/>你們起來前往，過<char style="pn" closed="true">亞嫩谷</char>；我已將<char style="pn" closed="true">亞摩利</char>人<char style="pn" closed="true">希實本</char>王<char style="pn" closed="true">西宏</char>和他的地交在你手中，你要與他爭戰，得他的地為業。  
 <verse eid="DEU 2:24"/><verse number="25" style="v" sid="DEU 2:25"/>從今日起，我要使天下萬民聽見你的名聲都驚恐懼怕，且因你發顫傷慟。」   
 <verse eid="DEU 2:25"/></para>
-  <para style="s1">擊敗希實本王西宏  
+  <para style="s1" vid="DEU 2:25">擊敗希實本王西宏  
 </para>
-  <para style="r">（民21‧21－30）  
+  <para style="r" vid="DEU 2:25">（民21‧21－30）  
 </para>
   <para style="p"><verse number="26" style="v" sid="DEU 2:26"/>「我從<char style="pn" closed="true">基底莫</char>的曠野差遣使者去見<char style="pn" closed="true">希實本</char>王<char style="pn" closed="true">西宏</char>，用和睦的話說：  
 <verse eid="DEU 2:26"/><verse number="27" style="v" sid="DEU 2:27"/>『求你容我從你的地經過，只走大道，不偏左右。  
@@ -124,7 +124,7 @@
 <verse eid="DEU 2:34"/><verse number="35" style="v" sid="DEU 2:35"/>惟有牲畜和所奪的各城，並其中的財物，都取為自己的掠物。  
 <verse eid="DEU 2:35"/><verse number="36" style="v" sid="DEU 2:36"/>從<char style="pn" closed="true">亞嫩谷</char>邊的<char style="pn" closed="true">亞羅珥</char>和谷中的城，直到<char style="pn" closed="true">基列</char>，耶和華－我們的上帝都交給我們了，沒有一座城高得使我們不能攻取的。  
 <verse eid="DEU 2:36"/><verse number="37" style="v" sid="DEU 2:37"/>惟有<char style="pn" closed="true">亞捫</char>人之地，凡靠近<char style="pn" closed="true">雅博河</char>的地，並山地的城邑，與耶和華－我們上帝所禁止我們去的地方，都沒有挨近。」   
-<verse eid="DEU 2:37"/><verse eid="DEU 2:37"/></para>
+<verse eid="DEU 2:37"/></para>
   <chapter eid="DEU 2"/>
   <chapter number="3" style="c" sid="DEU 3"/>
   <para style="s1">擊敗巴珊王噩  
@@ -143,9 +143,9 @@
 <verse eid="DEU 3:9"/><verse number="10" style="v" sid="DEU 3:10"/>就是奪了平原的各城、<char style="pn" closed="true">基列</char>全地、<char style="pn" closed="true">巴珊</char>全地，直到<char style="pn" closed="true">撒迦</char>和<char style="pn" closed="true">以得來</char>，都是<char style="pn" closed="true">巴珊</char>王<char style="pn" closed="true">噩</char>國內的城邑。（  
 <verse eid="DEU 3:10"/><verse number="11" style="v" sid="DEU 3:11"/><char style="pn" closed="true">利乏音</char>人所剩下的只有<char style="pn" closed="true">巴珊</char>王<char style="pn" closed="true">噩</char>。他的床是鐵的，長九肘，寬四肘，都是以人肘為度。現今豈不是在<char style="pn" closed="true">亞捫</char>人的<char style="pn" closed="true">拉巴</char>嗎？）」   
 <verse eid="DEU 3:11"/></para>
-  <para style="s1">定居約旦河東的二支派半  
+  <para style="s1" vid="DEU 3:11">定居約旦河東的二支派半  
 </para>
-  <para style="r">（民32‧1－42）  
+  <para style="r" vid="DEU 3:11">（民32‧1－42）  
 </para>
   <para style="p"><verse number="12" style="v" sid="DEU 3:12"/>「那時，我們得了這地。從<char style="pn" closed="true">亞嫩谷</char>邊的<char style="pn" closed="true">亞羅珥</char>起，我將<char style="pn" closed="true">基列山</char>地的一半，並其中的城邑，都給了<char style="pn" closed="true">呂便</char>人和<char style="pn" closed="true">迦得</char>人。  
 <verse eid="DEU 3:12"/><verse number="13" style="v" sid="DEU 3:13"/>其餘的<char style="pn" closed="true">基列</char>地和<char style="pn" closed="true">巴珊</char>全地，就是<char style="pn" closed="true">噩</char>王的國，我給了<char style="pn" closed="true">瑪拿西</char>半支派。<char style="pn" closed="true">亞珥歌伯</char>全地乃是<char style="pn" closed="true">巴珊</char>全地；這叫做<char style="pn" closed="true">利乏音</char>人之地。  
@@ -160,7 +160,7 @@
 <verse eid="DEU 3:20"/><verse number="21" style="v" sid="DEU 3:21"/>那時我吩咐<char style="pn" closed="true">約書亞</char>說：『你親眼看見了耶和華－你上帝向這二王所行的；耶和華也必向你所要去的各國照樣行。  
 <verse eid="DEU 3:21"/><verse number="22" style="v" sid="DEU 3:22"/>你不要怕他們，因那為你爭戰的是耶和華－你的上帝。』」   
 <verse eid="DEU 3:22"/></para>
-  <para style="s1">摩西不得進入迦南  
+  <para style="s1" vid="DEU 3:22">摩西不得進入迦南  
 </para>
   <para style="p"><verse number="23" style="v" sid="DEU 3:23"/>「那時，我懇求耶和華說：  
 <verse eid="DEU 3:23"/><verse number="24" style="v" sid="DEU 3:24"/>『主耶和華啊，你已將你的大力大能顯給僕人看。在天上，在地下，有甚麼神能像你行事、像你有大能的作為呢？  
@@ -169,7 +169,7 @@
 <verse eid="DEU 3:26"/><verse number="27" style="v" sid="DEU 3:27"/>你且上<char style="pn" closed="true">毗斯迦山</char>頂去，向東、西、南、北舉目觀望，因為你必不能過這<char style="pn" closed="true">約旦河</char>。  
 <verse eid="DEU 3:27"/><verse number="28" style="v" sid="DEU 3:28"/>你卻要囑咐<char style="pn" closed="true">約書亞</char>，勉勵他，使他膽壯；因為他必在這百姓前面過去，使他們承受你所要觀看之地。』  
 <verse eid="DEU 3:28"/><verse number="29" style="v" sid="DEU 3:29"/>於是我們住在<char style="pn" closed="true">伯‧毗珥</char>對面的谷中。」   
-<verse eid="DEU 3:29"/><verse eid="DEU 3:29"/></para>
+<verse eid="DEU 3:29"/></para>
   <chapter eid="DEU 3"/>
   <chapter number="4" style="c" sid="DEU 4"/>
   <para style="s1">摩西勸人民遵行耶和華的律例典章  
@@ -190,7 +190,7 @@
 <verse eid="DEU 4:12"/><verse number="13" style="v" sid="DEU 4:13"/>他將所吩咐你們當守的約指示你們，就是十條誡，並將這誡寫在兩塊石版上。  
 <verse eid="DEU 4:13"/><verse number="14" style="v" sid="DEU 4:14"/>那時耶和華又吩咐我將律例典章教訓你們，使你們在所要過去得為業的地上遵行。」   
 <verse eid="DEU 4:14"/></para>
-  <para style="s1">警告人民不可拜偶像  
+  <para style="s1" vid="DEU 4:14">警告人民不可拜偶像  
 </para>
   <para style="p"><verse number="15" style="v" sid="DEU 4:15"/>「所以，你們要分外謹慎；因為耶和華在<char style="pn" closed="true">何烈山</char>、從火中對你們說話的那日，你們沒有看見甚麼形像。  
 <verse eid="DEU 4:15"/><verse number="16" style="v" sid="DEU 4:16"/>惟恐你們敗壞自己，雕刻偶像，彷彿甚麼男像女像，  
@@ -220,13 +220,13 @@
 <verse eid="DEU 4:38"/><verse number="39" style="v" sid="DEU 4:39"/>所以，今日你要知道，也要記在心上，天上地下惟有耶和華他是上帝，除他以外，再無別神。  
 <verse eid="DEU 4:39"/><verse number="40" style="v" sid="DEU 4:40"/>我今日將他的律例誡命曉諭你，你要遵守，使你和你的子孫可以得福，並使你的日子在耶和華－你上帝所賜的地上得以長久。」   
 <verse eid="DEU 4:40"/></para>
-  <para style="s1">設立河東的庇護城  
+  <para style="s1" vid="DEU 4:40">設立河東的庇護城  
 </para>
   <para style="p"><verse number="41" style="v" sid="DEU 4:41"/>「那時，<char style="pn" closed="true">摩西</char>在<char style="pn" closed="true">約旦河</char>東，向日出之地，分定三座城，  
 <verse eid="DEU 4:41"/><verse number="42" style="v" sid="DEU 4:42"/>使那素無仇恨、無心殺了人的，可以逃到這三城之中的一座城，就得存活：  
 <verse eid="DEU 4:42"/><verse number="43" style="v" sid="DEU 4:43"/>為<char style="pn" closed="true">呂便</char>人分定曠野平原的<char style="pn" closed="true">比悉</char>；為<char style="pn" closed="true">迦得</char>人分定<char style="pn" closed="true">基列</char>的<char style="pn" closed="true">拉末</char>；為<char style="pn" closed="true">瑪拿西</char>人分定<char style="pn" closed="true">巴珊</char>的<char style="pn" closed="true">哥蘭</char>。」   
 <verse eid="DEU 4:43"/></para>
-  <para style="s1">重申律法誡命  
+  <para style="s1" vid="DEU 4:43">重申律法誡命  
 </para>
   <para style="p"><verse number="44" style="v" sid="DEU 4:44"/><char style="pn" closed="true">摩西</char>在<char style="pn" closed="true">以色列</char>人面前所陳明的律法－  
 <verse eid="DEU 4:44"/><verse number="45" style="v" sid="DEU 4:45"/>就是<char style="pn" closed="true">摩西</char>在<char style="pn" closed="true">以色列</char>人出<char style="pn" closed="true">埃及</char>後所傳給他們的法度、律例、典章；  
@@ -234,7 +234,7 @@
 <verse eid="DEU 4:46"/><verse number="47" style="v" sid="DEU 4:47"/>他們得了他的地，又得了<char style="pn" closed="true">巴珊</char>王<char style="pn" closed="true">噩</char>的地，就是兩個<char style="pn" closed="true">亞摩利</char>王，在<char style="pn" closed="true">約旦河</char>東向日出之地。  
 <verse eid="DEU 4:47"/><verse number="48" style="v" sid="DEU 4:48"/>從<char style="pn" closed="true">亞嫩谷</char>邊的<char style="pn" closed="true">亞羅珥</char>，直到<char style="pn" closed="true">西雲山</char>，就是<char style="pn" closed="true">黑門山</char>。  
 <verse eid="DEU 4:48"/><verse number="49" style="v" sid="DEU 4:49"/>還有<char style="pn" closed="true">約旦河</char>東的全<char style="pn" closed="true">亞拉巴</char>，直到<char style="pn" closed="true">亞拉巴海</char>，靠近<char style="pn" closed="true">毗斯迦山</char>根。   
-<verse eid="DEU 4:49"/><verse eid="DEU 4:49"/></para>
+<verse eid="DEU 4:49"/></para>
   <chapter eid="DEU 4"/>
   <chapter number="5" style="c" sid="DEU 5"/>
   <para style="s1">十誡  
@@ -276,9 +276,9 @@
 <verse eid="DEU 5:21"/></para>
   <para style="p"><verse number="22" style="v" sid="DEU 5:22"/>「這些話是耶和華在山上，從火中、雲中、幽暗中，大聲曉諭你們全會眾的；此外並沒有添別的話。他就把這話寫在兩塊石版上，交給我了。」   
 <verse eid="DEU 5:22"/></para>
-  <para style="s1">百姓看見火焰燒山而懼怕  
+  <para style="s1" vid="DEU 5:22">百姓看見火焰燒山而懼怕  
 </para>
-  <para style="r">（出20‧18－21）  
+  <para style="r" vid="DEU 5:22">（出20‧18－21）  
 </para>
   <para style="p"><verse number="23" style="v" sid="DEU 5:23"/>「那時，火焰燒山，你們聽見從黑暗中出來的聲音；你們支派中所有的首領和長老都來就近我，  
 <verse eid="DEU 5:23"/><verse number="24" style="v" sid="DEU 5:24"/>說：『看哪，耶和華－我們上帝將他的榮光和他的大能顯給我們看，我們又聽見他的聲音從火中出來。今日我們得見上帝與人說話，人還存活。  
@@ -292,7 +292,7 @@
 <verse eid="DEU 5:30"/><verse number="31" style="v" sid="DEU 5:31"/>至於你，可以站在我這裏，我要將一切誡命、律例、典章傳給你；你要教訓他們，使他們在我賜他們為業的地上遵行。』  
 <verse eid="DEU 5:31"/><verse number="32" style="v" sid="DEU 5:32"/>所以，你們要照耶和華－你們上帝所吩咐的謹守遵行，不可偏離左右。  
 <verse eid="DEU 5:32"/><verse number="33" style="v" sid="DEU 5:33"/>耶和華－你們上帝所吩咐你們行的，你們都要去行，使你們可以存活得福，並使你們的日子在所要承受的地上得以長久。」   
-<verse eid="DEU 5:33"/><verse eid="DEU 5:33"/></para>
+<verse eid="DEU 5:33"/></para>
   <chapter eid="DEU 5"/>
   <chapter number="6" style="c" sid="DEU 6"/>
   <para style="s1">最大的誡命  
@@ -308,7 +308,7 @@
 <verse eid="DEU 6:7"/><verse number="8" style="v" sid="DEU 6:8"/>也要繫在手上為記號，戴在額上為經文；  
 <verse eid="DEU 6:8"/><verse number="9" style="v" sid="DEU 6:9"/>又要寫在你房屋的門框上，並你的城門上。」   
 <verse eid="DEU 6:9"/></para>
-  <para style="s1">警告人民不可背逆上帝  
+  <para style="s1" vid="DEU 6:9">警告人民不可背逆上帝  
 </para>
   <para style="p"><verse number="10" style="v" sid="DEU 6:10"/>「耶和華－你的上帝領你進他向你列祖<char style="pn" closed="true">亞伯拉罕</char>、<char style="pn" closed="true">以撒</char>、<char style="pn" closed="true">雅各</char>起誓應許給你的地。那裏有城邑，又大又美，非你所建造的；  
 <verse eid="DEU 6:10"/><verse number="11" style="v" sid="DEU 6:11"/>有房屋，裝滿各樣美物，非你所裝滿的；有鑿成的水井，非你所鑿成的；還有葡萄園、橄欖園，非你所栽種的；你吃了而且飽足。  
@@ -328,7 +328,7 @@
 <verse eid="DEU 6:22"/><verse number="23" style="v" sid="DEU 6:23"/>將我們從那裏領出來，要領我們進入他向我們列祖起誓應許之地，把這地賜給我們。  
 <verse eid="DEU 6:23"/><verse number="24" style="v" sid="DEU 6:24"/>耶和華又吩咐我們遵行這一切律例，要敬畏耶和華－我們的上帝，使我們常得好處，蒙他保全我們的生命，像今日一樣。  
 <verse eid="DEU 6:24"/><verse number="25" style="v" sid="DEU 6:25"/>我們若照耶和華－我們上帝所吩咐的一切誡命謹守遵行，這就是我們的義了。』」   
-<verse eid="DEU 6:25"/><verse eid="DEU 6:25"/></para>
+<verse eid="DEU 6:25"/></para>
   <chapter eid="DEU 6"/>
   <chapter number="7" style="c" sid="DEU 7"/>
   <para style="s1">耶和華的子民  
@@ -348,9 +348,9 @@
 <verse eid="DEU 7:9"/><verse number="10" style="v" sid="DEU 7:10"/>向恨他的人當面報應他們，將他們滅絕。凡恨他的人必報應他們，決不遲延。  
 <verse eid="DEU 7:10"/><verse number="11" style="v" sid="DEU 7:11"/>所以，你要謹守遵行我今日所吩咐你的誡命、律例、典章。」   
 <verse eid="DEU 7:11"/></para>
-  <para style="s1">遵行誡命必蒙福  
+  <para style="s1" vid="DEU 7:11">遵行誡命必蒙福  
 </para>
-  <para style="r">（申28‧1－14）  
+  <para style="r" vid="DEU 7:11">（申28‧1－14）  
 </para>
   <para style="p"><verse number="12" style="v" sid="DEU 7:12"/>「你們果然聽從這些典章，謹守遵行，耶和華－你上帝就必照他向你列祖所起的誓守約，施慈愛。  
 <verse eid="DEU 7:12"/><verse number="13" style="v" sid="DEU 7:13"/>他必愛你，賜福與你，使你人數增多，也必在他向你列祖起誓應許給你的地上賜福與你身所生的，地所產的，並你的五穀、新酒，和油，以及牛犢、羊羔。  
@@ -368,7 +368,7 @@
 <verse eid="DEU 7:23"/><verse number="24" style="v" sid="DEU 7:24"/>又要將他們的君王交在你手中，你就使他們的名從天下消滅。必無一人能在你面前站立得住，直到你將他們滅絕了。  
 <verse eid="DEU 7:24"/><verse number="25" style="v" sid="DEU 7:25"/>他們雕刻的神像，你們要用火焚燒；其上的金銀，你不可貪圖，也不可收取，免得你因此陷入網羅；這原是耶和華－你上帝所憎惡的。  
 <verse eid="DEU 7:25"/><verse number="26" style="v" sid="DEU 7:26"/>可憎的物，你不可帶進家去；不然，你就成了當毀滅的，與那物一樣。你要十分厭惡，十分憎嫌，因為這是當毀滅的物。」   
-<verse eid="DEU 7:26"/><verse eid="DEU 7:26"/></para>
+<verse eid="DEU 7:26"/></para>
   <chapter eid="DEU 7"/>
   <chapter number="8" style="c" sid="DEU 8"/>
   <para style="s1">將得美地  
@@ -384,7 +384,7 @@
 <verse eid="DEU 8:8"/><verse number="9" style="v" sid="DEU 8:9"/>你在那地不缺食物，一無所缺。那地的石頭是鐵，山內可以挖銅。  
 <verse eid="DEU 8:9"/><verse number="10" style="v" sid="DEU 8:10"/>你吃得飽足，就要稱頌耶和華－你的上帝，因他將那美地賜給你了。」   
 <verse eid="DEU 8:10"/></para>
-  <para style="s1">警告百姓不可忘記主  
+  <para style="s1" vid="DEU 8:10">警告百姓不可忘記主  
 </para>
   <para style="p"><verse number="11" style="v" sid="DEU 8:11"/>「你要謹慎，免得忘記耶和華－你的上帝，不守他的誡命、典章、律例，就是我今日所吩咐你的；  
 <verse eid="DEU 8:11"/><verse number="12" style="v" sid="DEU 8:12"/>恐怕你吃得飽足，建造美好的房屋居住，  
@@ -396,7 +396,7 @@
 <verse eid="DEU 8:17"/><verse number="18" style="v" sid="DEU 8:18"/>你要記念耶和華－你的上帝，因為得貨財的力量是他給你的，為要堅定他向你列祖起誓所立的約，像今日一樣。  
 <verse eid="DEU 8:18"/><verse number="19" style="v" sid="DEU 8:19"/>你若忘記耶和華－你的上帝，隨從別神，事奉敬拜，你們必定滅亡；這是我今日警戒你們的。  
 <verse eid="DEU 8:19"/><verse number="20" style="v" sid="DEU 8:20"/>耶和華在你們面前怎樣使列國的民滅亡，你們也必照樣滅亡，因為你們不聽從耶和華－你們上帝的話。」   
-<verse eid="DEU 8:20"/><verse eid="DEU 8:20"/></para>
+<verse eid="DEU 8:20"/></para>
   <chapter eid="DEU 8"/>
   <chapter number="9" style="c" sid="DEU 9"/>
   <para style="s1">百姓悖逆  
@@ -435,7 +435,7 @@
 <verse eid="DEU 9:26"/><verse number="27" style="v" sid="DEU 9:27"/>求你記念你的僕人<char style="pn" closed="true">亞伯拉罕</char>、<char style="pn" closed="true">以撒</char>、<char style="pn" closed="true">雅各</char>，不要想念這百姓的頑梗、邪惡、罪過，  
 <verse eid="DEU 9:27"/><verse number="28" style="v" sid="DEU 9:28"/>免得你領我們出來的那地之人說，耶和華因為不能將這百姓領進他所應許之地，又因恨他們，所以領他們出去，要在曠野殺他們。  
 <verse eid="DEU 9:28"/><verse number="29" style="v" sid="DEU 9:29"/>其實他們是你的百姓，你的產業，是你用大能和伸出來的膀臂領出來的。』」   
-<verse eid="DEU 9:29"/><verse eid="DEU 9:29"/></para>
+<verse eid="DEU 9:29"/></para>
   <chapter eid="DEU 9"/>
   <chapter number="10" style="c" sid="DEU 10"/>
   <para style="s1">摩西重新接受十誡  
@@ -448,7 +448,7 @@
 <verse eid="DEU 10:3"/><verse number="4" style="v" sid="DEU 10:4"/>耶和華將那大會之日、在山上從火中所傳與你們的十條誡，照先前所寫的，寫在這版上，將版交給我了。  
 <verse eid="DEU 10:4"/><verse number="5" style="v" sid="DEU 10:5"/>我轉身下山，將這版放在我所做的櫃中，現今還在那裏，正如耶和華所吩咐我的。」  
 </para>
-  <para style="p">（  
+  <para style="p" vid="DEU 10:5">（  
 <verse eid="DEU 10:5"/><verse number="6" style="v" sid="DEU 10:6"/><char style="pn" closed="true">以色列</char>人從<char style="pn" closed="true">比羅比尼‧亞干</char><note style="f" caller="-"> <char style="fr" closed="false">10:6 </char><char style="ft" closed="false">或譯：亞干井</char></note>起行，到了<char style="pn" closed="true">摩西拉</char>。<char style="pn" closed="true">亞倫</char>死在那裏，就葬在那裏。他兒子<char style="pn" closed="true">以利亞撒</char>接續他供祭司的職分。  
 <verse eid="DEU 10:6"/><verse number="7" style="v" sid="DEU 10:7"/>他們從那裏起行，到了<char style="pn" closed="true">谷歌大</char>，又從<char style="pn" closed="true">谷歌大</char>到了有溪水之地的<char style="pn" closed="true">約巴他</char>。  
 <verse eid="DEU 10:7"/><verse number="8" style="v" sid="DEU 10:8"/>那時，耶和華將<char style="pn" closed="true">利未</char>支派分別出來，抬耶和華的約櫃，又侍立在耶和華面前事奉他，奉他的名祝福，直到今日。  
@@ -457,7 +457,7 @@
   <para style="p"><verse number="10" style="v" sid="DEU 10:10"/>「我又像從前在山上住了四十晝夜。那次耶和華也應允我，不忍將你滅絕。  
 <verse eid="DEU 10:10"/><verse number="11" style="v" sid="DEU 10:11"/>耶和華吩咐我說：『你起來引導這百姓，使他們進去得我向他們列祖起誓應許所賜之地。』」   
 <verse eid="DEU 10:11"/></para>
-  <para style="s1">上帝的要求  
+  <para style="s1" vid="DEU 10:11">上帝的要求  
 </para>
   <para style="p"><verse number="12" style="v" sid="DEU 10:12"/>「<char style="pn" closed="true">以色列</char>啊，現在耶和華－你上帝向你所要的是甚麼呢？只要你敬畏耶和華－你的上帝，遵行他的道，愛他，盡心盡性事奉他，  
 <verse eid="DEU 10:12"/><verse number="13" style="v" sid="DEU 10:13"/>遵守他的誡命律例，就是我今日所吩咐你的，為要叫你得福。  
@@ -470,7 +470,7 @@
 <verse eid="DEU 10:19"/><verse number="20" style="v" sid="DEU 10:20"/>你要敬畏耶和華－你的上帝，事奉他，專靠他，也要指着他的名起誓。  
 <verse eid="DEU 10:20"/><verse number="21" style="v" sid="DEU 10:21"/>他是你所讚美的，是你的上帝，為你做了那大而可畏的事，是你親眼所看見的。  
 <verse eid="DEU 10:21"/><verse number="22" style="v" sid="DEU 10:22"/>你的列祖七十人下<char style="pn" closed="true">埃及</char>；現在耶和華－你的上帝使你如同天上的星那樣多。」   
-<verse eid="DEU 10:22"/><verse eid="DEU 10:22"/></para>
+<verse eid="DEU 10:22"/></para>
   <chapter eid="DEU 10"/>
   <chapter number="11" style="c" sid="DEU 11"/>
   <para style="s1">主的偉大  
@@ -483,7 +483,7 @@
 <verse eid="DEU 11:5"/><verse number="6" style="v" sid="DEU 11:6"/>也沒有看見他怎樣待<char style="pn" closed="true">呂便</char>子孫<char style="pn" closed="true">以利押</char>的兒子<char style="pn" closed="true">大坍</char>、<char style="pn" closed="true">亞比蘭</char>，地怎樣在<char style="pn" closed="true">以色列</char>人中間開口，吞了他們和他們的家眷，並帳棚與跟他們的一切活物。  
 <verse eid="DEU 11:6"/><verse number="7" style="v" sid="DEU 11:7"/>惟有你們親眼看見耶和華所做的一切大事。」   
 <verse eid="DEU 11:7"/></para>
-  <para style="s1">應許之地的福澤  
+  <para style="s1" vid="DEU 11:7">應許之地的福澤  
 </para>
   <para style="p"><verse number="8" style="v" sid="DEU 11:8"/>「所以，你們要守我今日所吩咐的一切誡命，使你們膽壯，能以進去，得你們所要得的那地，  
 <verse eid="DEU 11:8"/><verse number="9" style="v" sid="DEU 11:9"/>並使你們的日子在耶和華向你們列祖起誓、應許給他們和他們後裔的地上得以長久；那是流奶與蜜之地。  
@@ -513,7 +513,7 @@
 <verse eid="DEU 11:29"/><verse number="30" style="v" sid="DEU 11:30"/>這二山豈不是在<char style="pn" closed="true">約旦河</char>那邊，日落之處，在住<char style="pn" closed="true">亞拉巴</char>的<char style="pn" closed="true">迦南</char>人之地與<char style="pn" closed="true">吉甲</char>相對，靠近<char style="pn" closed="true">摩利</char>橡樹嗎？  
 <verse eid="DEU 11:30"/><verse number="31" style="v" sid="DEU 11:31"/>你們要過<char style="pn" closed="true">約旦河</char>，進去得耶和華－你們上帝所賜你們為業之地，在那地居住。  
 <verse eid="DEU 11:31"/><verse number="32" style="v" sid="DEU 11:32"/>你們要謹守遵行我今日在你們面前所陳明的一切律例典章。」   
-<verse eid="DEU 11:32"/><verse eid="DEU 11:32"/></para>
+<verse eid="DEU 11:32"/></para>
   <chapter eid="DEU 11"/>
   <chapter number="12" style="c" sid="DEU 12"/>
   <para style="s1">惟一的敬拜場所  
@@ -549,13 +549,13 @@
 <verse eid="DEU 12:26"/><verse number="27" style="v" sid="DEU 12:27"/>你的燔祭，連肉帶血，都要獻在耶和華－你上帝的壇上。<char style="add" closed="true">平安</char>祭的血要倒在耶和華－你上帝的壇上；<char style="add" closed="true">平安</char>祭的肉，你自己可以吃。  
 <verse eid="DEU 12:27"/><verse number="28" style="v" sid="DEU 12:28"/>你要謹守聽從我所吩咐的一切話，行耶和華－你上帝眼中看為善，看為正的事。這樣，你和你的子孫就可以永遠享福。」   
 <verse eid="DEU 12:28"/></para>
-  <para style="s1">警告不可拜偶像  
+  <para style="s1" vid="DEU 12:28">警告不可拜偶像  
 </para>
   <para style="p"><verse number="29" style="v" sid="DEU 12:29"/>「耶和華－你上帝將你要去趕出的國民從你面前剪除，你得了他們的地居住，  
 <verse eid="DEU 12:29"/><verse number="30" style="v" sid="DEU 12:30"/>那時就要謹慎，不可在他們除滅之後隨從他們<char style="add" closed="true">的惡</char>俗，陷入網羅，也不可訪問他們的神說：『這些國民怎樣事奉他們的神，我也要照樣行。』  
 <verse eid="DEU 12:30"/><verse number="31" style="v" sid="DEU 12:31"/>你不可向耶和華－你的上帝這樣行，因為他們向他們的神行了耶和華所憎嫌所恨惡的一切事，甚至將自己的兒女用火焚燒，獻與他們的神。  
 <verse eid="DEU 12:31"/><verse number="32" style="v" sid="DEU 12:32"/>凡我所吩咐的，你們都要謹守遵行，不可加添，也不可刪減。   
-<verse eid="DEU 12:32"/><verse eid="DEU 12:32"/></para>
+<verse eid="DEU 12:32"/></para>
   <chapter eid="DEU 12"/>
   <chapter number="13" style="c" sid="DEU 13"/>
   <para style="p"><verse number="1" style="v" sid="DEU 13:1"/>「你們中間若有先知或是做夢的起來，向你顯個神蹟奇事，  
@@ -576,7 +576,7 @@
 <verse eid="DEU 13:14"/><verse number="15" style="v" sid="DEU 13:15"/>你必要用刀殺那城裏的居民，把城裏所有的，連牲畜，都用刀殺盡。  
 <verse eid="DEU 13:15"/><verse number="16" style="v" sid="DEU 13:16"/>你從那城裏所奪的財物都要堆積在街市上，用火將城和其內所奪的財物都在耶和華－你上帝面前燒盡；那城就永為荒堆，不可再建造。  
 <verse eid="DEU 13:16"/><verse number="17-18" style="v" sid="DEU 13:17-18"/>那當毀滅的物連一點都不可粘你的手。你要聽從耶和華－你上帝的話，遵守我今日所吩咐你的一切誡命，行耶和華－你上帝眼中看為正的事，耶和華就必轉意，不發烈怒，恩待你，憐恤你，照他向你列祖所起的誓使你人數增多。」   
-<verse eid="DEU 13:17-18"/><verse eid="DEU 13:17-18"/></para>
+<verse eid="DEU 13:17-18"/></para>
   <chapter eid="DEU 13"/>
   <chapter number="14" style="c" sid="DEU 14"/>
   <para style="s1">舉哀時的禁例  
@@ -584,9 +584,9 @@
   <para style="p"><verse number="1" style="v" sid="DEU 14:1"/>「你們是耶和華－你們上帝的兒女。不可為死人用刀劃身，也不可將額上剃光；  
 <verse eid="DEU 14:1"/><verse number="2" style="v" sid="DEU 14:2"/>因為你歸耶和華－你上帝為聖潔的民，耶和華從地上的萬民中揀選你特作自己的子民。」   
 <verse eid="DEU 14:2"/></para>
-  <para style="s1">潔淨和不潔淨的動物  
+  <para style="s1" vid="DEU 14:2">潔淨和不潔淨的動物  
 </para>
-  <para style="r">（利11‧1－47）  
+  <para style="r" vid="DEU 14:2">（利11‧1－47）  
 </para>
   <para style="p"><verse number="3" style="v" sid="DEU 14:3"/>「凡可憎的物都不可吃。  
 <verse eid="DEU 14:3"/><verse number="4" style="v" sid="DEU 14:4"/>可吃的牲畜就是牛、綿羊、山羊、  
@@ -611,9 +611,9 @@
 <verse eid="DEU 14:20"/></para>
   <para style="p"><verse number="21" style="v" sid="DEU 14:21"/>「凡自死的，你們都不可吃，可以給你城裏寄居的吃，或賣與外人吃，因為你是歸耶和華－你上帝為聖潔的民。  
 </para>
-  <para style="p">「不可用山羊羔母的奶煮山羊羔。」   
+  <para style="p" vid="DEU 14:21">「不可用山羊羔母的奶煮山羊羔。」   
 <verse eid="DEU 14:21"/></para>
-  <para style="s1">十分獻一的條例  
+  <para style="s1" vid="DEU 14:21">十分獻一的條例  
 </para>
   <para style="p"><verse number="22" style="v" sid="DEU 14:22"/>「你要把你撒種所產的，就是你田地每年所出的，十分取一分；  
 <verse eid="DEU 14:22"/><verse number="23" style="v" sid="DEU 14:23"/>又要把你的五穀、新酒、和油的十分之一，並牛群羊群中頭生的，吃在耶和華－你上帝面前，就是他所選擇要立為他名的居所。這樣，你可以學習時常敬畏耶和華－你的上帝。  
@@ -624,7 +624,7 @@
   <para style="p"><verse number="27" style="v" sid="DEU 14:27"/>「住在你城裏的<char style="pn" closed="true">利未</char>人，你不可丟棄他，因為他在你們中間無分無業。  
 <verse eid="DEU 14:27"/><verse number="28" style="v" sid="DEU 14:28"/>每逢三年的末一年，你要將本年的土產十分之一都取出來，積存在你的城中。  
 <verse eid="DEU 14:28"/><verse number="29" style="v" sid="DEU 14:29"/>在你城裏無分無業的<char style="pn" closed="true">利未</char>人，和你城裏寄居的，並孤兒寡婦，都可以來，吃得飽足。這樣，耶和華－你的上帝必在你手裏所辦的一切事上賜福與你。」   
-<verse eid="DEU 14:29"/><verse eid="DEU 14:29"/></para>
+<verse eid="DEU 14:29"/></para>
   <chapter eid="DEU 14"/>
   <chapter number="15" style="c" sid="DEU 15"/>
   <para style="s1">安息年  
@@ -643,9 +643,9 @@
 <verse eid="DEU 15:9"/><verse number="10" style="v" sid="DEU 15:10"/>你總要給他，給他的時候心裏不可愁煩；因耶和華－你的上帝必在你這一切所行的，並你手裏所辦的事上，賜福與你。  
 <verse eid="DEU 15:10"/><verse number="11" style="v" sid="DEU 15:11"/>原來那地上的窮人永不斷絕；所以我吩咐你說：『總要向你地上困苦窮乏的弟兄鬆開手。』」   
 <verse eid="DEU 15:11"/></para>
-  <para style="s1">對待奴婢的條例  
+  <para style="s1" vid="DEU 15:11">對待奴婢的條例  
 </para>
-  <para style="r">（出21‧1－11）  
+  <para style="r" vid="DEU 15:11">（出21‧1－11）  
 </para>
   <para style="p"><verse number="12" style="v" sid="DEU 15:12"/>「你弟兄中，若有一個<char style="pn" closed="true">希伯來</char>男人或<char style="pn" closed="true">希伯來</char>女人被賣給你，服事你六年，到第七年就要任他自由出去。  
 <verse eid="DEU 15:12"/><verse number="13" style="v" sid="DEU 15:13"/>你任他自由的時候，不可使他空手而去，  
@@ -655,14 +655,14 @@
 <verse eid="DEU 15:16"/><verse number="17" style="v" sid="DEU 15:17"/>你就要拿錐子將他的耳朵在門上刺透，他便永為你的奴僕了。你待婢女也要這樣。  
 <verse eid="DEU 15:17"/><verse number="18" style="v" sid="DEU 15:18"/>你任他自由的時候，不可以為難事，因他服事你六年，較比雇工的工價多加一倍了。耶和華－你的上帝就必在你所做的一切事上賜福與你。」   
 <verse eid="DEU 15:18"/></para>
-  <para style="s1">頭生牛羊的條例  
+  <para style="s1" vid="DEU 15:18">頭生牛羊的條例  
 </para>
   <para style="p"><verse number="19" style="v" sid="DEU 15:19"/>「你牛群羊群中頭生的，凡是公的，都要分別為聖，歸耶和華－你的上帝。牛群中頭生的，不可用牠耕地；羊群中頭生的，不可剪毛。  
 <verse eid="DEU 15:19"/><verse number="20" style="v" sid="DEU 15:20"/>這頭生的，你和你的家屬，每年要在耶和華所選擇的地方，在耶和華－你上帝面前吃。  
 <verse eid="DEU 15:20"/><verse number="21" style="v" sid="DEU 15:21"/>這頭生的若有甚麼殘疾，<char style="add" closed="true">就如</char>瘸腿的、瞎眼的，無論有甚麼惡殘疾，都不可獻給耶和華－你的上帝；  
 <verse eid="DEU 15:21"/><verse number="22" style="v" sid="DEU 15:22"/>可以在你城裏吃；潔淨人與不潔淨人都<char style="add" closed="true">可以吃</char>，就如吃羚羊與鹿一般。  
 <verse eid="DEU 15:22"/><verse number="23" style="v" sid="DEU 15:23"/>只是不可吃牠的血；要倒在地上，如同倒水一樣。」   
-<verse eid="DEU 15:23"/><verse eid="DEU 15:23"/></para>
+<verse eid="DEU 15:23"/></para>
   <chapter eid="DEU 15"/>
   <chapter number="16" style="c" sid="DEU 16"/>
   <para style="s1">逾越節  
@@ -678,18 +678,18 @@
 <verse eid="DEU 16:6"/><verse number="7" style="v" sid="DEU 16:7"/>當在耶和華－你上帝所選擇的地方把肉烤了吃<note style="f" caller="-"> <char style="fr" closed="false">16:7 </char><char style="ft" closed="false">烤：或譯煮</char></note>，次日早晨就回到你的帳棚去。  
 <verse eid="DEU 16:7"/><verse number="8" style="v" sid="DEU 16:8"/>你要吃無酵餅六日，第七日要向耶和華－你的上帝守嚴肅會，不可做工。」   
 <verse eid="DEU 16:8"/></para>
-  <para style="s1">七七收穫節  
+  <para style="s1" vid="DEU 16:8">七七收穫節  
 </para>
-  <para style="r">（出34‧22；利23‧15－21）  
+  <para style="r" vid="DEU 16:8">（出34‧22；利23‧15－21）  
 </para>
   <para style="p"><verse number="9" style="v" sid="DEU 16:9"/>「你要計算七七日：從你開鐮收割禾稼時算起，共計七七日。  
 <verse eid="DEU 16:9"/><verse number="10" style="v" sid="DEU 16:10"/>你要照耶和華－你上帝所賜你的福，手裏拿着甘心祭，獻在耶和華－你的上帝面前，守七七節。  
 <verse eid="DEU 16:10"/><verse number="11" style="v" sid="DEU 16:11"/>你和你兒女、僕婢，並住在你城裏的<char style="pn" closed="true">利未</char>人，以及在你們中間寄居的與孤兒寡婦，都要在耶和華－你上帝所選擇立為他名的居所，在耶和華－你的上帝面前歡樂。  
 <verse eid="DEU 16:11"/><verse number="12" style="v" sid="DEU 16:12"/>你也要記念你在<char style="pn" closed="true">埃及</char>作過奴僕。你要謹守遵行這些律例。」   
 <verse eid="DEU 16:12"/></para>
-  <para style="s1">住棚節  
+  <para style="s1" vid="DEU 16:12">住棚節  
 </para>
-  <para style="r">（利23‧33－43）  
+  <para style="r" vid="DEU 16:12">（利23‧33－43）  
 </para>
   <para style="p"><verse number="13" style="v" sid="DEU 16:13"/>「你把禾場的<char style="add" closed="true">穀</char>、酒醡的<char style="add" closed="true">酒</char>收藏以後，就要守住棚節七日。  
 <verse eid="DEU 16:13"/><verse number="14" style="v" sid="DEU 16:14"/>守節的時候，你和你兒女、僕婢，並住在你城裏的<char style="pn" closed="true">利未</char>人，以及寄居的與孤兒寡婦，都要歡樂。  
@@ -697,7 +697,7 @@
 <verse eid="DEU 16:15"/><verse number="16" style="v" sid="DEU 16:16"/>你一切的男丁要在除酵節、七七節、住棚節，一年三次，在耶和華－你上帝所選擇的地方朝見他，卻不可空手朝見。  
 <verse eid="DEU 16:16"/><verse number="17" style="v" sid="DEU 16:17"/>各人要按自己的力量，照耶和華－你上帝所賜的福分，奉獻禮物。」   
 <verse eid="DEU 16:17"/></para>
-  <para style="s1">秉公審斷  
+  <para style="s1" vid="DEU 16:17">秉公審斷  
 </para>
   <para style="p"><verse number="18" style="v" sid="DEU 16:18"/>「你要在耶和華－你上帝所賜的各城裏，按着各支派設立審判官和官長。他們必按公義的審判判斷百姓。  
 <verse eid="DEU 16:18"/><verse number="19" style="v" sid="DEU 16:19"/>不可屈枉正直；不可看人的外貌。也不可受賄賂；因為賄賂能叫智慧人的眼變瞎了，又能顛倒義人的話。  
@@ -705,7 +705,7 @@
 <verse eid="DEU 16:20"/></para>
   <para style="p"><verse number="21" style="v" sid="DEU 16:21"/>「你為耶和華－你的上帝築壇，不可在壇旁栽甚麼樹木作為木偶。  
 <verse eid="DEU 16:21"/><verse number="22" style="v" sid="DEU 16:22"/>也不可為自己設立柱像；這是耶和華－你上帝所恨惡的。   
-<verse eid="DEU 16:22"/><verse eid="DEU 16:22"/></para>
+<verse eid="DEU 16:22"/></para>
   <chapter eid="DEU 16"/>
   <chapter number="17" style="c" sid="DEU 17"/>
   <para style="p"><verse number="1" style="v" sid="DEU 17:1"/>「凡有殘疾，或有甚麼惡病的牛羊，你都不可獻給耶和華－你的上帝，因為這是耶和華－你上帝所憎惡的。   
@@ -724,7 +724,7 @@
 <verse eid="DEU 17:11"/><verse number="12" style="v" sid="DEU 17:12"/>若有人擅敢不聽從那侍立在耶和華－你上帝面前的祭司，或不聽從審判官，那人就必治死；這樣，便將那惡從<char style="pn" closed="true">以色列</char>中除掉。  
 <verse eid="DEU 17:12"/><verse number="13" style="v" sid="DEU 17:13"/>眾百姓都要聽見害怕，不再擅敢行事。」   
 <verse eid="DEU 17:13"/></para>
-  <para style="s1">有關立王的指示  
+  <para style="s1" vid="DEU 17:13">有關立王的指示  
 </para>
   <para style="p"><verse number="14" style="v" sid="DEU 17:14"/>「到了耶和華－你上帝所賜你的地，得了那地居住的時候，若說：『我要立王治理我，像四圍的國一樣。』  
 <verse eid="DEU 17:14"/><verse number="15" style="v" sid="DEU 17:15"/>你總要立耶和華－你上帝所揀選的人為王。必從你弟兄中立一人；不可立你弟兄以外的人為王。  
@@ -733,7 +733,7 @@
 <verse eid="DEU 17:17"/><verse number="18" style="v" sid="DEU 17:18"/>他登了國位，就要將祭司<char style="pn" closed="true">利未</char>人面前的這律法<char style="add" closed="true">書</char>，為自己抄錄一本，  
 <verse eid="DEU 17:18"/><verse number="19" style="v" sid="DEU 17:19"/>存在他那裏，要平生誦讀，好學習敬畏耶和華－他的上帝，謹守遵行這律法<char style="add" closed="true">書</char>上的一切言語和這些律例，  
 <verse eid="DEU 17:19"/><verse number="20" style="v" sid="DEU 17:20"/>免得他向弟兄心高氣傲，偏左偏右，離了這誡命。這樣，他和他的子孫便可在<char style="pn" closed="true">以色列</char>中，在國位上年長日久。」   
-<verse eid="DEU 17:20"/><verse eid="DEU 17:20"/></para>
+<verse eid="DEU 17:20"/></para>
   <chapter eid="DEU 17"/>
   <chapter number="18" style="c" sid="DEU 18"/>
   <para style="s1">祭司當得的分  
@@ -748,7 +748,7 @@
 <verse eid="DEU 18:6"/><verse number="7" style="v" sid="DEU 18:7"/>就要奉耶和華－他上帝的名事奉，像他眾弟兄<char style="pn" closed="true">利未</char>人侍立在耶和華面前事奉一樣。  
 <verse eid="DEU 18:7"/><verse number="8" style="v" sid="DEU 18:8"/>除了他賣祖父產業所得的以外，還要得一分祭物與他們同吃。」   
 <verse eid="DEU 18:8"/></para>
-  <para style="s1">不可隨從異邦的惡俗  
+  <para style="s1" vid="DEU 18:8">不可隨從異邦的惡俗  
 </para>
   <para style="p"><verse number="9" style="v" sid="DEU 18:9"/>「你到了耶和華－你上帝所賜之地，那些國民所行可憎惡的事，你不可學着行。  
 <verse eid="DEU 18:9"/><verse number="10" style="v" sid="DEU 18:10"/>你們中間不可有人使兒女經火，也不可有占卜的、觀兆的、用法術的、行邪術的、  
@@ -756,7 +756,7 @@
 <verse eid="DEU 18:11"/><verse number="12" style="v" sid="DEU 18:12"/>凡行這些事的都為耶和華所憎惡；因那些國民行這可憎惡的事，所以耶和華－你的上帝將他們從你面前趕出。  
 <verse eid="DEU 18:12"/><verse number="13" style="v" sid="DEU 18:13"/>你要在耶和華－你的上帝面前作完全人。」   
 <verse eid="DEU 18:13"/></para>
-  <para style="s1">應許興起先知  
+  <para style="s1" vid="DEU 18:13">應許興起先知  
 </para>
   <para style="p"><verse number="14" style="v" sid="DEU 18:14"/>「因你所要趕出的那些國民都聽信觀兆的和占卜的，至於你，耶和華－你的上帝從來不許你這樣行。  
 <verse eid="DEU 18:14"/><verse number="15" style="v" sid="DEU 18:15"/>耶和華－你的上帝要從你們弟兄中間給你興起一位先知，像我，你們要聽從他。  
@@ -767,7 +767,7 @@
 <verse eid="DEU 18:19"/><verse number="20" style="v" sid="DEU 18:20"/>若有先知擅敢託我的名說我所未曾吩咐他說的話，或是奉別神的名說話，那先知就必治死。』  
 <verse eid="DEU 18:20"/><verse number="21" style="v" sid="DEU 18:21"/>你心裏若說：『耶和華所未曾吩咐的話，我們怎能知道呢？』  
 <verse eid="DEU 18:21"/><verse number="22" style="v" sid="DEU 18:22"/>先知託耶和華的名說話，所說的若不成就，也無效驗，這就是耶和華所未曾吩咐的，是那先知擅自說的，你不要怕他。」   
-<verse eid="DEU 18:22"/><verse eid="DEU 18:22"/></para>
+<verse eid="DEU 18:22"/></para>
   <chapter eid="DEU 18"/>
   <chapter number="19" style="c" sid="DEU 19"/>
   <para style="s1">設立庇護城  
@@ -790,11 +790,11 @@
 <verse eid="DEU 19:11"/><verse number="12" style="v" sid="DEU 19:12"/>本城的長老就要打發人去，從那裏帶出他來，交在報血仇的手中，將他治死。  
 <verse eid="DEU 19:12"/><verse number="13" style="v" sid="DEU 19:13"/>你眼不可顧惜他，卻要從<char style="pn" closed="true">以色列</char>中除掉流無辜血的罪，使你可以得福。」   
 <verse eid="DEU 19:13"/></para>
-  <para style="s1">舊地界  
+  <para style="s1" vid="DEU 19:13">舊地界  
 </para>
   <para style="p"><verse number="14" style="v" sid="DEU 19:14"/>「在耶和華－你上帝所賜你承受為業之地，不可挪移你鄰舍的地界，那是先人所定的。」   
 <verse eid="DEU 19:14"/></para>
-  <para style="s1">有關證人的條例  
+  <para style="s1" vid="DEU 19:14">有關證人的條例  
 </para>
   <para style="p"><verse number="15" style="v" sid="DEU 19:15"/>「人無論犯甚麼罪，作甚麼惡，不可憑一個人的口作見證，總要憑兩三個人的口作見證才可定案。  
 <verse eid="DEU 19:15"/><verse number="16" style="v" sid="DEU 19:16"/>若有凶惡的見證人起來，見證某人作惡，  
@@ -803,7 +803,7 @@
 <verse eid="DEU 19:18"/><verse number="19" style="v" sid="DEU 19:19"/>你們就要待他如同他想要待的弟兄。這樣，就把那惡從你們中間除掉。  
 <verse eid="DEU 19:19"/><verse number="20" style="v" sid="DEU 19:20"/>別人聽見都要害怕，就不敢在你們中間再行這樣的惡了。  
 <verse eid="DEU 19:20"/><verse number="21" style="v" sid="DEU 19:21"/>你眼不可顧惜，要以命償命，以眼還眼，以牙還牙，以手還手，以腳還腳。」   
-<verse eid="DEU 19:21"/><verse eid="DEU 19:21"/></para>
+<verse eid="DEU 19:21"/></para>
   <chapter eid="DEU 19"/>
   <chapter number="20" style="c" sid="DEU 20"/>
   <para style="s1">有關戰爭的條例  
@@ -830,7 +830,7 @@
 <verse eid="DEU 20:18"/></para>
   <para style="p"><verse number="19" style="v" sid="DEU 20:19"/>「你若許久圍困、攻打所要取的一座城，就不可舉斧子砍壞樹木；因為你可以吃那樹上的果子，不可砍伐。田間的樹木豈是人，叫你糟蹋嗎？  
 <verse eid="DEU 20:19"/><verse number="20" style="v" sid="DEU 20:20"/>惟獨你所知道不是結果子的樹木可以毀壞、砍伐，用以修築營壘，攻擊那與你打仗的城，直到攻塌了。」   
-<verse eid="DEU 20:20"/><verse eid="DEU 20:20"/></para>
+<verse eid="DEU 20:20"/></para>
   <chapter eid="DEU 20"/>
   <chapter number="21" style="c" sid="DEU 21"/>
   <para style="s1">有關未結案的謀殺案件  
@@ -845,7 +845,7 @@
 <verse eid="DEU 21:7"/><verse number="8" style="v" sid="DEU 21:8"/>耶和華啊，求你赦免你所救贖的<char style="pn" closed="true">以色列</char>民，不要使流無辜血的罪歸在你的百姓<char style="pn" closed="true">以色列</char>中間。』這樣，流血的罪必得赦免。  
 <verse eid="DEU 21:8"/><verse number="9" style="v" sid="DEU 21:9"/>你行耶和華眼中看為正的事，就可以從你們中間除掉流無辜血的罪。」   
 <verse eid="DEU 21:9"/></para>
-  <para style="s1">有關女戰俘的案件  
+  <para style="s1" vid="DEU 21:9">有關女戰俘的案件  
 </para>
   <para style="p"><verse number="10" style="v" sid="DEU 21:10"/>「你出去與仇敵爭戰的時候，耶和華－你的上帝將他們交在你手中，你就擄了他們去。  
 <verse eid="DEU 21:10"/><verse number="11" style="v" sid="DEU 21:11"/>若在被擄的人中見有美貌的女子，戀慕她，要娶她為妻，  
@@ -853,24 +853,24 @@
 <verse eid="DEU 21:12"/><verse number="13" style="v" sid="DEU 21:13"/>脫去被擄時所穿的衣服，住在你家裏哀哭父母一個整月，然後可以與她同房。你作她的丈夫，她作你的妻子。  
 <verse eid="DEU 21:13"/><verse number="14" style="v" sid="DEU 21:14"/>後來你若不喜悅她，就要由她隨意出去，決不可為錢賣她，也不可當婢女待她，因為你玷污了她。」   
 <verse eid="DEU 21:14"/></para>
-  <para style="s1">有關長子的繼承權  
+  <para style="s1" vid="DEU 21:14">有關長子的繼承權  
 </para>
   <para style="p"><verse number="15" style="v" sid="DEU 21:15"/>「人若有二妻，一為所愛，一為所惡，所愛的、所惡的都給他生了兒子，但長子是所惡之妻生的。  
 <verse eid="DEU 21:15"/><verse number="16" style="v" sid="DEU 21:16"/>到了把產業分給兒子承受的時候，不可將所愛之妻生的兒子立為長子，在所惡之妻生的兒子以上，  
 <verse eid="DEU 21:16"/><verse number="17" style="v" sid="DEU 21:17"/>卻要認所惡之妻生的兒子為長子，將產業多加一分給他；因這兒子是他力量強壯的時候生的，長子的名分本當歸他。」   
 <verse eid="DEU 21:17"/></para>
-  <para style="s1">有關逆子的處置  
+  <para style="s1" vid="DEU 21:17">有關逆子的處置  
 </para>
   <para style="p"><verse number="18" style="v" sid="DEU 21:18"/>「人若有頑梗悖逆的兒子，不聽從父母的話，他們雖懲治他，他仍不聽從，  
 <verse eid="DEU 21:18"/><verse number="19" style="v" sid="DEU 21:19"/>父母就要抓住他，將他帶到本地的城門、本城的長老那裏，  
 <verse eid="DEU 21:19"/><verse number="20" style="v" sid="DEU 21:20"/>對長老說：『我們這兒子頑梗悖逆，不聽從我們的話，是貪食好酒的人。』  
 <verse eid="DEU 21:20"/><verse number="21" style="v" sid="DEU 21:21"/>本城的眾人就要用石頭將他打死。這樣，就把那惡從你們中間除掉，<char style="pn" closed="true">以色列</char>眾人都要聽見害怕。」   
 <verse eid="DEU 21:21"/></para>
-  <para style="s1">其他的條例  
+  <para style="s1" vid="DEU 21:21">其他的條例  
 </para>
   <para style="p"><verse number="22" style="v" sid="DEU 21:22"/>「人若犯該死的罪，被治死了，你將他掛在木頭上，  
 <verse eid="DEU 21:22"/><verse number="23" style="v" sid="DEU 21:23"/>他的屍首不可留在木頭上過夜，必要當日將他葬埋，免得玷污了耶和華－你上帝所賜你為業之地。因為被掛的人是在上帝面前受咒詛的。   
-<verse eid="DEU 21:23"/><verse eid="DEU 21:23"/></para>
+<verse eid="DEU 21:23"/></para>
   <chapter eid="DEU 21"/>
   <chapter number="22" style="c" sid="DEU 22"/>
   <para style="p"><verse number="1" style="v" sid="DEU 22:1"/>「你若看見弟兄的牛或羊失迷了路，不可佯為不見，總要把牠牽回來交給你的弟兄。  
@@ -891,7 +891,7 @@
 <verse eid="DEU 22:11"/></para>
   <para style="p"><verse number="12" style="v" sid="DEU 22:12"/>「你要在所披的外衣上四圍做繸子。」   
 <verse eid="DEU 22:12"/></para>
-  <para style="s1">有關貞潔的條例  
+  <para style="s1" vid="DEU 22:12">有關貞潔的條例  
 </para>
   <para style="p"><verse number="13" style="v" sid="DEU 22:13"/>「人若娶妻，與她同房之後恨惡她，  
 <verse eid="DEU 22:13"/><verse number="14" style="v" sid="DEU 22:14"/>信口說她，將醜名加在她身上，說：『我娶了這女子，與她同房，見她沒有貞潔的憑據』；  
@@ -916,7 +916,7 @@
 <verse eid="DEU 22:28"/><verse number="29" style="v" sid="DEU 22:29"/>這男子就要拿五十<char style="add" closed="true">舍客勒</char>銀子給女子的父親；因他玷污了這女子，就要娶她為妻，終身不可休她。   
 <verse eid="DEU 22:29"/></para>
   <para style="p"><verse number="30" style="v" sid="DEU 22:30"/>「人不可娶繼母為妻；不可掀開他父親的衣襟。」   
-<verse eid="DEU 22:30"/><verse eid="DEU 22:30"/></para>
+<verse eid="DEU 22:30"/></para>
   <chapter eid="DEU 22"/>
   <chapter number="23" style="c" sid="DEU 23"/>
   <para style="s1">不許進入聖會的人  
@@ -933,7 +933,7 @@
   <para style="p"><verse number="7" style="v" sid="DEU 23:7"/>「不可憎惡<char style="pn" closed="true">以東</char>人，因為他是你的弟兄。不可憎惡<char style="pn" closed="true">埃及</char>人，因為你在他的地上作過寄居的。  
 <verse eid="DEU 23:7"/><verse number="8" style="v" sid="DEU 23:8"/>他們第三代子孫可以入耶和華的會。」   
 <verse eid="DEU 23:8"/></para>
-  <para style="s1">保持軍營的衛生  
+  <para style="s1" vid="DEU 23:8">保持軍營的衛生  
 </para>
   <para style="p"><verse number="9" style="v" sid="DEU 23:9"/>「你出兵攻打仇敵，就要遠避諸惡。   
 <verse eid="DEU 23:9"/></para>
@@ -944,7 +944,7 @@
 <verse eid="DEU 23:12"/><verse number="13" style="v" sid="DEU 23:13"/>在你器械之中當預備一把鍬，你出營外便溺以後，用以鏟土，轉身掩蓋。  
 <verse eid="DEU 23:13"/><verse number="14" style="v" sid="DEU 23:14"/>因為耶和華－你的上帝常在你營中行走，要救護你，將仇敵交給你，所以你的營理當聖潔，免得他見你那裏有污穢，就離開你。」   
 <verse eid="DEU 23:14"/></para>
-  <para style="s1">一般條例  
+  <para style="s1" vid="DEU 23:14">一般條例  
 </para>
   <para style="p"><verse number="15" style="v" sid="DEU 23:15"/>「若有奴僕脫了主人的手，逃到你那裏，你不可將他交付他的主人。  
 <verse eid="DEU 23:15"/><verse number="16" style="v" sid="DEU 23:16"/>他必在你那裏與你同住，在你的城邑中，要由他選擇一個所喜悅的地方居住；你不可欺負他。   
@@ -961,7 +961,7 @@
 <verse eid="DEU 23:23"/></para>
   <para style="p"><verse number="24" style="v" sid="DEU 23:24"/>「你進了鄰舍的葡萄園，可以隨意吃飽了葡萄，只是不可裝在器皿中。  
 <verse eid="DEU 23:24"/><verse number="25" style="v" sid="DEU 23:25"/>你進了鄰舍站着的禾稼，可以用手摘穗子，只是不可用鐮刀割取禾稼。」   
-<verse eid="DEU 23:25"/><verse eid="DEU 23:25"/></para>
+<verse eid="DEU 23:25"/></para>
   <chapter eid="DEU 23"/>
   <chapter number="24" style="c" sid="DEU 24"/>
   <para style="s1">離婚和再婚  
@@ -971,7 +971,7 @@
 <verse eid="DEU 24:2"/><verse number="3" style="v" sid="DEU 24:3"/>後夫若恨惡她，寫休書交在她手中，打發她離開夫家，或是娶她為妻的後夫死了，  
 <verse eid="DEU 24:3"/><verse number="4" style="v" sid="DEU 24:4"/>打發她去的前夫不可在婦人玷污之後再娶她為妻，因為這是耶和華所憎惡的；不可使耶和華－你上帝所賜為業之地被玷污了。」   
 <verse eid="DEU 24:4"/></para>
-  <para style="s1">一般條例  
+  <para style="s1" vid="DEU 24:4">一般條例  
 </para>
   <para style="p"><verse number="5" style="v" sid="DEU 24:5"/>「新娶妻之人不可從軍出征，也不可託他辦理甚麼公事，可以在家清閒一年，使他所娶的妻快活。   
 <verse eid="DEU 24:5"/></para>
@@ -999,7 +999,7 @@
 <verse eid="DEU 24:19"/><verse number="20" style="v" sid="DEU 24:20"/>你打橄欖樹，枝上剩下的，不可再打；要留給寄居的與孤兒寡婦。  
 <verse eid="DEU 24:20"/><verse number="21" style="v" sid="DEU 24:21"/>你摘葡萄園的<char style="add" closed="true">葡萄</char>，所剩下的，不可再摘；要留給寄居的與孤兒寡婦。  
 <verse eid="DEU 24:21"/><verse number="22" style="v" sid="DEU 24:22"/>你也要記念你在<char style="pn" closed="true">埃及</char>地作過奴僕，所以我吩咐你這樣行。   
-<verse eid="DEU 24:22"/><verse eid="DEU 24:22"/></para>
+<verse eid="DEU 24:22"/></para>
   <chapter eid="DEU 24"/>
   <chapter number="25" style="c" sid="DEU 25"/>
   <para style="p"><verse number="1" style="v" sid="DEU 25:1"/>「人若有爭訟，來聽審判，<char style="add" closed="true">審判官</char>就要定義人有理，定惡人有罪。  
@@ -1008,7 +1008,7 @@
 <verse eid="DEU 25:3"/></para>
   <para style="p"><verse number="4" style="v" sid="DEU 25:4"/>「牛在場上踹穀的時候，不可籠住牠的嘴。」   
 <verse eid="DEU 25:4"/></para>
-  <para style="s1">對喪亡的弟兄傳宗接代  
+  <para style="s1" vid="DEU 25:4">對喪亡的弟兄傳宗接代  
 </para>
   <para style="p"><verse number="5" style="v" sid="DEU 25:5"/>「弟兄同居，若死了一個，沒有兒子，死人的妻不可出嫁外人，她丈夫的兄弟當盡弟兄的本分，娶她為妻，與她同房。  
 <verse eid="DEU 25:5"/><verse number="6" style="v" sid="DEU 25:6"/>婦人生的長子必歸死兄的名下，免得他的名在<char style="pn" closed="true">以色列</char>中塗抹了。  
@@ -1017,7 +1017,7 @@
 <verse eid="DEU 25:8"/><verse number="9" style="v" sid="DEU 25:9"/>他哥哥的妻就要當着長老到那人的跟前，脫了他的鞋，吐唾沫在他臉上，說：『凡不為哥哥建立家室的都要這樣待他。』  
 <verse eid="DEU 25:9"/><verse number="10" style="v" sid="DEU 25:10"/>在<char style="pn" closed="true">以色列</char>中，他的名必稱為脫鞋之家。」   
 <verse eid="DEU 25:10"/></para>
-  <para style="s1">其他的條例  
+  <para style="s1" vid="DEU 25:10">其他的條例  
 </para>
   <para style="p"><verse number="11" style="v" sid="DEU 25:11"/>「若有二人爭鬥，這人的妻近前來，要救她丈夫脫離那打她丈夫之人的手，抓住那人的下體，  
 <verse eid="DEU 25:11"/><verse number="12" style="v" sid="DEU 25:12"/>就要砍斷婦人的手，眼不可顧惜她。   
@@ -1027,12 +1027,12 @@
 <verse eid="DEU 25:14"/><verse number="15" style="v" sid="DEU 25:15"/>當用對準公平的法碼，公平的升斗。這樣，在耶和華－你上帝所賜你的地上，你的日子就可以長久。  
 <verse eid="DEU 25:15"/><verse number="16" style="v" sid="DEU 25:16"/>因為行非義之事的人都是耶和華－你上帝所憎惡的。」   
 <verse eid="DEU 25:16"/></para>
-  <para style="s1">命令百姓消滅亞瑪力人  
+  <para style="s1" vid="DEU 25:16">命令百姓消滅亞瑪力人  
 </para>
   <para style="p"><verse number="17" style="v" sid="DEU 25:17"/>「你要記念你們出<char style="pn" closed="true">埃及</char>的時候，<char style="pn" closed="true">亞瑪力</char>人在路上怎樣待你。  
 <verse eid="DEU 25:17"/><verse number="18" style="v" sid="DEU 25:18"/>他們在路上遇見你，趁你疲乏困倦擊殺你儘後邊軟弱的人，並不敬畏上帝。  
 <verse eid="DEU 25:18"/><verse number="19" style="v" sid="DEU 25:19"/>所以耶和華－你上帝使你不被四圍一切的仇敵擾亂，在耶和華－你上帝賜你為業的地上得享平安。那時，你要將<char style="pn" closed="true">亞瑪力</char>的名號從天下塗抹了，不可忘記。」   
-<verse eid="DEU 25:19"/><verse eid="DEU 25:19"/></para>
+<verse eid="DEU 25:19"/></para>
   <chapter eid="DEU 25"/>
   <chapter number="26" style="c" sid="DEU 26"/>
   <para style="s1">奉獻初熟的土產  
@@ -1054,13 +1054,13 @@
 <verse eid="DEU 26:13"/><verse number="14" style="v" sid="DEU 26:14"/>我守喪的時候，沒有吃這聖物；不潔淨的時候，也沒有拿出來，又沒有為死人送去。我聽從了耶和華－我上帝的話，都照你所吩咐的行了。  
 <verse eid="DEU 26:14"/><verse number="15" style="v" sid="DEU 26:15"/>求你從天上、你的聖所垂看，賜福給你的百姓<char style="pn" closed="true">以色列</char>與你所賜給我們的地，就是你向我們列祖起誓賜我們流奶與蜜之地。』」   
 <verse eid="DEU 26:15"/></para>
-  <para style="s1">作聖潔的子民  
+  <para style="s1" vid="DEU 26:15">作聖潔的子民  
 </para>
   <para style="p"><verse number="16" style="v" sid="DEU 26:16"/>「耶和華－你的上帝今日吩咐你行這些律例典章，所以你要盡心盡性謹守遵行。  
 <verse eid="DEU 26:16"/><verse number="17" style="v" sid="DEU 26:17"/>你今日認耶和華為你的上帝，應許遵行他的道，謹守他的律例、誡命、典章，聽從他的話。  
 <verse eid="DEU 26:17"/><verse number="18" style="v" sid="DEU 26:18"/>耶和華今日照他所應許你的，也認你為他的子民，使你謹守他的一切誡命，  
 <verse eid="DEU 26:18"/><verse number="19" style="v" sid="DEU 26:19"/>又使你得稱讚、美名、尊榮，超乎他所造的萬民之上，並照他所應許的使你歸耶和華－你上帝為聖潔的民。」   
-<verse eid="DEU 26:19"/><verse eid="DEU 26:19"/></para>
+<verse eid="DEU 26:19"/></para>
   <chapter eid="DEU 26"/>
   <chapter number="27" style="c" sid="DEU 27"/>
   <para style="s1">上帝的律法寫在石頭上  
@@ -1077,7 +1077,7 @@
   <para style="p"><verse number="9" style="v" sid="DEU 27:9"/><char style="pn" closed="true">摩西</char>和祭司<char style="pn" closed="true">利未</char>人曉諭<char style="pn" closed="true">以色列</char>眾人說：「<char style="pn" closed="true">以色列</char>啊，要默默靜聽。你今日成為耶和華－你上帝的百姓了。  
 <verse eid="DEU 27:9"/><verse number="10" style="v" sid="DEU 27:10"/>所以要聽從耶和華－你上帝的話，遵行他的誡命律例，就是我今日所吩咐你的。」   
 <verse eid="DEU 27:10"/></para>
-  <para style="s1">違命必受咒詛  
+  <para style="s1" vid="DEU 27:10">違命必受咒詛  
 </para>
   <para style="p"><verse number="11" style="v" sid="DEU 27:11"/>當日，<char style="pn" closed="true">摩西</char>囑咐百姓說：  
 <verse eid="DEU 27:11"/><verse number="12" style="v" sid="DEU 27:12"/>「你們過了<char style="pn" closed="true">約旦河</char>，<char style="pn" closed="true">西緬</char>、<char style="pn" closed="true">利未</char>、<char style="pn" closed="true">猶大</char>、<char style="pn" closed="true">以薩迦</char>、<char style="pn" closed="true">約瑟</char>、<char style="pn" closed="true">便雅憫</char>六個支派的人都要站在<char style="pn" closed="true">基利心山</char>上為百姓祝福。  
@@ -1107,7 +1107,7 @@
   <para style="p"><verse number="25" style="v" sid="DEU 27:25"/>「『受賄賂害死無辜之人的，必受咒詛！』百姓都要說：『阿們！』   
 <verse eid="DEU 27:25"/></para>
   <para style="p"><verse number="26" style="v" sid="DEU 27:26"/>「『不堅守遵行這律法言語的，必受咒詛！』百姓都要說：『阿們！』」   
-<verse eid="DEU 27:26"/><verse eid="DEU 27:26"/></para>
+<verse eid="DEU 27:26"/></para>
   <chapter eid="DEU 27"/>
   <chapter number="28" style="c" sid="DEU 28"/>
   <para style="s1">遵行誡命蒙福  
@@ -1129,9 +1129,9 @@
 <verse eid="DEU 28:11"/><verse number="12" style="v" sid="DEU 28:12"/>耶和華必為你開天上的府庫，按時降雨在你的地上。在你手裏所辦的一切事上賜福與你。你必借給許多國民，卻不致向他們借貸。  
 <verse eid="DEU 28:12"/><verse number="13-14" style="v" sid="DEU 28:13-14"/>你若聽從耶和華－你上帝的誡命，就是我今日所吩咐你的，謹守遵行，不偏左右，也不隨從事奉別神，耶和華就必使你作首不作尾，但居上不居下。」   
 <verse eid="DEU 28:13-14"/></para>
-  <para style="s1">悖逆的後果  
+  <para style="s1" vid="DEU 28:13-14">悖逆的後果  
 </para>
-  <para style="r">（利26‧14－46）  
+  <para style="r" vid="DEU 28:13-14">（利26‧14－46）  
 </para>
   <para style="p"><verse number="15" style="v" sid="DEU 28:15"/>「你若不聽從耶和華－你上帝的話，不謹守遵行他的一切誡命律例，就是我今日所吩咐你的，這以下的咒詛都必追隨你，臨到你身上：  
 <verse eid="DEU 28:15"/><verse number="16" style="v" sid="DEU 28:16"/>你在城裏必受咒詛，在田間也必受咒詛。  
@@ -1191,7 +1191,7 @@
 <verse eid="DEU 28:65"/><verse number="66" style="v" sid="DEU 28:66"/>你的性命必懸懸無定；你晝夜恐懼，自料性命難保。  
 <verse eid="DEU 28:66"/><verse number="67" style="v" sid="DEU 28:67"/>你因心裏所恐懼的，眼中所看見的，早晨必說，巴不得到晚上才好；晚上必說，巴不得到早晨才好。  
 <verse eid="DEU 28:67"/><verse number="68" style="v" sid="DEU 28:68"/>耶和華必使你坐船回<char style="pn" closed="true">埃及</char>去，走我曾告訴你不得再見的路；在那裏你必賣己身與仇敵作奴婢，卻無人買。」   
-<verse eid="DEU 28:68"/><verse eid="DEU 28:68"/></para>
+<verse eid="DEU 28:68"/></para>
   <chapter eid="DEU 28"/>
   <chapter number="29" style="c" sid="DEU 29"/>
   <para style="s1">在摩押跟以色列人立約  
@@ -1228,7 +1228,7 @@
 <verse eid="DEU 29:27"/><verse number="28" style="v" sid="DEU 29:28"/>耶和華在怒氣、忿怒、大惱恨中將他們從本地拔出來，扔在別的地上，像今日一樣。』   
 <verse eid="DEU 29:28"/></para>
   <para style="p"><verse number="29" style="v" sid="DEU 29:29"/>「隱祕的事是屬耶和華－我們上帝的；惟有明顯的事是永遠屬我們和我們子孫的，好叫我們遵行這律法上的一切話。」   
-<verse eid="DEU 29:29"/><verse eid="DEU 29:29"/></para>
+<verse eid="DEU 29:29"/></para>
   <chapter eid="DEU 29"/>
   <chapter number="30" style="c" sid="DEU 30"/>
   <para style="s1">復興和蒙福的條件  
@@ -1254,7 +1254,7 @@
 <verse eid="DEU 30:17"/><verse number="18" style="v" sid="DEU 30:18"/>我今日明明告訴你們，你們必要滅亡；在你過<char style="pn" closed="true">約旦河</char>、進去得為業的地上，你的日子必不長久。  
 <verse eid="DEU 30:18"/><verse number="19" style="v" sid="DEU 30:19"/>我今日呼天喚地向你作見證；我將生死禍福陳明在你面前，所以你要揀選生命，使你和你的後裔都得存活；  
 <verse eid="DEU 30:19"/><verse number="20" style="v" sid="DEU 30:20"/>且愛耶和華－你的上帝，聽從他的話，專靠他；因為他是你的生命，你的日子長久也在乎他。這樣，你就可以在耶和華向你列祖<char style="pn" closed="true">亞伯拉罕</char>、<char style="pn" closed="true">以撒</char>、<char style="pn" closed="true">雅各</char>起誓應許所賜的地上居住。」   
-<verse eid="DEU 30:20"/><verse eid="DEU 30:20"/></para>
+<verse eid="DEU 30:20"/></para>
   <chapter eid="DEU 30"/>
   <chapter number="31" style="c" sid="DEU 31"/>
   <para style="s1">約書亞繼承摩西  
@@ -1269,7 +1269,7 @@
   <para style="p"><verse number="7" style="v" sid="DEU 31:7"/><char style="pn" closed="true">摩西</char>召了<char style="pn" closed="true">約書亞</char>來，在<char style="pn" closed="true">以色列</char>眾人眼前對他說：「你當剛強壯膽！因為，你要和這百姓一同進入耶和華向他們列祖起誓應許所賜之地；你也要使他們承受那地為業。  
 <verse eid="DEU 31:7"/><verse number="8" style="v" sid="DEU 31:8"/>耶和華必在你前面行；他必與你同在，必不撇下你，也不丟棄你。不要懼怕，也不要驚惶。」   
 <verse eid="DEU 31:8"/></para>
-  <para style="s1">每七年誦讀律法一次  
+  <para style="s1" vid="DEU 31:8">每七年誦讀律法一次  
 </para>
   <para style="p"><verse number="9" style="v" sid="DEU 31:9"/><char style="pn" closed="true">摩西</char>將這律法寫出來，交給抬耶和華約櫃的祭司<char style="pn" closed="true">利未</char>子孫和<char style="pn" closed="true">以色列</char>的眾長老。  
 <verse eid="DEU 31:9"/><verse number="10" style="v" sid="DEU 31:10"/><char style="pn" closed="true">摩西</char>吩咐他們說：「每逢七年的末一年，就在豁免年的定期住棚節的時候，  
@@ -1277,7 +1277,7 @@
 <verse eid="DEU 31:11"/><verse number="12" style="v" sid="DEU 31:12"/>要招聚他們男、女、孩子，並城裏寄居的，使他們聽，使他們學習，好敬畏耶和華－你們的上帝，謹守、遵行這律法的一切話，  
 <verse eid="DEU 31:12"/><verse number="13" style="v" sid="DEU 31:13"/>也使他們未曾曉得<char style="add" closed="true">這律法</char>的兒女得以聽見，學習敬畏耶和華－你們的上帝，在你們過<char style="pn" closed="true">約旦河</char>要得為業之地，存活的日子，常常這樣行。」   
 <verse eid="DEU 31:13"/></para>
-  <para style="s1">對摩西和約書亞的最後囑咐  
+  <para style="s1" vid="DEU 31:13">對摩西和約書亞的最後囑咐  
 </para>
   <para style="p"><verse number="14" style="v" sid="DEU 31:14"/>耶和華對<char style="pn" closed="true">摩西</char>說：「你的死期臨近了；要召<char style="pn" closed="true">約書亞</char>來，你們二人站在會幕裏，我好囑咐他。」於是<char style="pn" closed="true">摩西</char>和<char style="pn" closed="true">約書亞</char>去站在會幕裏。  
 <verse eid="DEU 31:14"/><verse number="15" style="v" sid="DEU 31:15"/>耶和華在<char style="add" closed="true">會</char>幕裏雲柱中顯現，雲柱停在<char style="add" closed="true">會</char>幕門以上。   
@@ -1299,294 +1299,294 @@
 <verse eid="DEU 31:27"/><verse number="28" style="v" sid="DEU 31:28"/>你們要將你們支派的眾長老和官長都招聚了來，我好將這些話說與他們聽，並呼天喚地見證他們的不是。  
 <verse eid="DEU 31:28"/><verse number="29" style="v" sid="DEU 31:29"/>我知道我死後，你們必全然敗壞，偏離我所吩咐你們的道，行耶和華眼中看為惡的事，以手所做的惹他發怒；日後必有禍患臨到你們。」   
 <verse eid="DEU 31:29"/></para>
-  <para style="s1">摩西的歌  
+  <para style="s1" vid="DEU 31:29">摩西的歌  
 </para>
   <para style="p"><verse number="30" style="v" sid="DEU 31:30"/><char style="pn" closed="true">摩西</char>將這一篇歌的話都說與<char style="pn" closed="true">以色列</char>全會眾聽。   
-<verse eid="DEU 31:30"/><verse eid="DEU 31:30"/></para>
+<verse eid="DEU 31:30"/></para>
   <chapter eid="DEU 31"/>
   <chapter number="32" style="c" sid="DEU 32"/>
   <para style="q1"><verse number="1" style="v" sid="DEU 32:1"/>諸天哪，側耳，我要說話；  
 </para>
-  <para style="q1">願地也聽我口中的言語。   
+  <para style="q1" vid="DEU 32:1">願地也聽我口中的言語。   
 <verse eid="DEU 32:1"/></para>
   <para style="q1"><verse number="2" style="v" sid="DEU 32:2"/>我的教訓要淋漓如雨；  
 </para>
-  <para style="q1">我的言語要滴落如露，  
+  <para style="q1" vid="DEU 32:2">我的言語要滴落如露，  
 </para>
-  <para style="q1">如細雨降在嫩草上，  
+  <para style="q1" vid="DEU 32:2">如細雨降在嫩草上，  
 </para>
-  <para style="q1">如甘霖降在菜蔬中。   
+  <para style="q1" vid="DEU 32:2">如甘霖降在菜蔬中。   
 <verse eid="DEU 32:2"/></para>
   <para style="q1"><verse number="3" style="v" sid="DEU 32:3"/>我要宣告耶和華的名；  
 </para>
-  <para style="q1">你們要將大德歸與我們的上帝。   
+  <para style="q1" vid="DEU 32:3">你們要將大德歸與我們的上帝。   
 <verse eid="DEU 32:3"/></para>
   <para style="b"/>
   <para style="q1"><verse number="4" style="v" sid="DEU 32:4"/>他是磐石，他的作為完全；  
 </para>
-  <para style="q1">他所行的無不公平，  
+  <para style="q1" vid="DEU 32:4">他所行的無不公平，  
 </para>
-  <para style="q1">是誠實無偽的上帝，  
+  <para style="q1" vid="DEU 32:4">是誠實無偽的上帝，  
 </para>
-  <para style="q1">又公義，又正直。   
+  <para style="q1" vid="DEU 32:4">又公義，又正直。   
 <verse eid="DEU 32:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="DEU 32:5"/>這乖僻彎曲的世代向他行事邪僻；  
 </para>
-  <para style="q1">有這弊病就不是他的兒女。   
+  <para style="q1" vid="DEU 32:5">有這弊病就不是他的兒女。   
 <verse eid="DEU 32:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="DEU 32:6"/>愚昧無知的民哪，你們這樣報答耶和華嗎？  
 </para>
-  <para style="q1">他豈不是你的父、將你買來的嗎？  
+  <para style="q1" vid="DEU 32:6">他豈不是你的父、將你買來的嗎？  
 </para>
-  <para style="q1">他是製造你、建立你的。   
+  <para style="q1" vid="DEU 32:6">他是製造你、建立你的。   
 <verse eid="DEU 32:6"/></para>
   <para style="b"/>
   <para style="q1"><verse number="7" style="v" sid="DEU 32:7"/>你當追想上古之日，  
 </para>
-  <para style="q1">思念歷代之年；  
+  <para style="q1" vid="DEU 32:7">思念歷代之年；  
 </para>
-  <para style="q1">問你的父親，他必指示你；  
+  <para style="q1" vid="DEU 32:7">問你的父親，他必指示你；  
 </para>
-  <para style="q1">問你的長者，他必告訴你。   
+  <para style="q1" vid="DEU 32:7">問你的長者，他必告訴你。   
 <verse eid="DEU 32:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="DEU 32:8"/>至高者將地業賜給列邦，將世人分開，  
 </para>
-  <para style="q1">就照<char style="pn" closed="true">以色列</char>人的數目立定萬民的疆界。   
+  <para style="q1" vid="DEU 32:8">就照<char style="pn" closed="true">以色列</char>人的數目立定萬民的疆界。   
 <verse eid="DEU 32:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="DEU 32:9"/>耶和華的分本是他的百姓；  
 </para>
-  <para style="q1">他的產業本是<char style="pn" closed="true">雅各</char>。   
+  <para style="q1" vid="DEU 32:9">他的產業本是<char style="pn" closed="true">雅各</char>。   
 <verse eid="DEU 32:9"/></para>
   <para style="b"/>
   <para style="q1"><verse number="10" style="v" sid="DEU 32:10"/>耶和華遇見他在曠野－  
 </para>
-  <para style="q1">荒涼野獸吼叫之地，  
+  <para style="q1" vid="DEU 32:10">荒涼野獸吼叫之地，  
 </para>
-  <para style="q1">就環繞他，看顧他，  
+  <para style="q1" vid="DEU 32:10">就環繞他，看顧他，  
 </para>
-  <para style="q1">保護他，如同保護眼中的瞳人。   
+  <para style="q1" vid="DEU 32:10">保護他，如同保護眼中的瞳人。   
 <verse eid="DEU 32:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="DEU 32:11"/>又如鷹攪動巢窩，  
 </para>
-  <para style="q1">在雛鷹以上兩翅搧展，  
+  <para style="q1" vid="DEU 32:11">在雛鷹以上兩翅搧展，  
 </para>
-  <para style="q1">接取雛鷹，背在兩翼之上。   
+  <para style="q1" vid="DEU 32:11">接取雛鷹，背在兩翼之上。   
 <verse eid="DEU 32:11"/></para>
   <para style="q1"><verse number="12" style="v" sid="DEU 32:12"/>這樣，耶和華獨自引導他，  
 </para>
-  <para style="q1">並無外邦神與他同在。   
+  <para style="q1" vid="DEU 32:12">並無外邦神與他同在。   
 <verse eid="DEU 32:12"/></para>
   <para style="q1"><verse number="13" style="v" sid="DEU 32:13"/>耶和華使他乘駕地的高處，  
 </para>
-  <para style="q1">得吃田間的土產；  
+  <para style="q1" vid="DEU 32:13">得吃田間的土產；  
 </para>
-  <para style="q1">又使他從磐石中咂蜜，  
+  <para style="q1" vid="DEU 32:13">又使他從磐石中咂蜜，  
 </para>
-  <para style="q1">從堅石中吸油；   
+  <para style="q1" vid="DEU 32:13">從堅石中吸油；   
 <verse eid="DEU 32:13"/></para>
   <para style="q1"><verse number="14" style="v" sid="DEU 32:14"/>也吃牛的奶油，  
 </para>
-  <para style="q1">羊的奶，羊羔的脂油，  
+  <para style="q1" vid="DEU 32:14">羊的奶，羊羔的脂油，  
 </para>
-  <para style="q1"><char style="pn" closed="true">巴珊</char>所出的公綿羊和山羊，  
+  <para style="q1" vid="DEU 32:14"><char style="pn" closed="true">巴珊</char>所出的公綿羊和山羊，  
 </para>
-  <para style="q1">與上好的麥子，  
+  <para style="q1" vid="DEU 32:14">與上好的麥子，  
 </para>
-  <para style="q1">也喝葡萄汁釀的酒。   
+  <para style="q1" vid="DEU 32:14">也喝葡萄汁釀的酒。   
 <verse eid="DEU 32:14"/></para>
   <para style="b"/>
   <para style="q1"><verse number="15" style="v" sid="DEU 32:15"/>但<char style="pn" closed="true">耶書崙</char>漸漸肥胖，粗壯，  
 </para>
-  <para style="q1">光潤，踢跳，<char style="add" closed="true">奔跑</char>，  
+  <para style="q1" vid="DEU 32:15">光潤，踢跳，<char style="add" closed="true">奔跑</char>，  
 </para>
-  <para style="q1">便離棄造他的上帝，  
+  <para style="q1" vid="DEU 32:15">便離棄造他的上帝，  
 </para>
-  <para style="q1">輕看救他的磐石；   
+  <para style="q1" vid="DEU 32:15">輕看救他的磐石；   
 <verse eid="DEU 32:15"/></para>
   <para style="q1"><verse number="16" style="v" sid="DEU 32:16"/>敬拜別<char style="add" closed="true">神</char>，觸動上帝的憤恨，  
 </para>
-  <para style="q1">行可憎惡的事，惹了他的怒氣。   
+  <para style="q1" vid="DEU 32:16">行可憎惡的事，惹了他的怒氣。   
 <verse eid="DEU 32:16"/></para>
   <para style="q1"><verse number="17" style="v" sid="DEU 32:17"/>所祭祀的鬼魔並非真神，  
 </para>
-  <para style="q1">乃是素不認識的神，  
+  <para style="q1" vid="DEU 32:17">乃是素不認識的神，  
 </para>
-  <para style="q1">是近來新興的，  
+  <para style="q1" vid="DEU 32:17">是近來新興的，  
 </para>
-  <para style="q1">是你列祖所不畏懼的。   
+  <para style="q1" vid="DEU 32:17">是你列祖所不畏懼的。   
 <verse eid="DEU 32:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="DEU 32:18"/>你輕忽生你的磐石，  
 </para>
-  <para style="q1">忘記產你的上帝。   
+  <para style="q1" vid="DEU 32:18">忘記產你的上帝。   
 <verse eid="DEU 32:18"/></para>
   <para style="b"/>
   <para style="q1"><verse number="19" style="v" sid="DEU 32:19"/>耶和華看見他的兒女惹動他，  
 </para>
-  <para style="q1">就厭惡<char style="add" closed="true">他們</char>，說：   
+  <para style="q1" vid="DEU 32:19">就厭惡<char style="add" closed="true">他們</char>，說：   
 <verse eid="DEU 32:19"/></para>
   <para style="q1"><verse number="20" style="v" sid="DEU 32:20"/>我要向他們掩面，  
 </para>
-  <para style="q1">看他們的結局如何。  
+  <para style="q1" vid="DEU 32:20">看他們的結局如何。  
 </para>
-  <para style="q1">他們本是極乖僻的族類，  
+  <para style="q1" vid="DEU 32:20">他們本是極乖僻的族類，  
 </para>
-  <para style="q1">心中無誠實的兒女。   
+  <para style="q1" vid="DEU 32:20">心中無誠實的兒女。   
 <verse eid="DEU 32:20"/></para>
   <para style="q1"><verse number="21" style="v" sid="DEU 32:21"/>他們以那「不算為神」的觸動我的憤恨，  
 </para>
-  <para style="q1">以虛無<char style="add" closed="true">的神</char>惹了我的怒氣。  
+  <para style="q1" vid="DEU 32:21">以虛無<char style="add" closed="true">的神</char>惹了我的怒氣。  
 </para>
-  <para style="q1">我也要以那「不成子民」的觸動他們的憤恨，  
+  <para style="q1" vid="DEU 32:21">我也要以那「不成子民」的觸動他們的憤恨，  
 </para>
-  <para style="q1">以愚昧的國民惹了他們的怒氣。   
+  <para style="q1" vid="DEU 32:21">以愚昧的國民惹了他們的怒氣。   
 <verse eid="DEU 32:21"/></para>
   <para style="q1"><verse number="22" style="v" sid="DEU 32:22"/>因為在我怒中有火燒起，  
 </para>
-  <para style="q1">直燒到極深的陰間，  
+  <para style="q1" vid="DEU 32:22">直燒到極深的陰間，  
 </para>
-  <para style="q1">把地和地的出產盡都焚燒，  
+  <para style="q1" vid="DEU 32:22">把地和地的出產盡都焚燒，  
 </para>
-  <para style="q1">山的根基也燒着了。   
+  <para style="q1" vid="DEU 32:22">山的根基也燒着了。   
 <verse eid="DEU 32:22"/></para>
   <para style="b"/>
   <para style="q1"><verse number="23" style="v" sid="DEU 32:23"/>我要將禍患堆在他們身上，  
 </para>
-  <para style="q1">把我的箭向他們射盡。   
+  <para style="q1" vid="DEU 32:23">把我的箭向他們射盡。   
 <verse eid="DEU 32:23"/></para>
   <para style="q1"><verse number="24" style="v" sid="DEU 32:24"/><char style="add" closed="true">他們必</char>因飢餓消瘦，  
 </para>
-  <para style="q1">被炎熱苦毒吞滅。  
+  <para style="q1" vid="DEU 32:24">被炎熱苦毒吞滅。  
 </para>
-  <para style="q1">我要打發野獸用牙齒咬他們，  
+  <para style="q1" vid="DEU 32:24">我要打發野獸用牙齒咬他們，  
 </para>
-  <para style="q1">並土中腹行的，用毒氣害他們。   
+  <para style="q1" vid="DEU 32:24">並土中腹行的，用毒氣害他們。   
 <verse eid="DEU 32:24"/></para>
   <para style="q1"><verse number="25" style="v" sid="DEU 32:25"/>外頭有刀劍，內室有驚恐，  
 </para>
-  <para style="q1">使人喪亡，使少男、童女、  
+  <para style="q1" vid="DEU 32:25">使人喪亡，使少男、童女、  
 </para>
-  <para style="q1">吃奶的、白髮的，<char style="add" closed="true">盡都滅絕</char>。   
+  <para style="q1" vid="DEU 32:25">吃奶的、白髮的，<char style="add" closed="true">盡都滅絕</char>。   
 <verse eid="DEU 32:25"/></para>
   <para style="q1"><verse number="26" style="v" sid="DEU 32:26"/>我說，我必將他們分散遠方，  
 </para>
-  <para style="q1">使他們的名號從人間除滅。   
+  <para style="q1" vid="DEU 32:26">使他們的名號從人間除滅。   
 <verse eid="DEU 32:26"/></para>
   <para style="q1"><verse number="27" style="v" sid="DEU 32:27"/>惟恐仇敵惹動我，  
 </para>
-  <para style="q1">只怕敵人錯看，說：是我們手的能力，  
+  <para style="q1" vid="DEU 32:27">只怕敵人錯看，說：是我們手的能力，  
 </para>
-  <para style="q1">並非耶和華所行的。   
+  <para style="q1" vid="DEU 32:27">並非耶和華所行的。   
 <verse eid="DEU 32:27"/></para>
   <para style="b"/>
   <para style="q1"><verse number="28" style="v" sid="DEU 32:28"/>因為<char style="pn" closed="true">以色列</char>民毫無計謀，  
 </para>
-  <para style="q1">心中沒有聰明。   
+  <para style="q1" vid="DEU 32:28">心中沒有聰明。   
 <verse eid="DEU 32:28"/></para>
   <para style="q1"><verse number="29" style="v" sid="DEU 32:29"/>惟願他們有智慧，  
 </para>
-  <para style="q1">能明白這事，肯思念他們的結局。   
+  <para style="q1" vid="DEU 32:29">能明白這事，肯思念他們的結局。   
 <verse eid="DEU 32:29"/></para>
   <para style="q1"><verse number="30" style="v" sid="DEU 32:30"/>若不是他們的磐石賣了他們，  
 </para>
-  <para style="q1">若不是耶和華交出他們，  
+  <para style="q1" vid="DEU 32:30">若不是耶和華交出他們，  
 </para>
-  <para style="q1">一人焉能追趕他們千人？  
+  <para style="q1" vid="DEU 32:30">一人焉能追趕他們千人？  
 </para>
-  <para style="q1">二人焉能使萬人逃跑呢？   
+  <para style="q1" vid="DEU 32:30">二人焉能使萬人逃跑呢？   
 <verse eid="DEU 32:30"/></para>
   <para style="q1"><verse number="31" style="v" sid="DEU 32:31"/>據我們的仇敵自己斷定，  
 </para>
-  <para style="q1">他們的磐石不如我們的磐石。   
+  <para style="q1" vid="DEU 32:31">他們的磐石不如我們的磐石。   
 <verse eid="DEU 32:31"/></para>
   <para style="q1"><verse number="32" style="v" sid="DEU 32:32"/>他們的葡萄樹是<char style="pn" closed="true">所多瑪</char>的葡萄樹，  
 </para>
-  <para style="q1"><char style="pn" closed="true">蛾摩拉</char>田園所生的；  
+  <para style="q1" vid="DEU 32:32"><char style="pn" closed="true">蛾摩拉</char>田園所生的；  
 </para>
-  <para style="q1">他們的葡萄是毒葡萄，  
+  <para style="q1" vid="DEU 32:32">他們的葡萄是毒葡萄，  
 </para>
-  <para style="q1">全掛都是苦的。   
+  <para style="q1" vid="DEU 32:32">全掛都是苦的。   
 <verse eid="DEU 32:32"/></para>
   <para style="q1"><verse number="33" style="v" sid="DEU 32:33"/>他們的酒是大蛇的毒氣，  
 </para>
-  <para style="q1">是虺蛇殘害的惡毒。   
+  <para style="q1" vid="DEU 32:33">是虺蛇殘害的惡毒。   
 <verse eid="DEU 32:33"/></para>
   <para style="b"/>
   <para style="q1"><verse number="34" style="v" sid="DEU 32:34"/>這不都是積蓄在我這裏，  
 </para>
-  <para style="q1">封鎖在我府庫中嗎？   
+  <para style="q1" vid="DEU 32:34">封鎖在我府庫中嗎？   
 <verse eid="DEU 32:34"/></para>
   <para style="q1"><verse number="35" style="v" sid="DEU 32:35"/>他們失腳的時候，伸冤報應在我；  
 </para>
-  <para style="q1">因他們遭災的日子近了；  
+  <para style="q1" vid="DEU 32:35">因他們遭災的日子近了；  
 </para>
-  <para style="q1">那要臨在他們身上的必速速來到。   
+  <para style="q1" vid="DEU 32:35">那要臨在他們身上的必速速來到。   
 <verse eid="DEU 32:35"/></para>
   <para style="q1"><verse number="36" style="v" sid="DEU 32:36"/>耶和華見他百姓毫無能力，  
 </para>
-  <para style="q1">無論困住的、自由的都沒有<char style="add" closed="true">剩下</char>，  
+  <para style="q1" vid="DEU 32:36">無論困住的、自由的都沒有<char style="add" closed="true">剩下</char>，  
 </para>
-  <para style="q1">就必為他們伸冤，  
+  <para style="q1" vid="DEU 32:36">就必為他們伸冤，  
 </para>
-  <para style="q1">為他的僕人後悔。   
+  <para style="q1" vid="DEU 32:36">為他的僕人後悔。   
 <verse eid="DEU 32:36"/></para>
   <para style="q1"><verse number="37" style="v" sid="DEU 32:37"/>他必說：他們的神，  
 </para>
-  <para style="q1">他們所投靠的磐石，   
+  <para style="q1" vid="DEU 32:37">他們所投靠的磐石，   
 <verse eid="DEU 32:37"/></para>
   <para style="q1"><verse number="38" style="v" sid="DEU 32:38"/>就是向來吃他們祭牲的脂油，  
 </para>
-  <para style="q1">喝他們奠祭之酒的，在哪裏呢？  
+  <para style="q1" vid="DEU 32:38">喝他們奠祭之酒的，在哪裏呢？  
 </para>
-  <para style="q1">他可以興起幫助你們，  
+  <para style="q1" vid="DEU 32:38">他可以興起幫助你們，  
 </para>
-  <para style="q1">護衛你們。   
+  <para style="q1" vid="DEU 32:38">護衛你們。   
 <verse eid="DEU 32:38"/></para>
   <para style="b"/>
   <para style="q1"><verse number="39" style="v" sid="DEU 32:39"/>你們如今要知道：  
 </para>
-  <para style="q1">我，惟有我是上帝；  
+  <para style="q1" vid="DEU 32:39">我，惟有我是上帝；  
 </para>
-  <para style="q1">在我以外並無別神。  
+  <para style="q1" vid="DEU 32:39">在我以外並無別神。  
 </para>
-  <para style="q1">我使人死，我使人活；  
+  <para style="q1" vid="DEU 32:39">我使人死，我使人活；  
 </para>
-  <para style="q1">我損傷，我也醫治，  
+  <para style="q1" vid="DEU 32:39">我損傷，我也醫治，  
 </para>
-  <para style="q1">並無人能從我手中救出來。   
+  <para style="q1" vid="DEU 32:39">並無人能從我手中救出來。   
 <verse eid="DEU 32:39"/></para>
   <para style="q1"><verse number="40" style="v" sid="DEU 32:40"/>我向天舉手說：  
 </para>
-  <para style="q1">我憑我的永生起誓：   
+  <para style="q1" vid="DEU 32:40">我憑我的永生起誓：   
 <verse eid="DEU 32:40"/></para>
   <para style="q1"><verse number="41" style="v" sid="DEU 32:41"/>我若磨我閃亮的刀，  
 </para>
-  <para style="q1">手掌審判之權，  
+  <para style="q1" vid="DEU 32:41">手掌審判之權，  
 </para>
-  <para style="q1">就必報復我的敵人，  
+  <para style="q1" vid="DEU 32:41">就必報復我的敵人，  
 </para>
-  <para style="q1">報應恨我的人。   
+  <para style="q1" vid="DEU 32:41">報應恨我的人。   
 <verse eid="DEU 32:41"/></para>
   <para style="q1"><verse number="42" style="v" sid="DEU 32:42"/>我要使我的箭飲血飲醉，  
 </para>
-  <para style="q1">就是被殺被擄之人的血。  
+  <para style="q1" vid="DEU 32:42">就是被殺被擄之人的血。  
 </para>
-  <para style="q1">我的刀要吃肉，  
+  <para style="q1" vid="DEU 32:42">我的刀要吃肉，  
 </para>
-  <para style="q1">乃是仇敵中首領之頭的肉。   
+  <para style="q1" vid="DEU 32:42">乃是仇敵中首領之頭的肉。   
 <verse eid="DEU 32:42"/></para>
   <para style="b"/>
   <para style="q1"><verse number="43" style="v" sid="DEU 32:43"/>你們外邦人當與主的百姓一同歡呼；  
 </para>
-  <para style="q1">因他要伸他僕人流血的冤，  
+  <para style="q1" vid="DEU 32:43">因他要伸他僕人流血的冤，  
 </para>
-  <para style="q1">報應他的敵人，  
+  <para style="q1" vid="DEU 32:43">報應他的敵人，  
 </para>
-  <para style="q1">潔淨他的地，救贖他的百姓。   
+  <para style="q1" vid="DEU 32:43">潔淨他的地，救贖他的百姓。   
 <verse eid="DEU 32:43"/></para>
   <para style="b"/>
   <para style="p"><verse number="44" style="v" sid="DEU 32:44"/><char style="pn" closed="true">摩西</char>和<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>去將這歌的一切話說給百姓聽。   
 <verse eid="DEU 32:44"/></para>
-  <para style="s1">摩西的最後訓言  
+  <para style="s1" vid="DEU 32:44">摩西的最後訓言  
 </para>
   <para style="p"><verse number="45" style="v" sid="DEU 32:45"/><char style="pn" closed="true">摩西</char>向<char style="pn" closed="true">以色列</char>眾人說完了這一切的話，  
 <verse eid="DEU 32:45"/><verse number="46" style="v" sid="DEU 32:46"/>又說：「我今日所警教你們的，你們都要放在心上；要吩咐你們的子孫謹守遵行這律法上的話。  
@@ -1597,7 +1597,7 @@
 <verse eid="DEU 32:49"/><verse number="50" style="v" sid="DEU 32:50"/>你必死在你所登的山上，歸你列祖<note style="f" caller="-"> <char style="fr" closed="false">32:50 </char><char style="ft" closed="false">原文是本民</char></note>去，像你哥哥<char style="pn" closed="true">亞倫</char>死在<char style="pn" closed="true">何珥山</char>上，歸他的列祖一樣。  
 <verse eid="DEU 32:50"/><verse number="51" style="v" sid="DEU 32:51"/>因為你們在<char style="pn" closed="true">尋</char>的曠野，<char style="pn" closed="true">加低斯</char>的<char style="pn" closed="true">米利巴</char>水，在<char style="pn" closed="true">以色列</char>人中沒有尊我為聖，得罪了我。  
 <verse eid="DEU 32:51"/><verse number="52" style="v" sid="DEU 32:52"/>我所賜給<char style="pn" closed="true">以色列</char>人的地，你可以遠遠地觀看，卻不得進去。」   
-<verse eid="DEU 32:52"/><verse eid="DEU 32:52"/></para>
+<verse eid="DEU 32:52"/></para>
   <chapter eid="DEU 32"/>
   <chapter number="33" style="c" sid="DEU 33"/>
   <para style="s1">摩西祝福以色列眾支派  
@@ -1606,228 +1606,228 @@
 <verse eid="DEU 33:1"/></para>
   <para style="q1"><verse number="2" style="v" sid="DEU 33:2"/>他說：耶和華從<char style="pn" closed="true">西奈</char>而來，  
 </para>
-  <para style="q1">從<char style="pn" closed="true">西珥</char>向他們顯現，  
+  <para style="q1" vid="DEU 33:2">從<char style="pn" closed="true">西珥</char>向他們顯現，  
 </para>
-  <para style="q1">從<char style="pn" closed="true">巴蘭山</char>發出光輝，  
+  <para style="q1" vid="DEU 33:2">從<char style="pn" closed="true">巴蘭山</char>發出光輝，  
 </para>
-  <para style="q1">從萬萬聖者中來臨，  
+  <para style="q1" vid="DEU 33:2">從萬萬聖者中來臨，  
 </para>
-  <para style="q1">從他右手為百姓傳出烈火的律法。   
+  <para style="q1" vid="DEU 33:2">從他右手為百姓傳出烈火的律法。   
 <verse eid="DEU 33:2"/></para>
   <para style="q1"><verse number="3" style="v" sid="DEU 33:3"/>他疼愛百姓；  
 </para>
-  <para style="q1">眾聖徒都在他手中。  
+  <para style="q1" vid="DEU 33:3">眾聖徒都在他手中。  
 </para>
-  <para style="q1">他們坐在他的腳下，  
+  <para style="q1" vid="DEU 33:3">他們坐在他的腳下，  
 </para>
-  <para style="q1">領受他的言語。   
+  <para style="q1" vid="DEU 33:3">領受他的言語。   
 <verse eid="DEU 33:3"/></para>
   <para style="q1"><verse number="4" style="v" sid="DEU 33:4"/><char style="pn" closed="true">摩西</char>將律法傳給我們，  
 </para>
-  <para style="q1">作為<char style="pn" closed="true">雅各</char>會眾的產業。   
+  <para style="q1" vid="DEU 33:4">作為<char style="pn" closed="true">雅各</char>會眾的產業。   
 <verse eid="DEU 33:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="DEU 33:5"/>百姓的眾首領，  
 </para>
-  <para style="q1"><char style="pn" closed="true">以色列</char>的各支派，  
+  <para style="q1" vid="DEU 33:5"><char style="pn" closed="true">以色列</char>的各支派，  
 </para>
-  <para style="q1">一同聚會的時候，  
+  <para style="q1" vid="DEU 33:5">一同聚會的時候，  
 </para>
-  <para style="q1">耶和華<note style="f" caller="-"> <char style="fr" closed="false">33:5 </char><char style="ft" closed="false">原文是他</char></note>在<char style="pn" closed="true">耶書崙</char>中為王。   
+  <para style="q1" vid="DEU 33:5">耶和華<note style="f" caller="-"> <char style="fr" closed="false">33:5 </char><char style="ft" closed="false">原文是他</char></note>在<char style="pn" closed="true">耶書崙</char>中為王。   
 <verse eid="DEU 33:5"/></para>
   <para style="b"/>
   <para style="q1"><verse number="6" style="v" sid="DEU 33:6"/>願<char style="pn" closed="true">呂便</char>存活，不致死亡；  
 </para>
-  <para style="q1">願他人數不致稀少。   
+  <para style="q1" vid="DEU 33:6">願他人數不致稀少。   
 <verse eid="DEU 33:6"/></para>
   <para style="b"/>
   <para style="q1"><verse number="7" style="v" sid="DEU 33:7"/>為<char style="pn" closed="true">猶大</char>祝福說：  
 </para>
-  <para style="q1">求耶和華俯聽<char style="pn" closed="true">猶大</char>的聲音，  
+  <para style="q1" vid="DEU 33:7">求耶和華俯聽<char style="pn" closed="true">猶大</char>的聲音，  
 </para>
-  <para style="q1">引導他歸於本族；  
+  <para style="q1" vid="DEU 33:7">引導他歸於本族；  
 </para>
-  <para style="q1">他曾用手為自己爭戰，  
+  <para style="q1" vid="DEU 33:7">他曾用手為自己爭戰，  
 </para>
-  <para style="q1">你必幫助他攻擊敵人。   
+  <para style="q1" vid="DEU 33:7">你必幫助他攻擊敵人。   
 <verse eid="DEU 33:7"/></para>
   <para style="b"/>
   <para style="q1"><verse number="8" style="v" sid="DEU 33:8"/>論<char style="pn" closed="true">利未</char>說：  
 </para>
-  <para style="q1"><char style="add" closed="true">耶和華啊</char>，你的土明和烏陵  
+  <para style="q1" vid="DEU 33:8"><char style="add" closed="true">耶和華啊</char>，你的土明和烏陵  
 </para>
-  <para style="q1">都在你的虔誠人那裏。  
+  <para style="q1" vid="DEU 33:8">都在你的虔誠人那裏。  
 </para>
-  <para style="q1">你在<char style="pn" closed="true">瑪撒</char>曾試驗他，  
+  <para style="q1" vid="DEU 33:8">你在<char style="pn" closed="true">瑪撒</char>曾試驗他，  
 </para>
-  <para style="q1">在<char style="pn" closed="true">米利巴</char>水與他爭論。   
+  <para style="q1" vid="DEU 33:8">在<char style="pn" closed="true">米利巴</char>水與他爭論。   
 <verse eid="DEU 33:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="DEU 33:9"/>他論自己的父母說：  
 </para>
-  <para style="q1">我未曾看見；  
+  <para style="q1" vid="DEU 33:9">我未曾看見；  
 </para>
-  <para style="q1">他也不承認弟兄，  
+  <para style="q1" vid="DEU 33:9">他也不承認弟兄，  
 </para>
-  <para style="q1">也不認識自己的兒女。  
+  <para style="q1" vid="DEU 33:9">也不認識自己的兒女。  
 </para>
-  <para style="q1">這是因<char style="pn" closed="true">利未</char>人遵行你的話，  
+  <para style="q1" vid="DEU 33:9">這是因<char style="pn" closed="true">利未</char>人遵行你的話，  
 </para>
-  <para style="q1">謹守你的約。   
+  <para style="q1" vid="DEU 33:9">謹守你的約。   
 <verse eid="DEU 33:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="DEU 33:10"/>他們要將你的典章教訓<char style="pn" closed="true">雅各</char>，  
 </para>
-  <para style="q1">將你的律法教訓<char style="pn" closed="true">以色列</char>。  
+  <para style="q1" vid="DEU 33:10">將你的律法教訓<char style="pn" closed="true">以色列</char>。  
 </para>
-  <para style="q1">他們要把香焚在你面前，  
+  <para style="q1" vid="DEU 33:10">他們要把香焚在你面前，  
 </para>
-  <para style="q1">把全牲的燔祭獻在你的壇上。   
+  <para style="q1" vid="DEU 33:10">把全牲的燔祭獻在你的壇上。   
 <verse eid="DEU 33:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="DEU 33:11"/>求耶和華降福在他的財物上，  
 </para>
-  <para style="q1">悅納他手裏所辦的事。  
+  <para style="q1" vid="DEU 33:11">悅納他手裏所辦的事。  
 </para>
-  <para style="q1">那些起來攻擊他和恨惡他的人，  
+  <para style="q1" vid="DEU 33:11">那些起來攻擊他和恨惡他的人，  
 </para>
-  <para style="q1">願你刺透他們的腰，  
+  <para style="q1" vid="DEU 33:11">願你刺透他們的腰，  
 </para>
-  <para style="q1">使他們不得再起來。   
+  <para style="q1" vid="DEU 33:11">使他們不得再起來。   
 <verse eid="DEU 33:11"/></para>
   <para style="b"/>
   <para style="q1"><verse number="12" style="v" sid="DEU 33:12"/>論<char style="pn" closed="true">便雅憫</char>說：  
 </para>
-  <para style="q1">耶和華所親愛的必同耶和華安然居住；  
+  <para style="q1" vid="DEU 33:12">耶和華所親愛的必同耶和華安然居住；  
 </para>
-  <para style="q1">耶和華終日遮蔽他，也住在他兩肩之中。   
+  <para style="q1" vid="DEU 33:12">耶和華終日遮蔽他，也住在他兩肩之中。   
 <verse eid="DEU 33:12"/></para>
   <para style="b"/>
   <para style="q1"><verse number="13" style="v" sid="DEU 33:13"/>論<char style="pn" closed="true">約瑟</char>說：  
 </para>
-  <para style="q1">願他的地蒙耶和華賜福，  
+  <para style="q1" vid="DEU 33:13">願他的地蒙耶和華賜福，  
 </para>
-  <para style="q1">得天上的寶物、甘露，  
+  <para style="q1" vid="DEU 33:13">得天上的寶物、甘露，  
 </para>
-  <para style="q1">以及地裏所藏的泉水；   
+  <para style="q1" vid="DEU 33:13">以及地裏所藏的泉水；   
 <verse eid="DEU 33:13"/></para>
   <para style="q1"><verse number="14" style="v" sid="DEU 33:14"/>得太陽所曬熟的美果，  
 </para>
-  <para style="q1">月亮所養成的寶物；   
+  <para style="q1" vid="DEU 33:14">月亮所養成的寶物；   
 <verse eid="DEU 33:14"/></para>
   <para style="q1"><verse number="15" style="v" sid="DEU 33:15"/>得上古之山的至寶，  
 </para>
-  <para style="q1">永世之嶺的寶物；   
+  <para style="q1" vid="DEU 33:15">永世之嶺的寶物；   
 <verse eid="DEU 33:15"/></para>
   <para style="q1"><verse number="16" style="v" sid="DEU 33:16"/>得地和其中所充滿的寶物，  
 </para>
-  <para style="q1">並住荊棘中上主的喜悅。  
+  <para style="q1" vid="DEU 33:16">並住荊棘中上主的喜悅。  
 </para>
-  <para style="q1">願<char style="add" closed="true">這些福</char>都歸於<char style="pn" closed="true">約瑟</char>的頭上，  
+  <para style="q1" vid="DEU 33:16">願<char style="add" closed="true">這些福</char>都歸於<char style="pn" closed="true">約瑟</char>的頭上，  
 </para>
-  <para style="q1">歸於那與弟兄迥別之人的頂上。   
+  <para style="q1" vid="DEU 33:16">歸於那與弟兄迥別之人的頂上。   
 <verse eid="DEU 33:16"/></para>
   <para style="q1"><verse number="17" style="v" sid="DEU 33:17"/>他為牛群中頭生的，有威嚴；  
 </para>
-  <para style="q1">他的角是野牛的角，  
+  <para style="q1" vid="DEU 33:17">他的角是野牛的角，  
 </para>
-  <para style="q1">用以牴觸萬邦，直到地極。  
+  <para style="q1" vid="DEU 33:17">用以牴觸萬邦，直到地極。  
 </para>
-  <para style="q1">這角是<char style="pn" closed="true">以法蓮</char>的萬萬，  
+  <para style="q1" vid="DEU 33:17">這角是<char style="pn" closed="true">以法蓮</char>的萬萬，  
 </para>
-  <para style="q1"><char style="pn" closed="true">瑪拿西</char>的千千。   
+  <para style="q1" vid="DEU 33:17"><char style="pn" closed="true">瑪拿西</char>的千千。   
 <verse eid="DEU 33:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="DEU 33:18"/>論<char style="pn" closed="true">西布倫</char>說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">西布倫</char>哪，你出外可以歡喜。  
+  <para style="q1" vid="DEU 33:18"><char style="pn" closed="true">西布倫</char>哪，你出外可以歡喜。  
 </para>
-  <para style="q1"><char style="pn" closed="true">以薩迦</char>啊，在你帳棚裏可以快樂。   
+  <para style="q1" vid="DEU 33:18"><char style="pn" closed="true">以薩迦</char>啊，在你帳棚裏可以快樂。   
 <verse eid="DEU 33:18"/></para>
   <para style="q1"><verse number="19" style="v" sid="DEU 33:19"/>他們要將列邦召到山上，  
 </para>
-  <para style="q1">在那裏獻公義的祭；  
+  <para style="q1" vid="DEU 33:19">在那裏獻公義的祭；  
 </para>
-  <para style="q1">因為他們要吸取海裏的豐富，  
+  <para style="q1" vid="DEU 33:19">因為他們要吸取海裏的豐富，  
 </para>
-  <para style="q1">並沙中所藏的珍寶。   
+  <para style="q1" vid="DEU 33:19">並沙中所藏的珍寶。   
 <verse eid="DEU 33:19"/></para>
   <para style="b"/>
   <para style="q1"><verse number="20" style="v" sid="DEU 33:20"/>論<char style="pn" closed="true">迦得</char>說：  
 </para>
-  <para style="q1">使<char style="pn" closed="true">迦得</char>擴張的應當稱頌！  
+  <para style="q1" vid="DEU 33:20">使<char style="pn" closed="true">迦得</char>擴張的應當稱頌！  
 </para>
-  <para style="q1"><char style="pn" closed="true">迦得</char>住如母獅；  
+  <para style="q1" vid="DEU 33:20"><char style="pn" closed="true">迦得</char>住如母獅；  
 </para>
-  <para style="q1">他撕裂膀臂，連頭頂也撕裂。   
+  <para style="q1" vid="DEU 33:20">他撕裂膀臂，連頭頂也撕裂。   
 <verse eid="DEU 33:20"/></para>
   <para style="q1"><verse number="21" style="v" sid="DEU 33:21"/>他為自己選擇頭一段地，  
 </para>
-  <para style="q1">因在那裏有設立律法者的分存留。  
+  <para style="q1" vid="DEU 33:21">因在那裏有設立律法者的分存留。  
 </para>
-  <para style="q1">他與百姓的首領同來；  
+  <para style="q1" vid="DEU 33:21">他與百姓的首領同來；  
 </para>
-  <para style="q1">他施行耶和華的公義  
+  <para style="q1" vid="DEU 33:21">他施行耶和華的公義  
 </para>
-  <para style="q1">和耶和華與<char style="pn" closed="true">以色列</char>所立的典章。   
+  <para style="q1" vid="DEU 33:21">和耶和華與<char style="pn" closed="true">以色列</char>所立的典章。   
 <verse eid="DEU 33:21"/></para>
   <para style="b"/>
   <para style="q1"><verse number="22" style="v" sid="DEU 33:22"/>論<char style="pn" closed="true">但</char>說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">但</char>為小獅子，  
+  <para style="q1" vid="DEU 33:22"><char style="pn" closed="true">但</char>為小獅子，  
 </para>
-  <para style="q1">從<char style="pn" closed="true">巴珊</char>跳出來。   
+  <para style="q1" vid="DEU 33:22">從<char style="pn" closed="true">巴珊</char>跳出來。   
 <verse eid="DEU 33:22"/></para>
   <para style="b"/>
   <para style="q1"><verse number="23" style="v" sid="DEU 33:23"/>論<char style="pn" closed="true">拿弗他利</char>說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">拿弗他利</char>啊，你足沾恩惠，  
+  <para style="q1" vid="DEU 33:23"><char style="pn" closed="true">拿弗他利</char>啊，你足沾恩惠，  
 </para>
-  <para style="q1">滿得耶和華的福，  
+  <para style="q1" vid="DEU 33:23">滿得耶和華的福，  
 </para>
-  <para style="q1">可以得西方和南方為業。   
+  <para style="q1" vid="DEU 33:23">可以得西方和南方為業。   
 <verse eid="DEU 33:23"/></para>
   <para style="b"/>
   <para style="q1"><verse number="24" style="v" sid="DEU 33:24"/>論<char style="pn" closed="true">亞設</char>說：  
 </para>
-  <para style="q1">願<char style="pn" closed="true">亞設</char>享受多子的福樂，  
+  <para style="q1" vid="DEU 33:24">願<char style="pn" closed="true">亞設</char>享受多子的福樂，  
 </para>
-  <para style="q1">得他弟兄的喜悅，  
+  <para style="q1" vid="DEU 33:24">得他弟兄的喜悅，  
 </para>
-  <para style="q1">可以把腳蘸在油中。   
+  <para style="q1" vid="DEU 33:24">可以把腳蘸在油中。   
 <verse eid="DEU 33:24"/></para>
   <para style="q1"><verse number="25" style="v" sid="DEU 33:25"/>你的門閂<note style="f" caller="-"> <char style="fr" closed="false">33:25 </char><char style="ft" closed="false">或譯：鞋</char></note>是銅的，鐵的。  
 </para>
-  <para style="q1">你的日子如何，你的力量也必如何。   
+  <para style="q1" vid="DEU 33:25">你的日子如何，你的力量也必如何。   
 <verse eid="DEU 33:25"/></para>
   <para style="b"/>
   <para style="q1"><verse number="26" style="v" sid="DEU 33:26"/><char style="pn" closed="true">耶書崙</char>哪，沒有能比上帝的。  
 </para>
-  <para style="q1">他為幫助你，乘在天空，  
+  <para style="q1" vid="DEU 33:26">他為幫助你，乘在天空，  
 </para>
-  <para style="q1">顯其威榮，駕行穹蒼。   
+  <para style="q1" vid="DEU 33:26">顯其威榮，駕行穹蒼。   
 <verse eid="DEU 33:26"/></para>
   <para style="q1"><verse number="27" style="v" sid="DEU 33:27"/>永生的上帝是<char style="add" closed="true">你的</char>居所；  
 </para>
-  <para style="q1">他永久的膀臂在你以下。  
+  <para style="q1" vid="DEU 33:27">他永久的膀臂在你以下。  
 </para>
-  <para style="q1">他在你前面攆出仇敵，  
+  <para style="q1" vid="DEU 33:27">他在你前面攆出仇敵，  
 </para>
-  <para style="q1">說：毀滅吧。   
+  <para style="q1" vid="DEU 33:27">說：毀滅吧。   
 <verse eid="DEU 33:27"/></para>
   <para style="q1"><verse number="28" style="v" sid="DEU 33:28"/><char style="pn" closed="true">以色列</char>安然居住；  
 </para>
-  <para style="q1"><char style="pn" closed="true">雅各</char>的本源獨居五穀新酒之地。  
+  <para style="q1" vid="DEU 33:28"><char style="pn" closed="true">雅各</char>的本源獨居五穀新酒之地。  
 </para>
-  <para style="q1">他的天也滴甘露。   
+  <para style="q1" vid="DEU 33:28">他的天也滴甘露。   
 <verse eid="DEU 33:28"/></para>
   <para style="q1"><verse number="29" style="v" sid="DEU 33:29"/><char style="pn" closed="true">以色列</char>啊，你是有福的！  
 </para>
-  <para style="q1">誰像你這蒙耶和華所拯救的百姓呢？  
+  <para style="q1" vid="DEU 33:29">誰像你這蒙耶和華所拯救的百姓呢？  
 </para>
-  <para style="q1">他是你的盾牌，幫助你，  
+  <para style="q1" vid="DEU 33:29">他是你的盾牌，幫助你，  
 </para>
-  <para style="q1">是你威榮的刀劍。  
+  <para style="q1" vid="DEU 33:29">是你威榮的刀劍。  
 </para>
-  <para style="q1">你的仇敵必投降你；  
+  <para style="q1" vid="DEU 33:29">你的仇敵必投降你；  
 </para>
-  <para style="q1">你必踏在他們的高處。   
-<verse eid="DEU 33:29"/><verse eid="DEU 33:29"/></para>
+  <para style="q1" vid="DEU 33:29">你必踏在他們的高處。   
+<verse eid="DEU 33:29"/></para>
   <chapter eid="DEU 33"/>
   <chapter number="34" style="c" sid="DEU 34"/>
   <para style="s1">摩西去世  

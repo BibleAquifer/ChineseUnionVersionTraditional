@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="EST" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">以斯帖記 
 </para>
@@ -34,7 +34,7 @@
 <verse eid="EST 1:19"/><verse number="20" style="v" sid="EST 1:20"/>所降的旨意傳遍通國（國度本來廣大），所有的婦人，無論丈夫貴賤都必尊敬他。」  
 <verse eid="EST 1:20"/><verse number="21" style="v" sid="EST 1:21"/>王和眾首領都以<char style="pn" closed="true">米母干</char>的話為美，王就照這話去行，  
 <verse eid="EST 1:21"/><verse number="22" style="v" sid="EST 1:22"/>發詔書，用各省的文字、各族的方言通知各省，使為丈夫的在家中作主，各說本地的方言。   
-<verse eid="EST 1:22"/><verse eid="EST 1:22"/></para>
+<verse eid="EST 1:22"/></para>
   <chapter eid="EST 1"/>
   <chapter number="2" style="c" sid="EST 2"/>
   <para style="s1">以斯帖被立為王后  
@@ -61,14 +61,14 @@
 <verse eid="EST 2:16"/><verse number="17" style="v" sid="EST 2:17"/>王愛<char style="pn" closed="true">以斯帖</char>過於愛眾女，她在王眼前蒙寵愛比眾處女更甚。王就把王后的冠冕戴在她頭上，立她為王后，代替<char style="pn" closed="true">瓦實提</char>。  
 <verse eid="EST 2:17"/><verse number="18" style="v" sid="EST 2:18"/>王因<char style="pn" closed="true">以斯帖</char>的緣故給眾首領和臣僕設擺大筵席，又豁免各省的<char style="add" closed="true">租稅</char>，並照王的厚意大頒賞賜。   
 <verse eid="EST 2:18"/></para>
-  <para style="s1">末底改救王的命  
+  <para style="s1" vid="EST 2:18">末底改救王的命  
 </para>
   <para style="p"><verse number="19" style="v" sid="EST 2:19"/>第二次招聚處女的時候，<char style="pn" closed="true">末底改</char>坐在朝門。  
 <verse eid="EST 2:19"/><verse number="20" style="v" sid="EST 2:20"/><char style="pn" closed="true">以斯帖</char>照着<char style="pn" closed="true">末底改</char>所囑咐的，還沒有將籍貫宗族告訴人；因為<char style="pn" closed="true">以斯帖</char>遵*<char style="pn" closed="true">末底改</char>的命，如撫養她的時候一樣。  
 <verse eid="EST 2:20"/><verse number="21" style="v" sid="EST 2:21"/>當那時候，<char style="pn" closed="true">末底改</char>坐在朝門，王的太監中有兩個守門的，<char style="pn" closed="true">辟探</char>和<char style="pn" closed="true">提列</char>，惱恨<char style="pn" closed="true">亞哈隨魯</char>王，想要下手害他。  
 <verse eid="EST 2:21"/><verse number="22" style="v" sid="EST 2:22"/><char style="pn" closed="true">末底改</char>知道了，就告訴王后<char style="pn" closed="true">以斯帖</char>。<char style="pn" closed="true">以斯帖</char>奉<char style="pn" closed="true">末底改</char>的名，報告於王；  
 <verse eid="EST 2:22"/><verse number="23" style="v" sid="EST 2:23"/>究察這事，果然是實，就把二人掛在木頭上，將這事在王面前寫於歷史上。   
-<verse eid="EST 2:23"/><verse eid="EST 2:23"/></para>
+<verse eid="EST 2:23"/></para>
   <chapter eid="EST 2"/>
   <chapter number="3" style="c" sid="EST 3"/>
   <para style="s1">哈曼陰謀除滅猶大人  
@@ -90,7 +90,7 @@
 <verse eid="EST 3:12"/><verse number="13" style="v" sid="EST 3:13"/>交給驛卒傳到王的各省，吩咐將<char style="pn" closed="true">猶大</char>人，無論老少婦女孩子，在一日之間，十二月，就是亞達月十三日，全然剪除，殺戮滅絕，並奪他們的財為掠物。  
 <verse eid="EST 3:13"/><verse number="14" style="v" sid="EST 3:14"/>抄錄這旨意，頒行各省，宣告各族，使他們預備等候那日。  
 <verse eid="EST 3:14"/><verse number="15" style="v" sid="EST 3:15"/>驛卒奉王命急忙起行，旨意也傳遍<char style="pn" closed="true">書珊</char>城。王同<char style="pn" closed="true">哈曼</char>坐下飲<char style="add" closed="true">酒</char>，<char style="pn" closed="true">書珊</char>城的民卻都慌亂。   
-<verse eid="EST 3:15"/><verse eid="EST 3:15"/></para>
+<verse eid="EST 3:15"/></para>
   <chapter eid="EST 3"/>
   <chapter number="4" style="c" sid="EST 4"/>
   <para style="s1">末底改求以斯帖幫忙  
@@ -113,7 +113,7 @@
 <verse eid="EST 4:14"/><verse number="15" style="v" sid="EST 4:15"/><char style="pn" closed="true">以斯帖</char>就吩咐人回報<char style="pn" closed="true">末底改</char>說：  
 <verse eid="EST 4:15"/><verse number="16" style="v" sid="EST 4:16"/>「你當去招聚<char style="pn" closed="true">書珊</char>城所有的<char style="pn" closed="true">猶大</char>人，為我禁食三晝三夜，不吃不喝；我和我的宮女也要這樣禁食。然後我違例進去見王，我若死就死吧！」  
 <verse eid="EST 4:16"/><verse number="17" style="v" sid="EST 4:17"/>於是<char style="pn" closed="true">末底改</char>照<char style="pn" closed="true">以斯帖</char>一切所吩咐的去行。   
-<verse eid="EST 4:17"/><verse eid="EST 4:17"/></para>
+<verse eid="EST 4:17"/></para>
   <chapter eid="EST 4"/>
   <chapter number="5" style="c" sid="EST 5"/>
   <para style="s1">以斯帖為王和哈曼設筵席  
@@ -127,7 +127,7 @@
 <verse eid="EST 5:6"/><verse number="7" style="v" sid="EST 5:7"/><char style="pn" closed="true">以斯帖</char>回答說：「我有所要，我有所求。  
 <verse eid="EST 5:7"/><verse number="8" style="v" sid="EST 5:8"/>我若在王眼前蒙恩，王若願意賜我所要的，准我所求的，就請王帶着<char style="pn" closed="true">哈曼</char>再赴我所要預備的筵席。明日我必照王所問的說明。」   
 <verse eid="EST 5:8"/></para>
-  <para style="s1">哈曼陰謀殺末底改  
+  <para style="s1" vid="EST 5:8">哈曼陰謀殺末底改  
 </para>
   <para style="p"><verse number="9" style="v" sid="EST 5:9"/>那日<char style="pn" closed="true">哈曼</char>心中快樂，歡歡喜喜地出來；但見<char style="pn" closed="true">末底改</char>在朝門不站起來，連身也不動，就滿心惱怒<char style="pn" closed="true">末底改</char>。  
 <verse eid="EST 5:9"/><verse number="10" style="v" sid="EST 5:10"/><char style="pn" closed="true">哈曼</char>暫且忍耐回家，叫人請他朋友和他妻子<char style="pn" closed="true">細利斯</char>來。  
@@ -135,7 +135,7 @@
 <verse eid="EST 5:11"/><verse number="12" style="v" sid="EST 5:12"/><char style="pn" closed="true">哈曼</char>又說：「王后<char style="pn" closed="true">以斯帖</char>預備筵席，除了我之外不許別人隨王赴席。明日王后又請我隨王赴席；  
 <verse eid="EST 5:12"/><verse number="13" style="v" sid="EST 5:13"/>只是我見<char style="pn" closed="true">猶大</char>人<char style="pn" closed="true">末底改</char>坐在朝門，雖有這一切<char style="add" closed="true">榮耀</char>，也與我無益。」  
 <verse eid="EST 5:13"/><verse number="14" style="v" sid="EST 5:14"/>他的妻<char style="pn" closed="true">細利斯</char>和他一切的朋友對他說：「不如立一個五丈高的木架，明早求王將<char style="pn" closed="true">末底改</char>掛在其上，然後你可以歡歡喜喜地隨王赴席。」<char style="pn" closed="true">哈曼</char>以這話為美，就叫人做了木架。   
-<verse eid="EST 5:14"/><verse eid="EST 5:14"/></para>
+<verse eid="EST 5:14"/></para>
   <chapter eid="EST 5"/>
   <chapter number="6" style="c" sid="EST 6"/>
   <para style="s1">王賜末底改榮譽  
@@ -156,7 +156,7 @@
 <verse eid="EST 6:12"/><verse number="13" style="v" sid="EST 6:13"/>將所遇的一切事詳細說給他的妻<char style="pn" closed="true">細利斯</char>和他的眾朋友聽。他的智慧人和他的妻<char style="pn" closed="true">細利斯</char>對他說：「你在<char style="pn" closed="true">末底改</char>面前始而敗落，他如果是<char style="pn" closed="true">猶大</char>人，你必不能勝他，終必在他面前敗落。」   
 <verse eid="EST 6:13"/></para>
   <para style="p"><verse number="14" style="v" sid="EST 6:14"/>他們還與<char style="pn" closed="true">哈曼</char>說話的時候，王的太監來催<char style="pn" closed="true">哈曼</char>快去赴<char style="pn" closed="true">以斯帖</char>所預備的筵席。   
-<verse eid="EST 6:14"/><verse eid="EST 6:14"/></para>
+<verse eid="EST 6:14"/></para>
   <chapter eid="EST 6"/>
   <chapter number="7" style="c" sid="EST 7"/>
   <para style="s1">哈曼被處死  
@@ -168,12 +168,12 @@
 <verse eid="EST 7:4"/><verse number="5" style="v" sid="EST 7:5"/><char style="pn" closed="true">亞哈隨魯</char>王問王后<char style="pn" closed="true">以斯帖</char>說：「擅敢起意如此行的是誰？這人在哪裏呢？」  
 <verse eid="EST 7:5"/><verse number="6" style="v" sid="EST 7:6"/><char style="pn" closed="true">以斯帖</char>說：「仇人敵人就是這惡人<char style="pn" closed="true">哈曼</char>！」  
 </para>
-  <para style="p"><char style="pn" closed="true">哈曼</char>在王和王后面前就甚驚惶。  
+  <para style="p" vid="EST 7:6"><char style="pn" closed="true">哈曼</char>在王和王后面前就甚驚惶。  
 <verse eid="EST 7:6"/><verse number="7" style="v" sid="EST 7:7"/>王便大怒，起來離開酒席往御園去了。<char style="pn" closed="true">哈曼</char>見王定意要加罪與他，就起來，求王后<char style="pn" closed="true">以斯帖</char>救命。  
 <verse eid="EST 7:7"/><verse number="8" style="v" sid="EST 7:8"/>王從御園回到酒席之處，見<char style="pn" closed="true">哈曼</char>伏在<char style="pn" closed="true">以斯帖</char>所靠的榻上；王說：「他竟敢在宮內、在我面前凌辱王后嗎？」這話一出王口，人就蒙了<char style="pn" closed="true">哈曼</char>的臉。  
 <verse eid="EST 7:8"/><verse number="9" style="v" sid="EST 7:9"/>伺候王的一個太監名叫<char style="pn" closed="true">哈波拿</char>，說：「<char style="pn" closed="true">哈曼</char>為那救王有功的<char style="pn" closed="true">末底改</char>做了五丈高的木架，現今立在<char style="pn" closed="true">哈曼</char>家裏。」王說：「把<char style="pn" closed="true">哈曼</char>掛在其上。」  
 <verse eid="EST 7:9"/><verse number="10" style="v" sid="EST 7:10"/>於是人將<char style="pn" closed="true">哈曼</char>掛在他為<char style="pn" closed="true">末底改</char>所預備的木架上。王的忿怒這才止息。   
-<verse eid="EST 7:10"/><verse eid="EST 7:10"/></para>
+<verse eid="EST 7:10"/></para>
   <chapter eid="EST 7"/>
   <chapter number="8" style="c" sid="EST 8"/>
   <para style="s1">猶大人的反擊  
@@ -197,7 +197,7 @@
   <para style="p"><verse number="15" style="v" sid="EST 8:15"/><char style="pn" closed="true">末底改</char>穿着藍色白色的朝服，頭戴大金冠冕，又穿紫色細麻布的外袍，從王面前出來；<char style="pn" closed="true">書珊</char>城的人民都歡呼快樂。  
 <verse eid="EST 8:15"/><verse number="16" style="v" sid="EST 8:16"/><char style="pn" closed="true">猶大</char>人有光榮，歡喜快樂而得尊貴。  
 <verse eid="EST 8:16"/><verse number="17" style="v" sid="EST 8:17"/>王的諭旨所到的各省各城，<char style="pn" closed="true">猶大</char>人都歡喜快樂，設擺筵宴，以那日為吉日。那國的人民，有許多因懼怕<char style="pn" closed="true">猶大</char>人，就入了<char style="pn" closed="true">猶大</char>籍。   
-<verse eid="EST 8:17"/><verse eid="EST 8:17"/></para>
+<verse eid="EST 8:17"/></para>
   <chapter eid="EST 8"/>
   <chapter number="9" style="c" sid="EST 9"/>
   <para style="s1">猶大人除滅他們的仇敵  
@@ -224,7 +224,7 @@
 <verse eid="EST 9:17"/><verse number="18" style="v" sid="EST 9:18"/>但<char style="pn" closed="true">書珊</char>的<char style="pn" closed="true">猶大</char>人，這十三日、十四日聚集<char style="add" closed="true">殺戮仇敵</char>；十五日安息，以這日為設筵歡樂的日子。  
 <verse eid="EST 9:18"/><verse number="19" style="v" sid="EST 9:19"/>所以住無城牆鄉村的<char style="pn" closed="true">猶大</char>人，如今都以亞達月十四日為設筵歡樂的吉日，彼此餽送禮物。   
 <verse eid="EST 9:19"/></para>
-  <para style="s1">普珥日  
+  <para style="s1" vid="EST 9:19">普珥日  
 </para>
   <para style="p"><verse number="20" style="v" sid="EST 9:20"/><char style="pn" closed="true">末底改</char>記錄這事，寫信與<char style="pn" closed="true">亞哈隨魯</char>王各省遠近所有的<char style="pn" closed="true">猶大</char>人，  
 <verse eid="EST 9:20"/><verse number="21" style="v" sid="EST 9:21"/>囑咐他們每年守亞達月十四、十五兩日，  
@@ -241,7 +241,7 @@
 <verse eid="EST 9:29"/><verse number="30" style="v" sid="EST 9:30"/>用和平誠實話寫信給<char style="pn" closed="true">亞哈隨魯</char><char style="add" closed="true">王</char>國中一百二十七省所有的<char style="pn" closed="true">猶大</char>人，  
 <verse eid="EST 9:30"/><verse number="31" style="v" sid="EST 9:31"/>勸他們按時守這「普珥日」，禁食呼求，是照<char style="pn" closed="true">猶大</char>人<char style="pn" closed="true">末底改</char>和王后<char style="pn" closed="true">以斯帖</char>所囑咐的，也照<char style="pn" closed="true">猶大</char>人為自己與後裔所應承的。  
 <verse eid="EST 9:31"/><verse number="32" style="v" sid="EST 9:32"/><char style="pn" closed="true">以斯帖</char>命定守「普珥日」，這事也記錄在書上。   
-<verse eid="EST 9:32"/><verse eid="EST 9:32"/></para>
+<verse eid="EST 9:32"/></para>
   <chapter eid="EST 9"/>
   <chapter number="10" style="c" sid="EST 10"/>
   <para style="s1">亞哈隨魯和末底改的功績  

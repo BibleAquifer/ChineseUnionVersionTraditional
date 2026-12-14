@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="NEH" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">尼希米記 
 </para>
@@ -13,7 +13,7 @@
 </para>
   <para style="p"><verse number="1" style="v" sid="NEH 1:1"/><char style="pn" closed="true">哈迦利亞</char>的兒子<char style="pn" closed="true">尼希米</char>的言語如下：  
 </para>
-  <para style="p"><char style="pn" closed="true">亞達薛西</char>王二十年基斯流月，我在<char style="pn" closed="true">書珊</char>城的宮中。  
+  <para style="p" vid="NEH 1:1"><char style="pn" closed="true">亞達薛西</char>王二十年基斯流月，我在<char style="pn" closed="true">書珊</char>城的宮中。  
 <verse eid="NEH 1:1"/><verse number="2" style="v" sid="NEH 1:2"/>那時，有我一個弟兄<char style="pn" closed="true">哈拿尼</char>，同着幾個人從<char style="pn" closed="true">猶大</char>來。我問他們那些被擄歸回、剩下逃脫的<char style="pn" closed="true">猶大</char>人和<char style="pn" closed="true">耶路撒冷</char>的光景。  
 <verse eid="NEH 1:2"/><verse number="3" style="v" sid="NEH 1:3"/>他們對我說：「那些被擄歸回剩下的人在<char style="pn" closed="true">猶大</char>省遭大難，受凌辱；並且<char style="pn" closed="true">耶路撒冷</char>的城牆拆毀，城門被火焚燒。」   
 <verse eid="NEH 1:3"/></para>
@@ -26,8 +26,8 @@
 <verse eid="NEH 1:9"/><verse number="10" style="v" sid="NEH 1:10"/>這都是你的僕人、你的百姓，就是你用大力和大能的手所救贖的。  
 <verse eid="NEH 1:10"/><verse number="11" style="v" sid="NEH 1:11"/>主啊，求你側耳聽你僕人的祈禱，和喜愛敬畏你名眾僕人的祈禱，使你僕人現今亨通，在王面前蒙恩。」  
 </para>
-  <para style="q1">我是作王酒政的。   
-<verse eid="NEH 1:11"/><verse eid="NEH 1:11"/></para>
+  <para style="q1" vid="NEH 1:11">我是作王酒政的。   
+<verse eid="NEH 1:11"/></para>
   <chapter eid="NEH 1"/>
   <chapter number="2" style="c" sid="NEH 2"/>
   <para style="s1">尼希米返耶路撒冷  
@@ -55,7 +55,7 @@
 <verse eid="NEH 2:17"/><verse number="18" style="v" sid="NEH 2:18"/>我告訴他們我上帝施恩的手怎樣幫助我，並王對我所說的話。他們就說：「我們起來建造吧！」於是他們奮勇做這善工。  
 <verse eid="NEH 2:18"/><verse number="19" style="v" sid="NEH 2:19"/>但<char style="pn" closed="true">和倫</char>人<char style="pn" closed="true">參巴拉</char>，並為奴的<char style="pn" closed="true">亞捫</char>人<char style="pn" closed="true">多比雅</char>和<char style="pn" closed="true">阿拉伯</char>人<char style="pn" closed="true">基善</char>聽見就嗤笑我們，藐視我們，說：「你們做甚麼呢？要背叛王嗎？」  
 <verse eid="NEH 2:19"/><verse number="20" style="v" sid="NEH 2:20"/>我回答他們說：「天上的上帝必使我們亨通。我們作他僕人的，要起來建造；你們卻在<char style="pn" closed="true">耶路撒冷</char>無分、無權、無紀念。」   
-<verse eid="NEH 2:20"/><verse eid="NEH 2:20"/></para>
+<verse eid="NEH 2:20"/></para>
   <chapter eid="NEH 2"/>
   <chapter number="3" style="c" sid="NEH 3"/>
   <para style="s1">重建耶路撒冷城牆  
@@ -82,7 +82,7 @@
   <para style="p"><verse number="15" style="v" sid="NEH 3:15"/>管理<char style="pn" closed="true">米斯巴</char>、<char style="pn" closed="true">各荷西</char>的兒子<char style="pn" closed="true">沙崙</char>修造<char style="pn" closed="true">泉門</char>，立門，蓋門頂，安門扇和閂鎖，又修造靠近王園<char style="pn" closed="true">西羅亞池</char>的牆垣，直到那從<char style="pn" closed="true">大衛城</char>下來的臺階。  
 <verse eid="NEH 3:15"/><verse number="16" style="v" sid="NEH 3:16"/>其次是管理<char style="pn" closed="true">伯‧夙</char>一半、<char style="pn" closed="true">押卜</char>的兒子<char style="pn" closed="true">尼希米</char>修造，直到<char style="pn" closed="true">大衛</char>墳地的對面，又到挖成的池子，並勇士的房屋。   
 <verse eid="NEH 3:16"/></para>
-  <para style="s1">造城牆的利未人  
+  <para style="s1" vid="NEH 3:16">造城牆的利未人  
 </para>
   <para style="p"><verse number="17" style="v" sid="NEH 3:17"/>其次是<char style="pn" closed="true">利未</char>人<char style="pn" closed="true">巴尼</char>的兒子<char style="pn" closed="true">利宏</char>修造。其次是管理<char style="pn" closed="true">基伊拉</char>一半、<char style="pn" closed="true">哈沙比雅</char>為他所管的本境修造。  
 <verse eid="NEH 3:17"/><verse number="18" style="v" sid="NEH 3:18"/>其次是<char style="pn" closed="true">利未</char>人弟兄中管理<char style="pn" closed="true">基伊拉</char>那一半、<char style="pn" closed="true">希拿達</char>的兒子<char style="pn" closed="true">巴瓦伊</char>修造。  
@@ -90,7 +90,7 @@
 <verse eid="NEH 3:19"/><verse number="20" style="v" sid="NEH 3:20"/>其次是<char style="pn" closed="true">薩拜</char>的兒子<char style="pn" closed="true">巴錄</char>竭力修造一段，從<char style="add" closed="true">城牆</char>轉彎，直到大祭司<char style="pn" closed="true">以利亞實</char>的府門。  
 <verse eid="NEH 3:20"/><verse number="21" style="v" sid="NEH 3:21"/>其次是<char style="pn" closed="true">哈哥斯</char>的孫子、<char style="pn" closed="true">烏利亞</char>的兒子<char style="pn" closed="true">米利末</char>修造一段，從<char style="pn" closed="true">以利亞實</char>的府門，直到<char style="pn" closed="true">以利亞實</char>府的盡頭。   
 <verse eid="NEH 3:21"/></para>
-  <para style="s1">造城牆的祭司  
+  <para style="s1" vid="NEH 3:21">造城牆的祭司  
 </para>
   <para style="p"><verse number="22" style="v" sid="NEH 3:22"/>其次是住平原的祭司修造。  
 <verse eid="NEH 3:22"/><verse number="23" style="v" sid="NEH 3:23"/>其次是<char style="pn" closed="true">便雅憫</char>與<char style="pn" closed="true">哈述</char>對着自己的房屋修造。其次是<char style="pn" closed="true">亞難尼</char>的孫子、<char style="pn" closed="true">瑪西雅</char>的兒子<char style="pn" closed="true">亞撒利雅</char>在靠近自己的房屋修造。  
@@ -98,7 +98,7 @@
 <verse eid="NEH 3:24"/><verse number="25" style="v" sid="NEH 3:25"/><char style="pn" closed="true">烏賽</char>的兒子<char style="pn" closed="true">巴拉</char><char style="add" closed="true">修造</char>對着<char style="add" closed="true">城牆</char>的轉彎和王上宮凸出來的城樓，靠近護衛院的那一段。其次是<char style="pn" closed="true">巴錄</char>的兒子<char style="pn" closed="true">毗大雅</char><char style="add" closed="true">修造</char>。（  
 <verse eid="NEH 3:25"/><verse number="26" style="v" sid="NEH 3:26"/>尼提寧住在<char style="pn" closed="true">俄斐勒</char>，直到朝東<char style="pn" closed="true">水門</char>的對面和凸出來的城樓。）   
 <verse eid="NEH 3:26"/></para>
-  <para style="s1">其他建造的人  
+  <para style="s1" vid="NEH 3:26">其他建造的人  
 </para>
   <para style="p"><verse number="27" style="v" sid="NEH 3:27"/>其次是<char style="pn" closed="true">提哥亞</char>人又修一段，對着那凸出來的大樓，直到<char style="pn" closed="true">俄斐勒</char>的牆。  
 <verse eid="NEH 3:27"/><verse number="28" style="v" sid="NEH 3:28"/>從<char style="pn" closed="true">馬門</char>往上，眾祭司各對自己的房屋修造。  
@@ -106,7 +106,7 @@
 <verse eid="NEH 3:29"/><verse number="30" style="v" sid="NEH 3:30"/>其次是<char style="pn" closed="true">示利米雅</char>的兒子<char style="pn" closed="true">哈拿尼雅</char>和<char style="pn" closed="true">薩拉</char>的第六子<char style="pn" closed="true">哈嫩</char>又修一段。其次是<char style="pn" closed="true">比利迦</char>的兒子<char style="pn" closed="true">米書蘭</char>對着自己的房屋修造。  
 <verse eid="NEH 3:30"/><verse number="31" style="v" sid="NEH 3:31"/>其次是銀匠<char style="pn" closed="true">瑪基雅</char>修造到尼提寧和商人的房屋，對着<char style="pn" closed="true">哈米弗甲門</char>，直到城的角樓。  
 <verse eid="NEH 3:31"/><verse number="32" style="v" sid="NEH 3:32"/>銀匠與商人在城的角樓和<char style="pn" closed="true">羊門</char>中間修造。   
-<verse eid="NEH 3:32"/><verse eid="NEH 3:32"/></para>
+<verse eid="NEH 3:32"/></para>
   <chapter eid="NEH 3"/>
   <chapter number="4" style="c" sid="NEH 4"/>
   <para style="s1">尼希米勝過阻撓他工作的人  
@@ -139,7 +139,7 @@
   <para style="p"><verse number="21" style="v" sid="NEH 4:21"/>於是，我們做工，一半拿兵器，從天亮直到星宿出現的時候。  
 <verse eid="NEH 4:21"/><verse number="22" style="v" sid="NEH 4:22"/>那時，我又對百姓說：「各人和他的僕人當在<char style="pn" closed="true">耶路撒冷</char>住宿，好在夜間保守我們，白晝做工。」  
 <verse eid="NEH 4:22"/><verse number="23" style="v" sid="NEH 4:23"/>這樣，我和弟兄僕人，並跟從我的護兵都不脫衣服，出去打水也帶兵器。   
-<verse eid="NEH 4:23"/><verse eid="NEH 4:23"/></para>
+<verse eid="NEH 4:23"/></para>
   <chapter eid="NEH 4"/>
   <chapter number="5" style="c" sid="NEH 5"/>
   <para style="s1">尼希米處理官長們的剝削  
@@ -159,7 +159,7 @@
 <verse eid="NEH 5:11"/><verse number="12" style="v" sid="NEH 5:12"/>眾人說：「我們必歸還，不再向他們索要，必照你的話行。」我就召了祭司來，叫眾人起誓，必照着所應許的而行。  
 <verse eid="NEH 5:12"/><verse number="13" style="v" sid="NEH 5:13"/>我也抖着胸前的衣襟，說：「凡不成就這應許的，願上帝照樣抖他離開家產和他勞碌得來的，直到抖空了。」會眾都說：「阿們！」又讚美耶和華。百姓就照着所應許的去行。   
 <verse eid="NEH 5:13"/></para>
-  <para style="s1">尼希米大公無私  
+  <para style="s1" vid="NEH 5:13">尼希米大公無私  
 </para>
   <para style="p"><verse number="14" style="v" sid="NEH 5:14"/>自從我奉派作<char style="pn" closed="true">猶大</char>地的省長，就是從<char style="pn" closed="true">亞達薛西</char>王二十年直到三十二年，共十二年之久，我與我弟兄都沒有吃省長的俸祿。  
 <verse eid="NEH 5:14"/><verse number="15" style="v" sid="NEH 5:15"/>在我以前的省長加重百姓的擔子，<char style="add" closed="true">每日</char>索要糧食和酒，並銀子四十舍客勒，就是他們的僕人也轄制百姓；但我因敬畏上帝不這樣行。  
@@ -167,7 +167,7 @@
 <verse eid="NEH 5:16"/><verse number="17" style="v" sid="NEH 5:17"/>除了從四圍外邦中來的<char style="pn" closed="true">猶大</char>人以外，有<char style="pn" closed="true">猶大</char>平民和官長一百五十人在我席上吃飯。  
 <verse eid="NEH 5:17"/><verse number="18" style="v" sid="NEH 5:18"/>每日預備一隻公牛，六隻肥羊，又預備些飛禽；每十日一次，多預備各樣的酒。雖然如此，我並不要省長的俸祿，因為百姓服役甚重。  
 <verse eid="NEH 5:18"/><verse number="19" style="v" sid="NEH 5:19"/>我的上帝啊，求你記念我為這百姓所行的一切事，施恩與我。   
-<verse eid="NEH 5:19"/><verse eid="NEH 5:19"/></para>
+<verse eid="NEH 5:19"/></para>
   <chapter eid="NEH 5"/>
   <chapter number="6" style="c" sid="NEH 6"/>
   <para style="s1">敵對尼希米的陰謀  
@@ -188,23 +188,23 @@
 <verse eid="NEH 6:12"/><verse number="13" style="v" sid="NEH 6:13"/>賄買他的緣故，是要叫我懼怕，依從他犯罪，他們好傳揚惡言毀謗我。  
 <verse eid="NEH 6:13"/><verse number="14" style="v" sid="NEH 6:14"/>我的上帝啊，<char style="pn" closed="true">多比雅</char>、<char style="pn" closed="true">參巴拉</char>、女先知<char style="pn" closed="true">挪亞底</char>，和其餘的先知要叫我懼怕，求你記念他們所行的這些事。   
 <verse eid="NEH 6:14"/></para>
-  <para style="s1">工程結束  
+  <para style="s1" vid="NEH 6:14">工程結束  
 </para>
   <para style="p"><verse number="15" style="v" sid="NEH 6:15"/>以祿<char style="add" closed="true">月</char>二十五<char style="add" closed="true">日</char>，城牆修完了，共修了五十二天。  
 <verse eid="NEH 6:15"/><verse number="16" style="v" sid="NEH 6:16"/>我們一切仇敵、四圍的外邦人聽見了便懼怕，愁眉不展；因為見這工作完成是出乎我們的上帝。  
 <verse eid="NEH 6:16"/><verse number="17" style="v" sid="NEH 6:17"/>在那些日子，<char style="pn" closed="true">猶大</char>的貴冑屢次寄信與<char style="pn" closed="true">多比雅</char>，<char style="pn" closed="true">多比雅</char>也來<char style="add" closed="true">信</char>與他們。  
 <verse eid="NEH 6:17"/><verse number="18" style="v" sid="NEH 6:18"/>在<char style="pn" closed="true">猶大</char>有許多人與<char style="pn" closed="true">多比雅</char>結盟；因他是<char style="pn" closed="true">亞拉</char>的兒子，<char style="pn" closed="true">示迦尼</char>的女婿，並且他的兒子<char style="pn" closed="true">約哈難</char>娶了<char style="pn" closed="true">比利迦</char>兒子<char style="pn" closed="true">米書蘭</char>的女兒為妻。  
 <verse eid="NEH 6:18"/><verse number="19" style="v" sid="NEH 6:19"/>他們常在我面前說<char style="pn" closed="true">多比雅</char>的善行，也將我的話傳與他。<char style="pn" closed="true">多比雅</char>又常寄信來，要叫我懼怕。   
-<verse eid="NEH 6:19"/><verse eid="NEH 6:19"/></para>
+<verse eid="NEH 6:19"/></para>
   <chapter eid="NEH 6"/>
   <chapter number="7" style="c" sid="NEH 7"/>
   <para style="p"><verse number="1" style="v" sid="NEH 7:1"/>城牆修完，我安了門扇，守門的、歌唱的，和<char style="pn" closed="true">利未</char>人都已派定。  
 <verse eid="NEH 7:1"/><verse number="2" style="v" sid="NEH 7:2"/>我就派我的弟兄<char style="pn" closed="true">哈拿尼</char>和營樓的宰官<char style="pn" closed="true">哈拿尼雅</char>管理<char style="pn" closed="true">耶路撒冷</char>；因為<char style="pn" closed="true">哈拿尼雅</char>是忠信的，又敬畏上帝過於眾人。  
 <verse eid="NEH 7:2"/><verse number="3" style="v" sid="NEH 7:3"/>我吩咐他們說：「等到太陽上升才可開<char style="pn" closed="true">耶路撒冷</char>的城門；人尚看守的時候就要關門上閂；也當派<char style="pn" closed="true">耶路撒冷</char>的居民各按班次看守自己房屋對面之處。」   
 <verse eid="NEH 7:3"/></para>
-  <para style="s1">被擄歸回者的名單  
+  <para style="s1" vid="NEH 7:3">被擄歸回者的名單  
 </para>
-  <para style="r">（拉2‧1－70）  
+  <para style="r" vid="NEH 7:3">（拉2‧1－70）  
 </para>
   <para style="p"><verse number="4" style="v" sid="NEH 7:4"/>城是廣大，其中的民卻稀少，房屋還沒有建造。  
 <verse eid="NEH 7:4"/><verse number="5" style="v" sid="NEH 7:5"/>我的上帝感動我心，招聚貴冑、官長，和百姓，要照家譜計算。我找着第一次上來之人的家譜，其上寫着：   
@@ -288,7 +288,7 @@
 <verse eid="NEH 7:71"/><verse number="72" style="v" sid="NEH 7:72"/>其餘百姓所捐的金子二萬達利克，銀子二千彌拿，祭司的禮服六十七件。   
 <verse eid="NEH 7:72"/></para>
   <para style="p"><verse number="73" style="v" sid="NEH 7:73"/>於是祭司、<char style="pn" closed="true">利未</char>人、守門的、歌唱的、民中的一些人、尼提寧，並<char style="pn" closed="true">以色列</char>眾人，各住在自己的城裏。   
-<verse eid="NEH 7:73"/><verse eid="NEH 7:73"/></para>
+<verse eid="NEH 7:73"/></para>
   <chapter eid="NEH 7"/>
   <chapter number="8" style="c" sid="NEH 8"/>
   <para style="s1">以斯拉向民眾宣讀律法書  
@@ -307,7 +307,7 @@
 <verse eid="NEH 8:10"/><verse number="11" style="v" sid="NEH 8:11"/>於是<char style="pn" closed="true">利未</char>人使眾民靜默，說：「今日是聖日；不要作聲，也不要憂愁。」  
 <verse eid="NEH 8:11"/><verse number="12" style="v" sid="NEH 8:12"/>眾民都去吃喝，也分給人，大大快樂，因為他們明白所教訓他們的話。   
 <verse eid="NEH 8:12"/></para>
-  <para style="s1">住棚節  
+  <para style="s1" vid="NEH 8:12">住棚節  
 </para>
   <para style="p"><verse number="13" style="v" sid="NEH 8:13"/>次日，眾民的族長、祭司，和<char style="pn" closed="true">利未</char>人都聚集到文士<char style="pn" closed="true">以斯拉</char>那裏，要留心聽律法上的話。  
 <verse eid="NEH 8:13"/><verse number="14" style="v" sid="NEH 8:14"/>他們見律法上寫着，耶和華藉<char style="pn" closed="true">摩西</char>吩咐<char style="pn" closed="true">以色列</char>人要在七月節住棚，  
@@ -315,7 +315,7 @@
 <verse eid="NEH 8:15"/><verse number="16" style="v" sid="NEH 8:16"/>於是百姓出去，取了樹枝來，各人在自己的房頂上，或院內，或上帝殿的院內，或<char style="pn" closed="true">水門</char>的寬闊處，或<char style="pn" closed="true">以法蓮門</char>的寬闊處搭棚。  
 <verse eid="NEH 8:16"/><verse number="17" style="v" sid="NEH 8:17"/>從擄到之地歸回的全會眾就搭棚，住在棚裏。從<char style="pn" closed="true">嫩</char>的兒子<char style="pn" closed="true">約書亞</char>的時候直到這日，<char style="pn" closed="true">以色列</char>人沒有這樣行。於是眾人大大喜樂。  
 <verse eid="NEH 8:17"/><verse number="18" style="v" sid="NEH 8:18"/>從頭一天直到末一天，<char style="pn" closed="true">以斯拉</char>每日念上帝的律法書。眾人守節七日，第八日照例有嚴肅會。   
-<verse eid="NEH 8:18"/><verse eid="NEH 8:18"/></para>
+<verse eid="NEH 8:18"/></para>
   <chapter eid="NEH 8"/>
   <chapter number="9" style="c" sid="NEH 9"/>
   <para style="s1">以色列人承認他們的罪  
@@ -326,7 +326,7 @@
 <verse eid="NEH 9:3"/><verse number="4" style="v" sid="NEH 9:4"/><char style="pn" closed="true">耶書亞</char>、<char style="pn" closed="true">巴尼</char>、<char style="pn" closed="true">甲篾</char>、<char style="pn" closed="true">示巴尼</char>、<char style="pn" closed="true">布尼</char>、<char style="pn" closed="true">示利比</char>、<char style="pn" closed="true">巴尼</char>、<char style="pn" closed="true">基拿尼</char>站在<char style="pn" closed="true">利未</char>人的臺上，大聲哀求耶和華－他們的上帝。  
 <verse eid="NEH 9:4"/><verse number="5" style="v" sid="NEH 9:5"/><char style="pn" closed="true">利未</char>人<char style="pn" closed="true">耶書亞</char>、<char style="pn" closed="true">甲篾</char>、<char style="pn" closed="true">巴尼</char>、<char style="pn" closed="true">哈沙尼</char>、<char style="pn" closed="true">示利比</char>、<char style="pn" closed="true">荷第雅</char>、<char style="pn" closed="true">示巴尼</char>、<char style="pn" closed="true">毗他希雅</char>說：「你們要站起來稱頌耶和華－你們的上帝，永世無盡。耶和華啊，你榮耀之名是應當稱頌的！超乎一切稱頌和讚美。」   
 <verse eid="NEH 9:5"/></para>
-  <para style="s1">認罪的禱告  
+  <para style="s1" vid="NEH 9:5">認罪的禱告  
 </para>
   <para style="p"><verse number="6" style="v" sid="NEH 9:6"/>「你，惟獨你是耶和華！你造了天和天上的天，並天上的萬象，地和地上的萬物，海和海中所有的；這一切都是你所保存的。天軍也都敬拜你。  
 <verse eid="NEH 9:6"/><verse number="7" style="v" sid="NEH 9:7"/>你是耶和華上帝，曾揀選<char style="pn" closed="true">亞伯蘭</char>，領他出<char style="pn" closed="true">迦勒底</char>的<char style="pn" closed="true">吾珥</char>，給他改名叫<char style="pn" closed="true">亞伯拉罕</char>。  
@@ -366,7 +366,7 @@
 <verse eid="NEH 9:36"/><verse number="37" style="v" sid="NEH 9:37"/>這地許多出產歸了列王，就是你因我們的罪所派轄制我們的。他們任意轄制我們的身體和牲畜，我們遭了大難。」   
 <verse eid="NEH 9:37"/></para>
   <para style="p"><verse number="38" style="v" sid="NEH 9:38"/>因這一切的事，我們立確實的約，寫在冊上。我們的首領、<char style="pn" closed="true">利未</char>人，和祭司都簽了名。   
-<verse eid="NEH 9:38"/><verse eid="NEH 9:38"/></para>
+<verse eid="NEH 9:38"/></para>
   <chapter eid="NEH 9"/>
   <chapter number="10" style="c" sid="NEH 10"/>
   <para style="s1">在公約上簽名的人  
@@ -399,7 +399,7 @@
 <verse eid="NEH 10:25"/><verse number="26" style="v" sid="NEH 10:26"/><char style="pn" closed="true">亞希雅</char>、<char style="pn" closed="true">哈難</char>、<char style="pn" closed="true">亞難</char>、  
 <verse eid="NEH 10:26"/><verse number="27" style="v" sid="NEH 10:27"/><char style="pn" closed="true">瑪鹿</char>、<char style="pn" closed="true">哈琳</char>、<char style="pn" closed="true">巴拿</char>。   
 <verse eid="NEH 10:27"/></para>
-  <para style="s1">公約的內容  
+  <para style="s1" vid="NEH 10:27">公約的內容  
 </para>
   <para style="p"><verse number="28" style="v" sid="NEH 10:28"/>其餘的民、祭司、<char style="pn" closed="true">利未</char>人、守門的、歌唱的、尼提寧，和一切離絕鄰邦居民歸服上帝律法的，並他們的妻子、兒女，凡有知識能明白的，  
 <verse eid="NEH 10:28"/><verse number="29" style="v" sid="NEH 10:29"/>都隨從他們貴冑的弟兄，發咒起誓，必遵行上帝藉他僕人<char style="pn" closed="true">摩西</char>所傳的律法，謹守遵行耶和華－我們主的一切誡命、典章、律例；  
@@ -414,7 +414,7 @@
 <verse eid="NEH 10:36"/><verse number="37" style="v" sid="NEH 10:37"/>並將初熟之麥子所磨的麵和舉祭、各樣樹上<char style="add" closed="true">初熟</char>的果子、新酒與油奉給祭司，收在我們上帝殿的庫房裏，把我們地上所產的十分之一奉給<char style="pn" closed="true">利未</char>人，因<char style="pn" closed="true">利未</char>人在我們一切城邑的土產中當取十分之一。  
 <verse eid="NEH 10:37"/><verse number="38" style="v" sid="NEH 10:38"/><char style="pn" closed="true">利未</char>人取十分之一的時候，<char style="pn" closed="true">亞倫</char>的子孫中，當有一個祭司與<char style="pn" closed="true">利未</char>人同在。<char style="pn" closed="true">利未</char>人也當從十分之一中取十分之一，奉到我們上帝殿的屋子裏，收在庫房中。  
 <verse eid="NEH 10:38"/><verse number="39" style="v" sid="NEH 10:39"/><char style="pn" closed="true">以色列</char>人和<char style="pn" closed="true">利未</char>人要將五穀、新酒，和油為舉祭，奉到收存聖所器皿的屋子裏，就是供職的祭司、守門的、歌唱的所住的屋子。這樣，我們就不離棄我們上帝的殿。   
-<verse eid="NEH 10:39"/><verse eid="NEH 10:39"/></para>
+<verse eid="NEH 10:39"/></para>
   <chapter eid="NEH 10"/>
   <chapter number="11" style="c" sid="NEH 11"/>
   <para style="s1">住在耶路撒冷的人  
@@ -450,7 +450,7 @@
 <verse eid="NEH 11:22"/><verse number="23" style="v" sid="NEH 11:23"/>王為歌唱的出命令，每日供給他們必有一定之糧。  
 <verse eid="NEH 11:23"/><verse number="24" style="v" sid="NEH 11:24"/><char style="pn" closed="true">猶大</char>兒子<char style="pn" closed="true">謝拉</char>的子孫、<char style="pn" closed="true">米示薩別</char>的兒子<char style="pn" closed="true">毗他希雅</char>輔助王辦理<char style="pn" closed="true">猶大</char>民的事。   
 <verse eid="NEH 11:24"/></para>
-  <para style="s1">居住其他城鎮的人  
+  <para style="s1" vid="NEH 11:24">居住其他城鎮的人  
 </para>
   <para style="p"><verse number="25" style="v" sid="NEH 11:25"/>至於村莊和屬村莊的田地，有<char style="pn" closed="true">猶大</char>人住在<char style="pn" closed="true">基列‧亞巴</char>和屬<char style="pn" closed="true">基列‧亞巴</char>的鄉村；<char style="pn" closed="true">底本</char>和屬<char style="pn" closed="true">底本</char>的鄉村；<char style="pn" closed="true">葉甲薛</char>和屬<char style="pn" closed="true">葉甲薛</char>的村莊；  
 <verse eid="NEH 11:25"/><verse number="26" style="v" sid="NEH 11:26"/><char style="pn" closed="true">耶書亞</char>、<char style="pn" closed="true">摩拉大</char>、<char style="pn" closed="true">伯‧帕列</char>、  
@@ -464,7 +464,7 @@
 <verse eid="NEH 11:33"/><verse number="34" style="v" sid="NEH 11:34"/><char style="pn" closed="true">哈疊</char>、<char style="pn" closed="true">洗編</char>、<char style="pn" closed="true">尼八拉</char>、  
 <verse eid="NEH 11:34"/><verse number="35" style="v" sid="NEH 11:35"/><char style="pn" closed="true">羅德</char>、<char style="pn" closed="true">阿挪</char>、<char style="pn" closed="true">匠人之谷</char>。  
 <verse eid="NEH 11:35"/><verse number="36" style="v" sid="NEH 11:36"/><char style="pn" closed="true">利未</char>人中有幾班曾住在<char style="pn" closed="true">猶大</char>地歸於<char style="pn" closed="true">便雅憫</char>的。   
-<verse eid="NEH 11:36"/><verse eid="NEH 11:36"/></para>
+<verse eid="NEH 11:36"/></para>
   <chapter eid="NEH 11"/>
   <chapter number="12" style="c" sid="NEH 12"/>
   <para style="s1">祭司和利未人的名單  
@@ -480,12 +480,12 @@
   <para style="p"><verse number="8" style="v" sid="NEH 12:8"/><char style="pn" closed="true">利未</char>人是<char style="pn" closed="true">耶書亞</char>、<char style="pn" closed="true">賓內</char>、<char style="pn" closed="true">甲篾</char>、<char style="pn" closed="true">示利比</char>、<char style="pn" closed="true">猶大</char>、<char style="pn" closed="true">瑪他尼</char>。這<char style="pn" closed="true">瑪他尼</char>和他的弟兄管理稱謝的事。  
 <verse eid="NEH 12:8"/><verse number="9" style="v" sid="NEH 12:9"/>他們的弟兄<char style="pn" closed="true">八布迦</char>和<char style="pn" closed="true">烏尼</char>照自己的班次與他們相對。   
 <verse eid="NEH 12:9"/></para>
-  <para style="s1">大祭司耶書亞的後代  
+  <para style="s1" vid="NEH 12:9">大祭司耶書亞的後代  
 </para>
   <para style="p"><verse number="10" style="v" sid="NEH 12:10"/><char style="pn" closed="true">耶書亞</char>生<char style="pn" closed="true">約雅金</char>；<char style="pn" closed="true">約雅金</char>生<char style="pn" closed="true">以利亞實</char>；<char style="pn" closed="true">以利亞實</char>生<char style="pn" closed="true">耶何耶大</char>；  
 <verse eid="NEH 12:10"/><verse number="11" style="v" sid="NEH 12:11"/><char style="pn" closed="true">耶何耶大</char>生<char style="pn" closed="true">約拿單</char>；<char style="pn" closed="true">約拿單</char>生<char style="pn" closed="true">押杜亞</char>。   
 <verse eid="NEH 12:11"/></para>
-  <para style="s1">作族長的祭司  
+  <para style="s1" vid="NEH 12:11">作族長的祭司  
 </para>
   <para style="p"><verse number="12" style="v" sid="NEH 12:12"/>在<char style="pn" closed="true">約雅金</char>的時候，祭司作族長的<char style="pn" closed="true">西萊雅</char>族<note style="f" caller="-"> <char style="fr" closed="false">12:12 </char><char style="ft" closed="false">或譯：班；本段同</char></note>有<char style="pn" closed="true">米拉雅</char>；<char style="pn" closed="true">耶利米</char>族有<char style="pn" closed="true">哈拿尼雅</char>；  
 <verse eid="NEH 12:12"/><verse number="13" style="v" sid="NEH 12:13"/><char style="pn" closed="true">以斯拉</char>族有<char style="pn" closed="true">米書蘭</char>；<char style="pn" closed="true">亞瑪利雅</char>族有<char style="pn" closed="true">約哈難</char>；  
@@ -498,18 +498,18 @@
 <verse eid="NEH 12:19"/><verse number="20" style="v" sid="NEH 12:20"/><char style="pn" closed="true">撒來</char>族有<char style="pn" closed="true">加萊</char>；<char style="pn" closed="true">亞木</char>族有<char style="pn" closed="true">希伯</char>；  
 <verse eid="NEH 12:20"/><verse number="21" style="v" sid="NEH 12:21"/><char style="pn" closed="true">希勒家</char>族有<char style="pn" closed="true">哈沙比雅</char>；<char style="pn" closed="true">耶大雅</char>族有<char style="pn" closed="true">拿坦業</char>。   
 <verse eid="NEH 12:21"/></para>
-  <para style="s1">祭司和利未家族的記錄  
+  <para style="s1" vid="NEH 12:21">祭司和利未家族的記錄  
 </para>
   <para style="p"><verse number="22" style="v" sid="NEH 12:22"/>至於<char style="pn" closed="true">利未</char>人，當<char style="pn" closed="true">以利亞實</char>、<char style="pn" closed="true">耶何耶大</char>、<char style="pn" closed="true">約哈難</char>、<char style="pn" closed="true">押杜亞</char>的時候，他們的族長記在冊上。<char style="pn" closed="true">波斯</char>王<char style="pn" closed="true">大流士</char>在位的時候，<char style="add" closed="true">作族長的</char>祭司也記在冊上。  
 <verse eid="NEH 12:22"/><verse number="23" style="v" sid="NEH 12:23"/><char style="pn" closed="true">利未</char>人作族長的記在歷史上，直到<char style="pn" closed="true">以利亞實</char>的兒子<char style="pn" closed="true">約哈難</char>的時候。   
 <verse eid="NEH 12:23"/></para>
-  <para style="s1">聖殿供職的班次  
+  <para style="s1" vid="NEH 12:23">聖殿供職的班次  
 </para>
   <para style="p"><verse number="24" style="v" sid="NEH 12:24"/><char style="pn" closed="true">利未</char>人的族長是<char style="pn" closed="true">哈沙比雅</char>、<char style="pn" closed="true">示利比</char>、<char style="pn" closed="true">甲篾</char>的兒子<char style="pn" closed="true">耶書亞</char>，與他們弟兄的班次相對，照着神人<char style="pn" closed="true">大衛</char>的命令一班一班地讚美稱謝。  
 <verse eid="NEH 12:24"/><verse number="25" style="v" sid="NEH 12:25"/><char style="pn" closed="true">瑪他尼</char>、<char style="pn" closed="true">八布迦</char>、<char style="pn" closed="true">俄巴底亞</char>、<char style="pn" closed="true">米書蘭</char>、<char style="pn" closed="true">達們</char>、<char style="pn" closed="true">亞谷</char>是守門的，就是在庫房那裏守門。  
 <verse eid="NEH 12:25"/><verse number="26" style="v" sid="NEH 12:26"/>這都是在<char style="pn" closed="true">約撒達</char>的孫子、<char style="pn" closed="true">耶書亞</char>的兒子<char style="pn" closed="true">約雅金</char>和省長<char style="pn" closed="true">尼希米</char>，並祭司文士<char style="pn" closed="true">以斯拉</char>的時候，<char style="add" closed="true">有職任的</char>。   
 <verse eid="NEH 12:26"/></para>
-  <para style="s1">城牆落成時尼希米行奉獻之禮  
+  <para style="s1" vid="NEH 12:26">城牆落成時尼希米行奉獻之禮  
 </para>
   <para style="p"><verse number="27" style="v" sid="NEH 12:27"/><char style="pn" closed="true">耶路撒冷</char>城牆告成的時候，眾民就把各處的<char style="pn" closed="true">利未</char>人招到<char style="pn" closed="true">耶路撒冷</char>，要稱謝、歌唱、敲鈸、鼓瑟、彈琴，歡歡喜喜地行告成之禮。  
 <verse eid="NEH 12:27"/><verse number="28-29" style="v" sid="NEH 12:28-29"/>歌唱的人從<char style="pn" closed="true">耶路撒冷</char>的周圍和<char style="pn" closed="true">尼陀法</char>的村莊與<char style="pn" closed="true">伯‧吉甲</char>，又從<char style="pn" closed="true">迦巴</char>和<char style="pn" closed="true">押瑪弗</char>的田地聚集，因為歌唱的人在<char style="pn" closed="true">耶路撒冷</char>四圍為自己立了村莊。  
@@ -530,13 +530,13 @@
 <verse eid="NEH 12:41"/><verse number="42" style="v" sid="NEH 12:42"/>又有<char style="pn" closed="true">瑪西雅</char>、<char style="pn" closed="true">示瑪雅</char>、<char style="pn" closed="true">以利亞撒</char>、<char style="pn" closed="true">烏西</char>、<char style="pn" closed="true">約哈難</char>、<char style="pn" closed="true">瑪基雅</char>、<char style="pn" closed="true">以攔</char>，和<char style="pn" closed="true">以謝</char><char style="add" closed="true">奏樂</char>。歌唱的就大聲歌唱，<char style="pn" closed="true">伊斯拉希雅</char>管理他們。  
 <verse eid="NEH 12:42"/><verse number="43" style="v" sid="NEH 12:43"/>那日，眾人獻大祭而歡樂；因為上帝使他們大大歡樂，連婦女帶孩童也都歡樂，甚至<char style="pn" closed="true">耶路撒冷</char>中的歡聲聽到遠處。   
 <verse eid="NEH 12:43"/></para>
-  <para style="s1">聖殿的各種職責  
+  <para style="s1" vid="NEH 12:43">聖殿的各種職責  
 </para>
   <para style="p"><verse number="44" style="v" sid="NEH 12:44"/>當日，派人管理庫房，將舉祭、初熟之物和所取的十分之一，就是按各城田地，照律法所定歸給祭司和<char style="pn" closed="true">利未</char>人的分，都收在裏頭。<char style="pn" closed="true">猶大</char>人因祭司和<char style="pn" closed="true">利未</char>人供職，就歡樂了。  
 <verse eid="NEH 12:44"/><verse number="45" style="v" sid="NEH 12:45"/>祭司<char style="pn" closed="true">利未</char>人遵守上帝所吩咐的，並守潔淨的禮。歌唱的、守門的，照着<char style="pn" closed="true">大衛</char>和他兒子<char style="pn" closed="true">所羅門</char>的命令<char style="add" closed="true">也如此行</char>。  
 <verse eid="NEH 12:45"/><verse number="46" style="v" sid="NEH 12:46"/>古時，在<char style="pn" closed="true">大衛</char>和<char style="pn" closed="true">亞薩</char>的日子，有歌唱的伶長，並有讚美稱謝上帝的詩歌。  
 <verse eid="NEH 12:46"/><verse number="47" style="v" sid="NEH 12:47"/>當<char style="pn" closed="true">所羅巴伯</char>和<char style="pn" closed="true">尼希米</char>的時候，<char style="pn" closed="true">以色列</char>眾人將歌唱的、守門的，每日所當得的分供給他們，又給<char style="pn" closed="true">利未</char>人當得的分；<char style="pn" closed="true">利未</char>人又給<char style="pn" closed="true">亞倫</char>的子孫當得的分。   
-<verse eid="NEH 12:47"/><verse eid="NEH 12:47"/></para>
+<verse eid="NEH 12:47"/></para>
   <chapter eid="NEH 12"/>
   <chapter number="13" style="c" sid="NEH 13"/>
   <para style="s1">與外邦人隔離  
@@ -545,7 +545,7 @@
 <verse eid="NEH 13:1"/><verse number="2" style="v" sid="NEH 13:2"/>因為他們沒有拿食物和水來迎接<char style="pn" closed="true">以色列</char>人，且雇了<char style="pn" closed="true">巴蘭</char>咒詛他們，但我們的上帝使那咒詛變為祝福。  
 <verse eid="NEH 13:2"/><verse number="3" style="v" sid="NEH 13:3"/><char style="pn" closed="true">以色列</char>民聽見這律法，就與一切閒雜人絕交。   
 <verse eid="NEH 13:3"/></para>
-  <para style="s1">尼希米的改革  
+  <para style="s1" vid="NEH 13:3">尼希米的改革  
 </para>
   <para style="p"><verse number="4" style="v" sid="NEH 13:4"/>先是蒙派管理我們上帝殿中庫房的祭司<char style="pn" closed="true">以利亞實</char>與<char style="pn" closed="true">多比雅</char>結親，  
 <verse eid="NEH 13:4"/><verse number="5" style="v" sid="NEH 13:5"/>便為他預備一間大屋子，就是從前收存素祭、乳香、器皿，和照命令供給<char style="pn" closed="true">利未</char>人、歌唱的、守門的五穀、新酒，和油的十分之一，並歸祭司舉祭的屋子。  

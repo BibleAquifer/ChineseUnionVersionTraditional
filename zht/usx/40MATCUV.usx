@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="MAT" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">馬太福音 
 </para>
@@ -21,7 +21,7 @@
 <verse eid="MAT 1:4"/><verse number="5" style="v" sid="MAT 1:5"/><char style="pn" closed="true">撒門</char>從<char style="pn" closed="true">喇合</char>氏生<char style="pn" closed="true">波阿斯</char>；<char style="pn" closed="true">波阿斯</char>從<char style="pn" closed="true">路得</char>氏生<char style="pn" closed="true">俄備得</char>；<char style="pn" closed="true">俄備得</char>生<char style="pn" closed="true">耶西</char>；  
 <verse eid="MAT 1:5"/><verse number="6" style="v" sid="MAT 1:6"/><char style="pn" closed="true">耶西</char>生<char style="pn" closed="true">大衛</char>王。  
 </para>
-  <para style="p"><char style="pn" closed="true">大衛</char>從<char style="pn" closed="true">烏利亞</char>的妻子生<char style="pn" closed="true">所羅門</char>；  
+  <para style="p" vid="MAT 1:6"><char style="pn" closed="true">大衛</char>從<char style="pn" closed="true">烏利亞</char>的妻子生<char style="pn" closed="true">所羅門</char>；  
 <verse eid="MAT 1:6"/><verse number="7" style="v" sid="MAT 1:7"/><char style="pn" closed="true">所羅門</char>生<char style="pn" closed="true">羅波安</char>；<char style="pn" closed="true">羅波安</char>生<char style="pn" closed="true">亞比雅</char>；<char style="pn" closed="true">亞比雅</char>生<char style="pn" closed="true">亞撒</char>；  
 <verse eid="MAT 1:7"/><verse number="8" style="v" sid="MAT 1:8"/><char style="pn" closed="true">亞撒</char>生<char style="pn" closed="true">約沙法</char>；<char style="pn" closed="true">約沙法</char>生<char style="pn" closed="true">約蘭</char>；<char style="pn" closed="true">約蘭</char>生<char style="pn" closed="true">烏西雅</char>；  
 <verse eid="MAT 1:8"/><verse number="9" style="v" sid="MAT 1:9"/><char style="pn" closed="true">烏西雅</char>生<char style="pn" closed="true">約坦</char>；<char style="pn" closed="true">約坦</char>生<char style="pn" closed="true">亞哈斯</char>；<char style="pn" closed="true">亞哈斯</char>生<char style="pn" closed="true">希西家</char>；  
@@ -36,9 +36,9 @@
 <verse eid="MAT 1:16"/></para>
   <para style="p"><verse number="17" style="v" sid="MAT 1:17"/>這樣，從<char style="pn" closed="true">亞伯拉罕</char>到<char style="pn" closed="true">大衛</char>共有十四代；從<char style="pn" closed="true">大衛</char>到遷至<char style="pn" closed="true">巴比倫</char>的時候也有十四代；從遷至<char style="pn" closed="true">巴比倫</char>的時候到基督又有十四代。   
 <verse eid="MAT 1:17"/></para>
-  <para style="s1">耶穌基督降生  
+  <para style="s1" vid="MAT 1:17">耶穌基督降生  
 </para>
-  <para style="r">（路2‧1－7）  
+  <para style="r" vid="MAT 1:17">（路2‧1－7）  
 </para>
   <para style="p"><verse number="18" style="v" sid="MAT 1:18"/>耶穌基督降生的事記在下面：他母親<char style="pn" closed="true">馬利亞</char>已經許配了<char style="pn" closed="true">約瑟</char>，還沒有迎娶，<char style="pn" closed="true">馬利亞</char>就從聖靈懷了孕。  
 <verse eid="MAT 1:18"/><verse number="19" style="v" sid="MAT 1:19"/>她丈夫<char style="pn" closed="true">約瑟</char>是個義人，不願意明明地羞辱她，想要暗暗地把她休了。  
@@ -47,14 +47,14 @@
 <verse eid="MAT 1:21"/><verse number="22" style="v" sid="MAT 1:22"/>這一切的事成就是要應驗主藉先知所說的話，  
 <verse eid="MAT 1:22"/><verse number="23" style="v" sid="MAT 1:23"/>說：  
 </para>
-  <para style="q1">必有童女懷孕生子；  
+  <para style="q1" vid="MAT 1:23">必有童女懷孕生子；  
 </para>
-  <para style="q1">人要稱他的名為<char style="pn" closed="true">以馬內利</char>。  
+  <para style="q1" vid="MAT 1:23">人要稱他的名為<char style="pn" closed="true">以馬內利</char>。  
 </para>
-  <para style="m">（<char style="pn" closed="true">以馬內利</char>翻出來就是「上帝與我們同在」。）  
+  <para style="m" vid="MAT 1:23">（<char style="pn" closed="true">以馬內利</char>翻出來就是「上帝與我們同在」。）  
 <verse eid="MAT 1:23"/><verse number="24" style="v" sid="MAT 1:24"/><char style="pn" closed="true">約瑟</char>醒了，起來，就遵着主使者的吩咐把妻子娶過來；  
 <verse eid="MAT 1:24"/><verse number="25" style="v" sid="MAT 1:25"/>只是沒有和她同房，等她生了兒子<note style="f" caller="-"> <char style="fr" closed="false">1:25 </char><char style="ft" closed="false">有古卷：等她生了頭胎的兒子</char></note>，就給他起名叫耶穌。   
-<verse eid="MAT 1:25"/><verse eid="MAT 1:25"/></para>
+<verse eid="MAT 1:25"/></para>
   <chapter eid="MAT 1"/>
   <chapter number="2" style="c" sid="MAT 2"/>
   <para style="s1">博士朝拜  
@@ -67,11 +67,11 @@
 <verse eid="MAT 2:5"/></para>
   <para style="p"><verse number="6" style="v" sid="MAT 2:6"/><char style="pn" closed="true">猶大</char>地的<char style="pn" closed="true">伯利恆</char>啊，  
 </para>
-  <para style="q1">你在<char style="pn" closed="true">猶大</char>諸城中並不是最小的；  
+  <para style="q1" vid="MAT 2:6">你在<char style="pn" closed="true">猶大</char>諸城中並不是最小的；  
 </para>
-  <para style="q1">因為將來有一位君王要從你那裏出來，  
+  <para style="q1" vid="MAT 2:6">因為將來有一位君王要從你那裏出來，  
 </para>
-  <para style="q1">牧養我<char style="pn" closed="true">以色列</char>民。」   
+  <para style="q1" vid="MAT 2:6">牧養我<char style="pn" closed="true">以色列</char>民。」   
 <verse eid="MAT 2:6"/></para>
   <para style="p"><verse number="7" style="v" sid="MAT 2:7"/>當下，<char style="pn" closed="true">希律</char>暗暗地召了博士來，細問那星是甚麼時候出現的，  
 <verse eid="MAT 2:7"/><verse number="8" style="v" sid="MAT 2:8"/>就差他們往<char style="pn" closed="true">伯利恆</char>去，說：「你們去仔細尋訪那小孩子，尋到了就來報信，我也好去拜他。」  
@@ -80,33 +80,33 @@
 <verse eid="MAT 2:10"/><verse number="11" style="v" sid="MAT 2:11"/>進了房子，看見小孩子和他母親<char style="pn" closed="true">馬利亞</char>，就俯伏拜那小孩子，揭開寶盒，拿黃金、乳香、沒藥為禮物獻給他。  
 <verse eid="MAT 2:11"/><verse number="12" style="v" sid="MAT 2:12"/>博士因為在夢中被<char style="add" closed="true">主</char>指示不要回去見<char style="pn" closed="true">希律</char>，就從別的路回本地去了。   
 <verse eid="MAT 2:12"/></para>
-  <para style="s1">逃往埃及  
+  <para style="s1" vid="MAT 2:12">逃往埃及  
 </para>
   <para style="p"><verse number="13" style="v" sid="MAT 2:13"/>他們去後，有主的使者向<char style="pn" closed="true">約瑟</char>夢中顯現，說：「起來！帶着小孩子同他母親逃往<char style="pn" closed="true">埃及</char>，住在那裏，等我吩咐你；因為<char style="pn" closed="true">希律</char>必尋找小孩子，要除滅他。」  
 <verse eid="MAT 2:13"/><verse number="14" style="v" sid="MAT 2:14"/><char style="pn" closed="true">約瑟</char>就起來，夜間帶着小孩子和他母親往<char style="pn" closed="true">埃及</char>去，  
 <verse eid="MAT 2:14"/><verse number="15" style="v" sid="MAT 2:15"/>住在那裏，直到<char style="pn" closed="true">希律</char>死了。這是要應驗主藉先知所說的話，說：「我從<char style="pn" closed="true">埃及</char>召出我的兒子來。」   
 <verse eid="MAT 2:15"/></para>
-  <para style="s1">屠殺男孩  
+  <para style="s1" vid="MAT 2:15">屠殺男孩  
 </para>
   <para style="p"><verse number="16" style="v" sid="MAT 2:16"/><char style="pn" closed="true">希律</char>見自己被博士愚弄，就大大發怒，差人將<char style="pn" closed="true">伯利恆</char>城裏並四境所有的男孩，照着他向博士仔細查問的時候，凡兩歲以裏的，都殺盡了。  
 <verse eid="MAT 2:16"/><verse number="17" style="v" sid="MAT 2:17"/>這就應了先知<char style="pn" closed="true">耶利米</char>的話，說：   
 <verse eid="MAT 2:17"/></para>
   <para style="p"><verse number="18" style="v" sid="MAT 2:18"/>在<char style="pn" closed="true">拉瑪</char>聽見號咷大哭的聲音，  
 </para>
-  <para style="q1">是<char style="pn" closed="true">拉結</char>哭她兒女，  
+  <para style="q1" vid="MAT 2:18">是<char style="pn" closed="true">拉結</char>哭她兒女，  
 </para>
-  <para style="q1">不肯受安慰，  
+  <para style="q1" vid="MAT 2:18">不肯受安慰，  
 </para>
-  <para style="q1">因為他們都不在了。   
+  <para style="q1" vid="MAT 2:18">因為他們都不在了。   
 <verse eid="MAT 2:18"/></para>
-  <para style="s1">從埃及回來  
+  <para style="s1" vid="MAT 2:18">從埃及回來  
 </para>
   <para style="p"><verse number="19" style="v" sid="MAT 2:19"/><char style="pn" closed="true">希律</char>死了以後，有主的使者在<char style="pn" closed="true">埃及</char>向<char style="pn" closed="true">約瑟</char>夢中顯現，說：  
 <verse eid="MAT 2:19"/><verse number="20" style="v" sid="MAT 2:20"/>「起來！帶着小孩子和他母親往<char style="pn" closed="true">以色列</char>地去，因為要害小孩子性命的人已經死了。」  
 <verse eid="MAT 2:20"/><verse number="21" style="v" sid="MAT 2:21"/><char style="pn" closed="true">約瑟</char>就起來，把小孩子和他母親帶到<char style="pn" closed="true">以色列</char>地去；  
 <verse eid="MAT 2:21"/><verse number="22" style="v" sid="MAT 2:22"/>只因聽見<char style="pn" closed="true">亞基老</char>接着他父親<char style="pn" closed="true">希律</char>作了<char style="pn" closed="true">猶太</char>王，就怕往那裏去，又在夢中被<char style="add" closed="true">主</char>指示，便往<char style="pn" closed="true">加利利</char>境內去了，  
 <verse eid="MAT 2:22"/><verse number="23" style="v" sid="MAT 2:23"/>到了一座城，名叫<char style="pn" closed="true">拿撒勒</char>，就住在那裏。這是要應驗先知所說，他將稱為<char style="pn" closed="true">拿撒勒</char>人的話了。   
-<verse eid="MAT 2:23"/><verse eid="MAT 2:23"/></para>
+<verse eid="MAT 2:23"/></para>
   <chapter eid="MAT 2"/>
   <chapter number="3" style="c" sid="MAT 3"/>
   <para style="s1">施洗約翰傳道  
@@ -117,9 +117,9 @@
 <verse eid="MAT 3:1"/><verse number="2" style="v" sid="MAT 3:2"/>「天國近了，你們應當悔改！」  
 <verse eid="MAT 3:2"/><verse number="3" style="v" sid="MAT 3:3"/>這人就是先知<char style="pn" closed="true">以賽亞</char>所說的。他說：「在曠野有人聲喊着說：  
 </para>
-  <para style="q1">預備主的道，  
+  <para style="q1" vid="MAT 3:3">預備主的道，  
 </para>
-  <para style="q1">修直他的路！」   
+  <para style="q1" vid="MAT 3:3">修直他的路！」   
 <verse eid="MAT 3:3"/></para>
   <para style="p"><verse number="4" style="v" sid="MAT 3:4"/>這<char style="pn" closed="true">約翰</char>身穿駱駝毛的衣服，腰束皮帶，吃的是蝗蟲、野蜜。  
 <verse eid="MAT 3:4"/><verse number="5" style="v" sid="MAT 3:5"/>那時，<char style="pn" closed="true">耶路撒冷</char>和<char style="pn" closed="true">猶太</char>全地，並<char style="pn" closed="true">約旦河</char>一帶地方的人，都出去到<char style="pn" closed="true">約翰</char>那裏，  
@@ -131,16 +131,16 @@
 <verse eid="MAT 3:10"/><verse number="11" style="v" sid="MAT 3:11"/>我是用水給你們施洗，叫你們悔改。但那在我以後來的，能力比我更大，我就是給他提鞋也不配。他要用聖靈與火給你們施洗。  
 <verse eid="MAT 3:11"/><verse number="12" style="v" sid="MAT 3:12"/>他手裏拿着簸箕，要揚淨他的場，把麥子收在倉裏，把糠用不滅的火燒盡了。」   
 <verse eid="MAT 3:12"/></para>
-  <para style="s1">耶穌受洗  
+  <para style="s1" vid="MAT 3:12">耶穌受洗  
 </para>
-  <para style="r">（可1‧9－11；路3‧21－22）  
+  <para style="r" vid="MAT 3:12">（可1‧9－11；路3‧21－22）  
 </para>
   <para style="p"><verse number="13" style="v" sid="MAT 3:13"/>當下，耶穌從<char style="pn" closed="true">加利利</char>來到<char style="pn" closed="true">約旦河</char>，見了<char style="pn" closed="true">約翰</char>，要受他的洗。  
 <verse eid="MAT 3:13"/><verse number="14" style="v" sid="MAT 3:14"/><char style="pn" closed="true">約翰</char>想要攔住他，說：「我當受你的洗，你反倒上我這裏來嗎？」  
 <verse eid="MAT 3:14"/><verse number="15" style="v" sid="MAT 3:15"/>耶穌回答說：「你暫且許我，因為我們理當這樣盡諸般的義<note style="f" caller="-"> <char style="fr" closed="false">3:15 </char><char style="ft" closed="false">或譯：禮</char></note>。」於是<char style="pn" closed="true">約翰</char>許了他。  
 <verse eid="MAT 3:15"/><verse number="16" style="v" sid="MAT 3:16"/>耶穌受了洗，隨即從水裏上來。天忽然為他開了，他就看見上帝的靈彷彿鴿子降下，落在他身上。  
 <verse eid="MAT 3:16"/><verse number="17" style="v" sid="MAT 3:17"/>從天上有聲音說：「這是我的愛子，我所喜悅的。」   
-<verse eid="MAT 3:17"/><verse eid="MAT 3:17"/></para>
+<verse eid="MAT 3:17"/></para>
   <chapter eid="MAT 3"/>
   <chapter number="4" style="c" sid="MAT 4"/>
   <para style="s1">耶穌受試探  
@@ -152,54 +152,54 @@
 <verse eid="MAT 4:2"/><verse number="3" style="v" sid="MAT 4:3"/>那試探人的進前來，對他說：「你若是上帝的兒子，可以吩咐這些石頭變成食物。」  
 <verse eid="MAT 4:3"/><verse number="4" style="v" sid="MAT 4:4"/>耶穌卻回答說：「<char style="add" closed="true">經上</char>記着說：  
 </para>
-  <para style="q1">人活着，不是單靠食物，  
+  <para style="q1" vid="MAT 4:4">人活着，不是單靠食物，  
 </para>
-  <para style="q1">乃是靠上帝口裏所出的一切話。」   
+  <para style="q1" vid="MAT 4:4">乃是靠上帝口裏所出的一切話。」   
 <verse eid="MAT 4:4"/></para>
   <para style="p"><verse number="5" style="v" sid="MAT 4:5"/>魔鬼就帶他進了聖城，叫他站在殿頂<note style="f" caller="-"> <char style="fr" closed="false">4:5 </char><char style="ft" closed="false">頂：原文是翅</char></note>上，  
 <verse eid="MAT 4:5"/><verse number="6" style="v" sid="MAT 4:6"/>對他說：「你若是上帝的兒子，可以跳下去，因為<char style="add" closed="true">經上</char>記着說：  
 </para>
-  <para style="q1">主要為你吩咐他的使者  
+  <para style="q1" vid="MAT 4:6">主要為你吩咐他的使者  
 </para>
-  <para style="q1">用手托着你，  
+  <para style="q1" vid="MAT 4:6">用手托着你，  
 </para>
-  <para style="q1">免得你的腳碰在石頭上。」   
+  <para style="q1" vid="MAT 4:6">免得你的腳碰在石頭上。」   
 <verse eid="MAT 4:6"/></para>
   <para style="p"><verse number="7" style="v" sid="MAT 4:7"/>耶穌對他說：「<char style="add" closed="true">經上</char>又記着說：『不可試探主－你的上帝。』」  
 <verse eid="MAT 4:7"/><verse number="8" style="v" sid="MAT 4:8"/>魔鬼又帶他上了一座最高的山，將世上的萬國與萬國的榮華都指給他看，  
 <verse eid="MAT 4:8"/><verse number="9" style="v" sid="MAT 4:9"/>對他說：「你若俯伏拜我，我就把這一切都賜給你。」  
 <verse eid="MAT 4:9"/><verse number="10" style="v" sid="MAT 4:10"/>耶穌說：「撒但<note style="f" caller="-"> <char style="fr" closed="false">4:10 </char><char style="ft" closed="false">就是抵擋的意思，乃魔鬼的別名</char></note>，退去吧！因為<char style="add" closed="true">經上</char>記着說：  
 </para>
-  <para style="q1">當拜主－你的上帝，  
+  <para style="q1" vid="MAT 4:10">當拜主－你的上帝，  
 </para>
-  <para style="q1">單要事奉他。」   
+  <para style="q1" vid="MAT 4:10">單要事奉他。」   
 <verse eid="MAT 4:10"/></para>
   <para style="p"><verse number="11" style="v" sid="MAT 4:11"/>於是，魔鬼離了耶穌，有天使來伺候他。   
 <verse eid="MAT 4:11"/></para>
-  <para style="s1">開始在加利利傳道  
+  <para style="s1" vid="MAT 4:11">開始在加利利傳道  
 </para>
-  <para style="r">（可1‧14－15；路4‧14－15）  
+  <para style="r" vid="MAT 4:11">（可1‧14－15；路4‧14－15）  
 </para>
   <para style="p"><verse number="12" style="v" sid="MAT 4:12"/>耶穌聽見<char style="pn" closed="true">約翰</char>下了監，就退到<char style="pn" closed="true">加利利</char>去；  
 <verse eid="MAT 4:12"/><verse number="13" style="v" sid="MAT 4:13"/>後又離開<char style="pn" closed="true">拿撒勒</char>，往<char style="pn" closed="true">迦百農</char>去，就住在那裏。那地方靠海，在<char style="pn" closed="true">西布倫</char>和<char style="pn" closed="true">拿弗他利</char>的邊界上。  
 <verse eid="MAT 4:13"/><verse number="14" style="v" sid="MAT 4:14"/>這是要應驗先知<char style="pn" closed="true">以賽亞</char>的話，  
 <verse eid="MAT 4:14"/><verse number="15" style="v" sid="MAT 4:15"/>說：  
 </para>
-  <para style="q1"><char style="pn" closed="true">西布倫</char>地，<char style="pn" closed="true">拿弗他利</char>地，  
+  <para style="q1" vid="MAT 4:15"><char style="pn" closed="true">西布倫</char>地，<char style="pn" closed="true">拿弗他利</char>地，  
 </para>
-  <para style="q1">就是沿海的路，<char style="pn" closed="true">約旦河</char>外，  
+  <para style="q1" vid="MAT 4:15">就是沿海的路，<char style="pn" closed="true">約旦河</char>外，  
 </para>
-  <para style="q1">外邦人的<char style="pn" closed="true">加利利</char>地－   
+  <para style="q1" vid="MAT 4:15">外邦人的<char style="pn" closed="true">加利利</char>地－   
 <verse eid="MAT 4:15"/></para>
   <para style="q1"><verse number="16" style="v" sid="MAT 4:16"/>那坐在黑暗裏的百姓看見了大光；  
 </para>
-  <para style="q1">坐在死蔭之地的人有光發現照着他們。   
+  <para style="q1" vid="MAT 4:16">坐在死蔭之地的人有光發現照着他們。   
 <verse eid="MAT 4:16"/></para>
   <para style="p"><verse number="17" style="v" sid="MAT 4:17"/>從那時候，耶穌就傳起道來，說：「天國近了，你們應當悔改！」   
 <verse eid="MAT 4:17"/></para>
-  <para style="s1">呼召四個漁夫  
+  <para style="s1" vid="MAT 4:17">呼召四個漁夫  
 </para>
-  <para style="r">（可1‧16－20；路5‧1－11）  
+  <para style="r" vid="MAT 4:17">（可1‧16－20；路5‧1－11）  
 </para>
   <para style="p"><verse number="18" style="v" sid="MAT 4:18"/>耶穌在<char style="pn" closed="true">加利利海</char>邊行走，看見弟兄二人，就是那稱呼<char style="pn" closed="true">彼得</char>的<char style="pn" closed="true">西門</char>和他兄弟<char style="pn" closed="true">安得烈</char>，在海裏撒網；他們本是打魚的。  
 <verse eid="MAT 4:18"/><verse number="19" style="v" sid="MAT 4:19"/>耶穌對他們說：「來跟從我，我要叫你們得人如得魚一樣。」  
@@ -207,14 +207,14 @@
 <verse eid="MAT 4:20"/><verse number="21" style="v" sid="MAT 4:21"/>從那裏往前走，又看見弟兄二人，就是<char style="pn" closed="true">西庇太</char>的兒子<char style="pn" closed="true">雅各</char>和他兄弟<char style="pn" closed="true">約翰</char>，同他們的父親<char style="pn" closed="true">西庇太</char>在船上補網，耶穌就招呼他們，  
 <verse eid="MAT 4:21"/><verse number="22" style="v" sid="MAT 4:22"/>他們立刻捨了船，別了父親，跟從了耶穌。   
 <verse eid="MAT 4:22"/></para>
-  <para style="s1">耶穌向廣大的群眾傳道  
+  <para style="s1" vid="MAT 4:22">耶穌向廣大的群眾傳道  
 </para>
-  <para style="r">（路6‧17－19）  
+  <para style="r" vid="MAT 4:22">（路6‧17－19）  
 </para>
   <para style="p"><verse number="23" style="v" sid="MAT 4:23"/>耶穌走遍<char style="pn" closed="true">加利利</char>，在各會堂裏教訓人，傳天國的福音，醫治百姓各樣的病症。  
 <verse eid="MAT 4:23"/><verse number="24" style="v" sid="MAT 4:24"/>他的名聲就傳遍了<char style="pn" closed="true">敘利亞</char>。那裏的人把一切害病的，就是害各樣疾病、各樣疼痛的和被鬼附的、癲癇的、癱瘓的，都帶了來，耶穌就治好了他們。  
 <verse eid="MAT 4:24"/><verse number="25" style="v" sid="MAT 4:25"/>當下，有許多人從<char style="pn" closed="true">加利利</char>、<char style="pn" closed="true">低加坡里</char>、<char style="pn" closed="true">耶路撒冷</char>、<char style="pn" closed="true">猶太</char>、<char style="pn" closed="true">約旦河</char>外來跟着他。   
-<verse eid="MAT 4:25"/><verse eid="MAT 4:25"/></para>
+<verse eid="MAT 4:25"/></para>
   <chapter eid="MAT 4"/>
   <chapter number="5" style="c" sid="MAT 5"/>
   <para style="s1">山上寶訓  
@@ -222,62 +222,62 @@
   <para style="p"><verse number="1" style="v" sid="MAT 5:1"/>耶穌看見這許多的人，就上了山，既已坐下，門徒到他跟前來，  
 <verse eid="MAT 5:1"/><verse number="2" style="v" sid="MAT 5:2"/>他就開口教訓他們，說：   
 <verse eid="MAT 5:2"/></para>
-  <para style="s1">論福  
+  <para style="s1" vid="MAT 5:2">論福  
 </para>
-  <para style="r">（路6‧20－23）  
+  <para style="r" vid="MAT 5:2">（路6‧20－23）  
 </para>
   <para style="q1"><verse number="3" style="v" sid="MAT 5:3"/>虛心的人有福了！  
 </para>
-  <para style="q1">因為天國是他們的。   
+  <para style="q1" vid="MAT 5:3">因為天國是他們的。   
 <verse eid="MAT 5:3"/></para>
   <para style="q1"><verse number="4" style="v" sid="MAT 5:4"/>哀慟的人有福了！  
 </para>
-  <para style="q1">因為他們必得安慰。   
+  <para style="q1" vid="MAT 5:4">因為他們必得安慰。   
 <verse eid="MAT 5:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="MAT 5:5"/>溫柔的人有福了！  
 </para>
-  <para style="q1">因為他們必承受地土。   
+  <para style="q1" vid="MAT 5:5">因為他們必承受地土。   
 <verse eid="MAT 5:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="MAT 5:6"/>飢渴慕義的人有福了！  
 </para>
-  <para style="q1">因為他們必得飽足。   
+  <para style="q1" vid="MAT 5:6">因為他們必得飽足。   
 <verse eid="MAT 5:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="MAT 5:7"/>憐恤人的人有福了！  
 </para>
-  <para style="q1">因為他們必蒙憐恤。   
+  <para style="q1" vid="MAT 5:7">因為他們必蒙憐恤。   
 <verse eid="MAT 5:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="MAT 5:8"/>清心的人有福了！  
 </para>
-  <para style="q1">因為他們必得見上帝。   
+  <para style="q1" vid="MAT 5:8">因為他們必得見上帝。   
 <verse eid="MAT 5:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="MAT 5:9"/>使人和睦的人有福了！  
 </para>
-  <para style="q1">因為他們必稱為上帝的兒子。   
+  <para style="q1" vid="MAT 5:9">因為他們必稱為上帝的兒子。   
 <verse eid="MAT 5:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="MAT 5:10"/>為義受逼迫的人有福了！  
 </para>
-  <para style="q1">因為天國是他們的。   
+  <para style="q1" vid="MAT 5:10">因為天國是他們的。   
 <verse eid="MAT 5:10"/></para>
   <para style="p"><verse number="11" style="v" sid="MAT 5:11"/>「人若因我辱罵你們，逼迫你們，捏造各樣壞話毀謗你們，你們就有福了！  
 <verse eid="MAT 5:11"/><verse number="12" style="v" sid="MAT 5:12"/>應當歡喜快樂，因為你們在天上的賞賜是大的。在你們以前的先知，人也是這樣逼迫他們。」   
 <verse eid="MAT 5:12"/></para>
-  <para style="s1">鹽和光  
+  <para style="s1" vid="MAT 5:12">鹽和光  
 </para>
-  <para style="r">（可9‧50；路14‧34－35）  
+  <para style="r" vid="MAT 5:12">（可9‧50；路14‧34－35）  
 </para>
   <para style="p"><verse number="13" style="v" sid="MAT 5:13"/>「你們是世上的鹽。鹽若失了味，怎能叫它再鹹呢？以後無用，不過丟在外面，被人踐踏了。  
 <verse eid="MAT 5:13"/><verse number="14" style="v" sid="MAT 5:14"/>你們是世上的光。城造在山上是不能隱藏的。  
 <verse eid="MAT 5:14"/><verse number="15" style="v" sid="MAT 5:15"/>人點燈，不放在斗底下，是放在燈臺上，就照亮一家的人。  
 <verse eid="MAT 5:15"/><verse number="16" style="v" sid="MAT 5:16"/>你們的光也當這樣照在人前，叫他們看見你們的好行為，便將榮耀歸給你們在天上的父。」   
 <verse eid="MAT 5:16"/></para>
-  <para style="s1">論律法  
+  <para style="s1" vid="MAT 5:16">論律法  
 </para>
   <para style="p"><verse number="17" style="v" sid="MAT 5:17"/>「莫想我來要廢掉律法和先知。我來不是要廢掉，乃是要成全。  
 <verse eid="MAT 5:17"/><verse number="18" style="v" sid="MAT 5:18"/>我實在告訴你們，就是到天地都廢去了，律法的一點一畫也不能廢去，都要成全。  
 <verse eid="MAT 5:18"/><verse number="19" style="v" sid="MAT 5:19"/>所以，無論何人廢掉這誡命中最小的一條，又教訓人這樣做，他在天國要稱為最小的。但無論何人遵行這誡命，又教訓人遵行，他在天國要稱為大的。  
 <verse eid="MAT 5:19"/><verse number="20" style="v" sid="MAT 5:20"/>我告訴你們，你們的義若不勝於文士和法利賽人的義，斷不能進天國。」   
 <verse eid="MAT 5:20"/></para>
-  <para style="s1">論發怒  
+  <para style="s1" vid="MAT 5:20">論發怒  
 </para>
   <para style="p"><verse number="21" style="v" sid="MAT 5:21"/>「你們聽見有吩咐古人的話，說：『不可殺人』；<char style="add" closed="true">又說</char>：『凡殺人的難免受審判。』  
 <verse eid="MAT 5:21"/><verse number="22" style="v" sid="MAT 5:22"/>只是我告訴你們，凡<note style="f" caller="-"> <char style="fr" closed="false">5:22 </char><char style="ft" closed="false">有古卷在凡字下加：無緣無故地</char></note>向弟兄動怒的，難免受審判；凡罵弟兄是拉加的，難免公會<char style="add" closed="true">的審判</char>；凡罵弟兄是魔利的，難免地獄的火。  
@@ -286,21 +286,21 @@
 <verse eid="MAT 5:24"/><verse number="25" style="v" sid="MAT 5:25"/>你同告你的對頭還在路上，就趕緊與他和息，恐怕他把你送給審判官，審判官交付衙役，你就下在監裏了。  
 <verse eid="MAT 5:25"/><verse number="26" style="v" sid="MAT 5:26"/>我實在告訴你，若有一文錢沒有還清，你斷不能從那裏出來。」   
 <verse eid="MAT 5:26"/></para>
-  <para style="s1">論姦淫  
+  <para style="s1" vid="MAT 5:26">論姦淫  
 </para>
   <para style="p"><verse number="27" style="v" sid="MAT 5:27"/>「你們聽見有話說：『不可姦淫。』  
 <verse eid="MAT 5:27"/><verse number="28" style="v" sid="MAT 5:28"/>只是我告訴你們，凡看見婦女就動淫念的，這人心裏已經與她犯姦淫了。  
 <verse eid="MAT 5:28"/><verse number="29" style="v" sid="MAT 5:29"/>若是你的右眼叫你跌倒，就剜出來丟掉，寧可失去百體中的一體，不叫全身丟在地獄裏。  
 <verse eid="MAT 5:29"/><verse number="30" style="v" sid="MAT 5:30"/>若是右手叫你跌倒，就砍下來丟掉，寧可失去百體中的一體，不叫全身下入地獄。」   
 <verse eid="MAT 5:30"/></para>
-  <para style="s1">論休妻  
+  <para style="s1" vid="MAT 5:30">論休妻  
 </para>
-  <para style="r">（太19‧9；可10‧11－12；路16‧18）  
+  <para style="r" vid="MAT 5:30">（太19‧9；可10‧11－12；路16‧18）  
 </para>
   <para style="p"><verse number="31" style="v" sid="MAT 5:31"/>「又有話說：『人若休妻，就當給她休書。』  
 <verse eid="MAT 5:31"/><verse number="32" style="v" sid="MAT 5:32"/>只是我告訴你們，凡休妻的，若不是為淫亂的緣故，就是叫她作淫婦了；人若娶這被休的婦人，也是犯姦淫了。」   
 <verse eid="MAT 5:32"/></para>
-  <para style="s1">論起誓  
+  <para style="s1" vid="MAT 5:32">論起誓  
 </para>
   <para style="p"><verse number="33" style="v" sid="MAT 5:33"/>「你們又聽見有吩咐古人的話，說：『不可背誓，所起的誓總要向主謹守。』  
 <verse eid="MAT 5:33"/><verse number="34" style="v" sid="MAT 5:34"/>只是我告訴你們，甚麼誓都不可起。不可指着天起誓，因為天是上帝的座位；  
@@ -308,9 +308,9 @@
 <verse eid="MAT 5:35"/><verse number="36" style="v" sid="MAT 5:36"/>又不可指着你的頭起誓，因為你不能使一根頭髮變黑變白了。  
 <verse eid="MAT 5:36"/><verse number="37" style="v" sid="MAT 5:37"/>你們的話，是，就說是；不是，就說不是；若再多說就是出於那惡者 <note style="f" caller="-"> <char style="fr" closed="false">5:37 </char><char style="ft" closed="false">或譯：就是從惡裏出來的</char></note>。」   
 <verse eid="MAT 5:37"/></para>
-  <para style="s1">論報復  
+  <para style="s1" vid="MAT 5:37">論報復  
 </para>
-  <para style="r">（路6‧29－30）  
+  <para style="r" vid="MAT 5:37">（路6‧29－30）  
 </para>
   <para style="p"><verse number="38" style="v" sid="MAT 5:38"/>「你們聽見有話說：『以眼還眼，以牙還牙。』  
 <verse eid="MAT 5:38"/><verse number="39" style="v" sid="MAT 5:39"/>只是我告訴你們，不要與惡人作對。有人打你的右臉，連左臉也轉過來由他打；  
@@ -318,9 +318,9 @@
 <verse eid="MAT 5:40"/><verse number="41" style="v" sid="MAT 5:41"/>有人強逼你走一里路，你就同他走二里；  
 <verse eid="MAT 5:41"/><verse number="42" style="v" sid="MAT 5:42"/>有求你的，就給他；有向你借貸的，不可推辭。」   
 <verse eid="MAT 5:42"/></para>
-  <para style="s1">論愛仇敵  
+  <para style="s1" vid="MAT 5:42">論愛仇敵  
 </para>
-  <para style="r">（路6‧27－28；32－36）  
+  <para style="r" vid="MAT 5:42">（路6‧27－28；32－36）  
 </para>
   <para style="p"><verse number="43" style="v" sid="MAT 5:43"/>「你們聽見有話說：『當愛你的鄰舍，恨你的仇敵。』  
 <verse eid="MAT 5:43"/><verse number="44" style="v" sid="MAT 5:44"/>只是我告訴你們，要愛你們的仇敵，為那逼迫你們的禱告。  
@@ -328,7 +328,7 @@
 <verse eid="MAT 5:45"/><verse number="46" style="v" sid="MAT 5:46"/>你們若<char style="add" closed="true">單</char>愛那愛你們的人，有甚麼賞賜呢？就是稅吏不也是這樣行嗎？  
 <verse eid="MAT 5:46"/><verse number="47" style="v" sid="MAT 5:47"/>你們若單請你弟兄的安，比人有甚麼長處呢？就是外邦人不也是這樣行嗎？  
 <verse eid="MAT 5:47"/><verse number="48" style="v" sid="MAT 5:48"/>所以，你們要完全，像你們的天父完全一樣。」   
-<verse eid="MAT 5:48"/><verse eid="MAT 5:48"/></para>
+<verse eid="MAT 5:48"/></para>
   <chapter eid="MAT 5"/>
   <chapter number="6" style="c" sid="MAT 6"/>
   <para style="s1">論施捨  
@@ -338,9 +338,9 @@
 <verse eid="MAT 6:2"/><verse number="3" style="v" sid="MAT 6:3"/>你施捨的時候，不要叫左手知道右手所做的，  
 <verse eid="MAT 6:3"/><verse number="4" style="v" sid="MAT 6:4"/>要叫你施捨的事行在暗中。你父在暗中察看，必然報答你 <note style="f" caller="-"> <char style="fr" closed="false">6:4 </char><char style="ft" closed="false">有古卷：必在明處報答你</char></note>。」   
 <verse eid="MAT 6:4"/></para>
-  <para style="s1">論禱告  
+  <para style="s1" vid="MAT 6:4">論禱告  
 </para>
-  <para style="r">（路11‧2－4）  
+  <para style="r" vid="MAT 6:4">（路11‧2－4）  
 </para>
   <para style="p"><verse number="5" style="v" sid="MAT 6:5"/>「你們禱告的時候，不可像那假冒為善的人，愛站在會堂裏和十字路口上禱告，故意叫人看見。我實在告訴你們，他們已經得了他們的賞賜。  
 <verse eid="MAT 6:5"/><verse number="6" style="v" sid="MAT 6:6"/>你禱告的時候，要進你的內屋，關上門，禱告你在暗中的父；你父在暗中察看，必然報答你。  
@@ -348,63 +348,63 @@
 <verse eid="MAT 6:7"/><verse number="8" style="v" sid="MAT 6:8"/>你們不可效法他們；因為你們沒有祈求以先，你們所需用的，你們的父早已知道了。  
 <verse eid="MAT 6:8"/><verse number="9" style="v" sid="MAT 6:9"/>所以，你們禱告要這樣說：  
 </para>
-  <para style="q1">我們在天上的父：  
+  <para style="q1" vid="MAT 6:9">我們在天上的父：  
 </para>
-  <para style="q1">願人都尊你的名為聖。   
+  <para style="q1" vid="MAT 6:9">願人都尊你的名為聖。   
 <verse eid="MAT 6:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="MAT 6:10"/>願你的國降臨；  
 </para>
-  <para style="q1">願你的旨意行在地上，  
+  <para style="q1" vid="MAT 6:10">願你的旨意行在地上，  
 </para>
-  <para style="q1">如同行在天上。   
+  <para style="q1" vid="MAT 6:10">如同行在天上。   
 <verse eid="MAT 6:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="MAT 6:11"/>我們日用的飲食，今日賜給我們。   
 <verse eid="MAT 6:11"/></para>
   <para style="q1"><verse number="12" style="v" sid="MAT 6:12"/>免我們的債，  
 </para>
-  <para style="q1">如同我們免了人的債。   
+  <para style="q1" vid="MAT 6:12">如同我們免了人的債。   
 <verse eid="MAT 6:12"/></para>
   <para style="q1"><verse number="13" style="v" sid="MAT 6:13"/>不叫我們遇見試探；  
 </para>
-  <para style="q1">救我們脫離凶惡 <note style="f" caller="-"> <char style="fr" closed="false">6:13 </char><char style="ft" closed="false">或譯：脫離惡者</char></note>。  
+  <para style="q1" vid="MAT 6:13">救我們脫離凶惡 <note style="f" caller="-"> <char style="fr" closed="false">6:13 </char><char style="ft" closed="false">或譯：脫離惡者</char></note>。  
 </para>
-  <para style="q1">因為國度、權柄、榮耀，全是你的，  
+  <para style="q1" vid="MAT 6:13">因為國度、權柄、榮耀，全是你的，  
 </para>
-  <para style="q1">直到永遠。阿們 <note style="f" caller="-"> <char style="fr" closed="false">6:13 </char><char style="ft" closed="false">有古卷沒有因為…阿們等字</char></note>！   
+  <para style="q1" vid="MAT 6:13">直到永遠。阿們 <note style="f" caller="-"> <char style="fr" closed="false">6:13 </char><char style="ft" closed="false">有古卷沒有因為…阿們等字</char></note>！   
 <verse eid="MAT 6:13"/></para>
   <para style="p"><verse number="14" style="v" sid="MAT 6:14"/>「你們饒恕人的過犯，你們的天父也必饒恕你們<char style="add" closed="true">的過犯</char>；  
 <verse eid="MAT 6:14"/><verse number="15" style="v" sid="MAT 6:15"/>你們不饒恕人的過犯，你們的<char style="add" closed="true">天</char>父也必不饒恕你們的過犯。」   
 <verse eid="MAT 6:15"/></para>
-  <para style="s1">論禁食  
+  <para style="s1" vid="MAT 6:15">論禁食  
 </para>
   <para style="p"><verse number="16" style="v" sid="MAT 6:16"/>「你們禁食的時候，不可像那假冒為善的人，臉上帶着愁容；因為他們把臉弄得難看，故意叫人看出他們是禁食。我實在告訴你們，他們已經得了他們的賞賜。  
 <verse eid="MAT 6:16"/><verse number="17" style="v" sid="MAT 6:17"/>你禁食的時候，要梳頭洗臉，  
 <verse eid="MAT 6:17"/><verse number="18" style="v" sid="MAT 6:18"/>不叫人看出你禁食來，只叫你暗中的父看見；你父在暗中察看，必然報答你。」   
 <verse eid="MAT 6:18"/></para>
-  <para style="s1">論天上的財寶  
+  <para style="s1" vid="MAT 6:18">論天上的財寶  
 </para>
-  <para style="r">（路12‧33－34）  
+  <para style="r" vid="MAT 6:18">（路12‧33－34）  
 </para>
   <para style="p"><verse number="19" style="v" sid="MAT 6:19"/>「不要為自己積攢財寶在地上；地上有蟲子咬，能銹壞，也有賊挖窟窿來偷。  
 <verse eid="MAT 6:19"/><verse number="20" style="v" sid="MAT 6:20"/>只要積攢財寶在天上；天上沒有蟲子咬，不能銹壞，也沒有賊挖窟窿來偷。  
 <verse eid="MAT 6:20"/><verse number="21" style="v" sid="MAT 6:21"/>因為你的財寶在哪裏，你的心也在那裏。」   
 <verse eid="MAT 6:21"/></para>
-  <para style="s1">論心裏的光  
+  <para style="s1" vid="MAT 6:21">論心裏的光  
 </para>
-  <para style="r">（路11‧34－36）  
+  <para style="r" vid="MAT 6:21">（路11‧34－36）  
 </para>
   <para style="p"><verse number="22" style="v" sid="MAT 6:22"/>「眼睛就是身上的燈。你的眼睛若瞭亮，全身就光明；  
 <verse eid="MAT 6:22"/><verse number="23" style="v" sid="MAT 6:23"/>你的眼睛若昏花，全身就黑暗。你裏頭的光若黑暗了，那黑暗是何等大呢！」   
 <verse eid="MAT 6:23"/></para>
-  <para style="s1">論上帝和財利  
+  <para style="s1" vid="MAT 6:23">論上帝和財利  
 </para>
-  <para style="r">（路16‧13）  
+  <para style="r" vid="MAT 6:23">（路16‧13）  
 </para>
   <para style="p"><verse number="24" style="v" sid="MAT 6:24"/>「一個人不能事奉兩個主；不是惡這個、愛那個，就是重這個、輕那個。你們不能又事奉上帝，又事奉瑪門 <note style="f" caller="-"> <char style="fr" closed="false">6:24 </char><char style="ft" closed="false">瑪門：財利的意思</char></note>。」   
 <verse eid="MAT 6:24"/></para>
-  <para style="s1">不要憂慮  
+  <para style="s1" vid="MAT 6:24">不要憂慮  
 </para>
-  <para style="r">（路12‧22－31）  
+  <para style="r" vid="MAT 6:24">（路12‧22－31）  
 </para>
   <para style="p"><verse number="25" style="v" sid="MAT 6:25"/>「所以我告訴你們，不要為生命憂慮吃甚麼，喝甚麼；為身體憂慮穿甚麼。生命不勝於飲食嗎？身體不勝於衣裳嗎？  
 <verse eid="MAT 6:25"/><verse number="26" style="v" sid="MAT 6:26"/>你們看那天上的飛鳥，也不種，也不收，也不積蓄在倉裏，你們的天父尚且養活牠。你們不比飛鳥貴重得多嗎？  
@@ -416,7 +416,7 @@
 <verse eid="MAT 6:31"/><verse number="32" style="v" sid="MAT 6:32"/>這都是外邦人所求的。你們需用的這一切東西，你們的天父是知道的。  
 <verse eid="MAT 6:32"/><verse number="33" style="v" sid="MAT 6:33"/>你們要先求他的國和他的義，這些東西都要加給你們了。  
 <verse eid="MAT 6:33"/><verse number="34" style="v" sid="MAT 6:34"/>所以，不要為明天憂慮，因為明天自有明天的憂慮；一天的難處一天當就夠了。」   
-<verse eid="MAT 6:34"/><verse eid="MAT 6:34"/></para>
+<verse eid="MAT 6:34"/></para>
   <chapter eid="MAT 6"/>
   <chapter number="7" style="c" sid="MAT 7"/>
   <para style="s1">不要論斷人  
@@ -430,9 +430,9 @@
 <verse eid="MAT 7:4"/><verse number="5" style="v" sid="MAT 7:5"/>你這假冒為善的人！先去掉自己眼中的樑木，然後才能看得清楚，去掉你弟兄眼中的刺。  
 <verse eid="MAT 7:5"/><verse number="6" style="v" sid="MAT 7:6"/>不要把聖物給狗，也不要把你們的珍珠丟在豬前，恐怕牠踐踏了珍珠，轉過來咬你們。」   
 <verse eid="MAT 7:6"/></para>
-  <para style="s1">祈求、尋找、叩門  
+  <para style="s1" vid="MAT 7:6">祈求、尋找、叩門  
 </para>
-  <para style="r">（路11‧9－13）  
+  <para style="r" vid="MAT 7:6">（路11‧9－13）  
 </para>
   <para style="p"><verse number="7" style="v" sid="MAT 7:7"/>「你們祈求，就給你們；尋找，就尋見；叩門，就給你們開門。  
 <verse eid="MAT 7:7"/><verse number="8" style="v" sid="MAT 7:8"/>因為凡祈求的，就得着；尋找的，就尋見；叩門的，就給他開門。  
@@ -441,16 +441,16 @@
 <verse eid="MAT 7:10"/><verse number="11" style="v" sid="MAT 7:11"/>你們雖然不好，尚且知道拿好東西給兒女，何況你們在天上的父，豈不更把好東西給求他的人嗎？  
 <verse eid="MAT 7:11"/><verse number="12" style="v" sid="MAT 7:12"/>所以，無論何事，你們願意人怎樣待你們，你們也要怎樣待人，因為這就是律法和先知<char style="add" closed="true">的道理</char>。」   
 <verse eid="MAT 7:12"/></para>
-  <para style="s1">窄門  
+  <para style="s1" vid="MAT 7:12">窄門  
 </para>
-  <para style="r">（路13‧24）  
+  <para style="r" vid="MAT 7:12">（路13‧24）  
 </para>
   <para style="p"><verse number="13" style="v" sid="MAT 7:13"/>「你們要進窄門。因為引到滅亡，那門是寬的，路是大的，進去的人也多；  
 <verse eid="MAT 7:13"/><verse number="14" style="v" sid="MAT 7:14"/>引到<char style="add" closed="true">永</char>生，那門是窄的，路是小的，找着的人也少。」   
 <verse eid="MAT 7:14"/></para>
-  <para style="s1">兩種果樹  
+  <para style="s1" vid="MAT 7:14">兩種果樹  
 </para>
-  <para style="r">（路6‧43－44）  
+  <para style="r" vid="MAT 7:14">（路6‧43－44）  
 </para>
   <para style="p"><verse number="15" style="v" sid="MAT 7:15"/>「你們要防備假先知。他們到你們這裏來，外面披着羊皮，裏面卻是殘暴的狼。  
 <verse eid="MAT 7:15"/><verse number="16" style="v" sid="MAT 7:16"/>憑着他們的果子，就可以認出他們來。荊棘上豈能摘葡萄呢？蒺藜裏豈能摘無花果呢？  
@@ -459,17 +459,17 @@
 <verse eid="MAT 7:18"/><verse number="19" style="v" sid="MAT 7:19"/>凡不結好果子的樹就砍下來，丟在火裏。  
 <verse eid="MAT 7:19"/><verse number="20" style="v" sid="MAT 7:20"/>所以，憑着他們的果子就可以認出他們來。」   
 <verse eid="MAT 7:20"/></para>
-  <para style="s1">我不認識你們  
+  <para style="s1" vid="MAT 7:20">我不認識你們  
 </para>
-  <para style="r">（路13‧25－27）  
+  <para style="r" vid="MAT 7:20">（路13‧25－27）  
 </para>
   <para style="p"><verse number="21" style="v" sid="MAT 7:21"/>「凡稱呼我『主啊，主啊』的人不能都進天國；惟獨遵行我天父旨意的人才能進去。  
 <verse eid="MAT 7:21"/><verse number="22" style="v" sid="MAT 7:22"/>當那日必有許多人對我說：『主啊，主啊，我們不是奉你的名傳道，奉你的名趕鬼，奉你的名行許多異能嗎？』  
 <verse eid="MAT 7:22"/><verse number="23" style="v" sid="MAT 7:23"/>我就明明地告訴他們說：『我從來不認識你們，你們這些作惡的人，離開我去吧！』」   
 <verse eid="MAT 7:23"/></para>
-  <para style="s1">兩種蓋房子的人  
+  <para style="s1" vid="MAT 7:23">兩種蓋房子的人  
 </para>
-  <para style="r">（路6‧46－49）  
+  <para style="r" vid="MAT 7:23">（路6‧46－49）  
 </para>
   <para style="p"><verse number="24" style="v" sid="MAT 7:24"/>「所以，凡聽見我這話就去行的，好比一個聰明人，把房子蓋在磐石上；  
 <verse eid="MAT 7:24"/><verse number="25" style="v" sid="MAT 7:25"/>雨淋，水沖，風吹，撞着那房子，房子總不倒塌，因為根基立在磐石上。  
@@ -478,7 +478,7 @@
 <verse eid="MAT 7:27"/></para>
   <para style="p"><verse number="28" style="v" sid="MAT 7:28"/>耶穌講完了這些話，眾人都希奇他的教訓；  
 <verse eid="MAT 7:28"/><verse number="29" style="v" sid="MAT 7:29"/>因為他教訓他們，正像有權柄的人，不像他們的文士。   
-<verse eid="MAT 7:29"/><verse eid="MAT 7:29"/></para>
+<verse eid="MAT 7:29"/></para>
   <chapter eid="MAT 7"/>
   <chapter number="8" style="c" sid="MAT 8"/>
   <para style="s1">潔淨長大痲瘋的人  
@@ -490,9 +490,9 @@
 <verse eid="MAT 8:2"/><verse number="3" style="v" sid="MAT 8:3"/>耶穌伸手摸他，說：「我肯，你潔淨了吧！」他的大痲瘋立刻就潔淨了。  
 <verse eid="MAT 8:3"/><verse number="4" style="v" sid="MAT 8:4"/>耶穌對他說：「你切不可告訴人，只要去把身體給祭司察看，獻上<char style="pn" closed="true">摩西</char>所吩咐的禮物，對眾人作證據。」   
 <verse eid="MAT 8:4"/></para>
-  <para style="s1">治好百夫長的僕人  
+  <para style="s1" vid="MAT 8:4">治好百夫長的僕人  
 </para>
-  <para style="r">（路7‧1－10）  
+  <para style="r" vid="MAT 8:4">（路7‧1－10）  
 </para>
   <para style="p"><verse number="5" style="v" sid="MAT 8:5"/>耶穌進了<char style="pn" closed="true">迦百農</char>，有一個百夫長進前來，求他說：  
 <verse eid="MAT 8:5"/><verse number="6" style="v" sid="MAT 8:6"/>「主啊，我的僕人害癱瘓病，躺在家裏，甚是疼苦。」  
@@ -504,22 +504,22 @@
 <verse eid="MAT 8:11"/><verse number="12" style="v" sid="MAT 8:12"/>惟有本國的子民竟被趕到外邊黑暗裏去，在那裏必要哀哭切齒了。」  
 <verse eid="MAT 8:12"/><verse number="13" style="v" sid="MAT 8:13"/>耶穌對百夫長說：「你回去吧！照你的信心，給你成全了。」那時，他的僕人就好了。   
 <verse eid="MAT 8:13"/></para>
-  <para style="s1">治好許多病人  
+  <para style="s1" vid="MAT 8:13">治好許多病人  
 </para>
-  <para style="r">（可1‧29－34；路4‧38－41）  
+  <para style="r" vid="MAT 8:13">（可1‧29－34；路4‧38－41）  
 </para>
   <para style="p"><verse number="14" style="v" sid="MAT 8:14"/>耶穌到了<char style="pn" closed="true">彼得</char>家裏，見<char style="pn" closed="true">彼得</char>的岳母害熱病躺着。  
 <verse eid="MAT 8:14"/><verse number="15" style="v" sid="MAT 8:15"/>耶穌把她的手一摸，熱就退了；她就起來服事耶穌。  
 <verse eid="MAT 8:15"/><verse number="16" style="v" sid="MAT 8:16"/>到了晚上，有人帶着許多被鬼附的來到耶穌跟前，他只用一句話就把鬼都趕出去，並且治好了一切有病的人。  
 <verse eid="MAT 8:16"/><verse number="17" style="v" sid="MAT 8:17"/>這是要應驗先知<char style="pn" closed="true">以賽亞</char>的話，說：  
 </para>
-  <para style="q1">他代替我們的軟弱，  
+  <para style="q1" vid="MAT 8:17">他代替我們的軟弱，  
 </para>
-  <para style="q1">擔當我們的疾病。   
+  <para style="q1" vid="MAT 8:17">擔當我們的疾病。   
 <verse eid="MAT 8:17"/></para>
-  <para style="s1">要跟從耶穌的人  
+  <para style="s1" vid="MAT 8:17">要跟從耶穌的人  
 </para>
-  <para style="r">（路9‧57－62）  
+  <para style="r" vid="MAT 8:17">（路9‧57－62）  
 </para>
   <para style="p"><verse number="18" style="v" sid="MAT 8:18"/>耶穌見許多人圍着他，就吩咐渡到那邊去。  
 <verse eid="MAT 8:18"/><verse number="19" style="v" sid="MAT 8:19"/>有一個文士來，對他說：「夫子，你無論往哪裏去，我要跟從你。」  
@@ -527,9 +527,9 @@
 <verse eid="MAT 8:20"/><verse number="21" style="v" sid="MAT 8:21"/>又有一個門徒對耶穌說：「主啊，容我先回去埋葬我的父親。」  
 <verse eid="MAT 8:21"/><verse number="22" style="v" sid="MAT 8:22"/>耶穌說：「任憑死人埋葬他們的死人；你跟從我吧！」   
 <verse eid="MAT 8:22"/></para>
-  <para style="s1">平靜風和海  
+  <para style="s1" vid="MAT 8:22">平靜風和海  
 </para>
-  <para style="r">（可4‧35－41；路8‧22－25）  
+  <para style="r" vid="MAT 8:22">（可4‧35－41；路8‧22－25）  
 </para>
   <para style="p"><verse number="23" style="v" sid="MAT 8:23"/>耶穌上了船，門徒跟着他。  
 <verse eid="MAT 8:23"/><verse number="24" style="v" sid="MAT 8:24"/>海裏忽然起了暴風，甚至船被波浪掩蓋；耶穌卻睡着了。  
@@ -537,9 +537,9 @@
 <verse eid="MAT 8:25"/><verse number="26" style="v" sid="MAT 8:26"/>耶穌說：「你們這小信的人哪，為甚麼膽怯呢？」於是起來，斥責風和海，風和海就大大地平靜了。  
 <verse eid="MAT 8:26"/><verse number="27" style="v" sid="MAT 8:27"/>眾人希奇，說：「這是怎樣的人？連風和海也聽從他了！」   
 <verse eid="MAT 8:27"/></para>
-  <para style="s1">治好加大拉被鬼附的人  
+  <para style="s1" vid="MAT 8:27">治好加大拉被鬼附的人  
 </para>
-  <para style="r">（可5‧1－20；路8‧26－39）  
+  <para style="r" vid="MAT 8:27">（可5‧1－20；路8‧26－39）  
 </para>
   <para style="p"><verse number="28" style="v" sid="MAT 8:28"/>耶穌既渡到那邊去，來到<char style="pn" closed="true">加大拉</char>人的地方，就有兩個被鬼附的人從墳塋裏出來迎着他，極其凶猛，甚至沒有人能從那條路上經過。  
 <verse eid="MAT 8:28"/><verse number="29" style="v" sid="MAT 8:29"/>他們喊着說：「上帝的兒子，我們與你有甚麼相干？時候還沒有到，你就上這裏來叫我們受苦嗎？」  
@@ -548,7 +548,7 @@
 <verse eid="MAT 8:31"/><verse number="32" style="v" sid="MAT 8:32"/>耶穌說：「去吧！」鬼就出來，進入豬群。全群忽然闖下山崖，投在海裏淹死了。  
 <verse eid="MAT 8:32"/><verse number="33" style="v" sid="MAT 8:33"/>放豬的就逃跑進城，將這一切事和被鬼附的人所遭遇的都告訴人。  
 <verse eid="MAT 8:33"/><verse number="34" style="v" sid="MAT 8:34"/>合城的人都出來迎見耶穌，既見了就央求他離開他們的境界。   
-<verse eid="MAT 8:34"/><verse eid="MAT 8:34"/></para>
+<verse eid="MAT 8:34"/></para>
   <chapter eid="MAT 8"/>
   <chapter number="9" style="c" sid="MAT 9"/>
   <para style="s1">治好癱瘓病人  
@@ -564,9 +564,9 @@
 <verse eid="MAT 9:6"/><verse number="7" style="v" sid="MAT 9:7"/>那人就起來，回家去了。  
 <verse eid="MAT 9:7"/><verse number="8" style="v" sid="MAT 9:8"/>眾人看見都驚奇，就歸榮耀與上帝，因為他將這樣的權柄賜給人。   
 <verse eid="MAT 9:8"/></para>
-  <para style="s1">呼召馬太  
+  <para style="s1" vid="MAT 9:8">呼召馬太  
 </para>
-  <para style="r">（可2‧13－17；路5‧27－32）  
+  <para style="r" vid="MAT 9:8">（可2‧13－17；路5‧27－32）  
 </para>
   <para style="p"><verse number="9" style="v" sid="MAT 9:9"/>耶穌從那裏往前走，看見一個人名叫<char style="pn" closed="true">馬太</char>，坐在稅關上，就對他說：「你跟從我來。」他就起來跟從了耶穌。   
 <verse eid="MAT 9:9"/></para>
@@ -575,18 +575,18 @@
 <verse eid="MAT 9:11"/><verse number="12" style="v" sid="MAT 9:12"/>耶穌聽見，就說：「康健的人用不着醫生，有病的人才用得着。  
 <verse eid="MAT 9:12"/><verse number="13" style="v" sid="MAT 9:13"/><char style="add" closed="true">經上說</char>：『我喜愛憐恤，不喜愛祭祀。』這句話的意思，你們且去揣摩。我來本不是召義人，乃是召罪人。」   
 <verse eid="MAT 9:13"/></para>
-  <para style="s1">禁食的問題  
+  <para style="s1" vid="MAT 9:13">禁食的問題  
 </para>
-  <para style="r">（可2‧18－22；路5‧33－39）  
+  <para style="r" vid="MAT 9:13">（可2‧18－22；路5‧33－39）  
 </para>
   <para style="p"><verse number="14" style="v" sid="MAT 9:14"/>那時，<char style="pn" closed="true">約翰</char>的門徒來見耶穌，說：「我們和法利賽人常常禁食，你的門徒倒不禁食，這是為甚麼呢？」  
 <verse eid="MAT 9:14"/><verse number="15" style="v" sid="MAT 9:15"/>耶穌對他們說：「新郎和陪伴之人同在的時候，陪伴之人豈能哀慟呢？但日子將到，新郎要離開他們，那時候他們就要禁食。  
 <verse eid="MAT 9:15"/><verse number="16" style="v" sid="MAT 9:16"/>沒有人把新布補在舊衣服上；因為所補上的反帶壞了那衣服，破的就更大了。  
 <verse eid="MAT 9:16"/><verse number="17" style="v" sid="MAT 9:17"/>也沒有人把新酒裝在舊皮袋裏；若是這樣，皮袋就裂開，酒漏出來，連皮袋也壞了。惟獨把新酒裝在新皮袋裏，兩樣就都保全了。」   
 <verse eid="MAT 9:17"/></para>
-  <para style="s1">管會堂者的女兒和血漏的女人  
+  <para style="s1" vid="MAT 9:17">管會堂者的女兒和血漏的女人  
 </para>
-  <para style="r">（可5‧21－43；路8‧40－56）  
+  <para style="r" vid="MAT 9:17">（可5‧21－43；路8‧40－56）  
 </para>
   <para style="p"><verse number="18" style="v" sid="MAT 9:18"/>耶穌說這話的時候，有一個管<char style="add" closed="true">會堂的</char>來拜他，說：「我女兒剛才死了，求你去按手在她身上，她就必活了。」  
 <verse eid="MAT 9:18"/><verse number="19" style="v" sid="MAT 9:19"/>耶穌便起來跟着他去；門徒也跟了去。  
@@ -598,7 +598,7 @@
 <verse eid="MAT 9:24"/><verse number="25" style="v" sid="MAT 9:25"/>眾人既被攆出，耶穌就進去，拉着閨女的手，閨女便起來了。  
 <verse eid="MAT 9:25"/><verse number="26" style="v" sid="MAT 9:26"/>於是這風聲傳遍了那地方。   
 <verse eid="MAT 9:26"/></para>
-  <para style="s1">兩個瞎子得醫治  
+  <para style="s1" vid="MAT 9:26">兩個瞎子得醫治  
 </para>
   <para style="p"><verse number="27" style="v" sid="MAT 9:27"/>耶穌從那裏往前走，有兩個瞎子跟着他，喊叫說：「<char style="pn" closed="true">大衛</char>的子孫，可憐我們吧！」  
 <verse eid="MAT 9:27"/><verse number="28" style="v" sid="MAT 9:28"/>耶穌進了房子，瞎子就來到他跟前。耶穌說：「你們信我能做這事嗎？」他們說：「主啊，我們信。」  
@@ -607,19 +607,19 @@
   <para style="p"><verse number="30" style="v" sid="MAT 9:30"/>他們的眼睛就開了。耶穌切切地囑咐他們說：「你們要小心，不可叫人知道。」  
 <verse eid="MAT 9:30"/><verse number="31" style="v" sid="MAT 9:31"/>他們出去，竟把他的名聲傳遍了那地方。   
 <verse eid="MAT 9:31"/></para>
-  <para style="s1">治好啞巴  
+  <para style="s1" vid="MAT 9:31">治好啞巴  
 </para>
   <para style="p"><verse number="32" style="v" sid="MAT 9:32"/>他們出去的時候，有人將鬼所附的一個啞巴帶到耶穌跟前來。  
 <verse eid="MAT 9:32"/><verse number="33" style="v" sid="MAT 9:33"/>鬼被趕出去，啞巴就說出話來。眾人都希奇，說：「在<char style="pn" closed="true">以色列</char>中，從來沒有見過這樣的事。」  
 <verse eid="MAT 9:33"/><verse number="34" style="v" sid="MAT 9:34"/>法利賽人卻說：「他是靠着鬼王趕鬼。」   
 <verse eid="MAT 9:34"/></para>
-  <para style="s1">耶穌的憐憫  
+  <para style="s1" vid="MAT 9:34">耶穌的憐憫  
 </para>
   <para style="p"><verse number="35" style="v" sid="MAT 9:35"/>耶穌走遍各城各鄉，在會堂裏教訓人，宣講天國的福音，又醫治各樣的病症。  
 <verse eid="MAT 9:35"/><verse number="36" style="v" sid="MAT 9:36"/>他看見許多的人，就憐憫他們；因為他們困苦流離，如同羊沒有牧人一般。  
 <verse eid="MAT 9:36"/><verse number="37" style="v" sid="MAT 9:37"/>於是對門徒說：「要收的莊稼多，做工的人少。  
 <verse eid="MAT 9:37"/><verse number="38" style="v" sid="MAT 9:38"/>所以，你們當求莊稼的主打發工人出去收他的莊稼。」   
-<verse eid="MAT 9:38"/><verse eid="MAT 9:38"/></para>
+<verse eid="MAT 9:38"/></para>
   <chapter eid="MAT 9"/>
   <chapter number="10" style="c" sid="MAT 10"/>
   <para style="s1">十二使徒  
@@ -631,9 +631,9 @@
 <verse eid="MAT 10:2"/><verse number="3" style="v" sid="MAT 10:3"/><char style="pn" closed="true">腓力</char>和<char style="pn" closed="true">巴多羅買</char>，<char style="pn" closed="true">多馬</char>和稅吏<char style="pn" closed="true">馬太</char>，<char style="pn" closed="true">亞勒腓</char>的兒子<char style="pn" closed="true">雅各</char>，和<char style="pn" closed="true">達太</char>，  
 <verse eid="MAT 10:3"/><verse number="4" style="v" sid="MAT 10:4"/>奮銳黨的<char style="pn" closed="true">西門</char>，還有賣耶穌的<char style="pn" closed="true">加略</char>人<char style="pn" closed="true">猶大</char>。   
 <verse eid="MAT 10:4"/></para>
-  <para style="s1">十二使徒的使命  
+  <para style="s1" vid="MAT 10:4">十二使徒的使命  
 </para>
-  <para style="r">（可6‧7－13；路9‧1－6）  
+  <para style="r" vid="MAT 10:4">（可6‧7－13；路9‧1－6）  
 </para>
   <para style="p"><verse number="5" style="v" sid="MAT 10:5"/>耶穌差這十二個人去，吩咐他們說：「外邦人的路，你們不要走；<char style="pn" closed="true">撒馬利亞</char>人的城，你們不要進；  
 <verse eid="MAT 10:5"/><verse number="6" style="v" sid="MAT 10:6"/>寧可往<char style="pn" closed="true">以色列</char>家迷失的羊那裏去。  
@@ -647,9 +647,9 @@
 <verse eid="MAT 10:13"/><verse number="14" style="v" sid="MAT 10:14"/>凡不接待你們、不聽你們話的人，你們離開那家，或是那城的時候，就把腳上的塵土跺下去。  
 <verse eid="MAT 10:14"/><verse number="15" style="v" sid="MAT 10:15"/>我實在告訴你們，當審判的日子，<char style="pn" closed="true">所多瑪</char>和<char style="pn" closed="true">蛾摩拉</char>所受的，比那城還容易受呢！」   
 <verse eid="MAT 10:15"/></para>
-  <para style="s1">將來的逼迫  
+  <para style="s1" vid="MAT 10:15">將來的逼迫  
 </para>
-  <para style="r">（可13‧9－13；路21‧12－17）  
+  <para style="r" vid="MAT 10:15">（可13‧9－13；路21‧12－17）  
 </para>
   <para style="p"><verse number="16" style="v" sid="MAT 10:16"/>「我差你們去，如同羊進入狼群；所以你們要靈巧像蛇，馴良像鴿子。  
 <verse eid="MAT 10:16"/><verse number="17" style="v" sid="MAT 10:17"/>你們要防備人；因為他們要把你們交給公會 ，也要在會堂裏鞭打你們，  
@@ -662,9 +662,9 @@
 <verse eid="MAT 10:23"/><verse number="24" style="v" sid="MAT 10:24"/>學生不能高過先生；僕人不能高過主人。  
 <verse eid="MAT 10:24"/><verse number="25" style="v" sid="MAT 10:25"/>學生和先生一樣，僕人和主人一樣，也就罷了。人既罵家主是別西卜<note style="f" caller="-"> <char style="fr" closed="false">10:25 </char><char style="ft" closed="false">別西卜：是鬼王的名</char></note>，何況他的家人呢？」   
 <verse eid="MAT 10:25"/></para>
-  <para style="s1">該怕的是誰  
+  <para style="s1" vid="MAT 10:25">該怕的是誰  
 </para>
-  <para style="r">（路12‧2－7）  
+  <para style="r" vid="MAT 10:25">（路12‧2－7）  
 </para>
   <para style="p"><verse number="26" style="v" sid="MAT 10:26"/>「所以，不要怕他們；因為掩蓋的事沒有不露出來的，隱藏的事沒有不被人知道的。  
 <verse eid="MAT 10:26"/><verse number="27" style="v" sid="MAT 10:27"/>我在暗中告訴你們的，你們要在明處說出來；你們耳中所聽的，要在房上宣揚出來。  
@@ -673,25 +673,25 @@
 <verse eid="MAT 10:29"/><verse number="30" style="v" sid="MAT 10:30"/>就是你們的頭髮也都被數過了。  
 <verse eid="MAT 10:30"/><verse number="31" style="v" sid="MAT 10:31"/>所以，不要懼怕，你們比許多麻雀還貴重！」   
 <verse eid="MAT 10:31"/></para>
-  <para style="s1">在人的面前承認基督  
+  <para style="s1" vid="MAT 10:31">在人的面前承認基督  
 </para>
-  <para style="r">（路12‧8－9）  
+  <para style="r" vid="MAT 10:31">（路12‧8－9）  
 </para>
   <para style="p"><verse number="32" style="v" sid="MAT 10:32"/>「凡在人面前認我的，我在我天上的父面前也必認他；  
 <verse eid="MAT 10:32"/><verse number="33" style="v" sid="MAT 10:33"/>凡在人面前不認我的，我在我天上的父面前也必不認他。」   
 <verse eid="MAT 10:33"/></para>
-  <para style="s1">不是和平，而是刀劍  
+  <para style="s1" vid="MAT 10:33">不是和平，而是刀劍  
 </para>
-  <para style="r">（路12‧51－53；14‧26－27）  
+  <para style="r" vid="MAT 10:33">（路12‧51－53；14‧26－27）  
 </para>
   <para style="p"><verse number="34" style="v" sid="MAT 10:34"/>「你們不要想我來是叫地上太平；我來並不是叫地上太平，乃是叫地上動刀兵。  
 <verse eid="MAT 10:34"/><verse number="35" style="v" sid="MAT 10:35"/>因為我來是叫  
 </para>
-  <para style="q1">人與父親生疏，  
+  <para style="q1" vid="MAT 10:35">人與父親生疏，  
 </para>
-  <para style="q1">女兒與母親生疏，  
+  <para style="q1" vid="MAT 10:35">女兒與母親生疏，  
 </para>
-  <para style="q1">媳婦與婆婆生疏。   
+  <para style="q1" vid="MAT 10:35">媳婦與婆婆生疏。   
 <verse eid="MAT 10:35"/></para>
   <para style="q1"><verse number="36" style="v" sid="MAT 10:36"/>人的仇敵就是自己家裏的人。   
 <verse eid="MAT 10:36"/></para>
@@ -699,21 +699,21 @@
 <verse eid="MAT 10:37"/><verse number="38" style="v" sid="MAT 10:38"/>不背着他的十字架跟從我的，也不配作我的門徒。  
 <verse eid="MAT 10:38"/><verse number="39" style="v" sid="MAT 10:39"/>得着生命的，將要失喪生命；為我失喪生命的，將要得着生命。」   
 <verse eid="MAT 10:39"/></para>
-  <para style="s1">論報賞  
+  <para style="s1" vid="MAT 10:39">論報賞  
 </para>
-  <para style="r">（可9‧41）  
+  <para style="r" vid="MAT 10:39">（可9‧41）  
 </para>
   <para style="p"><verse number="40" style="v" sid="MAT 10:40"/>「人接待你們就是接待我；接待我就是接待那差我來的。  
 <verse eid="MAT 10:40"/><verse number="41" style="v" sid="MAT 10:41"/>人因為先知的名接待先知，必得先知所得的賞賜；人因為義人的名接待義人，必得義人所得的賞賜。  
 <verse eid="MAT 10:41"/><verse number="42" style="v" sid="MAT 10:42"/>無論何人，因為門徒的名，只把一杯涼水給這小子裏的一個喝，我實在告訴你們，這人不能不得賞賜。」   
-<verse eid="MAT 10:42"/><verse eid="MAT 10:42"/></para>
+<verse eid="MAT 10:42"/></para>
   <chapter eid="MAT 10"/>
   <chapter number="11" style="c" sid="MAT 11"/>
   <para style="p"><verse number="1" style="v" sid="MAT 11:1"/>耶穌吩咐完了十二個門徒，就離開那裏，往各城去傳道、教訓人。   
 <verse eid="MAT 11:1"/></para>
-  <para style="s1">施洗約翰的門徒來見耶穌  
+  <para style="s1" vid="MAT 11:1">施洗約翰的門徒來見耶穌  
 </para>
-  <para style="r">（路7‧18－35）  
+  <para style="r" vid="MAT 11:1">（路7‧18－35）  
 </para>
   <para style="p"><verse number="2" style="v" sid="MAT 11:2"/><char style="pn" closed="true">約翰</char>在監裏聽見基督所做的事，就打發<char style="add" closed="true">兩個</char>門徒去，  
 <verse eid="MAT 11:2"/><verse number="3" style="v" sid="MAT 11:3"/>問他說：「那將要來的是你嗎？還是我們等候別人呢？」  
@@ -733,18 +733,18 @@
 <verse eid="MAT 11:16"/></para>
   <para style="p"><verse number="17" style="v" sid="MAT 11:17"/>我們向你們吹笛，  
 </para>
-  <para style="q1">你們不跳舞；  
+  <para style="q1" vid="MAT 11:17">你們不跳舞；  
 </para>
-  <para style="q1">我們向你們舉哀，  
+  <para style="q1" vid="MAT 11:17">我們向你們舉哀，  
 </para>
-  <para style="q1">你們不捶胸。   
+  <para style="q1" vid="MAT 11:17">你們不捶胸。   
 <verse eid="MAT 11:17"/></para>
   <para style="m"><verse number="18" style="v" sid="MAT 11:18"/><char style="pn" closed="true">約翰</char>來了，也不吃也不喝，人就說他是被鬼附着的；  
 <verse eid="MAT 11:18"/><verse number="19" style="v" sid="MAT 11:19"/>人子來了，也吃也喝，人又說他是貪食好酒的人，是稅吏和罪人的朋友。但智慧之子總以智慧為是 <note style="f" caller="-"> <char style="fr" closed="false">11:19 </char><char style="ft" closed="false">有古卷：但智慧在行為上就顯為是</char></note>。」   
 <verse eid="MAT 11:19"/></para>
-  <para style="s1">耶穌責備不悔改的城  
+  <para style="s1" vid="MAT 11:19">耶穌責備不悔改的城  
 </para>
-  <para style="r">（路10‧13－15）  
+  <para style="r" vid="MAT 11:19">（路10‧13－15）  
 </para>
   <para style="p"><verse number="20" style="v" sid="MAT 11:20"/>耶穌在諸城中行了許多異能，那些城的人終不悔改，就在那時候責備他們，說：  
 <verse eid="MAT 11:20"/><verse number="21" style="v" sid="MAT 11:21"/>「<char style="pn" closed="true">哥拉汛</char>哪，你有禍了！<char style="pn" closed="true">伯賽大</char>啊，你有禍了！因為在你們中間所行的異能，若行在<char style="pn" closed="true">泰爾</char>、<char style="pn" closed="true">西頓</char>，他們早已披麻蒙灰悔改了。  
@@ -752,9 +752,9 @@
 <verse eid="MAT 11:22"/><verse number="23" style="v" sid="MAT 11:23"/><char style="pn" closed="true">迦百農</char>啊，你已經升到天上<note style="f" caller="-"> <char style="fr" closed="false">11:23 </char><char style="ft" closed="false">或譯：你將要升到天上嗎</char></note>，將來必墜落陰間；因為在你那裏所行的異能，若行在<char style="pn" closed="true">所多瑪</char>，它還可以存到今日。  
 <verse eid="MAT 11:23"/><verse number="24" style="v" sid="MAT 11:24"/>但我告訴你們，當審判的日子，<char style="pn" closed="true">所多瑪</char>所受的，比你還容易受呢！」   
 <verse eid="MAT 11:24"/></para>
-  <para style="s1">到我這裏來  
+  <para style="s1" vid="MAT 11:24">到我這裏來  
 </para>
-  <para style="r">（路10‧21－22）  
+  <para style="r" vid="MAT 11:24">（路10‧21－22）  
 </para>
   <para style="p"><verse number="25" style="v" sid="MAT 11:25"/>那時，耶穌說：「父啊，天地的主，我感謝你！因為你將這些事向聰明通達人就藏起來，向嬰孩就顯出來。  
 <verse eid="MAT 11:25"/><verse number="26" style="v" sid="MAT 11:26"/>父啊，是的，因為你的美意本是如此。  
@@ -762,7 +762,7 @@
 <verse eid="MAT 11:27"/><verse number="28" style="v" sid="MAT 11:28"/>凡勞苦擔重擔的人可以到我這裏來，我就使你們得安息。  
 <verse eid="MAT 11:28"/><verse number="29" style="v" sid="MAT 11:29"/>我心裏柔和謙卑，你們當負我的軛，學我的樣式；這樣，你們心裏就必得享安息。  
 <verse eid="MAT 11:29"/><verse number="30" style="v" sid="MAT 11:30"/>因為我的軛是容易的，我的擔子是輕省的。」   
-<verse eid="MAT 11:30"/><verse eid="MAT 11:30"/></para>
+<verse eid="MAT 11:30"/></para>
   <chapter eid="MAT 11"/>
   <chapter number="12" style="c" sid="MAT 12"/>
   <para style="s1">安息日的問題  
@@ -778,9 +778,9 @@
 <verse eid="MAT 12:6"/><verse number="7" style="v" sid="MAT 12:7"/>『我喜愛憐恤，不喜愛祭祀。』你們若明白這話的意思，就不將無罪的當作有罪的了。  
 <verse eid="MAT 12:7"/><verse number="8" style="v" sid="MAT 12:8"/>因為人子是安息日的主。」   
 <verse eid="MAT 12:8"/></para>
-  <para style="s1">治好枯乾了一隻手的人  
+  <para style="s1" vid="MAT 12:8">治好枯乾了一隻手的人  
 </para>
-  <para style="r">（可3‧1－6；路6‧6－11）  
+  <para style="r" vid="MAT 12:8">（可3‧1－6；路6‧6－11）  
 </para>
   <para style="p"><verse number="9" style="v" sid="MAT 12:9"/>耶穌離開那地方，進了一個會堂。  
 <verse eid="MAT 12:9"/><verse number="10" style="v" sid="MAT 12:10"/>那裏有一個人枯乾了一隻手。有人問耶穌說：「安息日治病可以不可以？」意思是要控告他。  
@@ -789,7 +789,7 @@
 <verse eid="MAT 12:12"/><verse number="13" style="v" sid="MAT 12:13"/>於是對那人說：「伸出手來！」他把手一伸，手就復了原，和那隻手一樣。  
 <verse eid="MAT 12:13"/><verse number="14" style="v" sid="MAT 12:14"/>法利賽人出去，商議怎樣可以除滅耶穌。   
 <verse eid="MAT 12:14"/></para>
-  <para style="s1">上帝所揀選的僕人  
+  <para style="s1" vid="MAT 12:14">上帝所揀選的僕人  
 </para>
   <para style="p"><verse number="15" style="v" sid="MAT 12:15"/>耶穌知道了，就離開那裏，有許多人跟着他。他把其中有病的人都治好了；  
 <verse eid="MAT 12:15"/><verse number="16" style="v" sid="MAT 12:16"/>又囑咐他們，不要給他傳名。  
@@ -797,27 +797,27 @@
 <verse eid="MAT 12:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="MAT 12:18"/>看哪！我的僕人，  
 </para>
-  <para style="q1">我所揀選、所親愛、心裏所喜悅的，  
+  <para style="q1" vid="MAT 12:18">我所揀選、所親愛、心裏所喜悅的，  
 </para>
-  <para style="q1">我要將我的靈賜給他；  
+  <para style="q1" vid="MAT 12:18">我要將我的靈賜給他；  
 </para>
-  <para style="q1">他必將公理傳給外邦。   
+  <para style="q1" vid="MAT 12:18">他必將公理傳給外邦。   
 <verse eid="MAT 12:18"/></para>
   <para style="q1"><verse number="19" style="v" sid="MAT 12:19"/>他不爭競，不喧嚷；  
 </para>
-  <para style="q1">街上也沒有人聽見他的聲音。   
+  <para style="q1" vid="MAT 12:19">街上也沒有人聽見他的聲音。   
 <verse eid="MAT 12:19"/></para>
   <para style="q1"><verse number="20" style="v" sid="MAT 12:20"/>壓傷的蘆葦，他不折斷；  
 </para>
-  <para style="q1">將殘的燈火，他不吹滅；  
+  <para style="q1" vid="MAT 12:20">將殘的燈火，他不吹滅；  
 </para>
-  <para style="q1">等他施行公理，叫公理得勝。   
+  <para style="q1" vid="MAT 12:20">等他施行公理，叫公理得勝。   
 <verse eid="MAT 12:20"/></para>
   <para style="q1"><verse number="21" style="v" sid="MAT 12:21"/>外邦人都要仰望他的名。   
 <verse eid="MAT 12:21"/></para>
-  <para style="s1">耶穌和別西卜  
+  <para style="s1" vid="MAT 12:21">耶穌和別西卜  
 </para>
-  <para style="r">（可3‧20－30；路11‧14－23）  
+  <para style="r" vid="MAT 12:21">（可3‧20－30；路11‧14－23）  
 </para>
   <para style="p"><verse number="22" style="v" sid="MAT 12:22"/>當下，有人將一個被鬼附着、又瞎又啞的人帶到耶穌那裏，耶穌就醫治他，甚至那啞巴又能說話，又能看見。  
 <verse eid="MAT 12:22"/><verse number="23" style="v" sid="MAT 12:23"/>眾人都驚奇，說：「這不是<char style="pn" closed="true">大衛</char>的子孫嗎？」  
@@ -831,9 +831,9 @@
 <verse eid="MAT 12:30"/><verse number="31" style="v" sid="MAT 12:31"/>所以我告訴你們：「人一切的罪和褻瀆的話都可得赦免，惟獨褻瀆聖靈，總不得赦免。  
 <verse eid="MAT 12:31"/><verse number="32" style="v" sid="MAT 12:32"/>凡說話干犯人子的，還可得赦免；惟獨說話干犯聖靈的，今世來世總不得赦免。」   
 <verse eid="MAT 12:32"/></para>
-  <para style="s1">樹和果子  
+  <para style="s1" vid="MAT 12:32">樹和果子  
 </para>
-  <para style="r">（路6‧43－45）  
+  <para style="r" vid="MAT 12:32">（路6‧43－45）  
 </para>
   <para style="p"><verse number="33" style="v" sid="MAT 12:33"/>「你們或以為樹好，果子也好；樹壞，果子也壞；因為看果子就可以知道樹。  
 <verse eid="MAT 12:33"/><verse number="34" style="v" sid="MAT 12:34"/>毒蛇的種類！你們既是惡人，怎能說出好話來呢？因為心裏所充滿的，口裏就說出來。  
@@ -841,9 +841,9 @@
 <verse eid="MAT 12:35"/><verse number="36" style="v" sid="MAT 12:36"/>我又告訴你們，凡人所說的閒話，當審判的日子，必要句句供出來；  
 <verse eid="MAT 12:36"/><verse number="37" style="v" sid="MAT 12:37"/>因為要憑你的話定你為義，也要憑你的話定你有罪。」   
 <verse eid="MAT 12:37"/></para>
-  <para style="s1">要求神蹟  
+  <para style="s1" vid="MAT 12:37">要求神蹟  
 </para>
-  <para style="r">（可8‧11－12；路11‧29－32）  
+  <para style="r" vid="MAT 12:37">（可8‧11－12；路11‧29－32）  
 </para>
   <para style="p"><verse number="38" style="v" sid="MAT 12:38"/>當時，有幾個文士和法利賽人對耶穌說：「夫子，我們願意你顯個神蹟給我們看。」  
 <verse eid="MAT 12:38"/><verse number="39" style="v" sid="MAT 12:39"/>耶穌回答說：「一個邪惡淫亂的世代求看神蹟，除了先知<char style="pn" closed="true">約拿</char>的神蹟以外，再沒有神蹟給他們看。  
@@ -851,24 +851,24 @@
 <verse eid="MAT 12:40"/><verse number="41" style="v" sid="MAT 12:41"/>當審判的時候，<char style="pn" closed="true">尼尼微</char>人要起來定這世代的罪，因為<char style="pn" closed="true">尼尼微</char>人聽了<char style="pn" closed="true">約拿</char>所傳的就悔改了。看哪，在這裏有一人比<char style="pn" closed="true">約拿</char>更大！  
 <verse eid="MAT 12:41"/><verse number="42" style="v" sid="MAT 12:42"/>當審判的時候，南方的女王要起來定這世代的罪； 因為她從地極而來，要聽<char style="pn" closed="true">所羅門</char>的智慧話。看哪，在這裏有一人比<char style="pn" closed="true">所羅門</char>更大！」   
 <verse eid="MAT 12:42"/></para>
-  <para style="s1">污鬼回來  
+  <para style="s1" vid="MAT 12:42">污鬼回來  
 </para>
-  <para style="r">（路11‧24－26）  
+  <para style="r" vid="MAT 12:42">（路11‧24－26）  
 </para>
   <para style="p"><verse number="43" style="v" sid="MAT 12:43"/>「污鬼離了人身，就在無水之地過來過去，尋求安歇<char style="add" closed="true">之處</char>，卻尋不着。  
 <verse eid="MAT 12:43"/><verse number="44" style="v" sid="MAT 12:44"/>於是說：『我要回到我所出來的屋裏去。』到了，就看見裏面空閒，打掃乾淨，修飾好了，  
 <verse eid="MAT 12:44"/><verse number="45" style="v" sid="MAT 12:45"/>便去另帶了七個比自己更惡的鬼來，都進去住在那裏。那人末後的景況比先前更不好了。這邪惡的世代也要如此。」   
 <verse eid="MAT 12:45"/></para>
-  <para style="s1">耶穌的母親和兄弟們  
+  <para style="s1" vid="MAT 12:45">耶穌的母親和兄弟們  
 </para>
-  <para style="r">（可3‧31－35；路8‧19－21）  
+  <para style="r" vid="MAT 12:45">（可3‧31－35；路8‧19－21）  
 </para>
   <para style="p"><verse number="46" style="v" sid="MAT 12:46"/>耶穌還對眾人說話的時候，不料他母親和他弟兄站在外邊，要與他說話。  
 <verse eid="MAT 12:46"/><verse number="47" style="v" sid="MAT 12:47"/>有人告訴他說：「看哪，你母親和你弟兄站在外邊，要與你說話。」  
 <verse eid="MAT 12:47"/><verse number="48" style="v" sid="MAT 12:48"/>他卻回答那人說：「誰是我的母親？誰是我的弟兄？」  
 <verse eid="MAT 12:48"/><verse number="49" style="v" sid="MAT 12:49"/>就伸手指着門徒，說：「看哪，我的母親，我的弟兄。  
 <verse eid="MAT 12:49"/><verse number="50" style="v" sid="MAT 12:50"/>凡遵行我天父旨意的人，就是我的弟兄姊妹和母親了。」   
-<verse eid="MAT 12:50"/><verse eid="MAT 12:50"/></para>
+<verse eid="MAT 12:50"/></para>
   <chapter eid="MAT 12"/>
   <chapter number="13" style="c" sid="MAT 13"/>
   <para style="s1">撒種的比喻  
@@ -885,9 +885,9 @@
 <verse eid="MAT 13:7"/><verse number="8" style="v" sid="MAT 13:8"/>又有落在好土裏的，就結實，有一百倍的，有六十倍的，有三十倍的。  
 <verse eid="MAT 13:8"/><verse number="9" style="v" sid="MAT 13:9"/>有耳<char style="add" closed="true">可聽</char>的，就應當聽！」   
 <verse eid="MAT 13:9"/></para>
-  <para style="s1">用比喻的目的  
+  <para style="s1" vid="MAT 13:9">用比喻的目的  
 </para>
-  <para style="r">（可4‧10－12；路8‧9－10）  
+  <para style="r" vid="MAT 13:9">（可4‧10－12；路8‧9－10）  
 </para>
   <para style="p"><verse number="10" style="v" sid="MAT 13:10"/>門徒進前來，問耶穌說：「對眾人講話，為甚麼用比喻呢？」  
 <verse eid="MAT 13:10"/><verse number="11" style="v" sid="MAT 13:11"/>耶穌回答說：「因為天國的奧祕只叫你們知道，不叫他們知道。  
@@ -895,30 +895,30 @@
 <verse eid="MAT 13:12"/><verse number="13" style="v" sid="MAT 13:13"/>所以我用比喻對他們講，是因他們看也看不見，聽也聽不見，也不明白。  
 <verse eid="MAT 13:13"/><verse number="14" style="v" sid="MAT 13:14"/>在他們身上，正應了<char style="pn" closed="true">以賽亞</char>的預言，說：  
 </para>
-  <para style="q1">你們聽是要聽見，卻不明白；  
+  <para style="q1" vid="MAT 13:14">你們聽是要聽見，卻不明白；  
 </para>
-  <para style="q1">看是要看見，卻不曉得；   
+  <para style="q1" vid="MAT 13:14">看是要看見，卻不曉得；   
 <verse eid="MAT 13:14"/></para>
   <para style="q1"><verse number="15" style="v" sid="MAT 13:15"/>因為這百姓油蒙了心，  
 </para>
-  <para style="q1">耳朵發沉，  
+  <para style="q1" vid="MAT 13:15">耳朵發沉，  
 </para>
-  <para style="q1">眼睛閉着，  
+  <para style="q1" vid="MAT 13:15">眼睛閉着，  
 </para>
-  <para style="q1">恐怕眼睛看見，  
+  <para style="q1" vid="MAT 13:15">恐怕眼睛看見，  
 </para>
-  <para style="q1">耳朵聽見，  
+  <para style="q1" vid="MAT 13:15">耳朵聽見，  
 </para>
-  <para style="q1">心裏明白，回轉過來，  
+  <para style="q1" vid="MAT 13:15">心裏明白，回轉過來，  
 </para>
-  <para style="q1">我就醫治他們。   
+  <para style="q1" vid="MAT 13:15">我就醫治他們。   
 <verse eid="MAT 13:15"/></para>
   <para style="p"><verse number="16" style="v" sid="MAT 13:16"/>「但你們的眼睛是有福的，因為看見了；你們的耳朵也是有福的，因為聽見了。  
 <verse eid="MAT 13:16"/><verse number="17" style="v" sid="MAT 13:17"/>我實在告訴你們，從前有許多先知和義人要看你們所看的，卻沒有看見，要聽你們所聽的，卻沒有聽見。」   
 <verse eid="MAT 13:17"/></para>
-  <para style="s1">解明撒種的比喻  
+  <para style="s1" vid="MAT 13:17">解明撒種的比喻  
 </para>
-  <para style="r">（可4‧13－20；路8‧11－15）  
+  <para style="r" vid="MAT 13:17">（可4‧13－20；路8‧11－15）  
 </para>
   <para style="p"><verse number="18" style="v" sid="MAT 13:18"/>「所以，你們當聽這撒種的比喻。  
 <verse eid="MAT 13:18"/><verse number="19" style="v" sid="MAT 13:19"/>凡聽見天國道理不明白的，那惡者就來，把所撒在他心裏的奪了去；這就是撒在路旁的了。  
@@ -927,7 +927,7 @@
 <verse eid="MAT 13:21"/><verse number="22" style="v" sid="MAT 13:22"/>撒在荊棘裏的，就是人聽了道，後來有世上的思慮、錢財的迷惑把道擠住了，不能結實。  
 <verse eid="MAT 13:22"/><verse number="23" style="v" sid="MAT 13:23"/>撒在好地上的，就是人聽道明白了，後來結實，有一百倍的，有六十倍的，有三十倍的。」   
 <verse eid="MAT 13:23"/></para>
-  <para style="s1">稗子的比喻  
+  <para style="s1" vid="MAT 13:23">稗子的比喻  
 </para>
   <para style="p"><verse number="24" style="v" sid="MAT 13:24"/>耶穌又設個比喻對他們說：「天國好像人撒好種在田裏，  
 <verse eid="MAT 13:24"/><verse number="25" style="v" sid="MAT 13:25"/>及至人睡覺的時候，有仇敵來，將稗子撒在麥子裏就走了。  
@@ -937,26 +937,26 @@
 <verse eid="MAT 13:28"/><verse number="29" style="v" sid="MAT 13:29"/>主人說：『不必，恐怕薅稗子，連麥子也拔出來。  
 <verse eid="MAT 13:29"/><verse number="30" style="v" sid="MAT 13:30"/>容這兩樣一齊長，等着收割。當收割的時候，我要對收割的人說，先將稗子薅出來，捆成捆，留着燒；惟有麥子要收在倉裏。』」   
 <verse eid="MAT 13:30"/></para>
-  <para style="s1">芥菜種和麵酵的比喻  
+  <para style="s1" vid="MAT 13:30">芥菜種和麵酵的比喻  
 </para>
-  <para style="r">（可4‧30－32；路13‧18－21）  
+  <para style="r" vid="MAT 13:30">（可4‧30－32；路13‧18－21）  
 </para>
   <para style="p"><verse number="31" style="v" sid="MAT 13:31"/>他又設個比喻對他們說：「天國好像一粒芥菜種，有人拿去種在田裏。  
 <verse eid="MAT 13:31"/><verse number="32" style="v" sid="MAT 13:32"/>這原是百種裏最小的，等到長起來，卻比各樣的菜都大，且成了樹，天上的飛鳥來宿在它的枝上。」  
 <verse eid="MAT 13:32"/><verse number="33" style="v" sid="MAT 13:33"/>他又對他們講個比喻說：「天國好像麵酵，有婦人拿來，藏在三斗麵裏，直等全團都發起來。」   
 <verse eid="MAT 13:33"/></para>
-  <para style="s1">用比喻的原因  
+  <para style="s1" vid="MAT 13:33">用比喻的原因  
 </para>
-  <para style="r">（可4‧33－34）  
+  <para style="r" vid="MAT 13:33">（可4‧33－34）  
 </para>
   <para style="p"><verse number="34" style="v" sid="MAT 13:34"/>這都是耶穌用比喻對眾人說的話；若不用比喻，就不對他們說甚麼。  
 <verse eid="MAT 13:34"/><verse number="35" style="v" sid="MAT 13:35"/>這是要應驗先知的話，說：  
 </para>
-  <para style="q1">我要開口用比喻，  
+  <para style="q1" vid="MAT 13:35">我要開口用比喻，  
 </para>
-  <para style="q1">把創世以來所隱藏的事發明出來。   
+  <para style="q1" vid="MAT 13:35">把創世以來所隱藏的事發明出來。   
 <verse eid="MAT 13:35"/></para>
-  <para style="s1">解明稗子的比喻  
+  <para style="s1" vid="MAT 13:35">解明稗子的比喻  
 </para>
   <para style="p"><verse number="36" style="v" sid="MAT 13:36"/>當下，耶穌離開眾人，進了房子。他的門徒進前來，說：「請把田間稗子的比喻講給我們聽。」  
 <verse eid="MAT 13:36"/><verse number="37" style="v" sid="MAT 13:37"/>他回答說：「那撒好種的就是人子；  
@@ -967,7 +967,7 @@
 <verse eid="MAT 13:41"/><verse number="42" style="v" sid="MAT 13:42"/>丟在火爐裏；在那裏必要哀哭切齒了。  
 <verse eid="MAT 13:42"/><verse number="43" style="v" sid="MAT 13:43"/>那時，義人在他們父的國裏，要發出光來，像太陽一樣。有耳<char style="add" closed="true">可聽</char>的，就應當聽！」   
 <verse eid="MAT 13:43"/></para>
-  <para style="s1">藏寶、尋珠、撒網的比喻  
+  <para style="s1" vid="MAT 13:43">藏寶、尋珠、撒網的比喻  
 </para>
   <para style="p"><verse number="44" style="v" sid="MAT 13:44"/>「天國好像寶貝藏在地裏，人遇見了就把它藏起來，歡歡喜喜地去變賣一切所有的，買這塊地。  
 <verse eid="MAT 13:44"/><verse number="45" style="v" sid="MAT 13:45"/>天國又好像買賣人尋找好珠子，  
@@ -977,14 +977,14 @@
 <verse eid="MAT 13:48"/><verse number="49" style="v" sid="MAT 13:49"/>世界的末了也要這樣。天使要出來，從義人中把惡人分別出來，  
 <verse eid="MAT 13:49"/><verse number="50" style="v" sid="MAT 13:50"/>丟在火爐裏；在那裏必要哀哭切齒了。」   
 <verse eid="MAT 13:50"/></para>
-  <para style="s1">新舊的東西  
+  <para style="s1" vid="MAT 13:50">新舊的東西  
 </para>
   <para style="p"><verse number="51" style="v" sid="MAT 13:51"/><char style="add" closed="true">耶穌說</char>：「這一切的話你們都明白了嗎？」他們說：「我們明白了。」  
 <verse eid="MAT 13:51"/><verse number="52" style="v" sid="MAT 13:52"/>他說：「凡文士受教作天國的門徒，就像一個家主從他庫裏拿出新舊的東西來。」   
 <verse eid="MAT 13:52"/></para>
-  <para style="s1">拿撒勒人厭棄耶穌  
+  <para style="s1" vid="MAT 13:52">拿撒勒人厭棄耶穌  
 </para>
-  <para style="r">（可6‧1－6；路4‧16－30）  
+  <para style="r" vid="MAT 13:52">（可6‧1－6；路4‧16－30）  
 </para>
   <para style="p"><verse number="53" style="v" sid="MAT 13:53"/>耶穌說完了這些比喻，就離開那裏，  
 <verse eid="MAT 13:53"/><verse number="54" style="v" sid="MAT 13:54"/>來到自己的家鄉，在會堂裏教訓人，甚至他們都希奇，說：「這人從哪裏有這等智慧和異能呢？  
@@ -992,7 +992,7 @@
 <verse eid="MAT 13:55"/><verse number="56" style="v" sid="MAT 13:56"/>他妹妹們不是都在我們這裏嗎？這人從哪裏有這一切的事呢？」  
 <verse eid="MAT 13:56"/><verse number="57" style="v" sid="MAT 13:57"/>他們就厭棄他<note style="f" caller="-"> <char style="fr" closed="false">13:57 </char><char style="ft" closed="false">厭棄他：原文是因他跌倒</char></note>。耶穌對他們說：「大凡先知，除了本地本家之外，沒有不被人尊敬的。」  
 <verse eid="MAT 13:57"/><verse number="58" style="v" sid="MAT 13:58"/>耶穌因為他們不信，就在那裏不多行異能了。   
-<verse eid="MAT 13:58"/><verse eid="MAT 13:58"/></para>
+<verse eid="MAT 13:58"/></para>
   <chapter eid="MAT 13"/>
   <chapter number="14" style="c" sid="MAT 14"/>
   <para style="s1">施洗約翰的死  
@@ -1012,9 +1012,9 @@
 <verse eid="MAT 14:10"/><verse number="11" style="v" sid="MAT 14:11"/>把頭放在盤子裏，拿來給了女子；女子拿去給她母親。  
 <verse eid="MAT 14:11"/><verse number="12" style="v" sid="MAT 14:12"/><char style="pn" closed="true">約翰</char>的門徒來，把屍首領去埋葬了，就去告訴耶穌。   
 <verse eid="MAT 14:12"/></para>
-  <para style="s1">耶穌給五千人吃飽  
+  <para style="s1" vid="MAT 14:12">耶穌給五千人吃飽  
 </para>
-  <para style="r">（可6‧30－44；路9‧10－17；約6‧1－14）  
+  <para style="r" vid="MAT 14:12">（可6‧30－44；路9‧10－17；約6‧1－14）  
 </para>
   <para style="p"><verse number="13" style="v" sid="MAT 14:13"/>耶穌聽見了，就上船從那裏獨自退到野地裏去。眾人聽見，就從各城裏步行跟隨他。  
 <verse eid="MAT 14:13"/><verse number="14" style="v" sid="MAT 14:14"/>耶穌出來，見有許多的人，就憐憫他們，治好了他們的病人。  
@@ -1026,9 +1026,9 @@
 <verse eid="MAT 14:19"/><verse number="20" style="v" sid="MAT 14:20"/>他們都吃，並且吃飽了，把剩下的零碎收拾起來，裝滿了十二個籃子。  
 <verse eid="MAT 14:20"/><verse number="21" style="v" sid="MAT 14:21"/>吃的人，除了婦女孩子，約有五千。   
 <verse eid="MAT 14:21"/></para>
-  <para style="s1">耶穌在海面上行走  
+  <para style="s1" vid="MAT 14:21">耶穌在海面上行走  
 </para>
-  <para style="r">（可6‧45－52；約6‧15－21）  
+  <para style="r" vid="MAT 14:21">（可6‧45－52；約6‧15－21）  
 </para>
   <para style="p"><verse number="22" style="v" sid="MAT 14:22"/>耶穌隨即催門徒上船，先渡到那邊去，等他叫眾人散開。  
 <verse eid="MAT 14:22"/><verse number="23" style="v" sid="MAT 14:23"/>散了眾人以後，他就獨自上山去禱告。到了晚上，只有他一人在那裏。  
@@ -1043,14 +1043,14 @@
 <verse eid="MAT 14:31"/><verse number="32" style="v" sid="MAT 14:32"/>他們上了船，風就住了。  
 <verse eid="MAT 14:32"/><verse number="33" style="v" sid="MAT 14:33"/>在船上的人都拜他，說：「你真是上帝的兒子了。」   
 <verse eid="MAT 14:33"/></para>
-  <para style="s1">治好革尼撒勒的病人  
+  <para style="s1" vid="MAT 14:33">治好革尼撒勒的病人  
 </para>
-  <para style="r">（可6‧53－56）  
+  <para style="r" vid="MAT 14:33">（可6‧53－56）  
 </para>
   <para style="p"><verse number="34" style="v" sid="MAT 14:34"/>他們過了<char style="add" closed="true">海</char>，來到<char style="pn" closed="true">革尼撒勒</char>地方。  
 <verse eid="MAT 14:34"/><verse number="35" style="v" sid="MAT 14:35"/>那裏的人一認出是耶穌，就打發人到周圍地方去，把所有的病人帶到他那裏，  
 <verse eid="MAT 14:35"/><verse number="36" style="v" sid="MAT 14:36"/>只求耶穌准他們摸他的衣裳繸子；摸着的人就都好了。   
-<verse eid="MAT 14:36"/><verse eid="MAT 14:36"/></para>
+<verse eid="MAT 14:36"/></para>
   <chapter eid="MAT 14"/>
   <chapter number="15" style="c" sid="MAT 15"/>
   <para style="s1">古人的傳統  
@@ -1067,11 +1067,11 @@
 <verse eid="MAT 15:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="MAT 15:8"/>這百姓用嘴唇尊敬我，  
 </para>
-  <para style="q1">心卻遠離我；   
+  <para style="q1" vid="MAT 15:8">心卻遠離我；   
 <verse eid="MAT 15:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="MAT 15:9"/>他們將人的吩咐當作道理教導人，  
 </para>
-  <para style="q1">所以拜我也是枉然。」   
+  <para style="q1" vid="MAT 15:9">所以拜我也是枉然。」   
 <verse eid="MAT 15:9"/></para>
   <para style="p"><verse number="10" style="v" sid="MAT 15:10"/>耶穌就叫了眾人來，對他們說：「你們要聽，也要明白。  
 <verse eid="MAT 15:10"/><verse number="11" style="v" sid="MAT 15:11"/>入口的不能污穢人，出口的乃能污穢人。」  
@@ -1085,9 +1085,9 @@
 <verse eid="MAT 15:18"/><verse number="19" style="v" sid="MAT 15:19"/>因為從心裏發出來的，有惡念、凶殺、姦淫、苟合、偷盜、妄證、謗讟。  
 <verse eid="MAT 15:19"/><verse number="20" style="v" sid="MAT 15:20"/>這都是污穢人的；至於不洗手吃飯，那卻不污穢人。」   
 <verse eid="MAT 15:20"/></para>
-  <para style="s1">迦南婦人的信心  
+  <para style="s1" vid="MAT 15:20">迦南婦人的信心  
 </para>
-  <para style="r">（可7‧24－30）  
+  <para style="r" vid="MAT 15:20">（可7‧24－30）  
 </para>
   <para style="p"><verse number="21" style="v" sid="MAT 15:21"/>耶穌離開那裏，退到<char style="pn" closed="true">泰爾</char>、<char style="pn" closed="true">西頓</char>的境內去。  
 <verse eid="MAT 15:21"/><verse number="22" style="v" sid="MAT 15:22"/>有一個<char style="pn" closed="true">迦南</char>婦人，從那地方出來，喊着說：「主啊，<char style="pn" closed="true">大衛</char>的子孫，可憐我！我女兒被鬼附得甚苦。」  
@@ -1098,15 +1098,15 @@
 <verse eid="MAT 15:26"/><verse number="27" style="v" sid="MAT 15:27"/>婦人說：「主啊，不錯；但是狗也吃牠主人桌子上掉下來的碎渣兒。」  
 <verse eid="MAT 15:27"/><verse number="28" style="v" sid="MAT 15:28"/>耶穌說：「婦人，你的信心是大的！照你所要的，給你成全了吧。」從那時候，她女兒就好了。   
 <verse eid="MAT 15:28"/></para>
-  <para style="s1">治好許多病人  
+  <para style="s1" vid="MAT 15:28">治好許多病人  
 </para>
   <para style="p"><verse number="29" style="v" sid="MAT 15:29"/>耶穌離開那地方，來到靠近<char style="pn" closed="true">加利利</char>的海邊，就上山坐下。  
 <verse eid="MAT 15:29"/><verse number="30" style="v" sid="MAT 15:30"/>有許多人到他那裏，帶着瘸子、瞎子、啞巴、有殘疾的，和好些別的病人，都放在他腳前；他就治好了他們。  
 <verse eid="MAT 15:30"/><verse number="31" style="v" sid="MAT 15:31"/>甚至眾人都希奇；因為看見啞巴說話，殘疾的痊癒，瘸子行走，瞎子看見，他們就歸榮耀給<char style="pn" closed="true">以色列</char>的上帝。   
 <verse eid="MAT 15:31"/></para>
-  <para style="s1">耶穌給四千人吃飽  
+  <para style="s1" vid="MAT 15:31">耶穌給四千人吃飽  
 </para>
-  <para style="r">（可8‧1－10）  
+  <para style="r" vid="MAT 15:31">（可8‧1－10）  
 </para>
   <para style="p"><verse number="32" style="v" sid="MAT 15:32"/>耶穌叫門徒來，說：「我憐憫這眾人；因為他們同我在這裏已經三天，也沒有吃的了。我不願意叫他們餓着回去，恐怕在路上困乏。」  
 <verse eid="MAT 15:32"/><verse number="33" style="v" sid="MAT 15:33"/>門徒說：「我們在這野地，哪裏有這麼多的餅叫這許多人吃飽呢？」  
@@ -1116,7 +1116,7 @@
 <verse eid="MAT 15:36"/><verse number="37" style="v" sid="MAT 15:37"/>眾人都吃，並且吃飽了，收拾剩下的零碎，裝滿了七個筐子。  
 <verse eid="MAT 15:37"/><verse number="38" style="v" sid="MAT 15:38"/>吃的人，除了婦女孩子，共有四千。  
 <verse eid="MAT 15:38"/><verse number="39" style="v" sid="MAT 15:39"/>耶穌叫眾人散去，就上船，來到<char style="pn" closed="true">馬加丹</char>的境界。   
-<verse eid="MAT 15:39"/><verse eid="MAT 15:39"/></para>
+<verse eid="MAT 15:39"/></para>
   <chapter eid="MAT 15"/>
   <chapter number="16" style="c" sid="MAT 16"/>
   <para style="s1">求主顯個神蹟  
@@ -1128,9 +1128,9 @@
 <verse eid="MAT 16:2"/><verse number="3" style="v" sid="MAT 16:3"/>早晨天發紅，又發黑，你們就說：『今日必有風雨。』你們知道分辨天上的氣色，倒不能分辨這時候的神蹟。  
 <verse eid="MAT 16:3"/><verse number="4" style="v" sid="MAT 16:4"/>一個邪惡淫亂的世代求神蹟，除了<char style="pn" closed="true">約拿</char>的神蹟以外，再沒有神蹟給他看。」耶穌就離開他們去了。   
 <verse eid="MAT 16:4"/></para>
-  <para style="s1">防備法利賽人和撒都該人的酵  
+  <para style="s1" vid="MAT 16:4">防備法利賽人和撒都該人的酵  
 </para>
-  <para style="r">（可8‧14－21）  
+  <para style="r" vid="MAT 16:4">（可8‧14－21）  
 </para>
   <para style="p"><verse number="5" style="v" sid="MAT 16:5"/>門徒渡到那邊去，忘了帶餅。  
 <verse eid="MAT 16:5"/><verse number="6" style="v" sid="MAT 16:6"/>耶穌對他們說：「你們要謹慎，防備法利賽人和撒都該人的酵。」  
@@ -1141,9 +1141,9 @@
 <verse eid="MAT 16:10"/><verse number="11" style="v" sid="MAT 16:11"/>我對你們說：『要防備法利賽人和撒都該人的酵』，這話不是指着餅說的，你們怎麼不明白呢？」  
 <verse eid="MAT 16:11"/><verse number="12" style="v" sid="MAT 16:12"/>門徒這才曉得他說的不是叫他們防備餅的酵，乃是防備法利賽人和撒都該人的教訓。   
 <verse eid="MAT 16:12"/></para>
-  <para style="s1">彼得認耶穌為基督  
+  <para style="s1" vid="MAT 16:12">彼得認耶穌為基督  
 </para>
-  <para style="r">（可8‧27－30；路9‧18－21）  
+  <para style="r" vid="MAT 16:12">（可8‧27－30；路9‧18－21）  
 </para>
   <para style="p"><verse number="13" style="v" sid="MAT 16:13"/>耶穌到了<char style="pn" closed="true">凱撒利亞‧腓立比</char>的境內，就問門徒說：「人說我－<note style="f" caller="-"> <char style="fr" closed="false">16:13 </char><char style="ft" closed="false">有古卷沒有我字</char></note>－人子是誰？」  
 <verse eid="MAT 16:13"/><verse number="14" style="v" sid="MAT 16:14"/>他們說：「有人說是施洗的<char style="pn" closed="true">約翰</char>；有人說是<char style="pn" closed="true">以利亞</char>；又有人說是<char style="pn" closed="true">耶利米</char>或是先知裏的一位。」  
@@ -1154,9 +1154,9 @@
 <verse eid="MAT 16:18"/><verse number="19" style="v" sid="MAT 16:19"/>我要把天國的鑰匙給你，凡你在地上所捆綁的，在天上也要捆綁；凡你在地上所釋放的，在天上也要釋放。」  
 <verse eid="MAT 16:19"/><verse number="20" style="v" sid="MAT 16:20"/>當下，耶穌囑咐門徒，不可對人說他是基督。   
 <verse eid="MAT 16:20"/></para>
-  <para style="s1">耶穌預言受難和復活  
+  <para style="s1" vid="MAT 16:20">耶穌預言受難和復活  
 </para>
-  <para style="r">（可8‧31－9‧1；路9‧22－27）  
+  <para style="r" vid="MAT 16:20">（可8‧31－9‧1；路9‧22－27）  
 </para>
   <para style="p"><verse number="21" style="v" sid="MAT 16:21"/>從此，耶穌才指示門徒，他必須上<char style="pn" closed="true">耶路撒冷</char>去，受長老、祭司長、文士許多的苦，並且被殺，第三日復活。  
 <verse eid="MAT 16:21"/><verse number="22" style="v" sid="MAT 16:22"/><char style="pn" closed="true">彼得</char>就拉着他，勸他說：「主啊，萬不可如此！這事必不臨到你身上。」  
@@ -1166,7 +1166,7 @@
 <verse eid="MAT 16:25"/><verse number="26" style="v" sid="MAT 16:26"/>人若賺得全世界，賠上自己的生命，有甚麼益處呢？人還能拿甚麼換生命呢？  
 <verse eid="MAT 16:26"/><verse number="27" style="v" sid="MAT 16:27"/>人子要在他父的榮耀裏，同着眾使者降臨；那時候，他要照各人的行為報應各人。  
 <verse eid="MAT 16:27"/><verse number="28" style="v" sid="MAT 16:28"/>我實在告訴你們，站在這裏的，有人在沒嘗死味以前必看見人子降臨在他的國裏。」   
-<verse eid="MAT 16:28"/><verse eid="MAT 16:28"/></para>
+<verse eid="MAT 16:28"/></para>
   <chapter eid="MAT 16"/>
   <chapter number="17" style="c" sid="MAT 17"/>
   <para style="s1">耶穌改變形像  
@@ -1187,9 +1187,9 @@
 <verse eid="MAT 17:11"/><verse number="12" style="v" sid="MAT 17:12"/>只是我告訴你們，<char style="pn" closed="true">以利亞</char>已經來了，人卻不認識他，竟任意待他。人子也將要這樣受他們的害。」  
 <verse eid="MAT 17:12"/><verse number="13" style="v" sid="MAT 17:13"/>門徒這才明白耶穌所說的是指着施洗的<char style="pn" closed="true">約翰</char>。   
 <verse eid="MAT 17:13"/></para>
-  <para style="s1">治好被鬼附身的孩子  
+  <para style="s1" vid="MAT 17:13">治好被鬼附身的孩子  
 </para>
-  <para style="r">（可9‧14－29；路9‧37－43）  
+  <para style="r" vid="MAT 17:13">（可9‧14－29；路9‧37－43）  
 </para>
   <para style="p"><verse number="14" style="v" sid="MAT 17:14"/>耶穌和門徒到了眾人那裏，有一個人來見耶穌，跪下，  
 <verse eid="MAT 17:14"/><verse number="15" style="v" sid="MAT 17:15"/>說：「主啊，憐憫我的兒子！他害癲癇的病很苦，屢次跌在火裏，屢次跌在水裏。  
@@ -1200,20 +1200,20 @@
 <verse eid="MAT 17:19"/><verse number="20" style="v" sid="MAT 17:20"/>耶穌說：「是因你們的信心小。我實在告訴你們，你們若有信心，像一粒芥菜種，就是對這座山說：『你從這邊挪到那邊』，它也必挪去；並且你們沒有一件不能做的事了。  
 <verse eid="MAT 17:20"/><verse number="21" style="v" sid="MAT 17:21"/>至於這一類的鬼，若不禱告、禁食，他就不出來 <note style="f" caller="-"> <char style="fr" closed="false">17:21 </char><char style="ft" closed="false">或譯：不能趕他出來</char></note>。」   
 <verse eid="MAT 17:21"/></para>
-  <para style="s1">耶穌第二次預言受難和復活  
+  <para style="s1" vid="MAT 17:21">耶穌第二次預言受難和復活  
 </para>
-  <para style="r">（可9‧30－32；路9‧43－45）  
+  <para style="r" vid="MAT 17:21">（可9‧30－32；路9‧43－45）  
 </para>
   <para style="p"><verse number="22" style="v" sid="MAT 17:22"/>他們還住在<char style="pn" closed="true">加利利</char>的時候，耶穌對門徒說：「人子將要被交在人手裏。  
 <verse eid="MAT 17:22"/><verse number="23" style="v" sid="MAT 17:23"/>他們要殺害他，第三日他要復活。」門徒就大大地憂愁。   
 <verse eid="MAT 17:23"/></para>
-  <para style="s1">繳納殿稅  
+  <para style="s1" vid="MAT 17:23">繳納殿稅  
 </para>
   <para style="p"><verse number="24" style="v" sid="MAT 17:24"/>到了<char style="pn" closed="true">迦百農</char>，有收丁稅的人來見<char style="pn" closed="true">彼得</char>，說：「你們的先生不納丁稅<note style="f" caller="-"> <char style="fr" closed="false">17:24 </char><char style="ft" closed="false">丁稅約有半塊錢</char></note>嗎？」  
 <verse eid="MAT 17:24"/><verse number="25" style="v" sid="MAT 17:25"/><char style="pn" closed="true">彼得</char>說：「納。」他進了屋子，耶穌先向他說：「<char style="pn" closed="true">西門</char>，你的意思如何？世上的君王向誰征收關稅、丁稅？是向自己的兒子呢？是向外人呢？」  
 <verse eid="MAT 17:25"/><verse number="26" style="v" sid="MAT 17:26"/><char style="pn" closed="true">彼得</char>說：「是向外人。」耶穌說：「既然如此，兒子就可以免稅了。  
 <verse eid="MAT 17:26"/><verse number="27" style="v" sid="MAT 17:27"/>但恐怕觸犯<note style="f" caller="-"> <char style="fr" closed="false">17:27 </char><char style="ft" closed="false">觸犯：原文是絆倒</char></note>他們，你且往海邊去釣魚，把先釣上來的魚拿起來，開了牠的口，必得一塊錢，可以拿去給他們，作你我的稅銀。」   
-<verse eid="MAT 17:27"/><verse eid="MAT 17:27"/></para>
+<verse eid="MAT 17:27"/></para>
   <chapter eid="MAT 17"/>
   <chapter number="18" style="c" sid="MAT 18"/>
   <para style="s1">天國裏最偉大的人  
@@ -1226,25 +1226,25 @@
 <verse eid="MAT 18:3"/><verse number="4" style="v" sid="MAT 18:4"/>所以，凡自己謙卑像這小孩子的，他在天國裏就是最大的。  
 <verse eid="MAT 18:4"/><verse number="5" style="v" sid="MAT 18:5"/>凡為我的名接待一個像這小孩子的，就是接待我。」   
 <verse eid="MAT 18:5"/></para>
-  <para style="s1">罪的誘惑  
+  <para style="s1" vid="MAT 18:5">罪的誘惑  
 </para>
-  <para style="r">（可9‧42－48；路17‧1－2）  
+  <para style="r" vid="MAT 18:5">（可9‧42－48；路17‧1－2）  
 </para>
   <para style="p"><verse number="6" style="v" sid="MAT 18:6"/>「凡使這信我的一個小子跌倒的，倒不如把大磨石拴在這人的頸項上，沉在深海裏。  
 <verse eid="MAT 18:6"/><verse number="7" style="v" sid="MAT 18:7"/>這世界有禍了，因為將人絆倒；絆倒人的事是免不了的，但那絆倒人的有禍了！  
 <verse eid="MAT 18:7"/><verse number="8" style="v" sid="MAT 18:8"/>倘若你一隻手，或是一隻腳，叫你跌倒，就砍下來丟掉。你缺一隻手，或是一隻腳，進入永生，強如有兩手兩腳被丟在永火裏。  
 <verse eid="MAT 18:8"/><verse number="9" style="v" sid="MAT 18:9"/>倘若你一隻眼叫你跌倒，就把它剜出來丟掉。你只有一隻眼進入<char style="add" closed="true">永</char>生，強如有兩隻眼被丟在地獄的火裏。」   
 <verse eid="MAT 18:9"/></para>
-  <para style="s1">迷羊的比喻  
+  <para style="s1" vid="MAT 18:9">迷羊的比喻  
 </para>
-  <para style="r">（路15‧3－7）  
+  <para style="r" vid="MAT 18:9">（路15‧3－7）  
 </para>
   <para style="p"><verse number="10" style="v" sid="MAT 18:10"/>「你們要小心，不可輕看這小子裏的一個；我告訴你們，他們的使者在天上，常見我天父的面。 <note style="f" caller="-"> <char style="fr" closed="false">18:10 </char><char style="ft" closed="false">有古卷加：<char style="fv" closed="true">11</char></char><char style="ft" closed="false">人子來，為要拯救失喪的人。</char></note>  
 <verse eid="MAT 18:10"/><verse number="12" style="v" sid="MAT 18:12"/>一個人若有一百隻羊，一隻走迷了路，你們的意思如何？他豈不撇下這九十九隻，往山裏去找那隻迷路的羊嗎？  
 <verse eid="MAT 18:12"/><verse number="13" style="v" sid="MAT 18:13"/>若是找着了，我實在告訴你們，他為這一隻羊歡喜，比為那沒有迷路的九十九隻歡喜還大呢！  
 <verse eid="MAT 18:13"/><verse number="14" style="v" sid="MAT 18:14"/>你們在天上的父也是這樣，不願意這小子裏失喪一個。」   
 <verse eid="MAT 18:14"/></para>
-  <para style="s1">如何對待犯過錯的弟兄  
+  <para style="s1" vid="MAT 18:14">如何對待犯過錯的弟兄  
 </para>
   <para style="p"><verse number="15" style="v" sid="MAT 18:15"/>「倘若你的弟兄得罪你，你就去，趁着只有他和你在一處的時候，指出他的錯來。他若聽你，你便得了你的弟兄；  
 <verse eid="MAT 18:15"/><verse number="16" style="v" sid="MAT 18:16"/>他若不聽，你就另外帶一兩個人同去，要憑兩三個人的口作見證，句句都可定準。  
@@ -1254,7 +1254,7 @@
 <verse eid="MAT 18:18"/><verse number="19" style="v" sid="MAT 18:19"/>我又告訴你們，若是你們中間有兩個人在地上同心合意地求甚麼事，我在天上的父必為他們成全。  
 <verse eid="MAT 18:19"/><verse number="20" style="v" sid="MAT 18:20"/>因為無論在哪裏，有兩三個人奉我的名聚會，那裏就有我在他們中間。」   
 <verse eid="MAT 18:20"/></para>
-  <para style="s1">不饒恕人的惡僕  
+  <para style="s1" vid="MAT 18:20">不饒恕人的惡僕  
 </para>
   <para style="p"><verse number="21" style="v" sid="MAT 18:21"/>那時，<char style="pn" closed="true">彼得</char>進前來，對耶穌說：「主啊，我弟兄得罪我，我當饒恕他幾次呢？到七次可以嗎？」  
 <verse eid="MAT 18:21"/><verse number="22" style="v" sid="MAT 18:22"/>耶穌說：「我對你說，不是到七次，乃是到七十個七次。  
@@ -1272,7 +1272,7 @@
 <verse eid="MAT 18:32"/><verse number="33" style="v" sid="MAT 18:33"/>你不應當憐恤你的同伴，像我憐恤你嗎？』  
 <verse eid="MAT 18:33"/><verse number="34" style="v" sid="MAT 18:34"/>主人就大怒，把他交給掌刑的，等他還清了所欠的債。  
 <verse eid="MAT 18:34"/><verse number="35" style="v" sid="MAT 18:35"/>你們各人若不從心裏饒恕你的弟兄，我天父也要這樣待你們了。」   
-<verse eid="MAT 18:35"/><verse eid="MAT 18:35"/></para>
+<verse eid="MAT 18:35"/></para>
   <chapter eid="MAT 18"/>
   <chapter number="19" style="c" sid="MAT 19"/>
   <para style="s1">休妻的問題  
@@ -1293,17 +1293,17 @@
 <verse eid="MAT 19:10"/><verse number="11" style="v" sid="MAT 19:11"/>耶穌說：「這話不是人都能領受的，惟獨賜給誰，誰才能領受。  
 <verse eid="MAT 19:11"/><verse number="12" style="v" sid="MAT 19:12"/>因為有生來是閹人，也有被人閹的，並有為天國的緣故自閹的。這話誰能領受就可以領受。」   
 <verse eid="MAT 19:12"/></para>
-  <para style="s1">耶穌為小孩祝福  
+  <para style="s1" vid="MAT 19:12">耶穌為小孩祝福  
 </para>
-  <para style="r">（可10‧13－16；路18‧15－17）  
+  <para style="r" vid="MAT 19:12">（可10‧13－16；路18‧15－17）  
 </para>
   <para style="p"><verse number="13" style="v" sid="MAT 19:13"/>那時，有人帶着小孩子來見耶穌，要耶穌給他們按手禱告，門徒就責備那些人。  
 <verse eid="MAT 19:13"/><verse number="14" style="v" sid="MAT 19:14"/>耶穌說：「讓小孩子到我這裏來，不要禁止他們；因為在天國的，正是這樣的人。」  
 <verse eid="MAT 19:14"/><verse number="15" style="v" sid="MAT 19:15"/>耶穌給他們按手，就離開那地方去了。   
 <verse eid="MAT 19:15"/></para>
-  <para style="s1">少年財主  
+  <para style="s1" vid="MAT 19:15">少年財主  
 </para>
-  <para style="r">（可10‧17－31；路18‧18－30）  
+  <para style="r" vid="MAT 19:15">（可10‧17－31；路18‧18－30）  
 </para>
   <para style="p"><verse number="16" style="v" sid="MAT 19:16"/>有一個人來見耶穌，說：「夫子<note style="f" caller="-"> <char style="fr" closed="false">19:16 </char><char style="ft" closed="false">有古卷：良善的夫子</char></note>，我該做甚麼善事才能得永生？」  
 <verse eid="MAT 19:16"/><verse number="17" style="v" sid="MAT 19:17"/>耶穌對他說：「你為甚麼以善事問我呢？只有一位是善的<note style="f" caller="-"> <char style="fr" closed="false">19:17 </char><char style="ft" closed="false">有古卷：你為甚麼稱我是良善的？除了上帝以外，沒有一個良善的</char></note>。你若要進入<char style="add" closed="true">永</char>生，就當遵守誡命。」  
@@ -1321,7 +1321,7 @@
 <verse eid="MAT 19:27"/><verse number="28" style="v" sid="MAT 19:28"/>耶穌說：「我實在告訴你們，你們這跟從我的人，到復興的時候，人子坐在他榮耀的寶座上，你們也要坐在十二個寶座上，審判<char style="pn" closed="true">以色列</char>十二個支派。  
 <verse eid="MAT 19:28"/><verse number="29" style="v" sid="MAT 19:29"/>凡為我的名撇下房屋，或是弟兄、姊妹、父親、母親、<note style="f" caller="-"> <char style="fr" closed="false">19:29 </char><char style="ft" closed="false">有古卷加：妻子、</char></note>兒女、田地的，必要得着百倍，並且承受永生。  
 <verse eid="MAT 19:29"/><verse number="30" style="v" sid="MAT 19:30"/>然而，有許多在前的，將要在後；在後的，將要在前。」   
-<verse eid="MAT 19:30"/><verse eid="MAT 19:30"/></para>
+<verse eid="MAT 19:30"/></para>
   <chapter eid="MAT 19"/>
   <chapter number="20" style="c" sid="MAT 20"/>
   <para style="s1">葡萄園的比喻  
@@ -1343,17 +1343,17 @@
 <verse eid="MAT 20:14"/><verse number="15" style="v" sid="MAT 20:15"/>我的東西難道不可隨我的意思用嗎？因為我作好人，你就紅了眼嗎？』  
 <verse eid="MAT 20:15"/><verse number="16" style="v" sid="MAT 20:16"/>這樣，那在後的，將要在前；在前的，將要在後了。 <note style="f" caller="-"> <char style="fr" closed="false">20:16 </char><char style="ft" closed="false">有古卷加：因為被召的人多，選上的人少。</char></note>」   
 <verse eid="MAT 20:16"/></para>
-  <para style="s1">耶穌第三次預言受難和復活  
+  <para style="s1" vid="MAT 20:16">耶穌第三次預言受難和復活  
 </para>
-  <para style="r">（可10‧32－34；路18‧31－34）  
+  <para style="r" vid="MAT 20:16">（可10‧32－34；路18‧31－34）  
 </para>
   <para style="p"><verse number="17" style="v" sid="MAT 20:17"/>耶穌上<char style="pn" closed="true">耶路撒冷</char>去的時候，在路上把十二個門徒帶到一邊，對他們說：  
 <verse eid="MAT 20:17"/><verse number="18" style="v" sid="MAT 20:18"/>「看哪，我們上<char style="pn" closed="true">耶路撒冷</char>去，人子要被交給祭司長和文士。他們要定他死罪，  
 <verse eid="MAT 20:18"/><verse number="19" style="v" sid="MAT 20:19"/>又交給外邦人，將他戲弄，鞭打，釘在十字架上；第三日他要復活。」   
 <verse eid="MAT 20:19"/></para>
-  <para style="s1">母親的請求  
+  <para style="s1" vid="MAT 20:19">母親的請求  
 </para>
-  <para style="r">（可10‧35－45）  
+  <para style="r" vid="MAT 20:19">（可10‧35－45）  
 </para>
   <para style="p"><verse number="20" style="v" sid="MAT 20:20"/>那時，<char style="pn" closed="true">西庇太</char>兒子的母親同她兩個兒子上前來拜耶穌，求他一件事。  
 <verse eid="MAT 20:20"/><verse number="21" style="v" sid="MAT 20:21"/>耶穌說：「你要甚麼呢？」她說：「願你叫我這兩個兒子在你國裏，一個坐在你右邊，一個坐在你左邊。」  
@@ -1365,9 +1365,9 @@
 <verse eid="MAT 20:26"/><verse number="27" style="v" sid="MAT 20:27"/>誰願為首，就必作你們的僕人。  
 <verse eid="MAT 20:27"/><verse number="28" style="v" sid="MAT 20:28"/>正如人子來，不是要受人的服事，乃是要服事人，並且要捨命，作多人的贖價。」   
 <verse eid="MAT 20:28"/></para>
-  <para style="s1">治好兩個瞎子  
+  <para style="s1" vid="MAT 20:28">治好兩個瞎子  
 </para>
-  <para style="r">（可10‧46－52；路18‧35－43）  
+  <para style="r" vid="MAT 20:28">（可10‧46－52；路18‧35－43）  
 </para>
   <para style="p"><verse number="29" style="v" sid="MAT 20:29"/>他們出<char style="pn" closed="true">耶利哥</char>的時候，有極多的人跟隨他。  
 <verse eid="MAT 20:29"/><verse number="30" style="v" sid="MAT 20:30"/>有兩個瞎子坐在路旁，聽說是耶穌經過，就喊着說：「主啊，<char style="pn" closed="true">大衛</char>的子孫，可憐我們吧！」  
@@ -1375,7 +1375,7 @@
 <verse eid="MAT 20:31"/><verse number="32" style="v" sid="MAT 20:32"/>耶穌就站住，叫他們來，說：「要我為你們做甚麼？」  
 <verse eid="MAT 20:32"/><verse number="33" style="v" sid="MAT 20:33"/>他們說：「主啊，要我們的眼睛能看見！」  
 <verse eid="MAT 20:33"/><verse number="34" style="v" sid="MAT 20:34"/>耶穌就動了慈心，把他們的眼睛一摸，他們立刻看見，就跟從了耶穌。   
-<verse eid="MAT 20:34"/><verse eid="MAT 20:34"/></para>
+<verse eid="MAT 20:34"/></para>
   <chapter eid="MAT 20"/>
   <chapter number="21" style="c" sid="MAT 21"/>
   <para style="s1">光榮地進耶路撒冷  
@@ -1388,45 +1388,45 @@
 <verse eid="MAT 21:3"/><verse number="4" style="v" sid="MAT 21:4"/>這事成就是要應驗先知的話，說：  
 <verse eid="MAT 21:4"/><verse number="5" style="v" sid="MAT 21:5"/>要對<char style="pn" closed="true">錫安</char>的居民<note style="f" caller="-"> <char style="fr" closed="false">21:5 </char><char style="ft" closed="false">原文是女子</char></note>說：  
 </para>
-  <para style="q1">看哪，你的王來到你這裏，  
+  <para style="q1" vid="MAT 21:5">看哪，你的王來到你這裏，  
 </para>
-  <para style="q1">是溫柔的，又騎着驢，  
+  <para style="q1" vid="MAT 21:5">是溫柔的，又騎着驢，  
 </para>
-  <para style="q1">就是騎着驢駒子。」   
+  <para style="q1" vid="MAT 21:5">就是騎着驢駒子。」   
 <verse eid="MAT 21:5"/></para>
   <para style="p"><verse number="6" style="v" sid="MAT 21:6"/>門徒就照耶穌所吩咐的去行，  
 <verse eid="MAT 21:6"/><verse number="7" style="v" sid="MAT 21:7"/>牽了驢和驢駒來，把自己的衣服搭在上面，耶穌就騎上。  
 <verse eid="MAT 21:7"/><verse number="8" style="v" sid="MAT 21:8"/>眾人多半把衣服鋪在路上；還有人砍下樹枝來鋪在路上。  
 <verse eid="MAT 21:8"/><verse number="9" style="v" sid="MAT 21:9"/>前行後隨的眾人喊着說：  
 </para>
-  <para style="q1">和散那<note style="f" caller="-"> <char style="fr" closed="false">21:9 </char><char style="ft" closed="false">原有求救的意思，在此是稱頌的話</char></note>歸於<char style="pn" closed="true">大衛</char>的子孫！  
+  <para style="q1" vid="MAT 21:9">和散那<note style="f" caller="-"> <char style="fr" closed="false">21:9 </char><char style="ft" closed="false">原有求救的意思，在此是稱頌的話</char></note>歸於<char style="pn" closed="true">大衛</char>的子孫！  
 </para>
-  <para style="q1">奉主名來的是應當稱頌的！  
+  <para style="q1" vid="MAT 21:9">奉主名來的是應當稱頌的！  
 </para>
-  <para style="q1">高高在上和散那！   
+  <para style="q1" vid="MAT 21:9">高高在上和散那！   
 <verse eid="MAT 21:9"/></para>
   <para style="p"><verse number="10" style="v" sid="MAT 21:10"/>耶穌既進了<char style="pn" closed="true">耶路撒冷</char>，合城都驚動了，說：「這是誰？」  
 <verse eid="MAT 21:10"/><verse number="11" style="v" sid="MAT 21:11"/>眾人說：「這是<char style="pn" closed="true">加利利</char><char style="pn" closed="true">拿撒勒</char>的先知耶穌。」   
 <verse eid="MAT 21:11"/></para>
-  <para style="s1">潔淨聖殿  
+  <para style="s1" vid="MAT 21:11">潔淨聖殿  
 </para>
-  <para style="r">（可11‧15－19；路19‧45－48；約2‧13－22）  
+  <para style="r" vid="MAT 21:11">（可11‧15－19；路19‧45－48；約2‧13－22）  
 </para>
   <para style="p"><verse number="12" style="v" sid="MAT 21:12"/>耶穌進了上帝的殿，趕出殿裏一切做買賣的人，推倒兌換銀錢之人的桌子，和賣鴿子之人的凳子，  
 <verse eid="MAT 21:12"/><verse number="13" style="v" sid="MAT 21:13"/>對他們說：「<char style="add" closed="true">經上</char>記着說：  
 </para>
-  <para style="q1">我的殿必稱為禱告的殿，  
+  <para style="q1" vid="MAT 21:13">我的殿必稱為禱告的殿，  
 </para>
-  <para style="q1">你們倒使它成為賊窩了。」   
+  <para style="q1" vid="MAT 21:13">你們倒使它成為賊窩了。」   
 <verse eid="MAT 21:13"/></para>
   <para style="p"><verse number="14" style="v" sid="MAT 21:14"/>在殿裏有瞎子、瘸子到耶穌跟前，他就治好了他們。  
 <verse eid="MAT 21:14"/><verse number="15" style="v" sid="MAT 21:15"/>祭司長和文士看見耶穌所行的奇事，又見小孩子在殿裏喊着說：「和散那歸於<char style="pn" closed="true">大衛</char>的子孫！」就甚惱怒，  
 <verse eid="MAT 21:15"/><verse number="16" style="v" sid="MAT 21:16"/>對他說：「這些人所說的，你聽見了嗎？」耶穌說：「是的。<char style="add" closed="true">經上</char>說『你從嬰孩和吃奶的口中完全了讚美』的話，你們沒有念過嗎？」  
 <verse eid="MAT 21:16"/><verse number="17" style="v" sid="MAT 21:17"/>於是離開他們，出城到<char style="pn" closed="true">伯大尼</char>去，在那裏住宿。   
 <verse eid="MAT 21:17"/></para>
-  <para style="s1">咒詛無花果樹  
+  <para style="s1" vid="MAT 21:17">咒詛無花果樹  
 </para>
-  <para style="r">（可11‧12－14，20－24）  
+  <para style="r" vid="MAT 21:17">（可11‧12－14，20－24）  
 </para>
   <para style="p"><verse number="18" style="v" sid="MAT 21:18"/>早晨回城的時候，他餓了，  
 <verse eid="MAT 21:18"/><verse number="19" style="v" sid="MAT 21:19"/>看見路旁有一棵無花果樹，就走到跟前，在樹上找不着甚麼，不過有葉子，就對樹說：「從今以後，你永不結果子。」那無花果樹就立刻枯乾了。  
@@ -1434,9 +1434,9 @@
 <verse eid="MAT 21:20"/><verse number="21" style="v" sid="MAT 21:21"/>耶穌回答說：「我實在告訴你們，你們若有信心，不疑惑，不但能行無花果樹上所行的事，就是對這座山說：『你挪開此地，投在海裏！』也必成就。  
 <verse eid="MAT 21:21"/><verse number="22" style="v" sid="MAT 21:22"/>你們禱告，無論求甚麼，只要信，就必得着。」   
 <verse eid="MAT 21:22"/></para>
-  <para style="s1">質問耶穌的權柄  
+  <para style="s1" vid="MAT 21:22">質問耶穌的權柄  
 </para>
-  <para style="r">（可11‧27－33；路20‧1－8）  
+  <para style="r" vid="MAT 21:22">（可11‧27－33；路20‧1－8）  
 </para>
   <para style="p"><verse number="23" style="v" sid="MAT 21:23"/>耶穌進了殿，正教訓人的時候，祭司長和民間的長老來問他說：「你仗着甚麼權柄做這些事？給你這權柄的是誰呢？」  
 <verse eid="MAT 21:23"/><verse number="24" style="v" sid="MAT 21:24"/>耶穌回答說：「我也要問你們一句話，你們若告訴我，我就告訴你們我仗着甚麼權柄做這些事。  
@@ -1444,7 +1444,7 @@
 <verse eid="MAT 21:25"/><verse number="26" style="v" sid="MAT 21:26"/>若說『從人間來』，我們又怕百姓，因為他們都以<char style="pn" closed="true">約翰</char>為先知。」  
 <verse eid="MAT 21:26"/><verse number="27" style="v" sid="MAT 21:27"/>於是回答耶穌說：「我們不知道。」耶穌說：「我也不告訴你們我仗着甚麼權柄做這些事。」   
 <verse eid="MAT 21:27"/></para>
-  <para style="s1">兩個兒子的比喻  
+  <para style="s1" vid="MAT 21:27">兩個兒子的比喻  
 </para>
   <para style="p"><verse number="28" style="v" sid="MAT 21:28"/>又說：「一個人有兩個兒子。他來對大兒子說：『我兒，你今天到葡萄園裏去做工。』  
 <verse eid="MAT 21:28"/><verse number="29" style="v" sid="MAT 21:29"/>他回答說：『我不去』，以後自己懊悔，就去了。  
@@ -1452,9 +1452,9 @@
 <verse eid="MAT 21:30"/><verse number="31" style="v" sid="MAT 21:31"/>你們想，這兩個兒子是哪一個遵行父命呢？」他們說：「大兒子。」耶穌說：「我實在告訴你們，稅吏和娼妓倒比你們先進上帝的國。  
 <verse eid="MAT 21:31"/><verse number="32" style="v" sid="MAT 21:32"/>因為<char style="pn" closed="true">約翰</char>遵着義路到你們這裏來，你們卻不信他；稅吏和娼妓倒信他。你們看見了，後來還是不懊悔去信他。」   
 <verse eid="MAT 21:32"/></para>
-  <para style="s1">凶惡園戶的比喻  
+  <para style="s1" vid="MAT 21:32">凶惡園戶的比喻  
 </para>
-  <para style="r">（可12‧1－12；路20‧9－19）  
+  <para style="r" vid="MAT 21:32">（可12‧1－12；路20‧9－19）  
 </para>
   <para style="p"><verse number="33" style="v" sid="MAT 21:33"/>「你們再聽一個比喻：有個家主栽了一個葡萄園，周圍圈上籬笆，裏面挖了一個壓酒池，蓋了一座樓，租給園戶，就往外國去了。  
 <verse eid="MAT 21:33"/><verse number="34" style="v" sid="MAT 21:34"/>收果子的時候近了，就打發僕人到園戶那裏去收果子。  
@@ -1467,20 +1467,20 @@
 <verse eid="MAT 21:40"/><verse number="41" style="v" sid="MAT 21:41"/>他們說：「要下毒手除滅那些惡人，將葡萄園另租給那按着時候交果子的園戶。」  
 <verse eid="MAT 21:41"/><verse number="42" style="v" sid="MAT 21:42"/>耶穌說：「<char style="add" closed="true">經上寫着</char>：  
 </para>
-  <para style="q1">匠人所棄的石頭  
+  <para style="q1" vid="MAT 21:42">匠人所棄的石頭  
 </para>
-  <para style="q1">已作了房角的頭塊石頭。  
+  <para style="q1" vid="MAT 21:42">已作了房角的頭塊石頭。  
 </para>
-  <para style="q1">這是主所做的，  
+  <para style="q1" vid="MAT 21:42">這是主所做的，  
 </para>
-  <para style="q1">在我們眼中看為希奇。  
+  <para style="q1" vid="MAT 21:42">在我們眼中看為希奇。  
 </para>
-  <para style="m">這經你們沒有念過嗎？  
+  <para style="m" vid="MAT 21:42">這經你們沒有念過嗎？  
 <verse eid="MAT 21:42"/><verse number="43" style="v" sid="MAT 21:43"/>所以我告訴你們，上帝的國必從你們奪去，賜給那能結果子的百姓。  
 <verse eid="MAT 21:43"/><verse number="44" style="v" sid="MAT 21:44"/>誰掉在這石頭上，必要跌碎；這石頭掉在誰的身上，就要把誰砸得稀爛。」  
 <verse eid="MAT 21:44"/><verse number="45" style="v" sid="MAT 21:45"/>祭司長和法利賽人聽見他的比喻，就看出他是指着他們說的。  
 <verse eid="MAT 21:45"/><verse number="46" style="v" sid="MAT 21:46"/>他們想要捉拿他，只是怕眾人，因為眾人以他為先知。   
-<verse eid="MAT 21:46"/><verse eid="MAT 21:46"/></para>
+<verse eid="MAT 21:46"/></para>
   <chapter eid="MAT 21"/>
   <chapter number="22" style="c" sid="MAT 22"/>
   <para style="s1">喜筵的比喻  
@@ -1502,9 +1502,9 @@
 <verse eid="MAT 22:12"/><verse number="13" style="v" sid="MAT 22:13"/>於是王對使喚的人說：『捆起他的手腳來，把他丟在外邊的黑暗裏；在那裏必要哀哭切齒了。』  
 <verse eid="MAT 22:13"/><verse number="14" style="v" sid="MAT 22:14"/>因為被召的人多，選上的人少。」   
 <verse eid="MAT 22:14"/></para>
-  <para style="s1">納稅給凱撒的問題  
+  <para style="s1" vid="MAT 22:14">納稅給凱撒的問題  
 </para>
-  <para style="r">（可12‧13－17；路20‧19－26）  
+  <para style="r" vid="MAT 22:14">（可12‧13－17；路20‧19－26）  
 </para>
   <para style="p"><verse number="15" style="v" sid="MAT 22:15"/>當時，法利賽人出去商議，怎樣就着耶穌的話陷害他，  
 <verse eid="MAT 22:15"/><verse number="16" style="v" sid="MAT 22:16"/>就打發他們的門徒同<char style="pn" closed="true">希律</char>黨的人去見耶穌，說：「夫子，我們知道你是誠實人，並且誠誠實實傳上帝的道，甚麼人你都不徇情面，因為你不看人的外貌。  
@@ -1515,9 +1515,9 @@
 <verse eid="MAT 22:20"/><verse number="21" style="v" sid="MAT 22:21"/>他們說：「是凱撒的。」耶穌說：「這樣，凱撒的物當歸給凱撒；上帝的物當歸給上帝。」  
 <verse eid="MAT 22:21"/><verse number="22" style="v" sid="MAT 22:22"/>他們聽見就希奇，離開他走了。   
 <verse eid="MAT 22:22"/></para>
-  <para style="s1">復活的問題  
+  <para style="s1" vid="MAT 22:22">復活的問題  
 </para>
-  <para style="r">（可12‧18－27；路20‧27－40）  
+  <para style="r" vid="MAT 22:22">（可12‧18－27；路20‧27－40）  
 </para>
   <para style="p"><verse number="23" style="v" sid="MAT 22:23"/>撒都該人常說沒有復活的事。那天，他們來問耶穌說：  
 <verse eid="MAT 22:23"/><verse number="24" style="v" sid="MAT 22:24"/>「夫子，<char style="pn" closed="true">摩西</char>說：『人若死了，沒有孩子，他兄弟當娶他的妻，為哥哥生子立後。』  
@@ -1531,9 +1531,9 @@
 <verse eid="MAT 22:31"/><verse number="32" style="v" sid="MAT 22:32"/>他說：『我是<char style="pn" closed="true">亞伯拉罕</char>的上帝，<char style="pn" closed="true">以撒</char>的上帝，<char style="pn" closed="true">雅各</char>的上帝。』上帝不是死人的上帝，乃是活人的上帝。」  
 <verse eid="MAT 22:32"/><verse number="33" style="v" sid="MAT 22:33"/>眾人聽見這話，就希奇他的教訓。   
 <verse eid="MAT 22:33"/></para>
-  <para style="s1">最大的誡命  
+  <para style="s1" vid="MAT 22:33">最大的誡命  
 </para>
-  <para style="r">（可12‧28－34；路10‧25－28）  
+  <para style="r" vid="MAT 22:33">（可12‧28－34；路10‧25－28）  
 </para>
   <para style="p"><verse number="34" style="v" sid="MAT 22:34"/>法利賽人聽見耶穌堵住了撒都該人的口，他們就聚集。  
 <verse eid="MAT 22:34"/><verse number="35" style="v" sid="MAT 22:35"/>內中有一個人是律法師，要試探耶穌，就問他說：  
@@ -1543,9 +1543,9 @@
 <verse eid="MAT 22:38"/><verse number="39" style="v" sid="MAT 22:39"/>其次也相倣，就是要愛人如己。  
 <verse eid="MAT 22:39"/><verse number="40" style="v" sid="MAT 22:40"/>這兩條誡命是律法和先知一切<char style="add" closed="true">道理</char>的總綱。」   
 <verse eid="MAT 22:40"/></para>
-  <para style="s1">大衛子孫的問題  
+  <para style="s1" vid="MAT 22:40">大衛子孫的問題  
 </para>
-  <para style="r">（可12‧35－37；路20‧41－44）  
+  <para style="r" vid="MAT 22:40">（可12‧35－37；路20‧41－44）  
 </para>
   <para style="p"><verse number="41" style="v" sid="MAT 22:41"/>法利賽人聚集的時候，耶穌問他們說：  
 <verse eid="MAT 22:41"/><verse number="42" style="v" sid="MAT 22:42"/>「論到基督，你們的意見如何？他是誰的子孫呢？」他們回答說：「是<char style="pn" closed="true">大衛</char>的子孫。」  
@@ -1553,13 +1553,13 @@
 <verse eid="MAT 22:43"/></para>
   <para style="p"><verse number="44" style="v" sid="MAT 22:44"/>主對我主說：  
 </para>
-  <para style="q1">你坐在我的右邊，  
+  <para style="q1" vid="MAT 22:44">你坐在我的右邊，  
 </para>
-  <para style="q1">等我把你仇敵放在你的腳下。   
+  <para style="q1" vid="MAT 22:44">等我把你仇敵放在你的腳下。   
 <verse eid="MAT 22:44"/></para>
   <para style="m"><verse number="45" style="v" sid="MAT 22:45"/><char style="pn" closed="true">大衛</char>既稱他為主，他怎麼又是<char style="pn" closed="true">大衛</char>的子孫呢？」  
 <verse eid="MAT 22:45"/><verse number="46" style="v" sid="MAT 22:46"/>他們沒有一個人能回答一言。從那日以後，也沒有人敢再問他甚麼。   
-<verse eid="MAT 22:46"/><verse eid="MAT 22:46"/></para>
+<verse eid="MAT 22:46"/></para>
   <chapter eid="MAT 22"/>
   <chapter number="23" style="c" sid="MAT 23"/>
   <para style="s1">譴責文士和法利賽人  
@@ -1609,14 +1609,14 @@
 <verse eid="MAT 23:34"/><verse number="35" style="v" sid="MAT 23:35"/>叫世上所流義人的血都歸到你們身上，從義人<char style="pn" closed="true">亞伯</char>的血起，直到你們在殿和壇中間所殺的<char style="pn" closed="true">巴拉加</char>的兒子<char style="pn" closed="true">撒迦利亞</char>的血為止。  
 <verse eid="MAT 23:35"/><verse number="36" style="v" sid="MAT 23:36"/>我實在告訴你們，這一切的罪都要歸到這世代了。」   
 <verse eid="MAT 23:36"/></para>
-  <para style="s1">為耶路撒冷哀哭  
+  <para style="s1" vid="MAT 23:36">為耶路撒冷哀哭  
 </para>
-  <para style="r">（路13‧34－35）  
+  <para style="r" vid="MAT 23:36">（路13‧34－35）  
 </para>
   <para style="p"><verse number="37" style="v" sid="MAT 23:37"/>「<char style="pn" closed="true">耶路撒冷</char>啊，<char style="pn" closed="true">耶路撒冷</char>啊，你常殺害先知，又用石頭打死那奉差遣到你這裏來的人。我多次願意聚集你的兒女，好像母雞把小雞聚集在翅膀底下，只是你們不願意。  
 <verse eid="MAT 23:37"/><verse number="38" style="v" sid="MAT 23:38"/>看哪，你們的家成為荒場留給你們。  
 <verse eid="MAT 23:38"/><verse number="39" style="v" sid="MAT 23:39"/>我告訴你們，從今以後，你們不得再見我，直等到你們說：『奉主名來的是應當稱頌的。』」   
-<verse eid="MAT 23:39"/><verse eid="MAT 23:39"/></para>
+<verse eid="MAT 23:39"/></para>
   <chapter eid="MAT 23"/>
   <chapter number="24" style="c" sid="MAT 24"/>
   <para style="s1">預言聖殿被毀  
@@ -1626,9 +1626,9 @@
   <para style="p"><verse number="1" style="v" sid="MAT 24:1"/>耶穌出了<char style="add" closed="true">聖</char>殿，正走的時候，門徒進前來，把殿宇指給他看。  
 <verse eid="MAT 24:1"/><verse number="2" style="v" sid="MAT 24:2"/>耶穌對他們說：「你們不是看見這殿宇嗎？我實在告訴你們，將來在這裏沒有一塊石頭留在石頭上，不被拆毀了。」   
 <verse eid="MAT 24:2"/></para>
-  <para style="s1">災難的起頭  
+  <para style="s1" vid="MAT 24:2">災難的起頭  
 </para>
-  <para style="r">（可13‧3－13；路21‧7－19）  
+  <para style="r" vid="MAT 24:2">（可13‧3－13；路21‧7－19）  
 </para>
   <para style="p"><verse number="3" style="v" sid="MAT 24:3"/>耶穌在<char style="pn" closed="true">橄欖山</char>上坐着，門徒暗暗地來說：「請告訴我們，甚麼時候有這些事？你降臨和世界的末了有甚麼預兆呢？」  
 <verse eid="MAT 24:3"/><verse number="4" style="v" sid="MAT 24:4"/>耶穌回答說：「你們要謹慎，免得有人迷惑你們。  
@@ -1643,9 +1643,9 @@
 <verse eid="MAT 24:12"/><verse number="13" style="v" sid="MAT 24:13"/>惟有忍耐到底的，必然得救。  
 <verse eid="MAT 24:13"/><verse number="14" style="v" sid="MAT 24:14"/>這天國的福音要傳遍天下，對萬民作見證，然後末期才來到。」   
 <verse eid="MAT 24:14"/></para>
-  <para style="s1">大災難  
+  <para style="s1" vid="MAT 24:14">大災難  
 </para>
-  <para style="r">（可13‧14－23；路21‧20－24）  
+  <para style="r" vid="MAT 24:14">（可13‧14－23；路21‧20－24）  
 </para>
   <para style="p"><verse number="15" style="v" sid="MAT 24:15"/>「你們看見先知<char style="pn" closed="true">但以理</char>所說的『那行毀壞可憎的』站在聖地（讀<char style="add" closed="true">這經</char>的人須要會意）。  
 <verse eid="MAT 24:15"/><verse number="16" style="v" sid="MAT 24:16"/>那時，在<char style="pn" closed="true">猶太</char>的，應當逃到山上；  
@@ -1662,35 +1662,35 @@
 <verse eid="MAT 24:26"/><verse number="27" style="v" sid="MAT 24:27"/>閃電從東邊發出，直照到西邊。人子降臨也要這樣。  
 <verse eid="MAT 24:27"/><verse number="28" style="v" sid="MAT 24:28"/>屍首在哪裏，鷹也必聚在那裏。」   
 <verse eid="MAT 24:28"/></para>
-  <para style="s1">人子的降臨  
+  <para style="s1" vid="MAT 24:28">人子的降臨  
 </para>
-  <para style="r">（可13‧24－27；路21‧25－28）  
+  <para style="r" vid="MAT 24:28">（可13‧24－27；路21‧25－28）  
 </para>
   <para style="p"><verse number="29" style="v" sid="MAT 24:29"/>「那些日子的災難一過去，  
 </para>
-  <para style="q1">日頭就變黑了，  
+  <para style="q1" vid="MAT 24:29">日頭就變黑了，  
 </para>
-  <para style="q1">月亮也不放光，  
+  <para style="q1" vid="MAT 24:29">月亮也不放光，  
 </para>
-  <para style="q1">眾星要從天上墜落，  
+  <para style="q1" vid="MAT 24:29">眾星要從天上墜落，  
 </para>
-  <para style="q1">天勢都要震動。   
+  <para style="q1" vid="MAT 24:29">天勢都要震動。   
 <verse eid="MAT 24:29"/></para>
   <para style="m"><verse number="30" style="v" sid="MAT 24:30"/>那時，人子的兆頭要顯在天上，地上的萬族都要哀哭。他們要看見人子，有能力，有大榮耀，駕着天上的雲降臨。  
 <verse eid="MAT 24:30"/><verse number="31" style="v" sid="MAT 24:31"/>他要差遣使者，用號筒的大聲，將他的選民，從四方<note style="f" caller="-"> <char style="fr" closed="false">24:31 </char><char style="ft" closed="false">方：原文是風</char></note>，從天這邊到天那邊，都招聚了來。」   
 <verse eid="MAT 24:31"/></para>
-  <para style="s1">從無花果樹學個比方  
+  <para style="s1" vid="MAT 24:31">從無花果樹學個比方  
 </para>
-  <para style="r">（可13‧28－31；路21‧29－33）  
+  <para style="r" vid="MAT 24:31">（可13‧28－31；路21‧29－33）  
 </para>
   <para style="p"><verse number="32" style="v" sid="MAT 24:32"/>「你們可以從無花果樹學個比方：當樹枝發嫩長葉的時候，你們就知道夏天近了。  
 <verse eid="MAT 24:32"/><verse number="33" style="v" sid="MAT 24:33"/>這樣，你們看見這一切的事，也該知道人子近了，正在門口了。  
 <verse eid="MAT 24:33"/><verse number="34" style="v" sid="MAT 24:34"/>我實在告訴你們，這世代還沒有過去，這些事都要成就。  
 <verse eid="MAT 24:34"/><verse number="35" style="v" sid="MAT 24:35"/>天地要廢去，我的話卻不能廢去。」   
 <verse eid="MAT 24:35"/></para>
-  <para style="s1">那日那時沒有人知道  
+  <para style="s1" vid="MAT 24:35">那日那時沒有人知道  
 </para>
-  <para style="r">（可13‧32－37；路17‧26－30，34－36）  
+  <para style="r" vid="MAT 24:35">（可13‧32－37；路17‧26－30，34－36）  
 </para>
   <para style="p"><verse number="36" style="v" sid="MAT 24:36"/>「但那日子，那時辰，沒有人知道，連天上的使者也不知道，子也不知道，惟獨父知道。  
 <verse eid="MAT 24:36"/><verse number="37" style="v" sid="MAT 24:37"/><char style="pn" closed="true">挪亞</char>的日子怎樣，人子降臨也要怎樣。  
@@ -1702,9 +1702,9 @@
 <verse eid="MAT 24:42"/><verse number="43" style="v" sid="MAT 24:43"/>家主若知道幾更天有賊來，就必警醒，不容人挖透房屋；這是你們所知道的。  
 <verse eid="MAT 24:43"/><verse number="44" style="v" sid="MAT 24:44"/>所以，你們也要預備，因為你們想不到的時候，人子就來了。」   
 <verse eid="MAT 24:44"/></para>
-  <para style="s1">忠心和不忠心的僕人  
+  <para style="s1" vid="MAT 24:44">忠心和不忠心的僕人  
 </para>
-  <para style="r">（路12‧41－48）  
+  <para style="r" vid="MAT 24:44">（路12‧41－48）  
 </para>
   <para style="p"><verse number="45" style="v" sid="MAT 24:45"/>「誰是忠心有見識的僕人，為主人所派，管理家裏的人，按時分糧給他們呢？  
 <verse eid="MAT 24:45"/><verse number="46" style="v" sid="MAT 24:46"/>主人來到，看見他這樣行，那僕人就有福了。  
@@ -1713,7 +1713,7 @@
 <verse eid="MAT 24:48"/><verse number="49" style="v" sid="MAT 24:49"/>就動手打他的同伴，又和酒醉的人一同吃喝。  
 <verse eid="MAT 24:49"/><verse number="50" style="v" sid="MAT 24:50"/>在想不到的日子，不知道的時辰，那僕人的主人要來，  
 <verse eid="MAT 24:50"/><verse number="51" style="v" sid="MAT 24:51"/>重重地處治他<note style="f" caller="-"> <char style="fr" closed="false">24:51 </char><char style="ft" closed="false">或譯：把他腰斬了</char></note>，定他和假冒為善的人同罪；在那裏必要哀哭切齒了。」   
-<verse eid="MAT 24:51"/><verse eid="MAT 24:51"/></para>
+<verse eid="MAT 24:51"/></para>
   <chapter eid="MAT 24"/>
   <chapter number="25" style="c" sid="MAT 25"/>
   <para style="s1">十童女的比喻  
@@ -1732,9 +1732,9 @@
 <verse eid="MAT 25:11"/><verse number="12" style="v" sid="MAT 25:12"/>他卻回答說：『我實在告訴你們，我不認識你們。』  
 <verse eid="MAT 25:12"/><verse number="13" style="v" sid="MAT 25:13"/>所以，你們要警醒；因為那日子，那時辰，你們不知道。」   
 <verse eid="MAT 25:13"/></para>
-  <para style="s1">按才幹接受託付的比喻  
+  <para style="s1" vid="MAT 25:13">按才幹接受託付的比喻  
 </para>
-  <para style="r">（路19‧11－27）  
+  <para style="r" vid="MAT 25:13">（路19‧11－27）  
 </para>
   <para style="p"><verse number="14" style="v" sid="MAT 25:14"/>「<char style="add" closed="true">天國</char>又好比一個人要往外國去，就叫了僕人來，把他的家業交給他們，  
 <verse eid="MAT 25:14"/><verse number="15" style="v" sid="MAT 25:15"/>按着各人的才幹給他們銀子：一個給了五千，一個給了二千，一個給了一千，就往外國去了。  
@@ -1754,7 +1754,7 @@
 <verse eid="MAT 25:28"/><verse number="29" style="v" sid="MAT 25:29"/>因為凡有的，還要加給他，叫他有餘；沒有的，連他所有的也要奪過來。  
 <verse eid="MAT 25:29"/><verse number="30" style="v" sid="MAT 25:30"/>把這無用的僕人丟在外面黑暗裏；在那裏必要哀哭切齒了。』」   
 <verse eid="MAT 25:30"/></para>
-  <para style="s1">萬民受審判  
+  <para style="s1" vid="MAT 25:30">萬民受審判  
 </para>
   <para style="p"><verse number="31" style="v" sid="MAT 25:31"/>「當人子在他榮耀裏、同着眾天使降臨的時候，要坐在他榮耀的寶座上。  
 <verse eid="MAT 25:31"/><verse number="32" style="v" sid="MAT 25:32"/>萬民都要聚集在他面前。他要把他們分別出來，好像牧羊的分別綿羊山羊一般，  
@@ -1772,7 +1772,7 @@
 <verse eid="MAT 25:43"/><verse number="44" style="v" sid="MAT 25:44"/>他們也要回答說：『主啊，我們甚麼時候見你餓了，或渴了，或作客旅，或赤身露體，或病了，或在監裏，不伺候你呢？』  
 <verse eid="MAT 25:44"/><verse number="45" style="v" sid="MAT 25:45"/>王要回答說：『我實在告訴你們，這些事你們既不做在我這<char style="add" closed="true">弟兄</char>中一個最小的身上，就是不做在我身上了。』  
 <verse eid="MAT 25:45"/><verse number="46" style="v" sid="MAT 25:46"/>這些人要往永刑裏去；那些義人要往永生裏去。」   
-<verse eid="MAT 25:46"/><verse eid="MAT 25:46"/></para>
+<verse eid="MAT 25:46"/></para>
   <chapter eid="MAT 25"/>
   <chapter number="26" style="c" sid="MAT 26"/>
   <para style="s1">殺害耶穌的陰謀  
@@ -1785,9 +1785,9 @@
 <verse eid="MAT 26:3"/><verse number="4" style="v" sid="MAT 26:4"/>大家商議要用詭計拿住耶穌，殺他，  
 <verse eid="MAT 26:4"/><verse number="5" style="v" sid="MAT 26:5"/>只是說：「當節的日子不可，恐怕民間生亂。」   
 <verse eid="MAT 26:5"/></para>
-  <para style="s1">在伯大尼受膏  
+  <para style="s1" vid="MAT 26:5">在伯大尼受膏  
 </para>
-  <para style="r">（可14‧3－9；約12‧1－8）  
+  <para style="r" vid="MAT 26:5">（可14‧3－9；約12‧1－8）  
 </para>
   <para style="p"><verse number="6" style="v" sid="MAT 26:6"/>耶穌在<char style="pn" closed="true">伯大尼</char>長大痲瘋的<char style="pn" closed="true">西門</char>家裏，  
 <verse eid="MAT 26:6"/><verse number="7" style="v" sid="MAT 26:7"/>有一個女人拿着一玉瓶極貴的香膏來，趁耶穌坐席的時候，澆在他的頭上。  
@@ -1798,17 +1798,17 @@
 <verse eid="MAT 26:11"/><verse number="12" style="v" sid="MAT 26:12"/>她將這香膏澆在我身上是為我安葬做的。  
 <verse eid="MAT 26:12"/><verse number="13" style="v" sid="MAT 26:13"/>我實在告訴你們，普天之下，無論在甚麼地方傳這福音，也要述說這女人所行的，作個紀念。」   
 <verse eid="MAT 26:13"/></para>
-  <para style="s1">猶大出賣耶穌  
+  <para style="s1" vid="MAT 26:13">猶大出賣耶穌  
 </para>
-  <para style="r">（可14‧10－11；路22‧3－6）  
+  <para style="r" vid="MAT 26:13">（可14‧10－11；路22‧3－6）  
 </para>
   <para style="p"><verse number="14" style="v" sid="MAT 26:14"/>當下，十二門徒裏有一個稱為<char style="pn" closed="true">加略</char>人<char style="pn" closed="true">猶大</char>的，去見祭司長，  
 <verse eid="MAT 26:14"/><verse number="15" style="v" sid="MAT 26:15"/>說： 「我把他交給你們，你們願意給我多少錢？」他們就給了他三十塊錢。  
 <verse eid="MAT 26:15"/><verse number="16" style="v" sid="MAT 26:16"/>從那時候，他就找機會要把耶穌交給他們。   
 <verse eid="MAT 26:16"/></para>
-  <para style="s1">和門徒同度逾越節  
+  <para style="s1" vid="MAT 26:16">和門徒同度逾越節  
 </para>
-  <para style="r">（可14‧12－21；路22‧7－14，21－23；約13‧21－30）  
+  <para style="r" vid="MAT 26:16">（可14‧12－21；路22‧7－14，21－23；約13‧21－30）  
 </para>
   <para style="p"><verse number="17" style="v" sid="MAT 26:17"/>除酵節的第一天，門徒來問耶穌說：「你吃逾越<char style="add" closed="true">節的筵席</char>，要我們在哪裏給你預備？」  
 <verse eid="MAT 26:17"/><verse number="18" style="v" sid="MAT 26:18"/>耶穌說：「你們進城去，到某人那裏，對他說：『夫子說：我的時候快到了，我與門徒要在你家裏守逾越<char style="add" closed="true">節</char>。』」  
@@ -1820,9 +1820,9 @@
 <verse eid="MAT 26:23"/><verse number="24" style="v" sid="MAT 26:24"/>人子必要去世，正如<char style="add" closed="true">經上</char>指着他所寫的；但賣人子的人有禍了！那人不生在世上倒好。」  
 <verse eid="MAT 26:24"/><verse number="25" style="v" sid="MAT 26:25"/>賣耶穌的<char style="pn" closed="true">猶大</char>問他說：「拉比，是我嗎？」耶穌說：「你說的是。」   
 <verse eid="MAT 26:25"/></para>
-  <para style="s1">設立主的晚餐  
+  <para style="s1" vid="MAT 26:25">設立主的晚餐  
 </para>
-  <para style="r">（可14‧22－26；路22‧15－20；林前11‧23－25）  
+  <para style="r" vid="MAT 26:25">（可14‧22－26；路22‧15－20；林前11‧23－25）  
 </para>
   <para style="p"><verse number="26" style="v" sid="MAT 26:26"/>他們吃的時候，耶穌拿起餅來，祝福，就擘開，遞給門徒，說：「你們拿着吃，這是我的身體」；  
 <verse eid="MAT 26:26"/><verse number="27" style="v" sid="MAT 26:27"/>又拿起杯來，祝謝了，遞給他們，說：「你們都喝這個；  
@@ -1830,24 +1830,24 @@
 <verse eid="MAT 26:28"/><verse number="29" style="v" sid="MAT 26:29"/>但我告訴你們，從今以後，我不再喝這葡萄汁，直到我在我父的國裏同你們喝新的那日子。」  
 <verse eid="MAT 26:29"/><verse number="30" style="v" sid="MAT 26:30"/>他們唱了詩，就出來往<char style="pn" closed="true">橄欖山</char>去。   
 <verse eid="MAT 26:30"/></para>
-  <para style="s1">預言彼得不認主  
+  <para style="s1" vid="MAT 26:30">預言彼得不認主  
 </para>
-  <para style="r">（可14‧27－31；路22‧31－34；約13‧36－38）  
+  <para style="r" vid="MAT 26:30">（可14‧27－31；路22‧31－34；約13‧36－38）  
 </para>
   <para style="p"><verse number="31" style="v" sid="MAT 26:31"/>那時，耶穌對他們說：「今夜，你們為我的緣故都要跌倒。因為<char style="add" closed="true">經上</char>記着說：  
 </para>
-  <para style="q1">我要擊打牧人，  
+  <para style="q1" vid="MAT 26:31">我要擊打牧人，  
 </para>
-  <para style="q1">羊就分散了。   
+  <para style="q1" vid="MAT 26:31">羊就分散了。   
 <verse eid="MAT 26:31"/></para>
   <para style="m"><verse number="32" style="v" sid="MAT 26:32"/>但我復活以後，要在你們以先往<char style="pn" closed="true">加利利</char>去。」  
 <verse eid="MAT 26:32"/><verse number="33" style="v" sid="MAT 26:33"/><char style="pn" closed="true">彼得</char>說：「眾人雖然為你的緣故跌倒，我卻永不跌倒。」  
 <verse eid="MAT 26:33"/><verse number="34" style="v" sid="MAT 26:34"/>耶穌說：「我實在告訴你，今夜雞叫以先，你要三次不認我。」  
 <verse eid="MAT 26:34"/><verse number="35" style="v" sid="MAT 26:35"/><char style="pn" closed="true">彼得</char>說：「我就是必須和你同死，也總不能不認你。」眾門徒都是這樣說。   
 <verse eid="MAT 26:35"/></para>
-  <para style="s1">在客西馬尼禱告  
+  <para style="s1" vid="MAT 26:35">在客西馬尼禱告  
 </para>
-  <para style="r">（可14‧32－42；路22‧39－46）  
+  <para style="r" vid="MAT 26:35">（可14‧32－42；路22‧39－46）  
 </para>
   <para style="p"><verse number="36" style="v" sid="MAT 26:36"/>耶穌同門徒來到一個地方，名叫<char style="pn" closed="true">客西馬尼</char>，就對他們說：「你們坐在這裏，等我到那邊去禱告。」  
 <verse eid="MAT 26:36"/><verse number="37" style="v" sid="MAT 26:37"/>於是帶着<char style="pn" closed="true">彼得</char>和<char style="pn" closed="true">西庇太</char>的兩個兒子同去，就憂愁起來，極其難過，  
@@ -1861,9 +1861,9 @@
 <verse eid="MAT 26:44"/><verse number="45" style="v" sid="MAT 26:45"/>於是來到門徒那裏，對他們說：「現在你們仍然睡覺安歇吧<note style="f" caller="-"> <char style="fr" closed="false">26:45 </char><char style="ft" closed="false">吧：或譯嗎？</char></note>！時候到了，人子被賣在罪人手裏了。  
 <verse eid="MAT 26:45"/><verse number="46" style="v" sid="MAT 26:46"/>起來！我們走吧。看哪，賣我的人近了！」   
 <verse eid="MAT 26:46"/></para>
-  <para style="s1">耶穌被捕  
+  <para style="s1" vid="MAT 26:46">耶穌被捕  
 </para>
-  <para style="r">（可14‧43－50；路22‧47－53；約18‧3－12）  
+  <para style="r" vid="MAT 26:46">（可14‧43－50；路22‧47－53；約18‧3－12）  
 </para>
   <para style="p"><verse number="47" style="v" sid="MAT 26:47"/>說話之間，那十二個門徒裏的<char style="pn" closed="true">猶大</char>來了，並有許多人帶着刀棒，從祭司長和民間的長老那裏與他同來。  
 <verse eid="MAT 26:47"/><verse number="48" style="v" sid="MAT 26:48"/>那賣耶穌的給了他們一個暗號，說：「我與誰親嘴，誰就是他。你們可以拿住他。」  
@@ -1876,9 +1876,9 @@
 <verse eid="MAT 26:54"/><verse number="55" style="v" sid="MAT 26:55"/>當時，耶穌對眾人說：「你們帶着刀棒出來拿我，如同拿強盜嗎？我天天坐在殿裏教訓人，你們並沒有拿我。  
 <verse eid="MAT 26:55"/><verse number="56" style="v" sid="MAT 26:56"/>但這一切的事成就了，為要應驗先知書上的話。」當下，門徒都離開他，逃走了。   
 <verse eid="MAT 26:56"/></para>
-  <para style="s1">耶穌在公會裏受審  
+  <para style="s1" vid="MAT 26:56">耶穌在公會裏受審  
 </para>
-  <para style="r">（可14‧53－65；路22‧54－55，63－71；約18‧13－14，19－24）  
+  <para style="r" vid="MAT 26:56">（可14‧53－65；路22‧54－55，63－71；約18‧13－14，19－24）  
 </para>
   <para style="p"><verse number="57" style="v" sid="MAT 26:57"/>拿耶穌的人把他帶到大祭司<char style="pn" closed="true">該亞法</char>那裏去；文士和長老已經在那裏聚會。  
 <verse eid="MAT 26:57"/><verse number="58" style="v" sid="MAT 26:58"/><char style="pn" closed="true">彼得</char>遠遠地跟着耶穌，直到大祭司的院子，進到裏面，就和差役同坐，要看這事到底怎樣。  
@@ -1893,9 +1893,9 @@
 <verse eid="MAT 26:66"/><verse number="67" style="v" sid="MAT 26:67"/>他們就吐唾沫在他臉上，用拳頭打他，也有用手掌打他的，說：  
 <verse eid="MAT 26:67"/><verse number="68" style="v" sid="MAT 26:68"/>「基督啊！你是先知，告訴我們打你的是誰？」   
 <verse eid="MAT 26:68"/></para>
-  <para style="s1">彼得三次不認主  
+  <para style="s1" vid="MAT 26:68">彼得三次不認主  
 </para>
-  <para style="r">（可14‧66－72；路22‧56－62；約18‧15－18，25－27）  
+  <para style="r" vid="MAT 26:68">（可14‧66－72；路22‧56－62；約18‧15－18，25－27）  
 </para>
   <para style="p"><verse number="69" style="v" sid="MAT 26:69"/><char style="pn" closed="true">彼得</char>在外面院子裏坐着，有一個使女前來，說：「你素來也是同那<char style="pn" closed="true">加利利</char>人耶穌一夥的。」  
 <verse eid="MAT 26:69"/><verse number="70" style="v" sid="MAT 26:70"/><char style="pn" closed="true">彼得</char>在眾人面前卻不承認，說：「我不知道你說的是甚麼！」  
@@ -1904,7 +1904,7 @@
 <verse eid="MAT 26:72"/><verse number="73" style="v" sid="MAT 26:73"/>過了不多的時候，旁邊站着的人前來，對<char style="pn" closed="true">彼得</char>說：「你真是他們一黨的，你的口音把你露出來了。」  
 <verse eid="MAT 26:73"/><verse number="74" style="v" sid="MAT 26:74"/><char style="pn" closed="true">彼得</char>就發咒起誓地說：「我不認得那個人。」立時，雞就叫了。  
 <verse eid="MAT 26:74"/><verse number="75" style="v" sid="MAT 26:75"/><char style="pn" closed="true">彼得</char>想起耶穌所說的話：「雞叫以先，你要三次不認我。」他就出去痛哭。   
-<verse eid="MAT 26:75"/><verse eid="MAT 26:75"/></para>
+<verse eid="MAT 26:75"/></para>
   <chapter eid="MAT 26"/>
   <chapter number="27" style="c" sid="MAT 27"/>
   <para style="s1">耶穌被交給彼拉多  
@@ -1914,9 +1914,9 @@
   <para style="p"><verse number="1" style="v" sid="MAT 27:1"/>到了早晨，眾祭司長和民間的長老大家商議要治死耶穌，  
 <verse eid="MAT 27:1"/><verse number="2" style="v" sid="MAT 27:2"/>就把他捆綁，解去，交給巡撫<char style="pn" closed="true">彼拉多</char>。   
 <verse eid="MAT 27:2"/></para>
-  <para style="s1">猶大的死  
+  <para style="s1" vid="MAT 27:2">猶大的死  
 </para>
-  <para style="r">（徒1‧18－19）  
+  <para style="r" vid="MAT 27:2">（徒1‧18－19）  
 </para>
   <para style="p"><verse number="3" style="v" sid="MAT 27:3"/>這時候，賣耶穌的<char style="pn" closed="true">猶大</char>看見耶穌已經定了罪，就後悔，把那三十塊錢拿回來給祭司長和長老，說：  
 <verse eid="MAT 27:3"/><verse number="4" style="v" sid="MAT 27:4"/>「我賣了無辜之人的血是有罪了。」他們說：「那與我們有甚麼相干？你自己承當吧！」  
@@ -1927,18 +1927,18 @@
 <verse eid="MAT 27:8"/><verse number="9" style="v" sid="MAT 27:9"/>這就應了先知<char style="pn" closed="true">耶利米</char>的話，說：「他們用那三十塊錢，就是被估定之人的價錢，是<char style="pn" closed="true">以色列</char>人中所估定的，  
 <verse eid="MAT 27:9"/><verse number="10" style="v" sid="MAT 27:10"/>買了窯戶的一塊田；這是照着主所吩咐我的。」   
 <verse eid="MAT 27:10"/></para>
-  <para style="s1">耶穌在彼拉多面前受審  
+  <para style="s1" vid="MAT 27:10">耶穌在彼拉多面前受審  
 </para>
-  <para style="r">（可15‧2－5；路23‧3－5；約18‧33－38）  
+  <para style="r" vid="MAT 27:10">（可15‧2－5；路23‧3－5；約18‧33－38）  
 </para>
   <para style="p"><verse number="11" style="v" sid="MAT 27:11"/>耶穌站在巡撫面前；巡撫問他說：「你是<char style="pn" closed="true">猶太</char>人的王嗎？」耶穌說：「你說的是。」  
 <verse eid="MAT 27:11"/><verse number="12" style="v" sid="MAT 27:12"/>他被祭司長和長老控告的時候，甚麼都不回答。  
 <verse eid="MAT 27:12"/><verse number="13" style="v" sid="MAT 27:13"/><char style="pn" closed="true">彼拉多</char>就對他說：「他們作見證告你這麼多的事，你沒有聽見嗎？」  
 <verse eid="MAT 27:13"/><verse number="14" style="v" sid="MAT 27:14"/>耶穌仍不回答，連一句話也不說，以致巡撫甚覺希奇。   
 <verse eid="MAT 27:14"/></para>
-  <para style="s1">耶穌被判死刑  
+  <para style="s1" vid="MAT 27:14">耶穌被判死刑  
 </para>
-  <para style="r">（可15‧6－15；路23‧13－25；約18‧39－19‧16）  
+  <para style="r" vid="MAT 27:14">（可15‧6－15；路23‧13－25；約18‧39－19‧16）  
 </para>
   <para style="p"><verse number="15" style="v" sid="MAT 27:15"/>巡撫有一個常例，每逢這節期，隨眾人所要的釋放一個囚犯給他們。  
 <verse eid="MAT 27:15"/><verse number="16" style="v" sid="MAT 27:16"/>當時有一個出名的囚犯叫<char style="pn" closed="true">巴拉巴</char>。  
@@ -1953,9 +1953,9 @@
 <verse eid="MAT 27:24"/><verse number="25" style="v" sid="MAT 27:25"/>眾人都回答說：「他的血歸到我們和我們的子孫身上。」  
 <verse eid="MAT 27:25"/><verse number="26" style="v" sid="MAT 27:26"/>於是<char style="pn" closed="true">彼拉多</char>釋放<char style="pn" closed="true">巴拉巴</char>給他們，把耶穌鞭打了，交給人釘十字架。   
 <verse eid="MAT 27:26"/></para>
-  <para style="s1">兵丁戲弄耶穌  
+  <para style="s1" vid="MAT 27:26">兵丁戲弄耶穌  
 </para>
-  <para style="r">（可15‧16－20；約19‧2－3）  
+  <para style="r" vid="MAT 27:26">（可15‧16－20；約19‧2－3）  
 </para>
   <para style="p"><verse number="27" style="v" sid="MAT 27:27"/>巡撫的兵就把耶穌帶進衙門，叫全營的兵都聚集在他那裏。  
 <verse eid="MAT 27:27"/><verse number="28" style="v" sid="MAT 27:28"/>他們給他脫了衣服，穿上一件朱紅色袍子，  
@@ -1963,9 +1963,9 @@
 <verse eid="MAT 27:29"/><verse number="30" style="v" sid="MAT 27:30"/>又吐唾沫在他臉上，拿葦子打他的頭。  
 <verse eid="MAT 27:30"/><verse number="31" style="v" sid="MAT 27:31"/>戲弄完了，就給他脫了袍子，仍穿上他自己的衣服，帶他出去，要釘十字架。   
 <verse eid="MAT 27:31"/></para>
-  <para style="s1">耶穌被釘十字架  
+  <para style="s1" vid="MAT 27:31">耶穌被釘十字架  
 </para>
-  <para style="r">（可15‧21－32；路23‧26－43；約19‧17－27）  
+  <para style="r" vid="MAT 27:31">（可15‧21－32；路23‧26－43；約19‧17－27）  
 </para>
   <para style="p"><verse number="32" style="v" sid="MAT 27:32"/>他們出來的時候，遇見一個<char style="pn" closed="true">古利奈</char>人，名叫<char style="pn" closed="true">西門</char>，就勉強他同去，好背着耶穌的十字架。  
 <verse eid="MAT 27:32"/><verse number="33" style="v" sid="MAT 27:33"/>到了一個地方名叫<char style="pn" closed="true">各各他</char>，意思就是「髑髏地」。  
@@ -1981,9 +1981,9 @@
 <verse eid="MAT 27:42"/><verse number="43" style="v" sid="MAT 27:43"/>他倚靠上帝，上帝若喜悅他，現在可以救他；因為他曾說：『我是上帝的兒子。』」  
 <verse eid="MAT 27:43"/><verse number="44" style="v" sid="MAT 27:44"/>那和他同釘的強盜也是這樣地譏誚他。   
 <verse eid="MAT 27:44"/></para>
-  <para style="s1">耶穌的死  
+  <para style="s1" vid="MAT 27:44">耶穌的死  
 </para>
-  <para style="r">（可15‧33－41；路23‧44－49；約19‧28－30）  
+  <para style="r" vid="MAT 27:44">（可15‧33－41；路23‧44－49；約19‧28－30）  
 </para>
   <para style="p"><verse number="45" style="v" sid="MAT 27:45"/>從午正到申初，遍地都黑暗了。  
 <verse eid="MAT 27:45"/><verse number="46" style="v" sid="MAT 27:46"/>約在申初，耶穌大聲喊着說：「以利！以利！拉馬撒巴各大尼？」就是說：「我的上帝！我的上帝！為甚麼離棄我？」  
@@ -1998,9 +1998,9 @@
 <verse eid="MAT 27:54"/><verse number="55" style="v" sid="MAT 27:55"/>有好些婦女在那裏，遠遠地觀看；她們是從<char style="pn" closed="true">加利利</char>跟隨耶穌來服事他的。  
 <verse eid="MAT 27:55"/><verse number="56" style="v" sid="MAT 27:56"/>內中有<char style="pn" closed="true">抹大拉</char>的<char style="pn" closed="true">馬利亞</char>，又有<char style="pn" closed="true">雅各</char>和<char style="pn" closed="true">約西</char>的母親<char style="pn" closed="true">馬利亞</char>，並有<char style="pn" closed="true">西庇太</char>兩個兒子的母親。   
 <verse eid="MAT 27:56"/></para>
-  <para style="s1">耶穌的安葬  
+  <para style="s1" vid="MAT 27:56">耶穌的安葬  
 </para>
-  <para style="r">（可15‧42－47；路23‧50－56；約19‧38－42）  
+  <para style="r" vid="MAT 27:56">（可15‧42－47；路23‧50－56；約19‧38－42）  
 </para>
   <para style="p"><verse number="57" style="v" sid="MAT 27:57"/>到了晚上，有一個財主，名叫<char style="pn" closed="true">約瑟</char>，是<char style="pn" closed="true">亞利馬太</char>來的，他也是耶穌的門徒。  
 <verse eid="MAT 27:57"/><verse number="58" style="v" sid="MAT 27:58"/>這人去見<char style="pn" closed="true">彼拉多</char>，求耶穌的身體；<char style="pn" closed="true">彼拉多</char>就吩咐給他。  
@@ -2008,14 +2008,14 @@
 <verse eid="MAT 27:59"/><verse number="60" style="v" sid="MAT 27:60"/>安放在自己的新墳墓裏，就是他鑿在磐石裏的。他又把大石頭滾到墓門口，就去了。  
 <verse eid="MAT 27:60"/><verse number="61" style="v" sid="MAT 27:61"/>有<char style="pn" closed="true">抹大拉</char>的<char style="pn" closed="true">馬利亞</char>和那個<char style="pn" closed="true">馬利亞</char>在那裏，對着墳墓坐着。   
 <verse eid="MAT 27:61"/></para>
-  <para style="s1">封石妥守  
+  <para style="s1" vid="MAT 27:61">封石妥守  
 </para>
   <para style="p"><verse number="62" style="v" sid="MAT 27:62"/>次日，就是預備日的第二天，祭司長和法利賽人聚集來見<char style="pn" closed="true">彼拉多</char>，說：  
 <verse eid="MAT 27:62"/><verse number="63" style="v" sid="MAT 27:63"/>「大人，我們記得那誘惑人的還活着的時候曾說：『三日後我要復活。』  
 <verse eid="MAT 27:63"/><verse number="64" style="v" sid="MAT 27:64"/>因此，請吩咐人將墳墓把守妥當，直到第三日，恐怕他的門徒來，把他偷了去，就告訴百姓說：『他從死裏復活了。』這樣，那後來的迷惑比先前的更利害了！」  
 <verse eid="MAT 27:64"/><verse number="65" style="v" sid="MAT 27:65"/><char style="pn" closed="true">彼拉多</char>說：「你們有看守的兵，去吧！盡你們所能的把守妥當。」  
 <verse eid="MAT 27:65"/><verse number="66" style="v" sid="MAT 27:66"/>他們就帶着看守的兵同去，封了石頭，將墳墓把守妥當。   
-<verse eid="MAT 27:66"/><verse eid="MAT 27:66"/></para>
+<verse eid="MAT 27:66"/></para>
   <chapter eid="MAT 27"/>
   <chapter number="28" style="c" sid="MAT 28"/>
   <para style="s1">耶穌復活  
@@ -2033,7 +2033,7 @@
 <verse eid="MAT 28:8"/><verse number="9" style="v" sid="MAT 28:9"/>忽然，耶穌遇見她們，說：「願你們平安！」她們就上前抱住他的腳拜他。  
 <verse eid="MAT 28:9"/><verse number="10" style="v" sid="MAT 28:10"/>耶穌對她們說：「不要害怕！你們去告訴我的弟兄，叫他們往<char style="pn" closed="true">加利利</char>去，在那裏必見我。」   
 <verse eid="MAT 28:10"/></para>
-  <para style="s1">看守的兵報告祭司長  
+  <para style="s1" vid="MAT 28:10">看守的兵報告祭司長  
 </para>
   <para style="p"><verse number="11" style="v" sid="MAT 28:11"/>她們去的時候，看守的兵有幾個進城去，將所經歷的事都報給祭司長。  
 <verse eid="MAT 28:11"/><verse number="12" style="v" sid="MAT 28:12"/>祭司長和長老聚集商議，就拿許多銀錢給兵丁，說：  
@@ -2041,9 +2041,9 @@
 <verse eid="MAT 28:13"/><verse number="14" style="v" sid="MAT 28:14"/>倘若這話被巡撫聽見，有我們勸他，保你們無事。」  
 <verse eid="MAT 28:14"/><verse number="15" style="v" sid="MAT 28:15"/>兵丁受了銀錢，就照所囑咐他們的去行。這話就傳說在<char style="pn" closed="true">猶太</char>人中間，直到今日。   
 <verse eid="MAT 28:15"/></para>
-  <para style="s1">門徒奉差遣  
+  <para style="s1" vid="MAT 28:15">門徒奉差遣  
 </para>
-  <para style="r">（可16‧14－18；路24‧36－49；約20‧19－23；徒1‧6－8）  
+  <para style="r" vid="MAT 28:15">（可16‧14－18；路24‧36－49；約20‧19－23；徒1‧6－8）  
 </para>
   <para style="p"><verse number="16" style="v" sid="MAT 28:16"/>十一個門徒往<char style="pn" closed="true">加利利</char>去，到了耶穌約定的山上。  
 <verse eid="MAT 28:16"/><verse number="17" style="v" sid="MAT 28:17"/>他們見了耶穌就拜他，然而還有人疑惑。  

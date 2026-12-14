@@ -1,4 +1,4 @@
-<usx version="3.1">
+<usx version="3.1.2">
   <book code="2CO" style="id">Chinese-Traditional Script: Chinese Union New Punctuation 1989</book>
   <para style="h">哥林多後書 
 </para>
@@ -14,7 +14,7 @@
   <para style="p"><verse number="1" style="v" sid="2CO 1:1"/>奉上帝旨意作基督耶穌使徒的<char style="pn" closed="true">保羅</char>和兄弟<char style="pn" closed="true">提摩太</char>，寫信給在<char style="pn" closed="true">哥林多</char>上帝的教會，並<char style="pn" closed="true">亞該亞</char>遍處的眾聖徒。  
 <verse eid="2CO 1:1"/><verse number="2" style="v" sid="2CO 1:2"/>願恩惠、平安從上帝我們的父和主耶穌基督歸與你們！   
 <verse eid="2CO 1:2"/></para>
-  <para style="s1">保羅受患難後的感恩  
+  <para style="s1" vid="2CO 1:2">保羅受患難後的感恩  
 </para>
   <para style="p"><verse number="3" style="v" sid="2CO 1:3"/>願頌讚歸與我們的主耶穌基督的父上帝，就是發慈悲的父，賜各樣安慰的上帝。  
 <verse eid="2CO 1:3"/><verse number="4" style="v" sid="2CO 1:4"/>我們在一切患難中，他就安慰我們，叫我們能用上帝所賜的安慰去安慰那遭各樣患難的人。  
@@ -27,7 +27,7 @@
 <verse eid="2CO 1:9"/><verse number="10" style="v" sid="2CO 1:10"/>他曾救我們脫離那極大的死亡，現在仍要救我們，並且我們指望他將來還要救我們。  
 <verse eid="2CO 1:10"/><verse number="11" style="v" sid="2CO 1:11"/>你們以祈禱幫助我們，好叫許多人為我們謝恩，就是為我們因許多人所得的恩。   
 <verse eid="2CO 1:11"/></para>
-  <para style="s1">保羅延期訪問哥林多  
+  <para style="s1" vid="2CO 1:11">保羅延期訪問哥林多  
 </para>
   <para style="p"><verse number="12" style="v" sid="2CO 1:12"/>我們所誇的是自己的良心，見證我們憑着上帝的聖潔和誠實；在世為人不靠人的聰明，乃靠上帝的恩惠，向你們更是這樣。  
 <verse eid="2CO 1:12"/><verse number="13" style="v" sid="2CO 1:13"/>我們現在寫給你們的話，並不外乎你們所念的、所認識的，我也盼望你們到底還是要認識；  
@@ -44,7 +44,7 @@
 <verse eid="2CO 1:22"/></para>
   <para style="p"><verse number="23" style="v" sid="2CO 1:23"/>我呼籲上帝給我的心作見證，我沒有往<char style="pn" closed="true">哥林多</char>去是為要寬容你們。  
 <verse eid="2CO 1:23"/><verse number="24" style="v" sid="2CO 1:24"/>我們並不是轄管你們的信心，乃是幫助你們的快樂，因為你們憑信才站立得住。   
-<verse eid="2CO 1:24"/><verse eid="2CO 1:24"/></para>
+<verse eid="2CO 1:24"/></para>
   <chapter eid="2CO 1"/>
   <chapter number="2" style="c" sid="2CO 2"/>
   <para style="p"><verse number="1" style="v" sid="2CO 2:1"/>我自己定了主意再到你們那裏去，必須大家沒有憂愁。  
@@ -52,7 +52,7 @@
 <verse eid="2CO 2:2"/><verse number="3" style="v" sid="2CO 2:3"/>我曾把這事寫給你們，恐怕我到的時候，應該叫我快樂的那些人，反倒叫我憂愁。我也深信，你們眾人都以我的快樂為自己的快樂。  
 <verse eid="2CO 2:3"/><verse number="4" style="v" sid="2CO 2:4"/>我先前心裏難過痛苦，多多地流淚，寫信給你們，不是叫你們憂愁，乃是叫你們知道我格外地疼愛你們。   
 <verse eid="2CO 2:4"/></para>
-  <para style="s1">赦免犯過失的人  
+  <para style="s1" vid="2CO 2:4">赦免犯過失的人  
 </para>
   <para style="p"><verse number="5" style="v" sid="2CO 2:5"/>若有叫人憂愁的，他不但叫我憂愁，也是叫你們眾人有幾分憂愁。我說幾分，恐怕說得太重。  
 <verse eid="2CO 2:5"/><verse number="6" style="v" sid="2CO 2:6"/>這樣的人受了眾人的責罰也就夠了，  
@@ -62,7 +62,7 @@
 <verse eid="2CO 2:9"/><verse number="10" style="v" sid="2CO 2:10"/>你們赦免誰，我也赦免誰。我若有所赦免的，是在基督面前為你們赦免的，  
 <verse eid="2CO 2:10"/><verse number="11" style="v" sid="2CO 2:11"/>免得撒但趁着機會勝過我們，因我們並非不曉得他的詭計。   
 <verse eid="2CO 2:11"/></para>
-  <para style="s1">保羅的憂愁和安慰  
+  <para style="s1" vid="2CO 2:11">保羅的憂愁和安慰  
 </para>
   <para style="p"><verse number="12" style="v" sid="2CO 2:12"/>我從前為基督的福音到了<char style="pn" closed="true">特羅亞</char>，主也給我開了門。  
 <verse eid="2CO 2:12"/><verse number="13" style="v" sid="2CO 2:13"/>那時，因為沒有遇見兄弟<char style="pn" closed="true">提多</char>，我心裏不安，便辭別那裏的人往<char style="pn" closed="true">馬其頓</char>去了。   
@@ -71,7 +71,7 @@
 <verse eid="2CO 2:14"/><verse number="15" style="v" sid="2CO 2:15"/>因為我們在上帝面前，無論在得救的人身上或滅亡的人身上，都有基督馨香之氣。  
 <verse eid="2CO 2:15"/><verse number="16" style="v" sid="2CO 2:16"/>在這等人，就作了死的香氣叫他死；在那等人，就作了活的香氣叫他活。這事誰能當得起呢？  
 <verse eid="2CO 2:16"/><verse number="17" style="v" sid="2CO 2:17"/>我們不像那許多人，為利混亂上帝的道；乃是由於誠實，由於上帝，在上帝面前憑着基督講道。   
-<verse eid="2CO 2:17"/><verse eid="2CO 2:17"/></para>
+<verse eid="2CO 2:17"/></para>
   <chapter eid="2CO 2"/>
   <chapter number="3" style="c" sid="2CO 3"/>
   <para style="s1">新約的執事  
@@ -96,7 +96,7 @@
 <verse eid="2CO 3:15"/><verse number="16" style="v" sid="2CO 3:16"/>但他們的心幾時歸向主，帕子就幾時除去了。  
 <verse eid="2CO 3:16"/><verse number="17" style="v" sid="2CO 3:17"/>主就是那靈；主的靈在哪裏，那裏就得以自由。  
 <verse eid="2CO 3:17"/><verse number="18" style="v" sid="2CO 3:18"/>我們眾人既然敞着臉得以看見主的榮光，好像從鏡子裏返照，就變成主的形狀，榮上加榮，如同從主的靈變成的。   
-<verse eid="2CO 3:18"/><verse eid="2CO 3:18"/></para>
+<verse eid="2CO 3:18"/></para>
   <chapter eid="2CO 3"/>
   <chapter number="4" style="c" sid="2CO 4"/>
   <para style="s1">在瓦器裏的寶貝  
@@ -118,12 +118,12 @@
 <verse eid="2CO 4:13"/><verse number="14" style="v" sid="2CO 4:14"/>自己知道那叫主耶穌復活的，也必叫我們與耶穌一同復活，並且叫我們與你們一同站在他面前。  
 <verse eid="2CO 4:14"/><verse number="15" style="v" sid="2CO 4:15"/>凡事都是為你們，好叫恩惠因人多越發加增，感謝格外顯多，以致榮耀歸與上帝。   
 <verse eid="2CO 4:15"/></para>
-  <para style="s1">靠信心生活  
+  <para style="s1" vid="2CO 4:15">靠信心生活  
 </para>
   <para style="p"><verse number="16" style="v" sid="2CO 4:16"/>所以，我們不喪膽。外體雖然毀壞，內心卻一天新似一天。  
 <verse eid="2CO 4:16"/><verse number="17" style="v" sid="2CO 4:17"/>我們這至暫至輕的苦楚，要為我們成就極重無比、永遠的榮耀。  
 <verse eid="2CO 4:17"/><verse number="18" style="v" sid="2CO 4:18"/>原來我們不是顧念所見的，乃是顧念所不見的；因為所見的是暫時的，所不見的是永遠的。   
-<verse eid="2CO 4:18"/><verse eid="2CO 4:18"/></para>
+<verse eid="2CO 4:18"/></para>
   <chapter eid="2CO 4"/>
   <chapter number="5" style="c" sid="2CO 5"/>
   <para style="p"><verse number="1" style="v" sid="2CO 5:1"/>我們原知道，我們這地上的帳棚若拆毀了，必得上帝所造，不是人手所造，在天上永存的房屋。  
@@ -138,7 +138,7 @@
 <verse eid="2CO 5:8"/><verse number="9" style="v" sid="2CO 5:9"/>所以，無論是住在身內，離開身外，我們立了志向，要得主的喜悅。  
 <verse eid="2CO 5:9"/><verse number="10" style="v" sid="2CO 5:10"/>因為我們眾人必要在基督臺前顯露出來，叫各人按着本身所行的，或善或惡受報。   
 <verse eid="2CO 5:10"/></para>
-  <para style="s1">勸人與上帝和好的職分  
+  <para style="s1" vid="2CO 5:10">勸人與上帝和好的職分  
 </para>
   <para style="p"><verse number="11" style="v" sid="2CO 5:11"/>我們既知道主是可畏的，所以勸人。但我們在上帝面前是顯明的，盼望在你們的良心裏也是顯明的。  
 <verse eid="2CO 5:11"/><verse number="12" style="v" sid="2CO 5:12"/>我們不是向你們再舉薦自己，乃是叫你們因我們有可誇之處，好對那憑外貌不憑內心誇口的人，有言可答。  
@@ -152,7 +152,7 @@
 <verse eid="2CO 5:18"/><verse number="19" style="v" sid="2CO 5:19"/>這就是上帝在基督裏，叫世人與自己和好，不將他們的過犯歸到他們身上，並且將這和好的道理託付了我們。  
 <verse eid="2CO 5:19"/><verse number="20" style="v" sid="2CO 5:20"/>所以，我們作基督的使者，就好像上帝藉我們勸你們一般。我們替基督求你們與上帝和好。  
 <verse eid="2CO 5:20"/><verse number="21" style="v" sid="2CO 5:21"/>上帝使那無罪<note style="f" caller="-"> <char style="fr" closed="false">5:21 </char><char style="ft" closed="false">無罪：原文是不知罪</char></note>的，替我們成為罪，好叫我們在他裏面成為上帝的義。   
-<verse eid="2CO 5:21"/><verse eid="2CO 5:21"/></para>
+<verse eid="2CO 5:21"/></para>
   <chapter eid="2CO 5"/>
   <chapter number="6" style="c" sid="2CO 6"/>
   <para style="p"><verse number="1" style="v" sid="2CO 6:1"/>我們與<char style="add" closed="true">上帝</char>同工的，也勸你們不可徒受他的恩典。  
@@ -170,37 +170,37 @@
 <verse eid="2CO 6:11"/><verse number="12" style="v" sid="2CO 6:12"/>你們狹窄，原不在乎我們，是在乎自己的心腸狹窄。  
 <verse eid="2CO 6:12"/><verse number="13" style="v" sid="2CO 6:13"/>你們也要照樣用寬宏的心報答我。我這話正像對自己的孩子說的。   
 <verse eid="2CO 6:13"/></para>
-  <para style="s1">永生上帝的殿  
+  <para style="s1" vid="2CO 6:13">永生上帝的殿  
 </para>
   <para style="p"><verse number="14" style="v" sid="2CO 6:14"/>你們和不信的原不相配，不要同負一軛。義和不義有甚麼相交呢？光明和黑暗有甚麼相通呢？  
 <verse eid="2CO 6:14"/><verse number="15" style="v" sid="2CO 6:15"/>基督和彼列<note style="f" caller="-"> <char style="fr" closed="false">6:15 </char><char style="ft" closed="false">彼列就是撒但的別名</char></note>有甚麼相和呢？信<char style="add" closed="true">主</char>的和不信<char style="add" closed="true">主</char>的有甚麼相干呢？  
 <verse eid="2CO 6:15"/><verse number="16" style="v" sid="2CO 6:16"/>上帝的殿和偶像有甚麼相同呢？因為我們是永生上帝的殿，就如上帝曾說：  
 </para>
-  <para style="q1">我要在他們中間居住，  
+  <para style="q1" vid="2CO 6:16">我要在他們中間居住，  
 </para>
-  <para style="q1">在他們中間來往；  
+  <para style="q1" vid="2CO 6:16">在他們中間來往；  
 </para>
-  <para style="q1">我要作他們的上帝；  
+  <para style="q1" vid="2CO 6:16">我要作他們的上帝；  
 </para>
-  <para style="q1">他們要作我的子民。   
+  <para style="q1" vid="2CO 6:16">他們要作我的子民。   
 <verse eid="2CO 6:16"/></para>
   <para style="q1"><verse number="17" style="v" sid="2CO 6:17"/>又說：你們務要從他們中間出來，  
 </para>
-  <para style="q1">與他們分別；  
+  <para style="q1" vid="2CO 6:17">與他們分別；  
 </para>
-  <para style="q1">不要沾不潔淨的物，我就收納你們。   
+  <para style="q1" vid="2CO 6:17">不要沾不潔淨的物，我就收納你們。   
 <verse eid="2CO 6:17"/></para>
   <para style="q1"><verse number="18" style="v" sid="2CO 6:18"/>我要作你們的父；  
 </para>
-  <para style="q1">你們要作我的兒女。  
+  <para style="q1" vid="2CO 6:18">你們要作我的兒女。  
 </para>
-  <para style="q1">這是全能的主說的。   
-<verse eid="2CO 6:18"/><verse eid="2CO 6:18"/></para>
+  <para style="q1" vid="2CO 6:18">這是全能的主說的。   
+<verse eid="2CO 6:18"/></para>
   <chapter eid="2CO 6"/>
   <chapter number="7" style="c" sid="2CO 7"/>
   <para style="p"><verse number="1" style="v" sid="2CO 7:1"/>親愛的<char style="add" closed="true">弟兄</char>啊，我們既有這等應許，就當潔淨自己，除去身體、靈魂一切的污穢，敬畏上帝，得以成聖。   
 <verse eid="2CO 7:1"/></para>
-  <para style="s1">保羅為教會悔改而歡樂  
+  <para style="s1" vid="2CO 7:1">保羅為教會悔改而歡樂  
 </para>
   <para style="p"><verse number="2" style="v" sid="2CO 7:2"/>你們要心地寬大收納我們。我們未曾虧負誰，未曾敗壞誰，未曾佔誰的便宜。  
 <verse eid="2CO 7:2"/><verse number="3" style="v" sid="2CO 7:3"/>我說這話，不是要定你們的罪。我已經說過，你們常在我們心裏，情願與你們同生同死。  
@@ -216,11 +216,11 @@
 <verse eid="2CO 7:11"/><verse number="12" style="v" sid="2CO 7:12"/>我雖然從前寫信給你們，卻不是為那虧負人的，也不是為那受人虧負的，乃要在上帝面前把你們顧念我們的熱心表明出來。  
 <verse eid="2CO 7:12"/><verse number="13" style="v" sid="2CO 7:13"/>故此，我們得了安慰。  
 </para>
-  <para style="p">並且在安慰之中，因你們眾人使<char style="pn" closed="true">提多</char>心裏暢快歡喜，我們就更加歡喜了。  
+  <para style="p" vid="2CO 7:13">並且在安慰之中，因你們眾人使<char style="pn" closed="true">提多</char>心裏暢快歡喜，我們就更加歡喜了。  
 <verse eid="2CO 7:13"/><verse number="14" style="v" sid="2CO 7:14"/>我若對<char style="pn" closed="true">提多</char>誇獎了你們甚麼，也覺得沒有慚愧；因我對<char style="pn" closed="true">提多</char>誇獎你們的話成了真的，正如我對你們所說的話也都是真的。  
 <verse eid="2CO 7:14"/><verse number="15" style="v" sid="2CO 7:15"/>並且<char style="pn" closed="true">提多</char>想起你們眾人的順服，是怎樣恐懼戰兢地接待他，他愛你們的心腸就越發熱了。  
 <verse eid="2CO 7:15"/><verse number="16" style="v" sid="2CO 7:16"/>我如今歡喜，能在凡事上為你們放心。   
-<verse eid="2CO 7:16"/><verse eid="2CO 7:16"/></para>
+<verse eid="2CO 7:16"/></para>
   <chapter eid="2CO 7"/>
   <chapter number="8" style="c" sid="2CO 8"/>
   <para style="s1">慷慨的捐助  
@@ -242,11 +242,11 @@
 <verse eid="2CO 8:13"/><verse number="14" style="v" sid="2CO 8:14"/>乃要均平，就是要你們的富餘，現在<char style="add" closed="true">可以補</char>他們的不足，使他們的富餘，<char style="add" closed="true">將來</char>也可以<char style="add" closed="true">補</char>你們的不足，這就均平了。  
 <verse eid="2CO 8:14"/><verse number="15" style="v" sid="2CO 8:15"/>如<char style="add" closed="true">經上</char>所記：  
 </para>
-  <para style="q1">多<char style="add" closed="true">收</char>的也沒有餘；  
+  <para style="q1" vid="2CO 8:15">多<char style="add" closed="true">收</char>的也沒有餘；  
 </para>
-  <para style="q1">少<char style="add" closed="true">收</char>的也沒有缺。   
+  <para style="q1" vid="2CO 8:15">少<char style="add" closed="true">收</char>的也沒有缺。   
 <verse eid="2CO 8:15"/></para>
-  <para style="s1">提多和他的同工  
+  <para style="s1" vid="2CO 8:15">提多和他的同工  
 </para>
   <para style="p"><verse number="16" style="v" sid="2CO 8:16"/>多謝上帝，感動<char style="pn" closed="true">提多</char>的心，叫他待你們殷勤，像我一樣。  
 <verse eid="2CO 8:16"/><verse number="17" style="v" sid="2CO 8:17"/>他固然是聽了我的勸，但自己更是熱心，情願往你們那裏去。  
@@ -257,7 +257,7 @@
 <verse eid="2CO 8:21"/><verse number="22" style="v" sid="2CO 8:22"/>我們又打發一位兄弟同去；這人的熱心，我們在許多事上屢次試驗過。現在他因為深信你們，就更加熱心了。  
 <verse eid="2CO 8:22"/><verse number="23" style="v" sid="2CO 8:23"/>論到<char style="pn" closed="true">提多</char>，他是我的同伴，一同為你們勞碌的。論到那兩位兄弟，他們是眾教會的使者，是基督的榮耀。  
 <verse eid="2CO 8:23"/><verse number="24" style="v" sid="2CO 8:24"/>所以，你們務要在眾教會面前顯明你們愛心的憑據，並我所誇獎你們的憑據。   
-<verse eid="2CO 8:24"/><verse eid="2CO 8:24"/></para>
+<verse eid="2CO 8:24"/></para>
   <chapter eid="2CO 8"/>
   <chapter number="9" style="c" sid="2CO 9"/>
   <para style="s1">幫助聖徒的捐款  
@@ -273,9 +273,9 @@
 <verse eid="2CO 9:7"/><verse number="8" style="v" sid="2CO 9:8"/>上帝能將各樣的恩惠多多地加給你們，使你們凡事常常充足，能多行各樣善事。  
 <verse eid="2CO 9:8"/><verse number="9" style="v" sid="2CO 9:9"/>如<char style="add" closed="true">經上</char>所記：  
 </para>
-  <para style="q1">他施捨<char style="add" closed="true">錢財</char>，賙濟貧窮；  
+  <para style="q1" vid="2CO 9:9">他施捨<char style="add" closed="true">錢財</char>，賙濟貧窮；  
 </para>
-  <para style="q1">他的仁義存到永遠。   
+  <para style="q1" vid="2CO 9:9">他的仁義存到永遠。   
 <verse eid="2CO 9:9"/></para>
   <para style="m"><verse number="10" style="v" sid="2CO 9:10"/>那賜種給撒種的，賜糧給人吃的，必多多加給你們種地的種子，又增添你們仁義的果子；  
 <verse eid="2CO 9:10"/><verse number="11" style="v" sid="2CO 9:11"/>叫你們凡事富足，可以多多施捨，就藉着我們使感謝歸於上帝。  
@@ -283,7 +283,7 @@
 <verse eid="2CO 9:12"/><verse number="13" style="v" sid="2CO 9:13"/>他們從這供給的事上得了憑據，知道你們承認基督順服他的福音，多多地捐錢給他們和眾人，便將榮耀歸與上帝。  
 <verse eid="2CO 9:13"/><verse number="14" style="v" sid="2CO 9:14"/>他們也因上帝極大的恩賜顯在你們心裏，就切切地想念你們，為你們祈禱。  
 <verse eid="2CO 9:14"/><verse number="15" style="v" sid="2CO 9:15"/>感謝上帝，因他有說不盡的恩賜！   
-<verse eid="2CO 9:15"/><verse eid="2CO 9:15"/></para>
+<verse eid="2CO 9:15"/></para>
   <chapter eid="2CO 9"/>
   <chapter number="10" style="c" sid="2CO 10"/>
   <para style="s1">保羅為他的工作辯護  
@@ -304,13 +304,13 @@
 <verse eid="2CO 10:12"/><verse number="13" style="v" sid="2CO 10:13"/>我們不願意分外誇口，只要照上帝所量給我們的界限搆到你們那裏。  
 <verse eid="2CO 10:13"/><verse number="14" style="v" sid="2CO 10:14"/>我們並非過了自己的界限，好像搆不到你們那裏；因為我們早到你們那裏，傳了基督的福音。   
 <verse eid="2CO 10:14"/></para>
-  <para style="s1">當指着主誇口  
+  <para style="s1" vid="2CO 10:14">當指着主誇口  
 </para>
   <para style="p"><verse number="15" style="v" sid="2CO 10:15"/>我們不仗着別人所勞碌的，分外誇口；但指望你們信心增長的時候，所量給我們的界限，就可以因着你們更加開展，  
 <verse eid="2CO 10:15"/><verse number="16" style="v" sid="2CO 10:16"/>得以將福音傳到你們以外的地方；並不是在別人界限之內，藉着他現成的事誇口。  
 <verse eid="2CO 10:16"/><verse number="17" style="v" sid="2CO 10:17"/>但誇口的，當指着主誇口。  
 <verse eid="2CO 10:17"/><verse number="18" style="v" sid="2CO 10:18"/>因為蒙悅納的，不是自己稱許的，乃是主所稱許的。   
-<verse eid="2CO 10:18"/><verse eid="2CO 10:18"/></para>
+<verse eid="2CO 10:18"/></para>
   <chapter eid="2CO 10"/>
   <chapter number="11" style="c" sid="2CO 11"/>
   <para style="s1">保羅和假使徒  
@@ -333,7 +333,7 @@
 <verse eid="2CO 11:13"/><verse number="14" style="v" sid="2CO 11:14"/>這也不足為怪，因為連撒但也裝作光明的天使。  
 <verse eid="2CO 11:14"/><verse number="15" style="v" sid="2CO 11:15"/>所以他的差役，若裝作仁義的差役，也不算希奇。他們的結局必然照着他們的行為。   
 <verse eid="2CO 11:15"/></para>
-  <para style="s1">保羅作使徒所受的患難  
+  <para style="s1" vid="2CO 11:15">保羅作使徒所受的患難  
 </para>
   <para style="p"><verse number="16" style="v" sid="2CO 11:16"/>我再說，人不可把我看作愚妄的。縱然如此，也要把我當作愚妄人接納，叫我可以略略自誇。  
 <verse eid="2CO 11:16"/><verse number="17" style="v" sid="2CO 11:17"/>我說的話不是奉主命說的，乃是像愚妄人放膽自誇；  
@@ -354,7 +354,7 @@
 <verse eid="2CO 11:30"/><verse number="31" style="v" sid="2CO 11:31"/>那永遠可稱頌之主耶穌的父上帝知道我不說謊。  
 <verse eid="2CO 11:31"/><verse number="32" style="v" sid="2CO 11:32"/>在<char style="pn" closed="true">大馬士革</char>的<char style="pn" closed="true">亞哩達</char>王手下的提督把守<char style="pn" closed="true">大馬士革</char>城，要捉拿我，  
 <verse eid="2CO 11:32"/><verse number="33" style="v" sid="2CO 11:33"/>我就從窗戶中，在筐子裏，從城牆上被人縋下去，脫離了他的手。   
-<verse eid="2CO 11:33"/><verse eid="2CO 11:33"/></para>
+<verse eid="2CO 11:33"/></para>
   <chapter eid="2CO 11"/>
   <chapter number="12" style="c" sid="2CO 12"/>
   <para style="s1">異象和啟示  
@@ -370,7 +370,7 @@
 <verse eid="2CO 12:8"/><verse number="9" style="v" sid="2CO 12:9"/>他對我說：「我的恩典夠你用的，因為我的能力是在人的軟弱上顯得完全。」所以，我更喜歡誇自己的軟弱，好叫基督的能力覆庇我。  
 <verse eid="2CO 12:9"/><verse number="10" style="v" sid="2CO 12:10"/>我為基督的緣故，就以軟弱、凌辱、急難、逼迫、困苦為可喜樂的；因我甚麼時候軟弱，甚麼時候就剛強了。   
 <verse eid="2CO 12:10"/></para>
-  <para style="s1">保羅關心哥林多教會  
+  <para style="s1" vid="2CO 12:10">保羅關心哥林多教會  
 </para>
   <para style="p"><verse number="11" style="v" sid="2CO 12:11"/>我成了愚妄人，是被你們強逼的。我本該被你們稱許才是。我雖算不了甚麼，卻沒有一件事在那些最大的使徒以下。  
 <verse eid="2CO 12:11"/><verse number="12" style="v" sid="2CO 12:12"/>我在你們中間，用百般的忍耐，藉着神蹟、奇事、異能顯出使徒的憑據來。  
@@ -385,7 +385,7 @@
   <para style="p"><verse number="19" style="v" sid="2CO 12:19"/>你們到如今，還想我們是向你們分訴；我們本是在基督裏當上帝面前說話。親愛的<char style="add" closed="true">弟兄</char>啊，一切的事都是為造就你們。  
 <verse eid="2CO 12:19"/><verse number="20" style="v" sid="2CO 12:20"/>我怕我再來的時候，見你們不合我所想望的，你們見我也不合你們所想望的；又怕有紛爭、嫉妒、惱怒、結黨、毀謗、讒言、狂傲、混亂的事。  
 <verse eid="2CO 12:20"/><verse number="21" style="v" sid="2CO 12:21"/>且怕我來的時候，我的上帝叫我在你們面前慚愧，又因許多人從前犯罪，行污穢、姦淫、邪蕩的事不肯悔改，我就憂愁。   
-<verse eid="2CO 12:21"/><verse eid="2CO 12:21"/></para>
+<verse eid="2CO 12:21"/></para>
   <chapter eid="2CO 12"/>
   <chapter number="13" style="c" sid="2CO 13"/>
   <para style="s1">警告和問候  
